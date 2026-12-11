@@ -1,0 +1,934 @@
+@prefix aat: <http://vocab.getty.edu/aat/> .
+@prefix crm: <http://www.cidoc-crm.org/cidoc-crm/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix zac: <http://w3id.org/zac/> .
+
+aat:300025208 rdfs:label "Auctioneer"@en,
+        "Battitore"@it .
+
+zac:15446 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/d4de5445-e031-4120-887a-26415470cd52/manifest> .
+
+zac:41652 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/8fdec744-5d42-4915-8014-878f69db1d14/manifest> .
+
+zac:41661 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/7f481bd3-2198-43d1-b826-ac15f8903301/manifest> .
+
+zac:44982 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/1e2c8a22-02b3-4b28-bb83-b1ab264d7594/manifest> .
+
+zac:50037_creation_assignment_frederik_muller_and_cie a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50037_creation ;
+    crm:P141_assigned zac:frederik_muller_and_cie ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type aat:300025492 .
+
+zac:50037_item_publication_assignment_frederik_muller_and_cie a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50037_item_publication ;
+    crm:P141_assigned zac:frederik_muller_and_cie ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type aat:300025574 .
+
+zac:50037_organisation_assignment_frederik_muller_and_cie a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50037_organisation ;
+    crm:P141_assigned zac:frederik_muller_and_cie ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type zac:main_organiser .
+
+zac:50039_creation_assignment_frederik_muller_and_cie a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50039_creation ;
+    crm:P141_assigned zac:frederik_muller_and_cie ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type aat:300025492 .
+
+zac:50039_item_publication_assignment_frederik_muller_and_cie a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50039_item_publication ;
+    crm:P141_assigned zac:frederik_muller_and_cie ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type aat:300025574 .
+
+zac:50039_organisation_assignment_frederik_muller_and_cie a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50039_organisation ;
+    crm:P141_assigned zac:frederik_muller_and_cie ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type zac:main_organiser .
+
+zac:50317_creation_assignment_galerie_le_roy a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50317_creation ;
+    crm:P141_assigned zac:galerie_le_roy ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type aat:300025492 .
+
+zac:50317_item_publication_assignment_sn a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50317_item_publication ;
+    crm:P141_assigned zac:sn ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type aat:300025574 .
+
+zac:50317_organisation_assignment_galerie_le_roy a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50317_organisation ;
+    crm:P141_assigned zac:galerie_le_roy ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type zac:main_organiser .
+
+zac:50321_creation_assignment_galerie_le_roy a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50321_creation ;
+    crm:P141_assigned zac:galerie_le_roy ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type aat:300025492 .
+
+zac:50321_item_publication_assignment_sn a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50321_item_publication ;
+    crm:P141_assigned zac:sn ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type aat:300025574 .
+
+zac:50321_organisation_assignment_galerie_le_roy a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50321_organisation ;
+    crm:P141_assigned zac:galerie_le_roy ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type zac:main_organiser .
+
+zac:50340_creation_assignment_galerie_georges_giroux a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50340_creation ;
+    crm:P141_assigned zac:galerie_georges_giroux ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type aat:300025492 .
+
+zac:50340_item_publication_assignment_galerie_georges_giroux a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50340_item_publication ;
+    crm:P141_assigned zac:galerie_georges_giroux ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type aat:300025574 .
+
+zac:50340_organisation_assignment_galerie_georges_giroux a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50340_organisation ;
+    crm:P141_assigned zac:galerie_georges_giroux ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type zac:main_organiser .
+
+zac:50341_creation_assignment_galerie_le_roy a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50341_creation ;
+    crm:P141_assigned zac:galerie_le_roy ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type aat:300025492 .
+
+zac:50341_item_publication_assignment_sn a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50341_item_publication ;
+    crm:P141_assigned zac:sn ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type aat:300025574 .
+
+zac:50341_organisation_assignment_galerie_le_roy a crm:E13_Attribute_Assignment ;
+    crm:P140_assigned_attribute_to zac:50341_organisation ;
+    crm:P141_assigned zac:galerie_le_roy ;
+    crm:P177_assigned_property_type crm:P14_carried_out_by ;
+    crm:P2_has_type zac:main_organiser .
+
+zac:5671 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/5f44615f-3e10-4ddb-a40d-72522ae706dd/manifest> .
+
+zac:81843 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/5fdab8c0-ba3e-4506-8e77-0e46077d1fba/manifest> .
+
+zac:81908 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/8d7da6df-00af-475e-a0ea-3c316741ba21/manifest> .
+
+zac:81926 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/728ce063-a548-4eb5-a7e9-a0823abd2966/manifest> .
+
+zac:83626 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/b96636fd-f4fe-453e-bed1-d481b182f6e8/manifest> .
+
+zac:83700 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/14e32a0c-a7ea-466b-bf0d-184140a11e68/manifest> .
+
+zac:83751 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/5ed51192-443c-4b53-9020-50357ed1c12f/manifest> .
+
+zac:83931 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/2fbb3fa7-bd07-4ea7-8bb7-03d9ead5343f/manifest> .
+
+zac:84897 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/445e5263-4f5e-4842-876f-ea00de8c20a9/manifest> .
+
+zac:87370 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/c68b997f-a12c-4a66-a0e1-1eb9fa50785b/manifest> .
+
+zac:87986 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/a462b7a5-c362-4895-b870-a0c158183805/manifest> .
+
+zac:88123 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/57d12b82-d207-4aaf-af53-dff0e0b739bb/manifest> .
+
+zac:88201 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/50fbacfc-5182-4427-b55e-51a21b7efca2/manifest> .
+
+zac:88357 crm:P138i_has_representation <https://historica.unibo.it/server/iiif/e47ca0d7-4b56-4836-86c5-4f8b43a9af6d/manifest> .
+
+zac:auctioneering rdfs:label "Auctioneering"@en,
+        "Battitura"@it .
+
+zac:codice_asta rdfs:label "Auction Identifier"@en,
+        "Codice asta"@it .
+
+zac:person_involved rdfs:label "Person involved"@en,
+        "Altra persona coinvolta"@it .
+
+zac:secondary_author rdfs:label "Secondary author"@en,
+        "Autore secondario"@it .
+
+zac:secondary_organiser rdfs:label "Other organiser"@en,
+        "Organizzatore secondario"@it .
+
+zac:sectionCA_03 rdfs:label "Olanda"@it .
+
+zac:sectionCA_04 rdfs:label "Belgio"@it .
+
+zac:17816_url a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "https://catalogo.fondazionezeri.unibo.it/scheda/catalogodasta/17816/" .
+
+zac:17817_url a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "https://catalogo.fondazionezeri.unibo.it/scheda/catalogodasta/17817/" .
+
+zac:17819_url a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "https://catalogo.fondazionezeri.unibo.it/scheda/catalogodasta/17819/" .
+
+zac:17820_url a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "https://catalogo.fondazionezeri.unibo.it/scheda/catalogodasta/17820/" .
+
+zac:17821_url a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "https://catalogo.fondazionezeri.unibo.it/scheda/catalogodasta/17821/" .
+
+zac:17822_url a crm:E42_Identifier ;
+    crm:P190_has_symbolic_content "https://catalogo.fondazionezeri.unibo.it/scheda/catalogodasta/17822/" .
+
+zac:1898_05_17-1898_05_18 a crm:E52_Time-Span ;
+    rdfs:label "1898/05/17 - 1898/05/18" ;
+    crm:P82a_begin_of_the_begin "1898-05-17"^^xsd:date ;
+    crm:P82b_end_of_the_end "1898-05-18"^^xsd:date .
+
+zac:1904_06_01-1904_06_02 a crm:E52_Time-Span ;
+    rdfs:label "1904/06/01 - 1904/06/02" ;
+    crm:P82a_begin_of_the_begin "1904-06-01"^^xsd:date ;
+    crm:P82b_end_of_the_end "1904-06-02"^^xsd:date .
+
+zac:1906_11_27-1906_12_03 a crm:E52_Time-Span ;
+    rdfs:label "1906/11/27 - 1906/12/03" ;
+    crm:P82a_begin_of_the_begin "1906-11-27"^^xsd:date ;
+    crm:P82b_end_of_the_end "1906-12-03"^^xsd:date .
+
+zac:1907_04_30-1907_05_02 a crm:E52_Time-Span ;
+    rdfs:label "1907/04/30 - 1907/05/02" ;
+    crm:P82a_begin_of_the_begin "1907-04-30"^^xsd:date ;
+    crm:P82b_end_of_the_end "1907-05-02"^^xsd:date .
+
+zac:1924_03_10-1924_03_10 a crm:E52_Time-Span ;
+    rdfs:label "1924/03/10 - 1924/03/10" ;
+    crm:P82a_begin_of_the_begin "1924-03-10"^^xsd:date ;
+    crm:P82b_end_of_the_end "1924-03-10"^^xsd:date .
+
+zac:1924_03_26-1924_03_28 a crm:E52_Time-Span ;
+    rdfs:label "1924/03/26 - 1924/03/28" ;
+    crm:P82a_begin_of_the_begin "1924-03-26"^^xsd:date ;
+    crm:P82b_end_of_the_end "1924-03-28"^^xsd:date .
+
+zac:50037 a crm:E31_Document ;
+    rdfs:label "Catalogue d'une grande vente d'Antiquités et d'Objets d'Art, comprenant les collections de l'ancienne Famille v.I.v.D. de Mr. H.C. Du Bois de La Haye, et autres provenances : la Vente aura lieu a Amstardam les 27 Novembre - 3 Décembre 1906 / Frederik Muller & Cie."@fr ;
+    crm:P102_has_title zac:50037_title ;
+    crm:P128i_is_carried_by zac:50037_item ;
+    crm:P138i_has_representation <https://historica.unibo.it/server/iiif/273a8f13-a9c7-4a20-8c6e-5e96fe29afcb/manifest> ;
+    crm:P148_has_component zac:50037_text ;
+    crm:P148i_is_component_of zac:section_CA_03 ;
+    crm:P2_has_type aat:300026068,
+        zac:illustrated ;
+    crm:P3_has_note "Frederik Muller & C.ie. Catalogue d'une grande vente d'Antiquités et d'Objets d'Art, comprenant les collections de l'ancienne Famille v.I.v.D. de Mr. H.C. Du Bois de La Haye, et autres provenances : la Vente aura lieu a Amstardam les 27 Novembre - 3 Décembre 1906 / Frederik Muller & Cie.. Amsterdam : Frederik Muller & Cie, 1906 - 146 p., [32] carte di tav. : ill. ; 31 cm." ;
+    crm:P48_has_preferred_identifier zac:50037_id,
+        zac:50037_shelfmark ;
+    crm:P70_documents zac:50037_auction ;
+    crm:P70i_is_documented_in zac:17816_record ;
+    crm:P72_has_language zac:lang_fr ;
+    crm:P94i_was_created_by zac:50037_creation .
+
+zac:50037_auction a crm:E7_Activity ;
+    rdfs:label "Asta Frederik Muller & C.ie, 27-11-1906" ;
+    crm:P125_used_objects_of_type aat:300010662,
+        aat:300010666,
+        aat:300028051,
+        aat:300033618,
+        aat:300033973,
+        aat:300037680,
+        aat:300041273,
+        aat:300041620,
+        aat:300047090,
+        aat:300185756,
+        aat:300206140,
+        aat:300231565,
+        aat:300234016,
+        zac:object_type_argenti,
+        zac:object_type_bronzi,
+        zac:object_type_ceramiche,
+        zac:object_type_cristalli,
+        zac:object_type_dipinti,
+        zac:object_type_disegni,
+        zac:object_type_libri,
+        zac:object_type_mobili,
+        zac:object_type_oggetti_darte_orientale,
+        zac:object_type_oreficerie,
+        zac:object_type_porcellane,
+        zac:object_type_sculture,
+        zac:object_type_specchi,
+        zac:object_type_stampe,
+        zac:object_type_strumenti_musicali,
+        zac:object_type_tappeti,
+        zac:object_type_tessuti,
+        zac:object_type_vetri ;
+    crm:P16_used_specific_object zac:50037,
+        zac:50037_lots,
+        zac:collezione_du_bois_de_la_haye ;
+    crm:P2_has_type aat:300054751 ;
+    crm:P4_has_time-span zac:1906_11_27-1906_12_03 ;
+    crm:P70i_is_documented_in zac:17816_record ;
+    crm:P7_took_place_at zac:amsterdam ;
+    crm:P9_consists_of zac:50037_organisation .
+
+zac:50037_id a crm:E42_Identifier ;
+    rdfs:label "50037" ;
+    crm:P190_has_symbolic_content "50037" ;
+    crm:P2_has_type aat:300312355 .
+
+zac:50037_item a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by zac:50037_item_publication ;
+    crm:P43_has_dimension zac:50037_item_dimension .
+
+zac:50037_item_dimension rdfs:label "146 p., [32] carte di tav. : ill. ; 31 cm" .
+
+zac:50037_shelfmark a crm:E42_Identifier ;
+    rdfs:label "CA 03 1906 1127" ;
+    crm:P190_has_symbolic_content "CA 03 1906 1127" ;
+    crm:P2_has_type aat:300404704 .
+
+zac:50037_text a crm:E33_Linguistic_Object ;
+    crm:P72_has_language zac:lang_fr .
+
+zac:50037_title rdfs:label "Catalogue d'une grande vente d'Antiquités et d'Objets d'Art, comprenant les collections de l'ancienne Famille v.I.v.D. de Mr. H.C. Du Bois de La Haye, et autres provenances : la Vente aura lieu a Amstardam les 27 Novembre - 3 Décembre 1906 / Frederik Muller & Cie."@fr ;
+    crm:P190_has_symbolic_content "Catalogue d'une grande vente d'Antiquités et d'Objets d'Art, comprenant les collections de l'ancienne Famille v.I.v.D. de Mr. H.C. Du Bois de La Haye, et autres provenances : la Vente aura lieu a Amstardam les 27 Novembre - 3 Décembre 1906 / Frederik Muller & Cie."@fr ;
+    crm:P2_has_type zac:primary_title .
+
+zac:50039 a crm:E31_Document ;
+    rdfs:label "Catalogue d'une grande vente de Tableaux Anciens : Collections: Jos. Monchen à La Haye, V.te De Ruffo Bonneval à Bruxelles, M.-S.S. de Moscou Actuellement à Paris, et plusieurs autres provenances : la Vente aura lieu à Amsterdam les 30 Avril - 2 Mai 1907 / Frederik Muller & Cie"@fr ;
+    crm:P102_has_title zac:50039_title ;
+    crm:P128i_is_carried_by zac:50039_item ;
+    crm:P138i_has_representation <https://historica.unibo.it/server/iiif/f722a20b-f296-4f00-a4ee-03f32e6b9548/manifest> ;
+    crm:P148_has_component zac:50039_text ;
+    crm:P148i_is_component_of zac:section_CA_03 ;
+    crm:P2_has_type aat:300026068,
+        zac:illustrated ;
+    crm:P3_has_note "Frederik Muller & C.ie. Catalogue d'une grande vente de Tableaux Anciens : Collections: Jos. Monchen à La Haye, V.te De Ruffo Bonneval à Bruxelles, M.-S.S. de Moscou Actuellement à Paris, et plusieurs autres provenances : la Vente aura lieu à Amsterdam les 30 Avril - 2 Mai 1907 / Frederik Muller & Cie. Amsterdam : Frederik Muller & Cie, 1907 - 132 p., [36] carte di tav. : ill. ; 32 cm." ;
+    crm:P48_has_preferred_identifier zac:50039_id,
+        zac:50039_shelfmark ;
+    crm:P70_documents zac:50039_auction ;
+    crm:P70i_is_documented_in zac:17817_record ;
+    crm:P72_has_language zac:lang_fr ;
+    crm:P94i_was_created_by zac:50039_creation .
+
+zac:50039_auction a crm:E7_Activity ;
+    rdfs:label "Asta Frederik Muller & C.ie, 30-04-1907" ;
+    crm:P125_used_objects_of_type aat:300033618,
+        zac:object_type_dipinti ;
+    crm:P16_used_specific_object zac:50039,
+        zac:50039_lots,
+        zac:collezione_de_ruffo_bonneval,
+        zac:collezione_monchen ;
+    crm:P2_has_type aat:300054751 ;
+    crm:P4_has_time-span zac:1907_04_30-1907_05_02 ;
+    crm:P70i_is_documented_in zac:17817_record ;
+    crm:P7_took_place_at zac:amsterdam ;
+    crm:P9_consists_of zac:50039_organisation .
+
+zac:50039_id a crm:E42_Identifier ;
+    rdfs:label "50039" ;
+    crm:P190_has_symbolic_content "50039" ;
+    crm:P2_has_type aat:300312355 .
+
+zac:50039_item a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by zac:50039_item_publication ;
+    crm:P43_has_dimension zac:50039_item_dimension .
+
+zac:50039_item_dimension rdfs:label "132 p., [36] carte di tav. : ill. ; 32 cm" .
+
+zac:50039_shelfmark a crm:E42_Identifier ;
+    rdfs:label "CA 03 1907 0430" ;
+    crm:P190_has_symbolic_content "CA 03 1907 0430" ;
+    crm:P2_has_type aat:300404704 .
+
+zac:50039_text a crm:E33_Linguistic_Object ;
+    crm:P72_has_language zac:lang_fr .
+
+zac:50039_title rdfs:label "Catalogue d'une grande vente de Tableaux Anciens : Collections: Jos. Monchen à La Haye, V.te De Ruffo Bonneval à Bruxelles, M.-S.S. de Moscou Actuellement à Paris, et plusieurs autres provenances : la Vente aura lieu à Amsterdam les 30 Avril - 2 Mai 1907 / Frederik Muller & Cie"@fr ;
+    crm:P190_has_symbolic_content "Catalogue d'une grande vente de Tableaux Anciens : Collections: Jos. Monchen à La Haye, V.te De Ruffo Bonneval à Bruxelles, M.-S.S. de Moscou Actuellement à Paris, et plusieurs autres provenances : la Vente aura lieu à Amsterdam les 30 Avril - 2 Mai 1907 / Frederik Muller & Cie"@fr ;
+    crm:P2_has_type zac:primary_title .
+
+zac:50317 a crm:E31_Document ;
+    rdfs:label "Catalogue des tableaux de maîtres anciens et modernes des écoles flamande, française, hollandaise etc. et des tapisseries etc. composant le musée formé a Anvers par M. Édouard Kums ... : Hôtel Kums ... les mardi 17 et mercredi 18 mai 1898 ... expert M. E. Le Roy"@fr ;
+    crm:P102_has_title zac:50317_title ;
+    crm:P128i_is_carried_by zac:50317_item ;
+    crm:P138i_has_representation <https://historica.unibo.it/server/iiif/14136f96-4d79-4f6e-9646-d6d6e90366a2/manifest> ;
+    crm:P148_has_component zac:50317_text ;
+    crm:P148i_is_component_of zac:section_CA_04 ;
+    crm:P2_has_type aat:300026068,
+        zac:illustrated ;
+    crm:P3_has_note "Galerie Le Roy. Catalogue des tableaux de maîtres anciens et modernes des écoles flamande, française, hollandaise etc. et des tapisseries etc. composant le musée formé a Anvers par M. Édouard Kums ... : Hôtel Kums ... les mardi 17 et mercredi 18 mai 1898 ... expert M. E. Le Roy. [S.l. : s.n., 1898] - 170 p., [55] carte di tav. : ill. ; 35 cm." ;
+    crm:P48_has_preferred_identifier zac:50317_id,
+        zac:50317_shelfmark ;
+    crm:P70_documents zac:50317_auction ;
+    crm:P70i_is_documented_in zac:17822_record ;
+    crm:P72_has_language zac:lang_fr ;
+    crm:P94i_was_created_by zac:50317_creation .
+
+zac:50317_auction a crm:E7_Activity ;
+    rdfs:label "Asta Galerie Le Roy, 17-05-1898" ;
+    crm:P125_used_objects_of_type aat:300010662,
+        aat:300033618,
+        aat:300033973,
+        aat:300132254,
+        zac:object_type_dipinti,
+        zac:object_type_disegni,
+        zac:object_type_porcellane,
+        zac:object_type_vasi ;
+    crm:P16_used_specific_object zac:50317,
+        zac:50317_lots,
+        zac:collezione_kums ;
+    crm:P2_has_type aat:300054751 ;
+    crm:P4_has_time-span zac:1898_05_17-1898_05_18 ;
+    crm:P70i_is_documented_in zac:17822_record ;
+    crm:P7_took_place_at zac:anversa ;
+    crm:P9_consists_of zac:50317_organisation .
+
+zac:50317_id a crm:E42_Identifier ;
+    rdfs:label "50317" ;
+    crm:P190_has_symbolic_content "50317" ;
+    crm:P2_has_type aat:300312355 .
+
+zac:50317_item a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by zac:50317_item_publication ;
+    crm:P43_has_dimension zac:50317_item_dimension .
+
+zac:50317_item_dimension rdfs:label "170 p., [55] carte di tav. : ill. ; 35 cm" .
+
+zac:50317_shelfmark a crm:E42_Identifier ;
+    rdfs:label "CA 04 1898 0517" ;
+    crm:P190_has_symbolic_content "CA 04 1898 0517" ;
+    crm:P2_has_type aat:300404704 .
+
+zac:50317_text a crm:E33_Linguistic_Object ;
+    crm:P72_has_language zac:lang_fr .
+
+zac:50317_title rdfs:label "Catalogue des tableaux de maîtres anciens et modernes des écoles flamande, française, hollandaise etc. et des tapisseries etc. composant le musée formé a Anvers par M. Édouard Kums ... : Hôtel Kums ... les mardi 17 et mercredi 18 mai 1898 ... expert M. E. Le Roy"@fr ;
+    crm:P190_has_symbolic_content "Catalogue des tableaux de maîtres anciens et modernes des écoles flamande, française, hollandaise etc. et des tapisseries etc. composant le musée formé a Anvers par M. Édouard Kums ... : Hôtel Kums ... les mardi 17 et mercredi 18 mai 1898 ... expert M. E. Le Roy"@fr ;
+    crm:P2_has_type zac:primary_title .
+
+zac:50321 a crm:E31_Document ;
+    rdfs:label "Catalogue des tableaux de maitres anciens et modernes des écoles flamande, française, hollandaise, etc. composant la collection de M. J.-L. Menke dont la vente aux enchères publiques aura lieu .... les mercredi 1 et jeudi 2 juin 1904 ... sous la direction de: MM. J. & A. Le Roy Frères, experts / J. & A. Le Roy Frères"@fr ;
+    crm:P102_has_title zac:50321_title ;
+    crm:P128i_is_carried_by zac:50321_item ;
+    crm:P138i_has_representation <https://historica.unibo.it/server/iiif/0885a423-8fb8-468d-8134-f767e104e555/manifest> ;
+    crm:P148_has_component zac:50321_text ;
+    crm:P148i_is_component_of zac:section_CA_04 ;
+    crm:P2_has_type aat:300026068,
+        zac:illustrated ;
+    crm:P3_has_note "Galerie Le Roy. Catalogue des tableaux de maitres anciens et modernes des écoles flamande, française, hollandaise, etc. composant la collection de M. J.-L. Menke dont la vente aux enchères publiques aura lieu .... les mercredi 1 et jeudi 2 juin 1904 ... sous la direction de: MM. J. & A. Le Roy Frères, experts / J. & A. Le Roy Frères. [S.l. : s.n.], 1903 (Anvers : J.-E. Buschmann) - 56 p., [35] carte di tav. : ill. ; 35 cm." ;
+    crm:P48_has_preferred_identifier zac:50321_id,
+        zac:50321_shelfmark ;
+    crm:P70_documents zac:50321_auction ;
+    crm:P70i_is_documented_in zac:17821_record ;
+    crm:P72_has_language zac:lang_fr ;
+    crm:P94i_was_created_by zac:50321_creation .
+
+zac:50321_auction a crm:E7_Activity ;
+    rdfs:label "Asta Galerie Le Roy, 01-06-1904" ;
+    crm:P125_used_objects_of_type aat:300033618,
+        zac:object_type_dipinti ;
+    crm:P16_used_specific_object zac:50321,
+        zac:50321_lots,
+        zac:collezione_menke ;
+    crm:P2_has_type aat:300054751 ;
+    crm:P4_has_time-span zac:1904_06_01-1904_06_02 ;
+    crm:P70i_is_documented_in zac:17821_record ;
+    crm:P7_took_place_at zac:bruxelles ;
+    crm:P9_consists_of zac:50321_organisation .
+
+zac:50321_id a crm:E42_Identifier ;
+    rdfs:label "50321" ;
+    crm:P190_has_symbolic_content "50321" ;
+    crm:P2_has_type aat:300312355 .
+
+zac:50321_item a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by zac:50321_item_publication ;
+    crm:P43_has_dimension zac:50321_item_dimension .
+
+zac:50321_item_dimension rdfs:label "56 p., [35] carte di tav. : ill. ; 35 cm" .
+
+zac:50321_shelfmark a crm:E42_Identifier ;
+    rdfs:label "CA 04 1904 0601" ;
+    crm:P190_has_symbolic_content "CA 04 1904 0601" ;
+    crm:P2_has_type aat:300404704 .
+
+zac:50321_text a crm:E33_Linguistic_Object ;
+    crm:P72_has_language zac:lang_fr .
+
+zac:50321_title rdfs:label "Catalogue des tableaux de maitres anciens et modernes des écoles flamande, française, hollandaise, etc. composant la collection de M. J.-L. Menke dont la vente aux enchères publiques aura lieu .... les mercredi 1 et jeudi 2 juin 1904 ... sous la direction de: MM. J. & A. Le Roy Frères, experts / J. & A. Le Roy Frères"@fr ;
+    crm:P190_has_symbolic_content "Catalogue des tableaux de maitres anciens et modernes des écoles flamande, française, hollandaise, etc. composant la collection de M. J.-L. Menke dont la vente aux enchères publiques aura lieu .... les mercredi 1 et jeudi 2 juin 1904 ... sous la direction de: MM. J. & A. Le Roy Frères, experts / J. & A. Le Roy Frères"@fr ;
+    crm:P2_has_type zac:primary_title .
+
+zac:50340 a crm:E31_Document ;
+    rdfs:label "Vente aux enchères publiques des collections Ernest Renson : tableaux modernes, gravures anciennes, porcelaines de Chine et de Tournai, meubles anciens : le Lundi 10 Mars 1924 / Galerie Georges Giroux"@fr ;
+    crm:P102_has_title zac:50340_secondary_title,
+        zac:50340_title ;
+    crm:P128i_is_carried_by zac:50340_item ;
+    crm:P138i_has_representation <https://historica.unibo.it/server/iiif/33612dd0-03ae-456b-89c0-2cb303f151d5/manifest> ;
+    crm:P148_has_component zac:50340_text ;
+    crm:P148i_is_component_of zac:section_CA_04 ;
+    crm:P2_has_type aat:300026068,
+        zac:illustrated ;
+    crm:P3_has_note "Galerie Georges Giroux. Vente aux enchères publiques des collections Ernest Renson : tableaux modernes, gravures anciennes, porcelaines de Chine et de Tournai, meubles anciens : le Lundi 10 Mars 1924 / Galerie Georges Giroux. Bruxelles : Galerie Georges Giroux, 1924 - 45 p., 35 carte di tav. : ill. ; 32 cm." ;
+    crm:P48_has_preferred_identifier zac:50340_id,
+        zac:50340_shelfmark ;
+    crm:P70_documents zac:50340_auction ;
+    crm:P70i_is_documented_in zac:17820_record ;
+    crm:P72_has_language zac:lang_fr ;
+    crm:P94i_was_created_by zac:50340_creation .
+
+zac:50340_auction a crm:E7_Activity ;
+    rdfs:label "Asta Galerie Georges Giroux, 10-03-1924" ;
+    crm:P125_used_objects_of_type aat:300010662,
+        aat:300010666,
+        aat:300033618,
+        aat:300037680,
+        aat:300041273,
+        zac:object_type_ceramiche,
+        zac:object_type_dipinti,
+        zac:object_type_mobili,
+        zac:object_type_oggetti_darte_orientale,
+        zac:object_type_porcellane,
+        zac:object_type_stampe ;
+    crm:P16_used_specific_object zac:50340,
+        zac:50340_lots,
+        zac:collezione_renson ;
+    crm:P2_has_type aat:300054751 ;
+    crm:P4_has_time-span zac:1924_03_10-1924_03_10 ;
+    crm:P70i_is_documented_in zac:17820_record ;
+    crm:P7_took_place_at zac:bruxelles ;
+    crm:P9_consists_of zac:50340_organisation .
+
+zac:50340_id a crm:E42_Identifier ;
+    rdfs:label "50340" ;
+    crm:P190_has_symbolic_content "50340" ;
+    crm:P2_has_type aat:300312355 .
+
+zac:50340_item a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by zac:50340_item_publication ;
+    crm:P43_has_dimension zac:50340_item_dimension .
+
+zac:50340_item_dimension rdfs:label "45 p., 35 carte di tav. : ill. ; 32 cm" .
+
+zac:50340_secondary_title rdfs:label "Vente Ernest Renson"@fr ;
+    crm:P190_has_symbolic_content "Vente Ernest Renson"@fr ;
+    crm:P2_has_type zac:secondary_title .
+
+zac:50340_shelfmark a crm:E42_Identifier ;
+    rdfs:label "CA 04 1924 0310" ;
+    crm:P190_has_symbolic_content "CA 04 1924 0310" ;
+    crm:P2_has_type aat:300404704 .
+
+zac:50340_text a crm:E33_Linguistic_Object ;
+    crm:P72_has_language zac:lang_fr .
+
+zac:50340_title rdfs:label "Vente aux enchères publiques des collections Ernest Renson : tableaux modernes, gravures anciennes, porcelaines de Chine et de Tournai, meubles anciens : le Lundi 10 Mars 1924 / Galerie Georges Giroux"@fr ;
+    crm:P190_has_symbolic_content "Vente aux enchères publiques des collections Ernest Renson : tableaux modernes, gravures anciennes, porcelaines de Chine et de Tournai, meubles anciens : le Lundi 10 Mars 1924 / Galerie Georges Giroux"@fr ;
+    crm:P2_has_type zac:primary_title .
+
+zac:50341 a crm:E31_Document ;
+    rdfs:label "Catalogue de tableaux anciens des écoles flamande, néerlandaise, hollandaise, française et italienne, gravures bous et ivoires sculptés ... formant la collection de madame Poullier-Ketele ... : Galerie J. & W. Leroi Frères ... Bruxelles, les mercredi 26, jeudi 27 et vendredi 28 mars 1924"@fr ;
+    crm:P102_has_title zac:50341_title ;
+    crm:P128i_is_carried_by zac:50341_item ;
+    crm:P138i_has_representation <https://historica.unibo.it/server/iiif/196c9c16-b8f8-447c-bf69-8b23de77f7a0/manifest> ;
+    crm:P148_has_component zac:50341_text ;
+    crm:P148i_is_component_of zac:section_CA_04 ;
+    crm:P2_has_type aat:300026068,
+        zac:illustrated ;
+    crm:P3_has_note "Galerie Le Roy. Catalogue de tableaux anciens des écoles flamande, néerlandaise, hollandaise, française et italienne, gravures bous et ivoires sculptés ... formant la collection de madame Poullier-Ketele ... : Galerie J. & W. Leroi Frères ... Bruxelles, les mercredi 26, jeudi 27 et vendredi 28 mars 1924. [S.l. : s.n., 1924] (Bruxelles : J. Coosemans) - 70 p., [20] carte di tav. : ill. ; 31 cm." ;
+    crm:P48_has_preferred_identifier zac:50341_id,
+        zac:50341_shelfmark ;
+    crm:P70_documents zac:50341_auction ;
+    crm:P70i_is_documented_in zac:17819_record ;
+    crm:P72_has_language zac:lang_fr ;
+    crm:P94i_was_created_by zac:50341_creation .
+
+zac:50341_auction a crm:E7_Activity ;
+    rdfs:label "Asta Galerie Le Roy, 26-03-1924" ;
+    crm:P125_used_objects_of_type aat:300010666,
+        aat:300033618,
+        aat:300041273,
+        aat:300047090,
+        aat:300047325,
+        zac:object_type_avori,
+        zac:object_type_ceramiche,
+        zac:object_type_dipinti,
+        zac:object_type_sculture,
+        zac:object_type_stampe ;
+    crm:P16_used_specific_object zac:50341,
+        zac:50341_lots,
+        zac:collezione_poullier-ketele ;
+    crm:P2_has_type aat:300054751 ;
+    crm:P4_has_time-span zac:1924_03_26-1924_03_28 ;
+    crm:P70i_is_documented_in zac:17819_record ;
+    crm:P7_took_place_at zac:bruxelles ;
+    crm:P9_consists_of zac:50341_organisation .
+
+zac:50341_id a crm:E42_Identifier ;
+    rdfs:label "50341" ;
+    crm:P190_has_symbolic_content "50341" ;
+    crm:P2_has_type aat:300312355 .
+
+zac:50341_item a crm:E22_Human-Made_Object ;
+    crm:P108i_was_produced_by zac:50341_item_publication ;
+    crm:P43_has_dimension zac:50341_item_dimension .
+
+zac:50341_item_dimension rdfs:label "70 p., [20] carte di tav. : ill. ; 31 cm" .
+
+zac:50341_shelfmark a crm:E42_Identifier ;
+    rdfs:label "CA 04 1924 0326" ;
+    crm:P190_has_symbolic_content "CA 04 1924 0326" ;
+    crm:P2_has_type aat:300404704 .
+
+zac:50341_text a crm:E33_Linguistic_Object ;
+    crm:P72_has_language zac:lang_fr .
+
+zac:50341_title rdfs:label "Catalogue de tableaux anciens des écoles flamande, néerlandaise, hollandaise, française et italienne, gravures bous et ivoires sculptés ... formant la collection de madame Poullier-Ketele ... : Galerie J. & W. Leroi Frères ... Bruxelles, les mercredi 26, jeudi 27 et vendredi 28 mars 1924"@fr ;
+    crm:P190_has_symbolic_content "Catalogue de tableaux anciens des écoles flamande, néerlandaise, hollandaise, française et italienne, gravures bous et ivoires sculptés ... formant la collection de madame Poullier-Ketele ... : Galerie J. & W. Leroi Frères ... Bruxelles, les mercredi 26, jeudi 27 et vendredi 28 mars 1924"@fr ;
+    crm:P2_has_type zac:primary_title .
+
+zac:anversa a crm:E53_Place ;
+    rdfs:label "Anversa"@it .
+
+zac:collezione_de_ruffo_bonneval a crm:E78_Curated_Holding ;
+    rdfs:label "COLLEZIONE DE RUFFO BONNEVAL" ;
+    crm:P46_is_composed_of zac:50039_lots .
+
+zac:collezione_du_bois_de_la_haye a crm:E78_Curated_Holding ;
+    rdfs:label "COLLEZIONE DU BOIS DE LA HAYE" ;
+    crm:P46_is_composed_of zac:50037_lots .
+
+zac:collezione_kums a crm:E78_Curated_Holding ;
+    rdfs:label "COLLEZIONE KUMS" ;
+    crm:P46_is_composed_of zac:50317_lots .
+
+zac:collezione_menke a crm:E78_Curated_Holding ;
+    rdfs:label "COLLEZIONE MENKE" ;
+    crm:P46_is_composed_of zac:50321_lots .
+
+zac:collezione_monchen a crm:E78_Curated_Holding ;
+    rdfs:label "COLLEZIONE MONCHEN" ;
+    crm:P46_is_composed_of zac:50039_lots .
+
+zac:collezione_poullier-ketele a crm:E78_Curated_Holding ;
+    rdfs:label "COLLEZIONE POULLIER-KETELE" ;
+    crm:P46_is_composed_of zac:50341_lots .
+
+zac:collezione_renson a crm:E78_Curated_Holding ;
+    rdfs:label "COLLEZIONE RENSON" ;
+    crm:P46_is_composed_of zac:50340_lots .
+
+zac:object_type_argenti rdfs:label "ARGENTI" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300234016 .
+
+zac:object_type_avori rdfs:label "AVORI" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300047325 .
+
+zac:object_type_bronzi rdfs:label "BRONZI" ;
+    crm:P2_has_type zac:object_type .
+
+zac:object_type_cristalli rdfs:label "CRISTALLI" ;
+    crm:P2_has_type zac:object_type .
+
+zac:object_type_libri rdfs:label "LIBRI" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300028051 .
+
+zac:object_type_oreficerie rdfs:label "OREFICERIE" ;
+    crm:P2_has_type zac:object_type .
+
+zac:object_type_specchi rdfs:label "SPECCHI" ;
+    crm:P2_has_type zac:object_type .
+
+zac:object_type_strumenti_musicali rdfs:label "STRUMENTI MUSICALI" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300041620 .
+
+zac:object_type_tappeti rdfs:label "TAPPETI" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300185756 .
+
+zac:object_type_tessuti rdfs:label "TESSUTI" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300231565 .
+
+zac:object_type_vasi rdfs:label "VASI" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300132254 .
+
+zac:object_type_vetri rdfs:label "VETRI" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300206140 .
+
+zac:secondary_title rdfs:label "Other title"@en,
+        "Altro titolo"@it .
+
+aat:300028051 rdfs:label "libri"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+aat:300041620 rdfs:label "strumenti musicali"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+aat:300047325 rdfs:label "avorii"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+aat:300132254 rdfs:label "vasi"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+aat:300185756 rdfs:label "tappeti"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+aat:300206140 rdfs:label "vetri"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+aat:300231565 rdfs:label "tessuti"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+aat:300234016 rdfs:label "argenti"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+zac:17816_record a crm:E31_Document ;
+    crm:P1_is_identified_by zac:17816_url .
+
+zac:17817_record a crm:E31_Document ;
+    crm:P1_is_identified_by zac:17817_url .
+
+zac:17819_record a crm:E31_Document ;
+    crm:P1_is_identified_by zac:17819_url .
+
+zac:17820_record a crm:E31_Document ;
+    crm:P1_is_identified_by zac:17820_url .
+
+zac:17821_record a crm:E31_Document ;
+    crm:P1_is_identified_by zac:17821_url .
+
+zac:17822_record a crm:E31_Document ;
+    crm:P1_is_identified_by zac:17822_url .
+
+zac:50037_creation crm:P14_carried_out_by zac:frederik_muller_and_cie ;
+    crm:P4_has_time-span zac:date_1906 ;
+    crm:P82_at_some_time_within "1906"^^xsd:gYear .
+
+zac:50037_item_publication rdfs:label "Amsterdam : Frederik Muller & Cie, 1906" ;
+    crm:P14_carried_out_by zac:frederik_muller_and_cie ;
+    crm:P2_has_type aat:300195853 ;
+    crm:P4_has_time-span zac:date_1906 ;
+    crm:P7_took_place_at zac:amsterdam .
+
+zac:50037_lots crm:P2_has_type aat:300411307 .
+
+zac:50037_organisation a crm:E7_Activity ;
+    crm:P14_carried_out_by zac:frederik_muller_and_cie ;
+    crm:P2_has_type zac:auction_organisation .
+
+zac:50039_creation crm:P14_carried_out_by zac:frederik_muller_and_cie ;
+    crm:P4_has_time-span zac:date_1907 ;
+    crm:P82_at_some_time_within "1907"^^xsd:gYear .
+
+zac:50039_item_publication rdfs:label "Amsterdam : Frederik Muller & Cie, 1907" ;
+    crm:P14_carried_out_by zac:frederik_muller_and_cie ;
+    crm:P2_has_type aat:300195853 ;
+    crm:P4_has_time-span zac:date_1907 ;
+    crm:P7_took_place_at zac:amsterdam .
+
+zac:50039_organisation a crm:E7_Activity ;
+    crm:P14_carried_out_by zac:frederik_muller_and_cie ;
+    crm:P2_has_type zac:auction_organisation .
+
+zac:50317_creation crm:P14_carried_out_by zac:galerie_le_roy ;
+    crm:P4_has_time-span zac:date_1898 ;
+    crm:P82_at_some_time_within "1898"^^xsd:gYear .
+
+zac:50317_item_publication rdfs:label "[S.l. : s.n., 1898]" ;
+    crm:P14_carried_out_by zac:sn ;
+    crm:P2_has_type aat:300195853 ;
+    crm:P4_has_time-span zac:date_1898 .
+
+zac:50317_lots crm:P2_has_type aat:300411307 .
+
+zac:50317_organisation a crm:E7_Activity ;
+    crm:P14_carried_out_by zac:galerie_le_roy ;
+    crm:P2_has_type zac:auction_organisation .
+
+zac:50321_creation crm:P14_carried_out_by zac:galerie_le_roy ;
+    crm:P4_has_time-span zac:date_1904 ;
+    crm:P82_at_some_time_within "1904"^^xsd:gYear .
+
+zac:50321_item_publication rdfs:label "[S.l. : s.n.], 1903 (Anvers : J.-E. Buschmann)" ;
+    crm:P14_carried_out_by zac:sn ;
+    crm:P2_has_type aat:300195853 ;
+    crm:P4_has_time-span zac:date_1904 .
+
+zac:50321_lots crm:P2_has_type aat:300411307 .
+
+zac:50321_organisation a crm:E7_Activity ;
+    crm:P14_carried_out_by zac:galerie_le_roy ;
+    crm:P2_has_type zac:auction_organisation .
+
+zac:50340_creation crm:P14_carried_out_by zac:galerie_georges_giroux ;
+    crm:P4_has_time-span zac:date_1924 ;
+    crm:P82_at_some_time_within "1924"^^xsd:gYear .
+
+zac:50340_item_publication rdfs:label "Bruxelles : Galerie Georges Giroux, 1924" ;
+    crm:P14_carried_out_by zac:galerie_georges_giroux ;
+    crm:P2_has_type aat:300195853 ;
+    crm:P4_has_time-span zac:date_1924 ;
+    crm:P7_took_place_at zac:bruxelles .
+
+zac:50340_lots crm:P2_has_type aat:300411307 .
+
+zac:50340_organisation a crm:E7_Activity ;
+    crm:P14_carried_out_by zac:galerie_georges_giroux ;
+    crm:P2_has_type zac:auction_organisation .
+
+zac:50341_creation crm:P14_carried_out_by zac:galerie_le_roy ;
+    crm:P4_has_time-span zac:date_1924 ;
+    crm:P82_at_some_time_within "1924"^^xsd:gYear .
+
+zac:50341_item_publication rdfs:label "[S.l. : s.n., 1924] (Bruxelles : J. Coosemans)" ;
+    crm:P14_carried_out_by zac:sn ;
+    crm:P2_has_type aat:300195853 ;
+    crm:P4_has_time-span zac:date_1924 ;
+    crm:P7_took_place_at zac:bruxelles .
+
+zac:50341_lots crm:P2_has_type aat:300411307 .
+
+zac:50341_organisation a crm:E7_Activity ;
+    crm:P14_carried_out_by zac:galerie_le_roy ;
+    crm:P2_has_type zac:auction_organisation .
+
+zac:date_1898 crm:P82a_begin_of_the_begin "1898"^^xsd:gYear .
+
+zac:date_1904 crm:P82a_begin_of_the_begin "1904"^^xsd:gYear .
+
+zac:date_1906 crm:P82a_begin_of_the_begin "1906"^^xsd:gYear .
+
+zac:date_1907 crm:P82a_begin_of_the_begin "1907"^^xsd:gYear .
+
+zac:object_type_disegni rdfs:label "DISEGNI" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300033973 .
+
+zac:object_type_mobili rdfs:label "MOBILI" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300037680 .
+
+zac:object_type_oggetti_darte_orientale rdfs:label "OGGETTI D'ARTE ORIENTALE" ;
+    crm:P2_has_type zac:object_type .
+
+zac:object_type_sculture rdfs:label "SCULTURE" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300047090 .
+
+aat:300033973 rdfs:label "disegni"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+aat:300037680 rdfs:label "mobili"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+aat:300047090 rdfs:label "sculture"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+zac:50039_lots crm:P2_has_type aat:300411307 .
+
+zac:object_type_ceramiche rdfs:label "CERAMICHE" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300010666 .
+
+zac:object_type_porcellane rdfs:label "PORCELLANE" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300010662 .
+
+zac:object_type_stampe rdfs:label "STAMPE" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300041273 .
+
+aat:300010662 rdfs:label "porcellane"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+aat:300010666 rdfs:label "ceramiche"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+aat:300041273 rdfs:label "stampe"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+zac:amsterdam a crm:E53_Place ;
+    rdfs:label "Amsterdam",
+        "Amsterdam"@it .
+
+zac:date_1924 crm:P82a_begin_of_the_begin "1924"^^xsd:gYear .
+
+zac:bruxelles a crm:E53_Place ;
+    rdfs:label "Bruxelles",
+        "Bruxelles"@it .
+
+aat:300025492 rdfs:label "Author"@en,
+        "Autore"@it .
+
+aat:300026068 rdfs:label "Auction catalogue"@en,
+        "Catalogo d'asta"@it .
+
+aat:300054751 rdfs:label "Auction"@en,
+        "Asta"@it .
+
+aat:300312355 rdfs:label "Accession number"@en,
+        "Numero d'inventario"@it .
+
+aat:300404704 rdfs:label "Shelfmark"@en,
+        "Collocazione"@it .
+
+aat:300411307 rdfs:label "Lots"@en,
+        "Lotti"@it .
+
+zac:auction_organisation rdfs:label "Auction organisation"@en,
+        "Organizzazione dell'asta"@it .
+
+zac:galerie_georges_giroux a crm:E74_Group ;
+    rdfs:label "Galerie Georges Giroux" .
+
+zac:illustrated rdfs:label "Illustrated"@en,
+        "Illustrato"@it .
+
+zac:main_organiser rdfs:label "Main organiser"@en,
+        "Organizzatore principale"@it .
+
+zac:object_type_dipinti rdfs:label "DIPINTI" ;
+    crm:P2_has_type zac:object_type ;
+    rdfs:seeAlso aat:300033618 .
+
+zac:primary_title rdfs:label "Title"@en,
+        "Titolo"@it .
+
+zac:sn a crm:E74_Group ;
+    rdfs:label "s.n.",
+        "s.n.]" .
+
+aat:300033618 rdfs:label "dipinti"@it ;
+    crm:P2_has_type zac:aat_object_type .
+
+zac:frederik_muller_and_cie a crm:E74_Group ;
+    rdfs:label "Frederik Muller & C.ie",
+        "Frederik Muller & Cie" .
+
+zac:galerie_le_roy a crm:E74_Group ;
+    rdfs:label "Galerie Le Roy" .
+
+zac:lang_fr a crm:E56_Language ;
+    rdfs:label "French"@en,
+        "Francese"@it .
+
+zac:aat_object_type rdfs:label "AAT Object type"@en,
+        "Tipologia oggetto (AAT)"@it .
+
+zac:object_type rdfs:label "Object type"@en,
+        "Tipologia oggetto"@it .
+
