@@ -1,29 +1,41 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_83625,626793,1,1,"Una figura di donna maggior del vero, esprimente una stagione la quale disvelava indubbiamente la piu bella maniera del Mantegna. Era in tela a tempera e mostrava una mirabile conservazione.-Vasari de Lemonnier.V.193.",65,99.5,False,positional,BOTTICELLI,,,,
-BO0624_83625,626794,2,I,"l estdebout, vu de face.",91,97.8,False,positional,CASTAGNO,,,,
-BO0624_83625,626795,3,10,L'Annonciation.,134,90.3,False,positional,FRANCIA,,,,
-BO0624_83625,626796,4,1,l provient de la collection de lord Northwick.,142,98.9,False,none,,,,COLLEZIONE DI LORD NORTHWICK,
-BO0624_83625,626797,5,II,"—Portrait de Bonaparte,premier consul.",151,96.0,False,positional,GERARD,,,,
-BO0624_83625,626798,6,I,"l est en buste,la tete de face.",153,98.4,False,none,,,,,
-BO0624_83625,626799,7,I,NGRES,200,90.9,False,title_direct,INGRES,,,,
-BO0624_83625,626800,8,I,NGRES,213,90.9,False,title_direct,INGRES,,,,
-BO0624_83625,626801,9,16,Portrait de lauteur a lage de 24ans.,217,95.9,False,none,,,,,
-BO0624_83625,626802,10,I,NGRES,226,90.9,False,title_direct,INGRES,,,,
-BO0624_83625,626803,11,18,- La Vierge et plusieurs saints. C'est une tres-mediocre estampe en maniere noire.-Elle est,259,79.5,False,positional,LIPPI,,STAMPE E INCISIONI,,
-BO0624_83625,626804,12,19,-- L'Adoration des Mages.,266,93.3,False,positional,LIPPI,,,,
-BO0624_83625,626805,13,20,—Le Couronnement de la Vierge.,281,94.9,False,positional,LORENZO,,LAMPADE,,
-BO0624_83625,626806,14,I,"est vu'de face et assis,tenant la croix et posant le pied sur la pomme a demi mangee.A gauche, le serpent mort.",300,99.1,False,positional,LUINI,,,,
-BO0624_83625,626807,15,18,"a3.N181 du catalogue, sous le nom deLeoM.L.Nieuwenhuys.",306,98.1,False,none,,,,,
-BO0624_83625,626808,16,I,"l est tourne vers la droite, cueillant une grappe de raisin.",315,99.1,False,positional,LUINI,,,,
-BO0624_83625,626809,17,23,一 Buste de jeune fille.,325,93.6,False,positional,LUINI,,,,
-BO0624_83625,626810,18,26,"La Vierge, lenfant Jesus, saint",362,96.7,False,positional,PALMA VECCHIO,,,,
-BO0624_83625,626811,19,1,Le portrait du palais Pitti ne porte aucune inscription et nerappelle en rien les traits du notre. C'est donc par suite d'une erreur evidente qu'on l'appelle quelquefois a Florence la bella Simonetta. Le costume est d'ailleurs celui d'une femme appartenant a la bourgeoisie.,403,99.6,False,positional,POLLAIUOLO,,,,
-BO0624_83625,626812,20,28,Paysage aux deux nymphes.,412,94.1,False,positional,POUSSIN,,,,
-BO0624_83625,626813,21,29,"—— La Sainte Famille. l serait,croyons-nous,diffcile de trouver un tableau de ce maitre aussi lumineux, aussi transparent que celui-ci. Aux qualites puissantes de Poussin,il joint le charme de Lesueur.",440,95.4,False,positional,POUSSIN,,,,
-BO0624_83625,626814,22,30,— L'Annonciation.,451,90.3,False,positional,POUSSIN,,,,
-BO0624_83625,626815,23,3,I --Leda.,466,92.3,False,positional,POUSSIN,,,,
-BO0624_83625,626816,24,32,## POUSSIN,477,100.0,False,title_direct,POUSSIN,Scuola di Nicolas Poussin,,,
-BO0624_83625,626817,25,34,La Vierge.,505,85.7,False,positional,ROSSELLI,,,,
-BO0624_83625,626818,26,36,——La Vierge assise esur un trone tient l'enfant Jesus sur ses genoux.,539,97.8,False,positional,ZAGANELLI,,,,
-BO0624_83625,626819,27,38,"—Deux Flagellants s agenouilles au pied de la croix. L'un est couvert de son capuchon, l'autre est tete nue.",573,100.0,False,positional,,ECOLE D'ITALIE,,,
-BO0624_83625,626820,28,40,--La Vierge de Misericorde.,600,94.1,False,positional,,ECOLE FLAMANDE,,,
+BO0624_83625,626793,1,1,"ALBERTINELLI (MARIOTTO). Sainte Madeleine, en buste. Bois.",9,50.6,False,positional,ANGELICO,,OGGETTI IN LEGNO,,
+BO0624_83625,626794,2,2,"ANGELICO (FRA GIOVANNI DA FIESOLE, DIT IL BEATO ANGELICO). Saint Marc and Saint Mathieu. Bois.",21,43.4,False,title_direct,ANGELICO,,OGGETTI IN LEGNO,,
+BO0624_83625,626795,3,3,"ANGELICO (Ecole de FRA GIOVANNI DA FIESOLE, DIT IL BEATO ANGELICO). Saint Jerome dans une grotte. Bois.",24,71.5,False,title_direct,ANGELICO,,OGGETTI IN LEGNO,,
+BO0624_83625,626796,4,4,BISSOLO (Francesco Pietro). La Vierge. Bois.,36,55.6,False,title_direct,BISSOLO,,OGGETTI IN LEGNO,,
+BO0624_83625,626797,5,5,BOTTICELLI. L'Automne ou L'Abondance. Toile.,53,73.8,False,title_direct,BOTTICELLI,,,,
+BO0624_83625,626798,6,6,BOUTS (THIERRY LE VIEUX). Une procession. Toile.,68,54.2,False,title_direct,BOUTS,,,,
+BO0624_83625,626799,7,7,CASTAGNO (ANDREA DEL). Saint Jean-Baptiste. Bois.,89,61.5,False,title_direct,CASTAGNO,,OGGETTI IN LEGNO,,
+BO0624_83625,626800,8,8,EVERDINGEN (ALDERT VAN). Marine.Tempete par un temps de neige. Toile.,102,72.0,False,title_direct,EVERDINGEN,,,,
+BO0624_83625,626801,9,9,"EYCK (JANVAN). (DEUXPENDANTS). Portrait d'homme et portrait de femme,en buste.Collection de Miss Rogers. Bois.",119,62.2,False,title_direct,EYCK,,OGGETTI IN LEGNO,,
+BO0624_83625,626802,10,10,"FRANCIA (FRANCESCO RAIBOLINI, dit IL). L'Annonciation. Il provient de la collection de lord Northwick. Toile.",142,60.8,False,title_direct,FRANCIA,,,COLLEZIONE DI LORD NORTHWICK,
+BO0624_83625,626803,11,11,"GERARD (le baron FRANCOIS). Portrait de Bonaparte, premier consul. Toile.",151,71.7,False,title_direct,GERARD,,,,
+BO0624_83625,626804,12,12,"GIOTTO (DI BONDONE) La Mort de la Vierge. Bois. Vente Mention et Wagner, 1841",174,56.0,False,title_direct,GIOTTO,,OGGETTI IN LEGNO,,Sec. XIX
+BO0624_83625,626805,13,13,"GUASPRE (GASPAR DUGHET, dit le GUASPRE POUSSIN) Paysage. Toile",179,76.6,False,title_direct,GUASPRE,,,,
+BO0624_83625,626806,14,14,"GUASPRE (GASPAR DUGHET, dit le GUASPRE POUSIN). Paysage. Acquis a Rome en 1836. Toile.",191,61.4,False,title_direct,GUASPRE,,,,Sec. XIX
+BO0624_83625,626807,15,15,INGRES (JEAN-AUGUSTE-DOMINIQUE). Venus Anadyomene. Acquis en 1848 de M. Ingres.,210,50.0,False,title_direct,INGRES,,,,Sec. XIX
+BO0624_83625,626808,16,16,INGRES (JEAN-AUGUSTE-DOMINIQUE). Portrait de l'auteur a lage de 24 ans. 1804,217,65.5,False,title_direct,INGRES,,,,Sec. XIX
+BO0624_83625,626809,17,17,"INGRES (JEAN-AUGUSTE-DOMINIQUE). Portrait de madame Devaucay. Acquis en 1847, de Mme Devaucay. Toile.",230,48.4,False,title_direct,INGRES,,,,Sec. XIX
+BO0624_83625,626810,18,18,"LIPPI (FRA FILIPPO)- La Vierge et plusieurs saints. Acquis en 1840 de M. George, successeur de Henry. Bois.",255,62.1,False,title_direct,LIPPI,,OGGETTI IN LEGNO,,Sec. XIX
+BO0624_83625,626811,19,19,LIPPI (Ecole de FRA FILIPPO). L'Adoration des Mages. Bois.,266,57.1,False,title_direct,LIPPI,,OGGETTI IN LEGNO,,
+BO0624_83625,626812,20,20,LORENZO (DINICCOLO). XVe siecle.-Naissance et mort inconnues.Le Couronnement de la Vierge. Bois.,279,59.4,False,title_direct,LORENZO,,LAMPADE,,Sec. XV
+BO0624_83625,626813,21,21,"LUINI (BERNARDINO). L'enfant Jesus, sauveur du Monde. Bois.",298,73.6,False,title_direct,LUINI,,OGGETTI IN LEGNO,,
+BO0624_83625,626814,22,22,"LUINI (BERNARDINO). Enfant vu a mi-corps. Fragment de fresque, transporte sur bois. Vente Sommariva, n. 33 du catalogue.",317,78.7,False,title_direct,LUINI,,OGGETTI IN LEGNO,,
+BO0624_83625,626815,23,23,LUINI (BERNARDINO). Buste de jeune fille.,325,71.0,False,title_direct,LUINI,,,,
+BO0624_83625,626816,24,24,MARCO D'OGGIONE. Sainte Barbe debout et de face. Fond de paysage. Bois.,336,62.0,False,title_direct,MARCO D'OGGIONE,,OGGETTI IN LEGNO,,
+BO0624_83625,626817,25,25,"MAZZOLINI (LODOVICO). La Vierge assise dans un paysage presente l'enfant Jesus a saint Antoine agenouille. Acquis en vente publique, en 1837.",349,54.3,False,title_direct,MAZZOLINI,,,,Sec. XIX
+BO0624_83625,626818,26,26,"PALMA VECCHIO (JACOPO PALMA,dit). La Vierge, lenfant Jesus, saint Pierre, saint Jerome et un donateur. Galerie Giustiniani, collection du Prince de Talleyrand;vente Henry (mai 1836).Toile.",373,59.5,False,title_direct,PALMA VECCHIO,,,,Sec. XIX
+BO0624_83625,626819,27,27,"POLLAIUOLO (ANTONIO). Portrait de Simonetta Vespucci.Acquis,en 1841, par le proprietaire actuel. Peint en detrempe.",423,45.1,False,title_direct,POLLAIUOLO,,,,Sec. XIX
+BO0624_83625,626820,28,28,POUSSIN (NICOLAS). Paysage aux deux nymphes. Cette belle toile provient de la galerie Radziwill.,427,70.4,False,title_direct,POUSSIN,,,,
+BO0624_83625,749605,29,29,"POUSSIN (NICOLAS). La Sainte Famille. Galerie du cardinal Fesch, vente de 1843, n°118 du catalogue. Toile.",442,74.4,False,title_direct,POUSSIN,,,,Sec. XIX
+BO0624_83625,749606,30,30,POUSSIN (NICOLAS). L'Annonciation. Toile.,451,56.6,False,title_direct,POUSSIN,,,,
+BO0624_83625,749607,31,31,POUSSIN (NICOLAS). Leda. Toile.,462,42.4,False,title_direct,POUSSIN,,,,
+BO0624_83625,749608,32,32,POUSSIN (NICOLAS). Paysage. Toile.,472,50.0,False,title_direct,POUSSIN,,,,
+BO0624_83625,749609,33,33,"POUSSIN (NICOLAS). Grand paysage, de la suite gravée. Toile.",493,74.2,False,title_direct,POUSSIN,,,,
+BO0624_83625,749610,34,34,ROSSELLI (COSIMO). La Vierge.,505,54.1,False,title_direct,ROSSELLI,,,,
+BO0624_83625,750039,35,35,"SANO DI PIETRO (ANSANO,dit) Mariage de saint Francois d'Assise avec la Chastete, la Pauvrete et l'Humilite. Acquis en 1840, de MM. Mention et Wagner qui l'avaient apporte d'Italie. Bois.",522,60.5,False,title_direct,SANO DI PIETRO,,OGGETTI IN LEGNO,,Sec. XIX
+BO0624_83625,750041,36,36,"ZAGANELLI (FRANCESCO ZAGANELLI DA COTIGNOLA). La Vierge assise esur un trone tient l'enfant Jesus sur ses genoux. Peint, vers 1510. Bois.",539,67.3,False,title_direct,ZAGANELLI,,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_83625,750080,37,37,ZENALE (BERNARDINO). Vierge en buste. Bois.,562,56.6,False,title_direct,ZENALE,,OGGETTI IN LEGNO,,
+BO0624_83625,750083,38,38,"ECOLE D'ITALIE (COMMENCEMENT DU XV SIECLE). Deux Flagellants s agenouilles au pied de la croix. L'un est couvert de son capuchon, l'autre est tete nue. Bois.",573,81.9,False,title_direct,,ECOLE D'ITALIE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_83625,750085,39,39,ECOLE FLORENTINE (XVI SIECLE). Portrait d'homme vu de noire. CONSTANTINVS DE BENEDICTIS. Acquis a Rome en 1836. Bois.,592,46.4,False,title_direct,,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XIX
+BO0624_83625,750094,40,40,ECOLE FLAMANDE (FIN DU XV SIECLE). La Vierge de Misericorde. Toile.,600,56.2,False,title_direct,,ECOLE FLAMANDE,,,Sec. XV

@@ -1,12 +1,20 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_83798,45297,1,I,"l faut bien reconnaitre que, dans ces lignes tres etu-",49,99.0,False,none,,,,,
-BO0624_83798,45298,2,3,## COROT,90,100.0,False,title_direct,COROT,,,,
-BO0624_83798,45299,3,5,## DELACROIX,146,100.0,False,title_direct,DELACROIX,Scuola di De La Corix,,,
-BO0624_83798,45300,4,6,— Le Christ en croix.,202,94.7,False,positional,DELACROIX,,,,
-BO0624_83798,45301,5,8,## DIAZ,219,100.0,False,title_direct,DIAZ,,,,
-BO0624_83798,45302,6,I,NGRES,287,90.9,False,title_direct,INGRES,,,,
-BO0624_83798,45303,7,I,"ly a quelques annees, un poete écrivit sur un album, au sujet de ce tableau, ces quelques strophes demeurees inedites:",326,99.6,False,positional,MILLET,,,,
-BO0624_83798,45304,8,13,— La Petite gardeuse d'oies.,353,94.3,False,positional,MILLET,,,,
-BO0624_83798,45305,9,15,## PETITJEAN,364,100.0,False,title_direct,PETITJEAN,,,,
-BO0624_83798,45306,10,16,## RIBERA,374,100.0,False,title_direct,RIBERA,Scuola di J. Ribera,,,
-BO0624_83798,45307,11,18,Dans la foret.,400,89.7,False,positional,ROUSSEAU,,,,
+BO0624_83798,45297,1,1,"ANDRE. Guitariste espagnol. Signe a droite, en bas. Panneau",75,55.3,False,positional,,,PANNELLI,,
+BO0624_83798,45298,2,2,BONVIN. Ecolier. Signe sur le panier et date : 1876. Panneau. VENTE BONVIN.,83,64.0,False,title_direct,BONVIN,,PANNELLI,,Sec. XIX
+BO0624_83798,45299,3,3,"COROT. Paysage de l'Artois. Signe a gauche, en bas : Corot. Toile. COLLECTION TABOURIER. EXPOSITION CENTENNALE DE 1889",104,62.5,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83798,45300,4,4,"DECAMPS. Le Passage du gué. On lit derriere:Decamps,1849. Panneau. COLLECTION VAN PRAET.",115,50.5,False,title_direct,DECAMPS,,PANNELLI,,Sec. XIX
+BO0624_83798,45301,5,5,"DELACROIX. Chasse aux lions. Signe en bas, vers la droite : Eugene Delacroix, 1858. Toile. COLLECTION FOP SMITH, DE ROTTERDAM.",159,59.4,False,title_direct,DELACROIX,,,,Sec. XIX
+BO0624_83798,45302,6,6,"DELACROIX Le Christ en croix. Signe en bas, vers la gauche: Eug. Delacroix, 1853. Toile",208,72.4,False,title_direct,DELACROIX,,,,Sec. XIX
+BO0624_83798,45303,7,7,"DIAZ (N.). Le repos des hamadryades. Signe a gauche, en bas : N. Diaz. Toile. COLLECTION SAULNIER. COLLECTION DAUPIAS.",235,53.1,False,title_direct,DIAZ,,,,
+BO0624_83798,45304,8,8,DIAZ (N.). Descente de la Courtille. Carton. COLLECTION VACQUERIE.,264,57.8,False,title_direct,DIAZ,,,,
+BO0624_83798,45305,9,9,GERICAULT. Buste de cuirassier a cheval. Toile. COLLECTION ACQUERIE.,281,61.7,False,title_direct,GERICAULT,,,,
+BO0624_83798,45306,10,10,"INGRES. Saint Symphorien. Signe a droite, en bas, et date : 1865. Toile",293,69.4,False,title_direct,INGRES,,,,Sec. XIX
+BO0624_83798,45307,11,11,"JONGKIND. Canal en Hollande, effet de lune. Signe a droite, en bas : Jongkind, 57. Toile",298,59.6,False,title_direct,JONGKIND,,,,
+BO0624_83798,751560,12,12,"MILLET. Baigneuse. Signe a gauche, en bas : J.-F. Millet. COLLECTION JOHN SAULNIER.",319,60.4,False,title_direct,MILLET,,,,
+BO0624_83798,751561,13,13,"MILLET. La Petite gardeuse d'oies. Signe a droite, en bas : J.-F. M. Toile. COLLECTION VAN PRAET.",357,47.4,False,title_direct,MILLET,,,,
+BO0624_83798,751562,14,14,"PETITJEAN. Port a maree haute. Signe a gauche, en bas. Toile. COLLECTION E.MAY.",368,44.7,False,title_direct,PETITJEAN,,,COLLEZIONE BORGHESE,
+BO0624_83798,751563,15,15,"RIBERA. Tete de buoeur. Signe a droite, en haut. Panneau",378,59.5,False,title_direct,RIBERA,,PANNELLI,,
+BO0624_83798,751564,16,16,"RIBERA Tete de jeune femme. Signe a gauche, en bas. Panneau.",387,54.5,False,title_direct,RIBERA,,PANNELLI,,
+BO0624_83798,751565,17,17,ROSSANO Le Patre. Signe et date: 1877.,395,67.9,False,none,,,,,Sec. XIX
+BO0624_83798,751566,18,18,"ROUSSEAU. Dans la foret. Signe a gauche, en bas : Th. Rousseau. Panneau. COLLECTION TABOURIER.",406,55.9,False,title_direct,ROUSSEAU,,PANNELLI,,
+BO0624_83798,751570,19,19,WAHLBERG. Les Cotes de Hollande; effet de nuit. Panneau,413,77.8,False,title_direct,WAHLBERG,,PANNELLI,,

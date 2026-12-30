@@ -1,62 +1,64 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
 BO0624_65731,731950,1,1,"Tapisserie de Bruxelles de la Tenture de Vertumne et Pomone. Sous un berceau couvert de fruits, de cornes d'abondance et de figures allegoriques, Vertumne debout a gauche, deguise en pecheur, presente un jeunes figures parmi les jardinieres remplies de tulipes et d'ceillets. Le berceau est soutenu par huit colonnes dont celles du centre supportent une voute richement ornee de guirlandes; au dela, on apercoit le jardin a la francaise de Pomone.",9,99.8,False,positional,DU JARDIN KAREL,,DECORAZIONI DA PARETE,,
-BO0624_65731,731951,2,3,les arbres du fond.,38,94.7,False,positional,,,TAPISSERIES,,
-BO0624_65731,731952,3,4,"Tapisserie de Bruxelles, s'inspirant des cartons des Chasses de Maximilien, par Barend van Orley. Cerf attaque par trois chiens et suivi de deux chasseurs. Au fond, dans la foret, d'autres groupes de chasseurs et de cavaliers. Bordure representant sur les cotes deux piedestaux surmontes de putti soulevant des bouquets de fleurs et des cartouches. Dans le haut, guirlandes de fruits et de fleurs et des putti portant un cartouche avec paysage. En bas, guirlandes de fruits et de fleurs.- Milieu du XVIle siecle.",46,99.8,False,positional,VAN ORLEY BAREND,,OGGETTI VARI,,
-BO0624_65731,731953,4,5,"Tapisserie de Bruxelles representant Neptune et Amphitrite entoures de divinites de la mer. A gauche, sur les flots, Neptune arme de son trident,debout sur une coquille. A droite, Amphitrite debout sur son char. La scene est flanquee de deux cariatides: Mercure et Ceres supportant des chapiteaux.En bas, une bordure aux trophees d'armes et attributs de la guerre. D'apres un carton de Rubens. Seconde moitie du XVIle siecle.",51,99.8,False,positional,RUBENS PETER PAUL,Scuola di Rubens,TAPISSERIES,,
-BO0624_65731,731954,5,6,"Tapisserie flamande representant une chasse al'autruche par des Orientaux dont plusieurs montes a cheval, et des pages tenant des chiens en laisse. Bordure a guirlandes de fruits et de fleurs.— Seconde moitie du",57,99.5,False,positional,,Scuola Fiamminga,TAPISSERIES,,
-BO0624_65731,731955,6,6,XVIle siecle.,61,92.3,False,positional,,,TAPISSERIES,,
-BO0624_65731,731956,7,9,## II.BRONZES,72,100.0,False,title_direct,,,BRONZES,,
-BO0624_65731,731957,8,8,Chandelier en forme de Lion.,76,96.4,False,positional,,,CANDELABRI,,
-BO0624_65731,731958,9,I,"l est represente nu, les bras ecartes, vetu d'une courte tunique, Statuette a patine brun clair.",92,99.5,False,positional,,,BRONZES,,
-BO0624_65731,731959,10,10,Meleagre.,99,84.2,False,positional,TIZIANO ASPETTI,,,,
-BO0624_65731,731960,11,11,Venus.,109,76.9,False,none,,,,,
-BO0624_65731,731961,12,12,Venus Marina.,121,88.9,False,none,,,,,
-BO0624_65731,731962,13,13,Nessus enlevant Dejanire.,133,94.1,False,positional,JEAN BOLOGNE,,,,
-BO0624_65731,731963,14,6,- 15,148,100.0,False,none,,Scuola Milanese,,,
-BO0624_65731,731964,15,16,Zeus.,165,72.7,False,positional,GIUSEPPE DE LEVI,,,,
-BO0624_65731,731965,16,17,Venus. Baigneuse nue.,185,80.0,False,positional,JEAN BOLOGNE,,,,
-BO0624_65731,731966,17,18,"Adolescent nu portant un enfant sur l'epaule. l est en marche, le pied gauche en avant et ayant le poing droit sur la",204,75.3,False,positional,DOMENICO POGGINI,,,,
-BO0624_65731,731967,18,19,9L'Archiduc Leopold Wilhelm (1646-1662) gouverneur des Pays-Bas.,226,97.6,False,positional,FRANCESCO SUSINI,,,,Sec. XVII
-BO0624_65731,731968,19,III,CLXXXII qui le decrit comme de Giambologna(?).),236,95.5,False,none,,,,,
-BO0624_65731,731969,20,I,"l est debout,nu, la jambe gauche tendue en arriere, la droite en avant; des deux bras releves et rejetes derriere l'epaule droite, il brandit la massue.",249,99.7,False,none,,,,,
-BO0624_65731,731970,21,I,"l est nu, le genou gauche a terre, etranglant un des serpents sous sa main droite et soulevant de la gauche l'autre reptile qui s'est enroule autour de son bras. Statuette en bronze a patine foncee.",263,99.7,False,none,,,,,
-BO0624_65731,731971,22,27,"## FLORENCE,vers 1550.",280,100.0,False,none,,,,,Sec. XVI
-BO0624_65731,731972,23,23,Andromede pres du rocher.,282,94.1,False,none,,,,,
-BO0624_65731,731973,24,24,"Hercule Farnese. l est nu, debout, s'appuyant du bras gauche sur la massue couverte de la peau du lion de Nemee.",294,91.5,False,none,,,,,
-BO0624_65731,731974,25,25,Petit buste de femme.,306,93.0,False,none,,,,,
-BO0624_65731,731975,26,26,Diane chasseresse.,316,91.9,False,none,,,,,
-BO0624_65731,731976,27,28,Marteau de porte.,337,91.4,False,none,,,,,
-BO0624_65731,731977,28,29,Mortier a anses fermees.,347,93.9,False,none,,,,,
-BO0624_65731,731978,29,30,Deux Senateurs romains.,351,93.6,False,none,,,,,
-BO0624_65731,731979,30,31,"- Hercule au repos. l est debout, sa tete barbue tournee vers la droite. Il s'appuie de la main gauche sur la massue, la droite ramenee devant le corps. Statuette a patine brun clair.",358,94.6,False,none,LE BRUN CHARLES,,,,
-BO0624_65731,731980,31,32,Venus debout.,360,88.9,False,none,,,,,
-BO0624_65731,731981,32,33,"Baigneuse nue. ## ITA.LIE,XVIle siecle.",381,74.1,False,none,,,,,
-BO0624_65731,731982,33,34,"Le ,Taureau Farnese"".",383,92.3,False,none,,,,,
-BO0624_65731,731983,34,35,Deux figures allegoriques.,393,94.3,False,none,,,,,
-BO0624_65731,731984,35,36,Venus de Medicis.,397,91.4,False,none,,,,,
-BO0624_65731,731985,36,37,"Etalon galopant. l a la criniere rasee, la gueule entre-'ouverte.",405,84.1,False,none,,,,,
-BO0624_65731,731986,37,38,"Deux bustes d'Empereurs Romains. ls representent Othon et Galba, leur toge agrafee sur l'epaule droite, Bronze a patine brune.",409,85.4,False,none,,,,,
-BO0624_65731,731987,38,39,Amour jouant avec un jeune Faune.,413,95.5,False,none,,,,,
-BO0624_65731,731988,39,41,Haut-relief en bronze dore et cisele representant la Descente de croix. D'apres Michel-Ange. Applique sur velours et dans un cadre plaque d'ecaille.,430,99.0,False,none,,,,,
-BO0624_65731,731989,40,42,Marie-Madeleine repentante.,436,94.5,False,none,,,,,
-BO0624_65731,731990,41,43,Saint Ignace de Loyola.,444,93.6,False,none,,,,,
-BO0624_65731,731991,42,44,Mortier a anses ouvertes en forme d'animaux.,450,96.6,False,none,,,,,
-BO0624_65731,731992,43,45,5 Mortier a deux anses ouvertes.,454,95.4,False,none,,,,,
-BO0624_65731,731993,44,46,Mortier a deux anses ouvertes et droites:,458,96.4,False,none,,,,,
-BO0624_65731,731994,45,47,Mortier a deux anses ouvertes et droites.,462,96.4,False,none,,,,,
-BO0624_65731,731995,46,48,Sonnette de table.,466,91.9,False,none,,,,,
-BO0624_65731,731996,47,49,- 51,482,100.0,False,none,,,,,
-BO0624_65731,731997,48,50,Une paire d'amours ailes.,501,94.1,False,none,,,,,
-BO0624_65731,731998,49,52,Les quatre Saisons.,511,92.3,False,none,,,,,
-BO0624_65731,731999,50,53,Le Singe musicien.,515,91.9,False,none,,,,,
-BO0624_65731,732000,51,54,- Faune jouant de la flute.,520,100.0,False,none,,,,,
-BO0624_65731,732001,52,I,l s'appuie du bras gauche contre un pilier que cache en partie une peau de lion et approche la flute de sa bouche.,522,99.6,False,none,,,,,
-BO0624_65731,732002,53,56,- 58,536,100.0,False,none,,,,,
-BO0624_65731,732003,54,59,"## FRANCE,XVIIIe siecle.",539,100.0,False,none,,,,,
-BO0624_65731,732004,55,55,Satyre et Nymphe.,541,91.4,False,none,,,,,
-BO0624_65731,732005,56,6,"Le martyre de saint Sebastien, d'apres un modele du XVe siecle. Italie. Haut.avec socle 37 cent.",551,98.9,False,none,,,,,Sec. XV
-BO0624_65731,732006,57,57,triangulaire,555,88.9,False,none,,,,,
-BO0624_65731,732007,58,60,Hercule tuant le Lion de Nemee.- Italie. Haut.avec socle 20 cent. Statuette.,566,97.9,False,none,,,,,
-BO0624_65731,732008,59,61,- Petit buste d'enfant.- Italie. Haut 9 cent. Statuette.,568,100.0,False,none,,,,,
-BO0624_65731,732009,60,62,"- Bacchus enfant agenouillé, tenant de la main droite relevee une grappe de raisin -Italie. Haut.22 cent.",570,100.0,False,none,,,,,
-BO0624_65731,732010,61,63,"Le sacrifice de Mythras. D'apres l'antique, Italie XVIle siecle?",571,97.6,False,none,,,,,
+BO0624_65731,731951,2,2,"- Tapisserie de Bruxelles de la Serie d'ulysse, representant Ulysse arrivant au palais de Circe, la magicienne. Sa demeure est paree de colonnes de marbre d'un vert eclatant.",28,47.7,False,positional,,,TAPISSERIES,,
+BO0624_65731,731952,3,3,"Tapisserie de Bruxelles de la Serie d'ulysse, representant Ulysse chassant le sanglier. Dans une belle foret, tapissee de mousses vertes, jonchee de fleurettes touffues et de plantes rampantes, Ullysse, vetu d'une courte tunique jaune dore et blue, enfonce sa lance dans le garrot de la bete que des chiens attaquent de tous cotes.",34,92.4,False,positional,,,TAPISSERIES,,
+BO0624_65731,731953,4,4,"Tapisserie de Bruxelles, s'inspirant des cartons des Chasses de Maximilien, par Barend van Orley. Cerf attaque par trois chiens et suivi de deux chasseurs. Au fond, dans la foret, d'autres groupes de chasseurs et de cavaliers. Bordure representant sur les cotes deux piedestaux surmontes de putti soulevant des bouquets de fleurs et des cartouches. Dans le haut, guirlandes de fruits et de fleurs et des putti portant un cartouche avec paysage. En bas, guirlandes de fruits et de fleurs.- Milieu du XVIIe siecle.",46,99.6,False,positional,VAN ORLEY BAREND,,OGGETTI VARI,,Sec. XVII
+BO0624_65731,731954,5,5,"Tapisserie de Bruxelles representant Neptune et Amphitrite entoures de divinites de la mer. A gauche, sur les flots, Neptune arme de son trident,debout sur une coquille. A droite, Amphitrite debout sur son char. La scene est flanquee de deux cariatides: Mercure et Ceres supportant des chapiteaux.En bas, une bordure aux trophees d'armes et attributs de la guerre. D'apres un carton de Rubens. Seconde moitie du XVIIe siecle.",51,99.5,False,positional,RUBENS PETER PAUL,Scuola di Rubens,TAPISSERIES,,Sec. XVII
+BO0624_65731,731955,6,6,"Tapisserie flamande representant une chasse al'autruche par des Orientaux dont plusieurs montes a cheval, et des pages tenant des chiens en laisse. Bordure a guirlandes de fruits et de fleurs.— Seconde moitie du XVIIe siecle.",57,96.5,False,positional,,Scuola Fiamminga,TAPISSERIES,,Sec. XVII
+BO0624_65731,731956,7,7,"Tapisserie flamande de la serie d'Astree. illustrant le celebre roman pastoral d'Honorius d'Urfe (1610-1624). Astree en bergere, agenouille devant un autel, entouree de Phylix, Diane et Paris. Premiere moitie du XVIIe siecle.",62,79.0,False,positional,,Scuola Fiamminga,TAPISSERIES,,Sec. XVII
+BO0624_65731,731957,8,8,"BRONZES. ART DINANTAIS, XIVe siecle. Chandelier en forme de Lion. Sur le dos de l'animal un homme imberbe est monte;il est tete nue, son la tete de lanimal et de l'autre retire la langue de la gueule. Le lion a criniere stylisee,a la croupe large et les grassets anguleux.",78,86.8,False,title_direct,,,CANDELABRI,,Sec. XIV
+BO0624_65731,731958,9,9,"PADOUE,vers 1500. Enfant montant un Cheval se cabrant. Il est represente nu, les bras ecartes, vetu d'une courte tunique, Statuette a patine brun clair.",92,77.8,False,positional,,,BRONZES,,Sec. XVI
+BO0624_65731,731959,10,10,"TIZIANO ASPETTI (1565-1607 a Pise, travailla a Venise,Padoue,Florence et Pise). Meleagre. Debout, une draperie sur l'epaule, il tourne le regard vers sa droite; le bras droit replie devant le corps, le poing gauche sur la hanche. Un chien accroupi entre ses pieds. Bronze a patine brune.",101,75.8,False,title_direct,TIZIANO ASPETTI,,,,Sec. XVI
+BO0624_65731,731960,11,11,"Venus. Representee debout, nue, autour des hanches une draperie retombant le long de ses jambes. Bronze a patine brun grisatre.",111,82.7,False,none,LE BRUN CHARLES,,,,
+BO0624_65731,731961,12,12,"Venus Marina. Elle est debout, nue,la jambe gauche repliee, ayant une pomme a la senestre. Statuette en bronze,a patine claire.",123,74.9,False,none,,,,,
+BO0624_65731,731962,13,13,"JEAN BOLOGNE (Ecole de) (ne a Douai en 1529, mort a Florence en 1608). Nessus enlevant Dejanire. Le centaure emporte Dejanire en croupe. Il la serre sous son bras droit, et de la main lui tient l'epaule gauche. Elle est couchee sur une draperie qui retombe sur les flancs du centaure et se debat les bras leves.",135,82.4,False,title_direct,JEAN BOLOGNE,Scuola Bolognese,,,Sec. XVI
+BO0624_65731,731963,14,14,"JEAN BOLOGNE (Ecole de) (nea Douai en 1529,mort a Florence en 1608). - Baigneuse nue. Elle est debout, la jambe droite repliee posee sur un trepied, et essuie son pied appuye sur une draperie qui retombe en plis. Statuette en bronze a patine brune. Haut.12.8 cent.",141,42.9,False,title_direct,JEAN BOLOGNE,Scuola Bolognese,,,Sec. XVI
+BO0624_65731,731964,15,15,"GIROLAMO CAMPAGNE (ne a Verone 1550, vivait encore a Venise en 1623 Eleve de Danese Cattaneo travailla a Venise, a Verone et a Urbino). Meleagre. Nu, debout,les pieds chausses,une draperie autour des hanches. Haut.57 cent.",151,44.0,False,title_direct,GIROLAMO CAMPAGNE,,,,Sec. XVI
+BO0624_65731,731965,16,16,"GIUSEPPE DE LEVI (Fondeur de bronze de Verone, mort en 1715. Zeus. Le dieu debout, tenant la foudre de sa droite et ayant, sur l'epaule gauche, une draperie retenue par la main gauche devant le corps. Bronze a patine brun rougeatre. Haut.36 cent",167,84.6,False,title_direct,GIUSEPPE DE LEVI,,,,Sec. XVIII
+BO0624_65731,731966,17,17,"Venus. Debout, la tete legerement renversee, tenant une draperie jetee sur l'epaule. Bronze a patine brun rougeatre. Pendant du no precedent.",175,97.7,False,none,,,,,
+BO0624_65731,731967,18,18,"DOMENICO POGGINI (sculpteur, medailleur et . orfevre; travailla a Florence et a Rome,ne en 1520, mort en 1590.). Adolescent nu portant un enfant sur l'epaule. l est en marche, le pied gauche en avant et ayant le poing droit sur la hanche. L'enfant, assis sur l'epaule gauche de I'homme, se penche et le regarde. Statuette en bronze a patine brun clair.",187,45.2,False,title_direct,DOMENICO POGGINI,,,,Sec. XVI
+BO0624_65731,731968,19,19,"FRANCESCO SUSINI (eleve de son cousin Antonio Susini. Travailla a Florence, mort en 1646). L'Archiduc Leopold Wilhelm (1646-1662) gouverneur des Pays-Bas. Bronze a patine brune. Cette statuette provient de la collection W. Newall de Coxley Green (Bode, Bronzestatuetten)",189,43.3,False,title_direct,FRANCESCO SUSINI,,,COLLEZIONE JOHN BARNARD,Sec. XVII
+BO0624_65731,731969,20,20,"VENISE, premiere moite du XVIe siecle. Hercule combattant. Bronze a patine brun clair.",206,57.9,False,positional,DOMENICO POGGINI,,,,Sec. XVI
+BO0624_65731,731970,21,21,PADUE XVIe siecle. Hercule enfant les deux serpents. Stautette en bronze a patine foncee.,261,51.9,False,positional,FRANCESCO SUSINI,,,,Sec. XVI
+BO0624_65731,731971,22,22,"Marc-Aurele. Statuette equestre de l'empereur, la barbe et les cheveux frises;il est vetu de son manteau. Il tend le bras droit en avant, de la gauche il tient les renes. La figure du cavalier est demontable. Bronze a patine brune. Haut.24 cent.",275,97.4,False,none,,,,,
+BO0624_65731,731972,23,23,"FLORENCE, vers 1550. Andromede pres du rocher. Elle est debout, ses cheveux enroules a la main gauche, la droite faisant un geste de supplication. Statuette en bronze a patine brun clair; traces d'une laque verte.",284,63.8,False,none,,,,,Sec. XVI
+BO0624_65731,731973,24,24,"FLORENCE, seconde moitie du XVIe siecle. Hercule Farnese. l est nu, debout, s'appuyant du bras gauche sur la massue couverte de la peau du lion de Nemee.",294,77.5,False,none,,,,,Sec. XVI
+BO0624_65731,731974,25,25,"VENISE, XVIe siecle. Petit buste de femme. Elle a les epaules couvertes d’une draperie a l'antique, laissant un sein a decouvert, les cheveux noues a la romaine. Poignee de meuble.",308,86.9,False,none,,Scuola Romana,,,Sec. XVI
+BO0624_65731,731975,26,26,"VENISE, fin du XVIe siecle. Diane chasseresse. La Deesse est debout, son chien a ses pieds, marchant vers la gauche; elle porte son carquois sur le dos et de la main droite abaissee retient une draperie qui cache en partie sa nudite. Statuette en bronze a patine brune.",318,82.2,False,none,,Scuola Veneziana,,,Sec. XVI
+BO0624_65731,731976,27,27,"La Vierge, l'Enfant et Saint-Jean. La Vierge assise sur un trone, vue de trois-quarts a droite, tient l'Enfant sur son genou. Saint Jean devant la Vierge tend un objet a Jesus. Plaquette de bronze a patine brun clair, traces de laque verte.",328,74.3,False,none,,,,,
+BO0624_65731,731977,28,28,"VENISE, fIn du XVIe siecle. Marteau de porte. Un dieu marin debout, barbu, brandit un marteau et saisit par la tete une figure de femme (allegorie du Temps?) a sa gauche, la Comedie avec un masque est a sa droite.",339,48.2,False,none,,Scuola Veneziana,,,Sec. XVI
+BO0624_65731,731978,29,29,"ITALIE, XVIe siecle. Mortier a anses fermees. Huit pilastres divisent en compartiments les deux moities de la panse. Dans le haut une frise de palmettes.",349,83.0,False,none,,,,,Sec. XVI
+BO0624_65731,731979,30,30,"Deux Senateurs romains. Bustes sur socle en marbre vert, d'apres l'antique. Bronzes a patine brune.",353,86.2,False,none,,,,,
+BO0624_65731,731980,31,31,"Hercule au repos. l est debout, sa tete barbue tournee vers la droite. Il s'appuie de la main gauche sur la massue, la droite ramenee devant le corps. Statuette a patine brun clair.",358,94.6,False,none,LE BRUN CHARLES,,,,
+BO0624_65731,731981,32,32,Venus debout. Elle tourne le regard vers la gauche. Une draperie cache en partie sa nudite. Statuette en bronze a patine brune et verte.,362,94.8,False,none,,,,,
+BO0624_65731,731982,33,33,Baigneuse nue. Elle est debout et tient une eponge de la main droite relevee. Statuette en bronze a patine claire.,366,93.3,False,none,,,,,
+BO0624_65731,731983,34,34,"ITALIE, XVIIe siecle. Le ""Taureau Farnese"". Grand groupe representant le supplice de Dirce. Elle est attachee aux pieds Patine claire.",385,81.9,False,none,,,,,Sec. XVII
+BO0624_65731,731984,35,35,"Deux figures allegoriques. L'une tenant une corne d'abondance, l'autre un vase. Statuettes en bronze dore. Deux pieces.",395,87.1,False,none,,,VASI,,
+BO0624_65731,731985,36,36,"Venus de Medicis. Debout, nue, elle tourne le regard vers la gauche. Statuette en bronze a patine brune. D'apres le celebre marbre antique de Florence.",399,72.2,False,none,,,,,
+BO0624_65731,731986,37,37,"Etalon galopant. l a la criniere rasee, la gueule entre-'ouverte.",405,84.1,False,none,,,,,
+BO0624_65731,731987,38,38,"Deux bustes d'Empereurs Romains. ls representent Othon et Galba, leur toge agrafee sur l'epaule droite, Bronze a patine brune.",409,85.4,False,none,,,,,
+BO0624_65731,731988,39,39,Amour jouant avec un jeune Faune. Petit groupe en bronze doré. Socle adherent avec trois mascarons en bronze dore.,415,82.5,False,none,,,,,
+BO0624_65731,731989,40,40,"Mortier en bronze ouvre a pourtour orne de deux bandes superposees a motifs ornementaux. Vers l'orifice,une inscription: Soli Deo Gloria,et la date:Anno 1664.Avec pilon.",421,100.0,False,none,,,,,Sec. XVII
+BO0624_65731,731990,41,41,"ITALIE, XVIIe siecle. Haut-relief en bronze dore et cisele representant la Descente de croix. D'apres Michel-Ange. Applique sur velours et dans un cadre plaque d'ecaille.",430,93.3,False,none,,,,,Sec. XVII
+BO0624_65731,731991,42,42,"ITALIE vers 1700. Marie-Madeleine repentante. Elle est representee assise, ses longs cheveux retombant sur ses epaules, une draperie pliee sur les hanches. Statuette en bronze dore.",438,75.4,False,none,,,,,Sec. XVIII
+BO0624_65731,731992,43,43,"ITALIE.XVIIle siecle. Saint Ignace de Loyola. Le saint debaut en habit de Jesuite, le long manteau retombant de ses epaules. Il fait un geste de predicateur de la main gauche et tient un livre a la droite. Statuette en bronze a patine brun verdatre.",446,90.0,False,none,LE BRUN CHARLES,,,,
+BO0624_65731,731993,44,44,"FLANDRES,XVIe siecle. Mortier a anses ouvertes en forme d'animaux. Legende dans le bas. Date 1553. Au centre un blason.",452,60.1,False,none,,,,,Sec. XVI
+BO0624_65731,731994,45,45,Mortier a deux anses ouvertes.,454,92.1,False,none,,,,,
+BO0624_65731,731995,46,46,"Mortier a deux anses ouvertes et droites: Dans le bas de la panse, une frise avec une scene de combat. Dans le haut, l'inscription:,Anno salutis nostre 1573""",460,84.3,False,none,,,,,Sec. XVI
+BO0624_65731,731996,47,47,"Mortier a deux anses ouvertes et droites. Dans le bas de la panse, une frise avec une scene de combat.",464,73.9,False,none,,,,,
+BO0624_65731,731997,48,48,"Sonnette de table. Avec un relief representant Orphee jouant devant les animaux, une guirlande dans le haut et la legende:,Me fecit Johanes Afine Ao 1555"" dans le bas.",468,94.1,False,none,,,BASSORILIEVI,,Sec. XVI
+BO0624_65731,731998,49,49,"BRABANT, XVIIe siecle. - Atlas soutenant le globe celeste. Belle statuette en bronze representant Atlas debout sur une base en bronze ornee de guirlandes et de figures de chimeres.",489,81.6,False,none,,,,,Sec. XVII
+BO0624_65731,731999,50,50,"FLANDRES, fin du XVIIe siecle. Une paire d'amours ailes. A moitie couches, l'un tenant un livre ouvert, l'autre un faisceau de licteur. Statuette en bronze dore au grand feu.",503,80.7,False,none,,,,,Sec. XVII
+BO0624_65731,732000,51,51,"FRANCE, XVIIIe siecle. Une paire de flambeaux. Deux putti portant sur leur tete une jardiniere remplie de fruits et de fleurs. Ces jardinieres etant demontables a leur partie superieure, elles peuvent servir",507,94.5,False,none,,,TORCE,,Sec. XVIII
+BO0624_65731,732001,52,52,Les quatre Saisons. Representees avec leurs attributs. Quatre statuettes en bronze dore au grand feu.,513,89.3,False,none,,,,,
+BO0624_65731,732002,53,53,"Le Singe musicien. Assis et habille d'une petite robe a volants, il chante, tenant un livre a musique. Statuette en bronze a patine claire, aux traces de dorure.",517,93.8,False,none,,,,,
+BO0624_65731,732003,54,54,Faune jouant de la flute. Il s'appuie du bras gauche contre un pilier que cache en partie une peau de lion et approche la flute de sa bouche.,522,90.1,False,none,,,,,
+BO0624_65731,732004,55,55,"FRANCE, XVIIIe siecle. Satyre et Nymphe. Satyre surprenant une nymphe endormie sur un lit de repos. Groupe en bronze a patine brune et verte. D'apres Giovanni da Bologna.",543,51.6,False,none,,Scuola Bolognese,,,Sec. XVIII
+BO0624_65731,732005,56,56,"ITALIE. Le martyre de saint Sebastien, d'apres un modele du XVe siecle. Italie. Haut.avec socle 37 cent. Statuette.",551,91.6,False,none,,,,,Sec. XV
+BO0624_65731,732006,57,57,"Nicolo Roccatagliata, d'apres. Paire de chenets, formes d'une console e flanquee de deux satyres et supportant un putto et ayant a la base deux volutes flanquees de deux putti endormis. XVIIe siecle? Deux pieces. Bronze a patine brune.",559,94.5,False,none,,,,,Sec. XVII
+BO0624_65731,732007,58,58,"Tete d'un ti m on, composee d'un cylindre se terminant en une figure de satyre. Imitation napolitaine d'apres l'antique. Longeur 11, larg.9,5 cent.",563,100.0,False,none,,,,,
+BO0624_65731,732008,59,59,Baigneuse assise. - Italie. Statuette.,564,100.0,False,none,,,,,
+BO0624_65731,732009,60,60,Hercule tuant le Lion de Nemee.- Italie. Haut.avec socle 20 cent. Statuette.,566,97.9,False,none,,,,,
+BO0624_65731,732010,61,61,Petit buste d'enfant.- Italie. Haut 9 cent. Statuette.,568,100.0,False,none,,,,,
+BO0624_65731,744434,62,62,"Bacchus enfant agenouillé, tenant de la main droite relevee une grappe de raisin -Italie. Haut.22 cent.",570,100.0,False,none,,,,,
+BO0624_65731,744435,63,63,"Le sacrifice de Mythras. D'apres l'antique, Italie XVIIe siecle? Statuette. Haut. 15,larg.20 cent.",571,76.9,False,none,,,,,Sec. XVII

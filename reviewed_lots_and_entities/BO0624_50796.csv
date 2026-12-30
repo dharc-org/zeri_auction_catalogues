@@ -1,126 +1,123 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_50796,733973,1,I,Retable avec personnages pleurant le Christ.,11,97.7,False,positional,AMBROISE BENSON,,PALE D'ALTARE,,
-BO0624_50796,733974,2,2,Deux volets de retable avec donateurs et saints.,21,97.9,False,positional,AELBRECHT BOUTS,,PALE D'ALTARE,,
-BO0624_50796,733975,3,3,Saint-Jerome.,34,92.3,False,none,,,,,
-BO0624_50796,733976,4,4,La Vierge et l'Enfant.,40,95.5,False,none,,,,,
-BO0624_50796,733977,5,5,Le meurtre d'Abel.,52,94.4,False,positional,ADRIAEN THOMASZ KEY,,,,
-BO0624_50796,733978,6,6,Portrait d'homme.,64,94.1,False,positional,MAITRE DE FLEMALLE,,,,
-BO0624_50796,733979,7,7,L'Empereur Maximilien.,87,95.5,False,positional,MAITRE DE FRANCFORT,,,,
-BO0624_50796,733980,8,8,Madone avec l'Enfant.,97,95.2,False,positional,MAITRE DE FRANCFORT,,,,
-BO0624_50796,733981,9,9,L'Adoration des Mages.,111,95.5,False,positional,LE MAITRE DE LA LEGENDE DE SAINTE LUCIE,,,,
-BO0624_50796,733982,10,10,Marie avec l'Enfant Jesus et saint Bernard.,121,96.6,False,positional,MAITRE NEERLANDAIS,,,,
-BO0624_50796,733983,11,13,La Sainte Famille.,128,91.9,False,none,,,,,
-BO0624_50796,733984,12,II,Marie avec l'Enfant et un donateur.,138,95.8,False,positional,MAITRE NEERLANDAIS,,,,
-BO0624_50796,733985,13,12,Le Christ au Jardin des Oliviers.,150,95.5,False,positional,MAITRE NEERLANDAIS,,,,
-BO0624_50796,733986,14,15,Bouquet.,163,82.4,False,positional,MAITRE DU SAINT SANG,,,,
-BO0624_50796,733987,15,16,L'Apotre Andre.,173,90.3,False,positional,ANTON VAN DIJCK,,,,
-BO0624_50796,733988,16,14,Le cortege de noces.,189,92.7,False,positional,PIETER BREUGHEL LE JEUNE,,,,
-BO0624_50796,733989,17,18,La Fuite en Egypte.,206,92.3,False,positional,JAN BRUEGHEL LE VIEUX,,,,
-BO0624_50796,733990,18,19,Foret.,218,76.9,False,positional,ALEXANDRE KEIRINCX,,,,
-BO0624_50796,733991,19,20,Apres le repas. Portrait d'un garcon.,240,72.4,False,positional,VAN DIJCK,,,,
-BO0624_50796,733992,20,21,Danae.,253,76.9,False,positional,JACOB JORDAENS,,,,
-BO0624_50796,733993,21,22,Victoire de la Concorde sur la Discorde.,265,96.3,False,positional,PIERRE PAUL RUBENS,,,,
-BO0624_50796,733994,22,23,Buste de femme.,281,90.3,False,positional,PIERRE PAUL RUBENS,,,,
-BO0624_50796,733995,23,24,Portrait d'une femme.,293,93.0,False,positional,JUSTUS SUSTERMAN,,,,
-BO0624_50796,733996,24,25,"Sainte Madeleine. , No 113);Exposition de Dusseldorf 1904,N 198.",314,81.1,False,positional,JACOB CORNELISZ D'AMSTERDAM,,,,Sec. XX
-BO0624_50796,733997,25,26,Saint Jacques -Sainte Barbe.,324,94.5,False,positional,JACOB CORNELISZ D'AMSTERDAM,,,,
-BO0624_50796,733998,26,27,Paysage avec un cheval blanc.,332,94.9,False,none,,,,,
-BO0624_50796,733999,27,28,Le Moulin a eau.,337,90.9,False,none,,,,,
-BO0624_50796,734000,28,29,Portraits d'un homme et d'une femme.,353,95.9,False,positional,MAITRE HOLLANDAIS,,,,
-BO0624_50796,734001,29,30,Paysage de riviere.,363,92.3,False,positional,MAITRE HOLLANDAIS,,,,
-BO0624_50796,734002,30,3,I Paysage de montagne avec paturage et arbres.,373,98.9,False,positional,J.MANCADAN,,,,
-BO0624_50796,734003,31,32,Femme causant avec deux hommes.,388,95.2,False,positional,GABRIEL METSU,,,,
-BO0624_50796,734004,32,33,Portrait d'homme.,396,91.4,False,none,,,,,
-BO0624_50796,734005,33,34,"Lisbeth van Rijn, sceur du maitre. a Etude de tete de jeune fille.",408,65.3,False,positional,REMBRANDT VAN RIJN,,,,
-BO0624_50796,734006,34,35,Portrait d'homme.,447,91.4,False,positional,REMBRANDT VAN RIJN,,,,
-BO0624_50796,734007,35,36,Portrait d'homme en demi-figure.,465,95.4,False,positional,JAN VAN SCOREL,,,,
-BO0624_50796,734008,36,37,Paysage italien.,478,90.9,False,positional,JAN VAN SCOREL,,,,
-BO0624_50796,734009,37,38,Jacob et Rachel au puits.,494,94.1,False,positional,JACOB DE WET,,,,
-BO0624_50796,734010,38,39,L'Arrestation du Christ.,509,93.9,False,positional,ALBRECHT ALTDORFER,,,,
-BO0624_50796,734011,39,40,La Vierge avec l'Enfant et des anges.,521,96.0,False,positional,HANS BALDUNG GRIEN,,,,
-BO0624_50796,734012,40,4,I Portrait d'un homme en demi-figure.,537,98.6,False,positional,BARTHEL BRUYN LE JEUNE,,,,
-BO0624_50796,734013,41,42,Portrait de femme.,542,91.9,False,none,,,,,
-BO0624_50796,734014,42,43,Adam et Eve.,560,88.0,False,positional,LUCAS CRANACH L'ANCIEN,,,,
-BO0624_50796,734015,43,44,Judith avec la tete d'Holopherne.,574,95.5,False,positional,LUCAS CRANACH L'ANCIEN,,,,
-BO0624_50796,734016,44,45,Hercule avec les filles de Lycomede.,593,95.9,False,positional,HANS CRANACH,,,,
-BO0624_50796,734017,45,46,Portrait d'homme.,605,91.4,False,none,,,,,
-BO0624_50796,734018,46,47,L'Ascension du Christ.,619,93.3,False,positional,JOHANN KERBECKE,,,,
-BO0624_50796,734019,47,48,La Naissance du Christ. —L'Adoration des Mages. -Deux volets,638,97.4,False,positional,MAITRE DE MESSKIRCH,,,,
-BO0624_50796,734020,48,I,"Marie est agenouillee devant I'Enfant Jesus couche a droite dans une corbeille. A droite, Joseph.",640,98.9,False,none,,,,,
-BO0624_50796,734021,49,I,l. La Madone est assise a droite. Le plus vieux des Mages est a genoux devant,641,99.3,False,none,,,,,
-BO0624_50796,734022,50,49,"Marie avec l'Enfant, des anges et les donateurs.",654,96.8,False,positional,MAITRE DE L'ALLEMAGNE DU SUD,,,,
-BO0624_50796,734023,51,50,L'Annonciation a Marie.,668,93.6,False,positional,MAITRE DE L'ALLEMAGNE DU SUD,,,,
-BO0624_50796,734024,52,51,Saint Jean a Patmos.,680,92.7,False,positional,MAITRE DE L'ALLEMAGNE DU SUD,,,,
-BO0624_50796,734025,53,52,2 Christ en croix avec Marie et Jean.,691,96.0,False,positional,MAITRE DE L'ALLEMAGNE DU SUD,,,,
-BO0624_50796,734026,54,53,L'Adoration des Mages.,701,93.3,False,positional,MAITRE DE L'ALLEMAGNE DU SUD,,,,
-BO0624_50796,734027,55,54,Saint Erasme.—Saint Etienne.-Deux volets d'un retable.,713,97.1,False,positional,MAITRE DE L'ALLEMAGNE DU SUD,,PALE D'ALTARE,,
-BO0624_50796,734028,56,55,Buste d'un jeune homme riant.,725,94.9,False,none,,,,,
-BO0624_50796,734029,57,56,La Resurrection du Christ.,733,94.3,False,positional,MAITRE DE L'ALLEMANGE DU SUD,,,,
-BO0624_50796,734030,58,57,Bethsabee au bain.,738,91.9,False,none,,,,,
-BO0624_50796,734031,59,58,Marie avec l'Enfant.,748,92.7,False,positional,MAITRE D'ALSACE,,,,
-BO0624_50796,734032,60,59,La Legende des 《Quatre Couronnes》.,762,95.4,False,positional,MAITRE D'AUTRICHE,,,,
-BO0624_50796,734033,61,60,Fragment d'une Sainte Famille.,781,95.1,False,positional,MAITRE DE BAVIERE,,OGGETTI VARI,,
-BO0624_50796,734034,62,61,La Sainte Famille.,790,91.9,False,positional,MAITRE ALLEMAND,,,,
-BO0624_50796,734035,63,62,Jesus portant sa croix.,804,93.6,False,positional,MAITRE DE LA SAINTE FAMILLE,,,,
-BO0624_50796,734036,64,63,Jesus portant sa croix.,814,93.6,False,positional,MAITRE DE FRANCONIE,,,,
-BO0624_50796,734037,65,64,La Nativite.,826,88.0,False,positional,MAITRE DE FRANCONIE,,,,
-BO0624_50796,734038,66,65,Le Christ au mont des Oliviers. -La Resurrection du Christ. -Deux,835,97.6,False,positional,MAITRE DE NUREMBERG,,,,
-BO0624_50796,734039,67,I,"Jesus prie, agenouille; au bas, le groupe des trois apotres endormis.",837,98.5,False,none,,,,,
-BO0624_50796,734040,68,II,"Au-dessous du Christ ressuscite, deux soldats; celui de droite dort; celui de gauche sursaute d'effroi.",838,98.5,False,none,,,,,
-BO0624_50796,734041,69,66,Marie avec l'Enfant et sainte Catherine.,844,96.3,False,positional,MAITRE DE NUREMBERG,,,,
-BO0624_50796,734042,70,67,La Circoncision de Jesus.,858,94.1,False,positional,MAITRE DE RATISBONNE,,,,
-BO0624_50796,734043,71,68,Deux volets d'un retable.,866,94.1,False,positional,MAITRE DU RHIN MOYEN,,PALE D'ALTARE,,
-BO0624_50796,734044,72,71,Portrait d'homme.,873,91.4,False,none,,,,,
-BO0624_50796,734045,73,72,Portrait d'homme.,885,91.4,False,positional,GEORG PENCZ,,,,
-BO0624_50796,734046,74,69,Pilate se lavant les mains. —Jesus portant la croix. -Deux volets d'un retable.,893,98.0,False,positional,MAITRE DE SOUABE,,PALE D'ALTARE,,
-BO0624_50796,734047,75,70,Volet de retable avec une Sainte Vierge et un jeune saint.,903,97.4,False,positional,MAITRE DE LA VIE DE LA VIERGE,,PALE D'ALTARE,,
-BO0624_50796,734048,76,73,Portrait d'une femme.,912,93.0,False,positional,HANS MUELICH,,,,
-BO0624_50796,734049,77,74,Portrait d'une femme.,932,93.0,False,positional,HANS LEONARD SCHAUFELEIN,,,,
-BO0624_50796,734050,78,75,Portraits des cing enfants de l'empereur Maximilien II.,942,97.3,False,positional,JACOB SEISENEGGER,,,,
-BO0624_50796,734051,79,76,Portrait d'un homme.,954,92.7,False,none,,,,,
-BO0624_50796,734052,80,77,"La Vierge avec l'Enfant et sept anges. ,N°145).",973,89.2,False,positional,BERNHARD STRIGEL,,,,
-BO0624_50796,734053,81,78,Judith avec la tete d'Holopherne.,994,95.5,False,positional,PARIS BORDONE,,,,
-BO0624_50796,734054,82,79,La Vierge avec I'Enfant et des saints. -Panneau d'autel.,1006,97.2,False,positional,SANDRO BOTTICELLI,,PANNELLI,,
-BO0624_50796,734055,83,80,La Vierge avec l'Enfant.,1018,93.9,False,positional,CIMA DE CONEGLIANO,,,,
-BO0624_50796,734056,84,8,I Arion sur le dauphin.,1025,97.8,False,none,,,,,
-BO0624_50796,734057,85,82,La Vierge avec l'Enfant.,1037,93.9,False,positional,LORENZO DI CREDI,,,,
-BO0624_50796,734058,86,83,Mise au tombeau.,1043,90.9,False,none,,,,,
-BO0624_50796,734059,87,84,Madone avec l'Enfant.,1055,93.0,False,positional,FRA DIAMANTE,,,,
-BO0624_50796,734060,88,85,"La Vierge avec l'Enfant et deux anges. 'embrasser. A droite, deux anges.",1080,69.2,False,positional,FRA FILIPPO,,,,
-BO0624_50796,734061,89,86,Le Christ au puits avec la Samaritaine.,1096,96.2,False,positional,BERNARDINO FUNGAI,,,,
-BO0624_50796,734062,90,87,La Vierge avec l'Enfant.,1104,93.9,False,positional,BENVENUTO GAROFALO,,,,
-BO0624_50796,734063,91,1,"Caton se tue d'un coup de poignard. Son fils et ses amis cherchent a retenir sa main armee. En plein air, devant une colonnade.",1114,99.2,False,positional,NICCOLO GIOLFINO,,,,
-BO0624_50796,734064,92,2,88 Trois scenes de la vie de Caton le Jeune.,1115,97.7,False,none,,,,,
-BO0624_50796,734065,93,2,"Mort de Caton. Un medecin le soutient lorsqu'il s'affaisse. Des jeunes gens et des hommes, disperses dans la salle soutenue par des colonnes, s'abandonnent a leur douleur. encore une fois au camp, prenant conge de l'armee.",1116,86.7,False,none,,,,,
-BO0624_50796,734066,94,3,"Deuil autour de Caton mort. De nombreux personnages entourent en pleurant le Romain couche sur la civiere. Un peu plus en arriere a gauche, on le voit",1118,99.3,False,none,,,,,
-BO0624_50796,734067,95,89,La Sainte Famille.,1129,91.9,False,none,,,,,
-BO0624_50796,734068,96,90,Christ dans le parvis de l'Enfer.,1143,95.5,False,positional,GIROLAMO DA SANTA CROCE,,,,
-BO0624_50796,734069,97,91,Naissance du Christ.,1155,92.7,False,positional,BASTIANO MAINARDI,,,,
-BO0624_50796,734070,98,92,La Passion du Christ.,1161,93.0,False,none,,,,,
-BO0624_50796,734071,99,93,L'Adoration des Mages.,1190,93.3,False,positional,GIROLAMO ROMANINO,,,,
-BO0624_50796,734072,100,94,La Vierge avec l'Enfant. La Crucifixion.,1200,71.9,False,positional,MAITRE ITALIEN,,,,
-BO0624_50796,734073,101,95,"Ecce homo, demi-figure. -Saint Antoine debout,en pied.",1222,97.1,False,positional,MAITRE ITALIEN,,,,
-BO0624_50796,734074,102,98,Saint Francois.,1233,90.3,False,positional,MAITRE DE L'ITALIE DU NORD,,,,
-BO0624_50796,734075,103,99,La Vierge avec l'Enfant. La Vierge avec l'Enfant.,1243,65.8,False,positional,MAITRE DE L'ITALIE DU NORD,,,,
-BO0624_50796,734076,104,100,La Rencontre sous la porte d'or.,1267,93.9,False,positional,MAITRE FLORENTIN,,,,
-BO0624_50796,734077,105,102,L'Adoration des Mages.,1286,91.3,False,positional,MAITRE LOMBARD,,,,
-BO0624_50796,734078,106,103,"Sainte A nne avec Marie, l'Enfant Jesus et deux saints. —Panneau d'autel.",1294,97.2,False,positional,MAITRE LOMBARD,,PANNELLI,,
-BO0624_50796,734079,107,104,Le Couronnement de la Vierge.,1306,93.3,False,positional,MAITRE DE SIENNE,,LAMPADE,,
-BO0624_50796,734080,108,105,Huit panneaux representant des scenes de la vie des saints anachoretes.,1319,97.2,False,positional,MAITRE DE SIENNE,,PANNELLI,,
-BO0624_50796,734081,109,I,"a. Dans des rochers, un saint deja vieux, accompagne de moines et d'animaux. Trois scenes.",1320,99.4,False,none,,,,,
-BO0624_50796,734082,110,I,"lla. Contree montagneuse; un saint, un ange, un moine.",1324,99.0,False,none,,,,,
-BO0624_50796,734083,111,I,"Va Sur le sommet d’un pic, un saint devant sa cabane, trois moines, trois anges.",1326,99.3,False,none,,,,,
-BO0624_50796,734084,112,106,La Vierge avec l'Enfant et quatre saints.,1335,95.2,False,positional,MAITRE DE TOSCANE,,,,
-BO0624_50796,734085,113,107,La Vierge avec l'Enfant et des saints.,1345,94.9,False,positional,MAITRE DE TOSCANE,,,,
-BO0624_50796,734086,114,108,La Vierge avec l'Enfant et deux saints.,1354,95.0,False,positional,MATTEO DI GIOVANNI,,,,
-BO0624_50796,734087,115,109,L'Ange de l'Annonciation.,1364,92.3,False,none,,,,,
-BO0624_50796,734088,116,110,La Vierge avec l'Enfant et deux Saints.,1374,95.0,False,positional,JACOPO PALMA VECCHIO,,,,
-BO0624_50796,734089,117,I,Marie montant au Temple. -Fiancailles de Marie.-Deux panneaux,1388,98.3,False,positional,LUCA SIGNORELLI,,PANNELLI,,
-BO0624_50796,734090,118,1,"Marie monte lescalier, se dirigeant a droite vers le pretre qui l'attend avec deux acolytes. A gauche, Anne, Joachim et deux autres personnages. Paysage avec rochers et eau dans le fond.",1389,99.4,False,none,,,,,
-BO0624_50796,734091,119,I1,"Au centre le pretre accomplit 'union de Marie et de Joseph. Foule pressee de spectateurs,a droite les femmes, a gauche les hommes.",1390,98.8,False,none,,,,,
-BO0624_50796,734092,120,I12,La Vierge avec l'Enfant et un procurateur.,1401,95.3,False,positional,JACOPO TINTORETTO,,,,
-BO0624_50796,734093,121,113,Vue du Grand Canal a Venise.,1409,93.1,False,positional,ANTONIO CANALE,,,,
-BO0624_50796,734094,122,114,La Naissance de la Vierge.,1421,92.6,False,positional,MAITRE ESPAGNOL,,,,
-BO0624_50796,734095,123,I15,Judith avec la tete d'Holopherne.,1429,94.1,False,positional,MAITRE VENITIEN,,,,
-BO0624_50796,734096,124,I16,Vue de la Ville de Venise.,1438,92.6,False,positional,MAITRE VENITIEN,,,,
-BO0624_50796,734097,125,I17,La Sainte Famille en fuite.,1448,92.9,False,positional,SIMON VOUET,,,,
+BO0624_50796,733973,1,1,"AMROISE BENSON Bruges, vers 1530. Retable avec personnages pleurant le Christ.",11,75.0,False,title_direct,AMBROISE BENSON,,PALE D'ALTARE,,Sec. XVI
+BO0624_50796,733974,2,2,"AELBRECHT BOUTS Louvain, vers 1480. Deux volets de retable avec donateurs et saints.",21,73.8,False,title_direct,AELBRECHT BOUTS,,PALE D'ALTARE,,Sec. XV
+BO0624_50796,733975,3,3,"JOOS VAN CLEVE (attribue a) Anvers, 1480 (?) a 1540. Saint-Jerome.",25,45.3,False,title_direct,JOOS VAN CLEVE,,,,Sec. XV
+BO0624_50796,733976,4,4,ADRIAEN INSENBRANT. Bruges vers 1530. La Vierge et l'Enfant.,40,55.0,False,title_direct,ADRIAEN ISENBRANT,,,,Sec. XVI
+BO0624_50796,733977,5,5,"ADRIAEN THOMASZ KEY Anvers,1568-1590. Le meurtre d'Abel.",46,52.1,False,title_direct,ADRIAEN THOMASZ KEY,,,,Sec. XVI
+BO0624_50796,733978,6,6,"MAITRE DE FLEMALLE. Peut-etre identique avec Robert Campin,Tournay, vers 1420. Portrait d'homme.",62,75.7,False,title_direct,MAITRE DE FLEMALLE,,,,Sec. XV
+BO0624_50796,733979,7,7,"MAITRE DE FRANCFORT Probablement a Anvers, vers 1510. L'Empereur Maximilien.",85,82.3,False,title_direct,MAITRE DE FRANCFORT,,,,Sec. XVI
+BO0624_50796,733980,8,8,"MAITRE DE FRANCFORT Probablement a Anvers, vers 1510. Madone avec l'Enfant.",95,82.9,False,title_direct,MAITRE DE FRANCFORT,,,,Sec. XVI
+BO0624_50796,733981,9,9,"LE MAITRE DE LA LEGENDE DE SAINTE LUCIE Bruges, vers 1480. L'Adoration des Mages.",107,66.7,False,title_direct,LE MAITRE DE LA LEGENDE DE SAINTE LUCIE,,,,Sec. XV
+BO0624_50796,733982,10,10,MAITRE NEERLANDAIS Vers1480. Marie avec l'Enfant Jesus et saint Bernard.,121,78.3,False,title_direct,MAITRE NEERLANDAIS,,,,
+BO0624_50796,733983,11,11,MAITRE NEERLANDAIS Vers 1510. Marie avec l'Enfant et un donateur.,138,74.0,False,title_direct,MAITRE NEERLANDAIS,,,,Sec. XVI
+BO0624_50796,733984,12,12,MAITRE NEERLANDAIS Vers 1520. Le Christ au Jardin des Oliviers.,150,72.9,False,title_direct,MAITRE NEERLANDAIS,,,,Sec. XVI
+BO0624_50796,733985,13,13,"MAITRE DU SAINT SANG Bruges, vers 1510. La Sainte Famille. Vue de face, la Madone est assise a gauche; a cote d'elle, saint Joseph, vu de cote; a droite deux anges faisant de la musique. Des deux cotes du baldaquin, perspective de paysage.
+
+Collection Paul Meyerheim, Berlin.",177,39.6,False,title_direct,MAITRE DU SAINT SANG,Scuola di Berlino,,,Sec. XVI
+BO0624_50796,733986,14,14,"PIETER BREUGHELLE JEUNE Anvers,1564 (?) a 1637 (?).",187,97.7,False,title_direct,PIETER BREUGHEL LE JEUNE,,,,Sec. XVI
+BO0624_50796,733987,15,15,"JAN BRUEGHEL LE VIEUX Anvers, 1568-1625. Bouquet.",203,62.7,False,title_direct,JAN BRUEGHEL LE VIEUX,,,,Sec. XVI
+BO0624_50796,733988,16,16,"ANTON VAN DIJCK Anvers, Genes et Londres, 1599-1641. L'Apotre Andre.",238,68.0,False,title_direct,ANTON VAN DIJCK,,,,Sec. XVII
+BO0624_50796,733989,17,17,"ANTON VAN DIJCK Anvers, Genes et Londres, 1599-1641. Portrait d'un garcon.",240,47.3,False,title_direct,ANTON VAN DIJCK,,,,Sec. XVII
+BO0624_50796,733990,18,18,"JAN BRUEGHEL LE VIEUX Anvers,1568-1625. La Fuite en Egypte.",246,37.0,False,title_direct,JAN BRUEGHEL LE VIEUX,,,,Sec. XVI
+BO0624_50796,733991,19,19,"ALEXANDRE KEIRINCX Anvers,1600-1652. Foret.",252,38.6,False,title_direct,ALEXANDRE KEIRINCX,,,,Sec. XVII
+BO0624_50796,733992,20,20,MAITRE FLAMAND Vers 1650. Apres le repas.,255,35.3,False,title_direct,MAITRE FLAMAND,Scuola Fiamminga,,,Sec. XVII
+BO0624_50796,733993,21,21,MAITRE NEERLANDAIS Du XVlle siecle. Danae.,257,91.9,False,title_direct,MAITRE NEERLANDAIS,,,,
+BO0624_50796,733994,22,22,"PIERRE PAUL RUBENS (attribue a) Anvers,1577-1640. Victoire de la Concorde sur la Discorde.",265,62.5,False,title_direct,PIERRE PAUL RUBENS,Scuola di Rubens,,,Sec. XVII
+BO0624_50796,733995,23,23,"PIERRE PAUL RUBENS (attribue a) Anvers,1577-1640. Buste de femme.",273,45.6,False,title_direct,PIERRE PAUL RUBENS,Scuola di Rubens,,,Sec. XVII
+BO0624_50796,733996,24,24,"JUSTUS SUSTERMAN (attribuea) Anvers et Florence,1597-1681. Portrait d'une femme.",291,53.8,False,title_direct,JUSTUS SUSTERMAN,,,,Sec. XVII
+BO0624_50796,733997,25,25,"JACOB CORNELISZ D'AMSTERDAM Amsterdam,1477 (?) a 1533 (?). Sainte Madeleine.",302,58.1,False,title_direct,JACOB CORNELISZ D'AMSTERDAM,,,,Sec. XV
+BO0624_50796,733998,26,26,"JACOB CORNELISZ D'AMSTERDAM Amsterdam,1477 (?) a 1533 (?). Saint Jacques -Sainte Barbe.",320,52.4,False,title_direct,JACOB CORNELISZ D'AMSTERDAM,,,,Sec. XV
+BO0624_50796,733999,27,27,"CAREL DUJARDIN (attribue a) La Haye,1622-1678. Paysage avec un cheval blanc.",330,73.7,False,none,DU JARDIN KAREL,,,,Sec. XVII
+BO0624_50796,734000,28,28,"MEINDERT HOBBEMA Amsterdam,1638 (?) a 1709. Le Moulin a eau.",337,47.2,False,title_direct,MEINDERT HOBBEMA,,,,Sec. XVII
+BO0624_50796,734001,29,29,MAITRE HOLLANDAIS Vers1630. Portraits d'un homme et d'une femme.,353,72.0,False,title_direct,MAITRE HOLLANDAIS,,,,
+BO0624_50796,734002,30,30,"J.MANCADAN Maitre hollandais, milieu du xVlle siecle. Paysage de riviere.",371,72.7,False,title_direct,J.MANCADAN,,,,
+BO0624_50796,734003,31,31,"J.MANCADAN Maitre hollandais, milieu du xVlle siecle. Paysage de montagne avec paturage et arbres.",373,63.8,False,title_direct,J.MANCADAN,,,,
+BO0624_50796,734004,32,32,"GABRIEL METSU Leyde,1629 (1630)-1667. Femme causant avec deux hommes.",388,65.3,False,title_direct,GABRIEL METSU,,,,Sec. XVII
+BO0624_50796,734005,33,33,ANTONIS MOR (Attribue a) Utrecht 1512 (?)-1575. Portrait d'homme.,396,44.7,False,title_direct,ANTONIS MOR,,,,Sec. XVI
+BO0624_50796,734006,34,34,"REMBRANDT VAN RIJN Leyde et Amsterdam,1606-1669. Lisbeth van Rijn, sceur du maitre. Buste, legerement tourne a gauche; le manteau pourpre double de fourrure recouvre une robe bleu pale largement decolletee, qui laisse apercevoir le bord de la chemise. Chaine de perles au cou; sur la poitrine, triple chaine d'or. Fond sombre. Signe a gauche en bas: Rembrandt f. 1633.",410,79.6,False,title_direct,REMBRANDT VAN RIJN,,,,Sec. XVII
+BO0624_50796,734007,35,34-a,"REMBRANDT VAN RIJN Leyde et Amsterdam,1606-1669. Etude de tete de jeune fille. Buste tourne aux trois quarts vers la gauche, les yeux baisses et la bouche entr'ouverte; robe brune decolletee, col rouge et écharpe blanche.",437,72.4,False,title_direct,REMBRANDT VAN RIJN,,,,Sec. XVII
+BO0624_50796,734008,36,35,"REMBRANDT VAN RIJN Leyde et Amsterdam,1606-1669. Portrait d'homme. A demi tourne a droite et visible jusqu'a la poitrine, l'homme est represente en habit de pelerin partant pour Jerusalem; il tient un baton sur l'epaule droite. A droite, des constructions dans un fond champetre. Provient d’une collection particuliere a Treves.",449,78.6,False,title_direct,REMBRANDT VAN RIJN,,,,Sec. XVII
+BO0624_50796,734009,37,36,"JAN VAN SCOREL Utrecht,1495-1562. Portrait d'homme en demi-figure.",465,67.3,False,title_direct,JAN VAN SCOREL,,,,Sec. XVI
+BO0624_50796,734010,38,37,"ESAIAS VAN DE VELDE Haarlem, 1590 (?) a 1630. Paysage italien.",486,51.4,False,title_direct,ESAIAS VAN DE VELDE,,,,Sec. XVI
+BO0624_50796,734011,39,38,"JACOB DE WET Haarlem,1610 (?) a 1671. Jacob et Rachel au puits.",494,59.5,False,title_direct,JACOB DE WET,,,,Sec. XVII
+BO0624_50796,734012,40,39,"ALBRECHT ALTDORFER (attribue a) Ratisbonne, 1480 (?) a 1538. L'Arrestation du Christ.",509,49.0,False,title_direct,ALBRECHT ALTDORFER,,,,Sec. XV
+BO0624_50796,734013,41,40,"HANS BALDUNG GRIEN Strasbourg, 1480 (?) a 1545. La Vierge avec l'Enfant et des anges.",519,67.8,False,title_direct,HANS BALDUNG GRIEN,,,,Sec. XV
+BO0624_50796,734014,42,41,"BARTHEL BRUYN LE JEUNE Cologne, mort apres 1607. Portrait d'un homme en demi-figure.",537,59.3,False,title_direct,BARTHEL BRUYN LE JEUNE,,,,Sec. XVII
+BO0624_50796,734015,43,42,"LUCAS CRANACH L'ANCIEN Wittenberg,1472-1553. Portrait de femme.",554,53.0,False,title_direct,LUCAS CRANACH L'ANCIEN,,,,Sec. XVI
+BO0624_50796,734016,44,43,"LUCAS CRANACH L'ANCIEN Wittenberg,1472-1553. Adam et Eve.",570,57.1,False,title_direct,LUCAS CRANACH L'ANCIEN,,,,Sec. XVI
+BO0624_50796,734017,45,44,"LUCAS CRANACH L'ANCIEN Wittenberg,1472-1553. Judith avec la tete d'Holopherne.",574,61.3,False,title_direct,LUCAS CRANACH L'ANCIEN,,,,Sec. XVI
+BO0624_50796,734018,46,45,"HANS CRANACH Fils de Lucas Cranach l'Ancien Wittenberg,1515 (?) a 1537. Hercule avec les filles de Lycomede.",593,52.9,False,title_direct,HANS CRANACH,,,,Sec. XVI
+BO0624_50796,734019,47,46,"HANS HOLBEIN LE JEUNE Bale et Londres, 1497-1543. Portrait d'homme.",633,84.7,False,title_direct,HANS HOLBEIN LE JEUNE,,,,Sec. XVI
+BO0624_50796,734020,48,47,"JOHANN KERBECKE Munster (Westphalie), vers 1470. L'Ascension du Christ.",636,36.5,False,title_direct,JOHANN KERBECKE,Scuola di Westfalia,,,Sec. XV
+BO0624_50796,734021,49,48,"MAITRE DE MESSKIRCH Environs du Lac de Constance, vers 1530. La Naissance du Christ. —L'Adoration des Mages. -Deux volets d'un retable.",638,61.0,False,title_direct,MAITRE DE MESSKIRCH,,PALE D'ALTARE,,Sec. XVI
+BO0624_50796,734022,50,49,"MAITRE DE L'ALLEMAGNE DU SUD Vers 1430. Marie avec l'Enfant, des anges et les donateurs.",654,71.6,False,title_direct,MAITRE DE L'ALLEMAGNE DU SUD,,,,Sec. XV
+BO0624_50796,734023,51,50,MAITRE DE L'ALLEMAGNE DU SUD Vers 1430. L'Annonciation a Marie.,664,62.9,False,title_direct,MAITRE DE L'ALLEMAGNE DU SUD,,,,Sec. XV
+BO0624_50796,734024,52,51,MAITRE DE L'ALLEMAGNE DU SUD Vers 1500. Saint Jean a Patmos.,678,65.1,False,title_direct,MAITRE DE L'ALLEMAGNE DU SUD,,,,Sec. XVI
+BO0624_50796,734025,53,52,MAITRE DE L'ALLEMAGNE DU SUD Vers 1520. Christ en croix avec Marie et Jean.,691,66.1,False,title_direct,MAITRE DE L'ALLEMAGNE DU SUD,,,,Sec. XVI
+BO0624_50796,734026,54,53,MAITRE DE L'ALLEMAGNE DU SUD Vers 1500. L'Adoration des Mages.,697,63.6,False,title_direct,MAITRE DE L'ALLEMAGNE DU SUD,,,,Sec. XVI
+BO0624_50796,734027,55,54,MAITRE DE L'ALLEMAGNE DU SUD Vers 1520. Saint Erasme.—Saint Etienne.-Deux volets d'un retable.,713,73.6,False,title_direct,MAITRE DE L'ALLEMAGNE DU SUD,,PALE D'ALTARE,,Sec. XVI
+BO0624_50796,734028,56,55,"MAITRE DE L'ALLEMAGNE DU SUD Vers 1520. Buste d'un jeune homme riant. Vu de face, sur fond gris, tenant un vere de vin dans sa droite levee.",727,66.3,False,title_direct,MAITRE DE L'ALLEMAGNE DU SUD,,,,Sec. XVI
+BO0624_50796,734029,57,56,MAITRE DE L'ALLEMANGE DU SUD Vers 1600. La Resurrection du Christ.,731,74.5,False,title_direct,MAITRE DE L'ALLEMANGE DU SUD,,,,Sec. XVII
+BO0624_50796,734030,58,57,MAITRE ALLEMAND Vers 1600. Bethsabee au bain.,738,57.1,False,title_direct,MAITRE ALLEMAND,,,,Sec. XVII
+BO0624_50796,734031,59,58,"MAITRE D'ALSACE Vers 1500. Marie avec l'Enfant. La Madone est representee en pied, assise en plein air, tenant a deux mains l'Enfant assis sur son bras gauche. Fond de paysage avec figures. 
+La composition rappelle Martin Schongauer, en particulier sa Madone au Rosenhag de Colmar.",750,67.0,False,title_direct,MAITRE D'ALSACE,,,,Sec. XVI
+BO0624_50796,734032,60,59,"MAITRE D'AUTRICHE Vers 1515. La Legende des Quatre Couronnes. Trois scenes, l'une a cote de l'autre. A gauche, on voit travailler a la construction d'une maison quatre ouvriers, dont l'un se distingue par une couronne et un nimbe:
+- 《Simfirianus 》 (Symfirianus). A droite, deux tailleurs de pierre couronnes sont au travail, 《 Claudius 》 et 《 Castorius 》; le second est empoigne par un valet d'armes. Date de 1515.
+- 《Nicustrato 》 (Nicostratus). Au centre, dans une nef d'eglise, un éveque baptise
+Au sujet de ce tableau, attribue jadis par erreur a Jorg Breu, voyez Suida Revue Belvedere,1922,Fascicule2,p.122],qui propose comme auteur Ruland Frueauf Exposition de Zurich 1921, No 35.",769,44.2,False,title_direct,MAITRE D'AUTRICHE,,,,Sec. XVI
+BO0624_50796,734033,61,60,MAITRE DE BAVIERE Vers1500. Fragment d'une Sainte Famille.,781,70.5,False,title_direct,MAITRE DE BAVIERE,,OGGETTI VARI,,
+BO0624_50796,734034,62,61,"LMAITRE ALLEMAND Vers 1600. La Sainte Famille. Au milieu, en pied, sainte Anne et sainte Marie avec Enfant sont assises,entourees de Joachim et de Joseph, debout, l'un a droite, l'autre a gauche. Fond dor. Collection du Prof. Georg Voss, Berlin.",792,89.3,False,title_direct,MAITRE ALLEMAND,Scuola di Berlino,,,Sec. XVII
+BO0624_50796,734035,63,62,"MAITRE DE LA SAINTE FAMILLE Cologne, vers 1490. Jesus portant sa croix.",800,56.8,False,title_direct,MAITRE DE LA SAINTE FAMILLE,,,,Sec. XV
+BO0624_50796,734036,64,63,MAITRE DE FRANCONIE Vers1490. Jesus portant sa croix. Le Christ est entoure d’une foule et mene vers la droite par des sergents.,816,73.7,False,title_direct,MAITRE DE FRANCONIE,,,,
+BO0624_50796,734037,65,64,"MAITRE DE FRANCONIE Vers 1500. La Nativite. Marie a genoux prie devant I'Enfant Jesus couche sur une botte de paille. Joseph, debout a droite, tient une chandelle allumee.",828,85.4,False,title_direct,MAITRE DE FRANCONIE,,,,Sec. XVI
+BO0624_50796,734038,66,65,MAITRE DE NUREMBERG Vers1470. Le Christ au mont des Oliviers. -La Resurrection du Christ. -Deux volets d'un retable.,835,71.3,False,title_direct,MAITRE DE NUREMBERG,,PALE D'ALTARE,,
+BO0624_50796,734039,67,66,"MAITRE DE NUREMBERG Vers1440. Marie avec l'Enfant et sainte Catherine. La Madone est assise a droite sur un banc de gazon couvert d'un coussin et, de ses deux mains, presse sur son sein Enfant Jesus, qui met l'anneau au doigt de sainte Catherine agenouillee a gauche. Au-dessus de la sainte, un ange tenant la couronne. Fond d'or.",846,88.0,False,title_direct,MAITRE DE NUREMBERG,,,,
+BO0624_50796,734040,68,67,MAITRE DE RATISBONNE Vers1520. La Circoncision de Jesus.,856,69.9,False,title_direct,MAITRE DE RATISBONNE,,,,
+BO0624_50796,734041,69,68,"MAITRE DU RHIN MOYEN Vers 1510.  Deux volets d'un retable. Saint Jacques et saint Henri, tous deux debout, en pied. Brocart d’or jusqu'a l'epaule.",868,74.8,False,title_direct,MAITRE DU RHIN MOYEN,,PALE D'ALTARE,,Sec. XVI
+BO0624_50796,734042,70,69,MAITRE DE SOUABE Vers 1400. Pilate se lavant les mains. —Jesus portant la croix. -Deux volets d'un retable.,893,84.3,False,title_direct,MAITRE DE SOUABE,Scuola Sveva,PALE D'ALTARE,,Sec. XV
+BO0624_50796,734043,71,70,"MAITRE DE LA VIE DE LA VIERGE Cologne, vers 1470. Volet de retable avec une Sainte Vierge et un jeune saint. Les deux personnages, en pied, sont debout cote a cote. Un ange planant dans le haut leur pose a chacun une couronne sur la tete. Fond de paysage. Collection B. Oppenheim, Berlin.",905,76.3,False,title_direct,MAITRE DE LA VIE DE LA VIERGE,Scuola di Berlino,PALE D'ALTARE,,Sec. XV
+BO0624_50796,734044,72,71,"HANS MUELICH Munich,1515-1572. Portrait d'homme. Buste, legerement tourne a droite, sur fond bleu fonce.",907,29.0,False,title_direct,HANS MUELICH,,,,Sec. XVI
+BO0624_50796,734045,73,72,"GEORG PENCZ Nuremberg,1500(?)-1550. Portrait d'homme.",912,42.3,False,title_direct,GEORG PENCZ,,,,Sec. XVI
+BO0624_50796,734046,74,73,"Portrait d'une femme. Visible jusqu'aux genoux et legerement tournee a droite, la femme est assise a son rouet. Date de 1529.",914,83.7,False,none,,,,,Sec. XVI
+BO0624_50796,734047,75,74,"HANS LEONARD SCHAUFELEIN Nordlingen,1480-1539/40. Portrait d'une femme.",928,51.6,False,title_direct,HANS LEONARD SCHAUFELEIN,,,,Sec. XV
+BO0624_50796,734048,76,75,"JACOB SEISENEGGER Autriche,1505-1567. Portraits des cing enfants de l'empereur Maximilien II.",942,75.7,False,title_direct,JACOB SEISENEGGER,,,,Sec. XVI
+BO0624_50796,734049,77,76,"LORENZ STRAUCH Nuremberg,1554 (?) a 1630. Portrait d'un homme.",954,53.8,False,title_direct,LORENZ STRAUCH,,,,Sec. XVI
+BO0624_50796,734050,78,77,"BERNHARD STRIGEL Memmingen,1460 (?) a 1528. La Vierge avec l'Enfant et sept anges.",971,65.5,False,title_direct,BERNHARD STRIGEL,,,,Sec. XV
+BO0624_50796,734051,79,78,"PARIS BORDONE Venise,1500-1571. Judith avec la tete d'Holopherne. Judith, a micorps, le glaive dans la main droite, tend a une servante debout a droite la tete coupee d'Holopherne. Fond sombre avec draperie de tente.",996,81.9,False,title_direct,PARIS BORDONE,,,,Sec. XVI
+BO0624_50796,734052,80,79,"SANDRO BOTTICELLI (attribue a) Florence, 1446 (?)a 1510. La Vierge avec I'Enfant et des saints. -Panneau d'autel. La Madone est assise au centre, entre deux anges. Debout, a gauche, saint Roch, a droite saint Sebastien.",1008,65.6,False,title_direct,SANDRO BOTTICELLI,,PANNELLI,,Sec. XV
+BO0624_50796,734053,81,80,"CIMA DE CONEGLIANO (attribuea) Venise, 1460 (?) a 1517 (?). La Vierge avec l'Enfant. Assise devant un rideau vert et tournee a gauche, la Madone, a micorps, tient a deux mains I'Enfant Jesus. A droite, perspective d'une ile portant des constructions.",1020,81.5,False,title_direct,CIMA DE CONEGLIANO,,,,Sec. XV
+BO0624_50796,734054,82,81,"FRANCESCO COSSA Ferrare, 1435(?) a 1477. Arion sur le dauphin. Jouant du violon, Arion passe a califourchon sur le dauphin qui lemmene vers la droite. Au fond, une cote rocheuse.",1027,79.6,False,title_direct,FRANCESCO COSSA,,,,Sec. XV
+BO0624_50796,734055,83,82,"LORENZO DI CREDI Florence,1457-1537 La Vierge avec l'Enfant. Visible jusqu'aux genoux et a demi tournee a gauche, la Madone, placee devant un arbre, tient des deux mains I'Enfant Jesus.",1039,80.0,False,title_direct,LORENZO DI CREDI,,,,Sec. XV
+BO0624_50796,734056,84,83,"DOMENICO FETI Mantoue et Venise, 1589-1624. Mise au tombeau. Dans un sepulcre voute, Christ est etendu sur la civiere, eclaire par un porteur de torche, a gauche; a droite, Marie Madeleine est agenouillee a cote de lui. Sa mere et des apotres sont debout dans le fond.",1045,87.3,False,title_direct,DOMENICO FETI,,,,Sec. XVI
+BO0624_50796,734057,85,84,"FRA DIAMANTE (attribue a). Prato, Spoleto et Rome, XVe siecle. Madone avec l'Enfant. La Madone est debout; il y a un oiseau a cote de I'Enfant, qu'un ange soutient sur un coussin. Fond de paysage.",1057,73.3,False,title_direct,FRA DIAMANTE,,,,Sec. XV
+BO0624_50796,734058,86,85,"FRA FILIPPO (attribue a) Florence,1406-1469. La Vierge avec l'Enfant et deux anges. 'embrasser. A droite, deux anges. Tournee a droite, la Madone tient des deux mains lEnfant, qui s'approche d'elle pour I'embrasser. A droite, deux anges. 
+Le tableau se rapproche de la maniere de Sandro Botticelli.",1082,44.9,False,title_direct,FRA FILIPPO,,,,Sec. XV
+BO0624_50796,734059,87,86,"BERNARDINO FUNGAI Sienne,1460 (?) 1516. Le Christ au puits avec la Samaritaine.",1096,70.2,False,title_direct,BERNARDINO FUNGAI,,,,Sec. XV
+BO0624_50796,734060,88,87,"BENVENUTO GAROFALO Ferrare 1481-1559. La Vierge avec l'Enfant. La Madone, en pied, est assise sur un trone de nuages et tient I'Enfant Jesus, qui est agenouille a sa droite.",1106,77.7,False,title_direct,BENVENUTO GAROFALO,,,,Sec. XVI
+BO0624_50796,734061,89,88,"NICCOLO GIOLFINO Verone, de 1476 environ a 1555. Trois scenes de la vie de Caton le Jeune. 1. Caton se tue d'un coup de poignard. Son fils et ses amis cherchent a retenir sa main armee. En plein air, devant une colonnade. (...)",1114,74.0,False,title_direct,NICCOLO GIOLFINO,,,,Sec. XV
+BO0624_50796,734062,90,89,"GIROLAMO ROMANINO Brescia, 1485 (?) a 1566 (?). La Sainte Famille. Visible jusqu'aux genoux, Marie est assise a gauche avec I'Enfant; a droite, Joseph. Paysage avec figures et constructions.",1131,63.0,False,title_direct,GIROLAMO ROMANINO,,,,Sec. XV
+BO0624_50796,734063,91,90,"GIROLAMO DA SANTA CROCE Venise, 1480 (?) a 1556. Christ dans le parvis de l'Enfer. Au centre, le Christ avec banniere foule aux pieds Satan vaincu. Les rachetes, venant de gauche, se pressent pour sortir du portail du parvis de l'Enfer.",1145,79.6,False,title_direct,GIROLAMO DA SANTA CROCE,,,,Sec. XV
+BO0624_50796,734064,92,91,"BASTIANO MAINARDI (attribue a) S.Gimignano et Florence,1460-1530. Naissance du Christ. Devant un vieux mur, la Madone est a genoux, a droite, vetue d'une robe rouge vif et d'un manteau bleu fonce; a sa gauche est assis Joseph; l'Enfant Jesus est couche sur le sol a ses pieds. A gauche, en dehors:le message de l'ange aux bergers; a droite, deux patres adorant. Des deux cotes du mur, perspective sur un fond de paysage.",1157,88.6,False,title_direct,BASTIANO MAINARDI,,,,Sec. XV
+BO0624_50796,734065,93,92,"MAITRE ITALIEN Du XIII seicle. La Passion du Christ. Six scenes en miniature sur parchemin, disposees deux a deux dans un encadrement du XIve siecle.",1163,72.9,False,title_direct,MAITRE ITALIEN,,MINIATURE,,
+BO0624_50796,734066,94,93,"MAITRE ITALIEN Vers 1380. L'Adoration des Mages. Les trois mages, tournes a droite, sont a genoux devant la Madone tronant dans une salle; Joseph est debout a ses cotes. A gauche, la suite des mages. Paysage rocheux avec cavalcade a l'arriere-plan.",1192,89.1,False,title_direct,MAITRE ITALIEN,,,,Sec. XIV
+BO0624_50796,734067,95,94,"MAITRE ITALIEN Du XIVe siecle. La Vierge avec l'Enfant. La Crucifixion. En pied, assise sur un trone gothique, la Madone tient de la main droite l'Enfant Jesus vetu de jaune, et dans la gauche un fruit. Fond d'or.",1202,79.8,False,title_direct,MAITRE ITALIEN,,,,Sec. XIV
+BO0624_50796,734068,96,95,"MAITRE ITALIEN Vers 1380. Ecce homo, demi-figure. -Saint Antoine debout,en pied. Fond d'or avec bordure au maillet. Ce sont les deux panneaux d’un diptyque.",1222,50.5,False,title_direct,MAITRE ITALIEN,,PANNELLI,,Sec. XIV
+BO0624_50796,734069,97,98,"MAITRE DE L'ITALIE DU NORD Vers 1370. Saint Francois. Tourne a moitie vers la droite, le saint recoit a genoux les stigmates. A droite en haut apparait le Crucifie, que le moine, qui accompagne saint Francois,regarde avec etonnement. Fond de paysage.",1235,88.0,False,title_direct,MAITRE DE L'ITALIE DU NORD,,,,Sec. XIV
+BO0624_50796,734070,98,99,"MAITRE DE L'ITALIE DU NORD Vers 1480. La Vierge avec l'Enfant. La Vierge avec l'Enfant. La Madone, visible a mi-corps, tient lEnfant sur son bras gauche et lui tend la main droite qu'il saisit de ses deux menottes. En haut, guirlande de fruits.",1245,78.0,False,title_direct,MAITRE DE L'ITALIE DU NORD,,,,Sec. XV
+BO0624_50796,734071,99,100,"MAITRE FLORENTIN Vers1360. La Rencontre sous la porte d'or. Joachim et Anne se rencontrent devant la porte de la ville. Derriere Joachim, a droite, deux paysans; derriere Anne, des compagnes. Un aigle planant dans le haut unit le couple. Fond d'or.",1269,86.1,False,title_direct,MAITRE FLORENTIN,Scuola Fiorentina,,,
+BO0624_50796,734072,100,102,"MAITRE LOMBARD Vers 1490. L'Adoration des Mages. A droite, la Madone, assise, tnant sur ses genoux Enfant Jesus qui fait un gest de benediction. Devant, le plus vieux des Mages; a gauche en arriere de lui, les deux autres debout. A droite deriere la Madone, saint Joseph; a cote des trois Mages, leurs chevaux. Au fond, perspective sur le paysage.",1288,92.4,False,title_direct,MAITRE LOMBARD,,,,Sec. XV
+BO0624_50796,734073,101,103,"MAITRE LOMBARD Vers 1520. Sainte Anne avec Marie, l'Enfant Jesus et deux saints. —Panneau d'autel. Au centre, assises, sainte Anne et Marie avec l'Enfant Jesus; debout a cote du groupe central; a gauche saint Sebastien, a droite Pierre martyr,le couteau enfonce dans le crane. —Arondi en haut, avec coins dores.",1296,81.2,False,title_direct,MAITRE LOMBARD,,PANNELLI,,Sec. XVI
+BO0624_50796,734074,102,104,"MAITRE DE SIENNE Du XIVe siecle. Le Couronnement de la Vierge. Marie entouree d'une guirlande de cherubins; le Christ assis vis-a-vis d'elle lui met la couronne sur la tete. En bas, au milieu, quatre anges; a gauche, un saint eveque; a droite une sainte. Fond d'or.",1308,86.4,False,title_direct,MAITRE DE SIENNE,,LAMPADE,,Sec. XIV
+BO0624_50796,734075,103,105,MAITRE DE SIENNE Vers1440. Huit panneaux representant des scenes de la vie des saints anachoretes.,1319,85.9,False,title_direct,MAITRE DE SIENNE,,PANNELLI,,
+BO0624_50796,734076,104,106,"MAITRE DE TOSCANE XIVe siecle La Vierge avec l'Enfant et quatre saints. La Madone trone au centre. Plus bas, des deux cotes, deux personnages: a gauche Jean-Baptiste et Saint-Francois, a droite Catherine et Marguerite. Fond d'or.",1337,80.9,False,title_direct,MAITRE DE TOSCANE,,,,Sec. XIV
+BO0624_50796,734077,105,107,"MAITRE DE TOSCANE Vers 1420. La Vierge avec l'Enfant et des saints. La Madone trone au centre. De cote, debout en grandeur reduite, a gauche saint Antoine, a droite saint Francois; sur le devant, assises, a gauche sainte Madeleine, a droite une sainte avec une bourse et un poignard dans les mains. Fond d'or.",1347,87.5,False,title_direct,MAITRE DE TOSCANE,,,,Sec. XV
+BO0624_50796,734078,106,108,"MATTEO DI GIOVANNI (attribue a) Sienne, 1435 (?) a 1495. La Vierge avec l'Enfant et deux saints. La Madone a mi-corps au centre; derriere elle, a gauche, Jean-Baptiste; a droite, saint Jerome.",1356,66.9,False,title_direct,MATTEO DI GIOVANNI,,,,Sec. XV
+BO0624_50796,734079,107,109,"NERI DI BICCI Florence, vers 1450. L'Ange de l'Annonciation. Visible jusqu'aux genoux, lange, le lis dans la main droite, abaisse son regard vers la gauche. En haut, draperie de brocart d'or rouge.",1366,81.8,False,none,,,,,Sec. XV
+BO0624_50796,734080,108,110,"JACOPO PALMA VECCHIO (attribue a) Venise,1480 (?) a 1528. La Vierge avec l'Enfant et deux Saints. Au milieu, la Madone; a gauche, Pierre martyr; a droite, sainte Catherine. Demifigures les unes a cote des autres.",1376,70.4,False,title_direct,JACOPO PALMA VECCHIO,,,,Sec. XV
+BO0624_50796,734081,109,111,"LUCA SIGNORELLI. Cortona,1441 a 1523. Marie montant au Temple. -Fiancailles de Marie.-Deux panneaux. 1. Marie monte lescalier, se dirigeant a droite vers le pretre qui l'attend avec deux acolytes. 2. A gauche, Anne, Joachim et deux autres personnages. Paysage avec rochers et eau dans le fond. Au centre le pretre accomplit 'union de Marie et de Joseph. Foule pressee de spectateurs,a droite les femmes, a gauche les hommes.",1389,61.9,False,title_direct,LUCA SIGNORELLI,,PANNELLI,,Sec. XV
+BO0624_50796,734082,110,112,"JACOPO TINTORETTO (attribue a) Venise,1518-1594. La Vierge avec l'Enfant et un procurateur. Visible jusqu'aux genoux, la Madone est assise a gauche, tenant dans son giron l'Enfant Jesus tourne vers le donateur agenouille a droite.",1403,75.4,False,title_direct,JACOPO TINTORETTO,,,,Sec. XVI
+BO0624_50796,734083,111,113,"ANTONIO CANALE Venise, 1697-1768. Vue du Grand Canal a Venise. Vue sur une partie du Grand Canal avec le pont du Rialto au fond. Nombreuses gondoles sur l'eau.",1411,75.8,False,title_direct,ANTONIO CANALE,,,,Sec. XVIII
+BO0624_50796,734084,112,114,"MAITRE ESPAGNOL Vers 1440. La Naissance de la Vierge. Saint-Anne au lit, sous une couverture rouge; a cote d'elle I'Enfant. Au premier plan, au pied du lit, Joachim assis decoupe une poule pour l'accouchee. Derriere le lit, deux servantes; au chevet du lit, deux anges.",1423,88.7,False,title_direct,MAITRE ESPAGNOL,,,,Sec. XV
+BO0624_50796,734085,113,115,"MAITRE VENITIEN Vers 1700. Judith avec la tete d'Holopherne. Judith, a mi-corps, tournee a gauche, s'appuyant a deux mains sur le pommeau de l'epee, abaisse ses regards sur la tete coupee d'Holopherne, posee sur un linge blanc.",1431,84.4,False,title_direct,MAITRE VENITIEN,,,,Sec. XVIII
+BO0624_50796,741303,114,116,MAITRE VENITIEN Du XVIlle siecle. Vue de la Ville de Venise. Le Campo S. S. Giovanni et Paolo avec I'Ecole de St-Marc. Avec figures decoratives.,1440,62.5,False,title_direct,MAITRE VENITIEN,Scuola Veneziana,,,
+BO0624_50796,741304,115,117,"SIMON VOUET (attribue a). Paris et Rome, 1590-1649. La Sainte Famille en fuite. A gauche, Marie est assise avec I'Enfant sous un arbre. Joseph et deux anges cueillent des pommes et les apportent a Jesus. A droite, un grand ange avec Iane.",1450,80.5,False,title_direct,SIMON VOUET,,,,Sec. XVII

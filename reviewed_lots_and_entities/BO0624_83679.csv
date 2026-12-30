@@ -1,8 +1,233 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_83679,59654,1,I,"mportant et precieux tableau de la plus remarquable finesse, digne du pinceau des Van Eyck, dont l'artiste continua l'école.",33,99.6,False,positional,BRUYN (Barthelemy de),Scuola di Jan van Eyck,,,
-BO0624_83679,59655,2,I,nteressante composition de vingt-sept figures. Peinture avec fond et rehauts d'or.,128,99.4,False,positional,GIOTTO,,,,
-BO0624_83679,59656,3,I,nteressante peinture sur bois.,362,98.3,False,positional,WEYDEN (Roger van der),,OGGETTI IN LEGNO,,
-BO0624_83679,59657,4,I,'Enfant Jesus et de saints personnages.,406,97.4,False,positional,,ECOLE ITALIENNE,,,
-BO0624_83679,59658,5,1,Les bustes drapes du Soleil et de la Lune; leurs tetes sont modernes.,590,98.5,False,positional,,,MARBRES ANTIQUES,,
-BO0624_83679,59659,6,2,"Le groupe des trois Graces entre deux cornes d’abondance. Trois petits Amours, tenant chacun un arc.",591,72.3,False,positional,,,MARBRES ANTIQUES,,
-BO0624_83679,59660,7,3,"Venus, assise sur un bouc marin, deploie son voile.",593,98.0,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,59654,1,1,"mportant et precieux tableau de la plus remarquable finesse, digne du pinceau des Van Eyck, dont l'artiste continua l'école.",33,99.6,False,positional,BRUYN (Barthelemy de),Scuola di Jan van Eyck,,,
+BO0624_83679,59655,2,2,,35,0.0,False,none,,,,,
+BO0624_83679,59656,3,3,,36,0.0,False,positional,CALCAR (Jean-Stephanus),,,,
+BO0624_83679,59657,4,4,,38,0.0,False,none,,,,,
+BO0624_83679,59658,5,5,,40,0.0,False,none,,,,,
+BO0624_83679,59659,6,6,CALCAR (Jean-Stephanus) (Attribue a) — L'Alchimiste.,44,37.3,False,title_direct,CALCAR (Jean-Stephanus),,,,
+BO0624_83679,59660,7,7,CARRACHE (Ecole d'ANNIBAL) - Adam et Eve au Paradis terrestre.,50,74.5,False,title_direct,CARRACHE,,,,
+BO0624_83679,746581,8,8,CARAVAGE (Attribue au) — Saint Sebastien agenouille.,56,71.8,False,title_direct,CARAVAGE,,,,
+BO0624_83679,746582,9,9,CIMABUE (Ecole de) — La Vierge et l'Enfant Jesus entoures de saints personnages. Fond et rehauts d'or. Bois cintre du haut.,62,67.4,False,title_direct,CIMABUE,Scuola di Cimabue,OGGETTI IN LEGNO,,
+BO0624_83679,746583,10,10,CoXIS (Michel) (Attribue a) — La Vierge et lEnfant Jesus. Tableau dans le sentiment des Vierges de Raphael. Bois cintre dans la partie superieure.,75,51.9,False,title_direct,CoXIS (Michel),,OGGETTI IN LEGNO,,
+BO0624_83679,746584,11,11,"FETI (Domenico) — La Madeleine. Assise, depouillee de ses bijoux, et dans l'attitude de la méditation.",85,82.7,False,title_direct,FETI (Domenico),,BIGIOTTERIA,,
+BO0624_83679,746585,12,12,FRANCK Le Sauveur du Monde. Peinture sur cuivre.,93,58.5,False,title_direct,FRANCK,,,,
+BO0624_83679,746586,13,13,FRANCK - La Vierge en priere. Peinture sur cuivre.,99,59.2,False,title_direct,FRANCK,,,,
+BO0624_83679,746587,14,14,"FRANCK — La Nativite. Cuivre.Haut.,34 cent.;larg.,26 cent.",106,77.1,False,title_direct,FRANCK,,,,
+BO0624_83679,746588,15,15,FRANCK —Le Christ et ses disciples. Cuivre.,110,77.8,False,title_direct,FRANCK,,,,
+BO0624_83679,746589,16,16,GIORDANO (Luca de) — Vieillard en buste. Cadre en bois sculpte.,116,54.3,False,title_direct,GIORDANO (Luca de),,OGGETTI IN LEGNO,,
+BO0624_83679,746590,17,17,GIOTTO (Ecole de) — La Resurrection du Christ.,126,76.1,False,title_direct,GIOTTO,Scuola di Giotto,,,
+BO0624_83679,746591,18,18,"GoYA (Francesco) - Portrait presume du fils de lartiste.
+
+
+
+## MORALES
+
+(Genre de)
+
+No 28—Le Christ, en buste.
+## MOSTAERT(Jean)
+
+(Genre de)
+
+N°29 L'Adoration des Mages.
+
+Dans un temple a colonnes, ouvert sur la campagne. Fin tableau.
+
+A droite, on remarque un papillon, qui pourrait etre la signature du peintre.
+
+Bois cintre.Haut.,63 cent.; larg, 42 cent.
+## ORLEY (Bernard van)
+
+## N 3o —La Vierge et l'Enfant aux raisins.
+
+La Vierge,assise sur un tertre,dans un paysage,les cheveux blonds ondules encadrant son visage, un voile blanc fixe sur sa tete et fottant sur ses epaules, soutient de ses mains l'Enfant qui se dresse hors de son berceau et tend une grappe de raisins a sa mere.
+
+Au fond, des collines boisees, un cours d'eau, des constructions, des figures et des animaux sous un ciel charge de nuages:
+
+Beau et important tableau de l'artiste et d'une remarquable finesse d'expression.
+
+Bois.Haut.,1 m.15;larg.,84 cent.
+## ORLEY(Bernard van)
+
+(Attribue a)
+
+Triptyque.
+
+Le panneau du centre represente la Vierge assise sur un trone et tenant I'Enfant Jesus sur ses.genoux. A sa droite,un mage en prieres. A sa gauche,saint Joseph debout devant un trepied supportant un yase d’or.
+
+Sur le yolet de droite, un mage portant un manteau double de fourrure et le collier de la Toison d'Or. A ses pieds,un singe tenant une pomme. Sur le volet de gauche, le mage éthiopien...
+
+Fond de paysages avec montagnes bleuies a l'horizon.
+
+Sur les faces exterieures des volets, deux.figures en grisailles.
+
+Get interessant triptyque nous semble etre une euvre authentique de B.Van Orley, executee par l'artiste avant son voyage en Italie.
+
+Le panncau du centre mesure : Haut., 1 m.26; larg, 8o cer.t. Chacun des volets:Haut.,1 m.3o; larg.,36 cent.
+## ORRIZONTI
+
+N32—Paysages avec figures, constructions et cours d’eau.
+
+Suite de quatre tableaux.
+
+## PERUGIN
+
+(Ecole du)
+
+N° 33 —Saint Sebastien.
+
+Fond de paysage.
+
+Bois.Haut.,1 m.3o;larg.,54 cent.
+
+## RAPHAEL
+
+(D'apres)
+
+N°34 La Transfiguration. —
+
+Bois.Haut., 46 cent.;larg., 42 cent.
+
+## REMBRANDT
+
+(Ecole de)
+
+No35—Portrait dun jeune homme.
+## ROOS DE TIVOLI
+
+(DEUX PENDANTS)
+
+N°36 Chevres et Moutons.
+
+R. V. S.
+
+No37 Eveque tenant un Evangile.
+
+Cuivre.
+
+Signe: R. V. S., 1604.
+
+## SALERNE (Andre de)
+
+(Attribuea)
+
+No 38——L'Adoration des bergers.
+
+Fond de paysage avec architecture.
+
+Bois. Haut., 1 m. 20; larg., 9o cent.
+
+## SEGHERS (Daniel)
+
+No 3g —Fleurs ornant un bas-relief.
+
+Au centre duquel se presente une figure de femme. Fine peinture sur toile.
+
+Toile. Haut., go cent.; larg, 71 cent.
+## SEGHERS (Daniel)
+
+N 4o—Fleurs ornant un motif d’architecture.
+
+Au centre duquel on remarque la Vierge et l'Enfant Jesus.
+
+Toile. Haut., 78 cent.; larg, 57 cent.
+
+## SWANEVELDT (Hermann)
+
+No 41 —Paysage accidente anime de figures.
+
+Signe a gauche en toutes lettres, et date : 1640.
+
+Toile.Haut.,5o cent.;larg.,75 cent.
+
+## TERBURG (Gerard)
+
+(Attribuea)
+
+N 42—Portrait de femme.
+
+Debout devant une table, vue a mi-jambes,les mains croisees tenant un éventail.
+
+Joli petit portrait.
+
+Haut.,43 cent.;larg.,32 cent
+
+## VERNET (Joseph)
+
+(D'apres)
+
+No 43  Marine avec bateau echoue a lentree d’un port.
+## VOLAIRE Jacques)
+
+No44 —Vue de Civita-Vecchia.
+
+Toile. Haut., 1 m. 37; larg., 1 m. 75.
+
+## WEENIX (Jean-Baptiste)
+
+No 45 — Halte devant l'auberge.
+
+Tres bon tableau, d’une execution vigoureuse et d'un ton lumineux.
+
+Signe en toutes lettres et date.
+
+Bois.Haut.,38 cent.:larg.,18 cent.
+
+## WEYDEN (Roger van der)
+
+(Ecole de)
+
+N 46—Le Christ descendu de la Croix, pleure par la Vierge, saint Jean et sainte Madeleine.",128,4.9,False,title_direct,GoYA (Francesco),Scuola del Perugino,BASSORILIEVI,,Sec. XVII
+BO0624_83679,746592,19,19,GoYA (Francesco) (Ecole de) -Portrait de la reine Marie-Louise d'Espagne,141,80.7,False,title_direct,GoYA (Francesco),,,,
+BO0624_83679,746593,20,20,"HEYDEN (Van der) (Attribué à) — Vue de ville. Effet de soleil couchant avec figures, dans la maniere d'A. van de Velde.",149,78.2,False,title_direct,HEYDEN (Van der),,,,
+BO0624_83679,746594,21,21,HoMs (Gaspard) (Attribue a) - La Multiplication des pains.,157,73.8,False,none,,,,,
+BO0624_83679,746595,22,22,JOANNES (Jean de) (DEUX PENDANTS). La Flagellation.,162,55.4,False,title_direct,JOANNES (Jean de),,,,
+BO0624_83679,746596,23,23,JOANNES (Jean de) (DEUX PENDANTS). Le Christ portant la Croix.,164,65.9,False,title_direct,JOANNES (Jean de),,,,
+BO0624_83679,746597,24,24,LINGELBACH (Jean) — Paysage avec figures.,172,74.2,False,title_direct,LINGELBACH (Jean),,,,
+BO0624_83679,746598,25,25,LUCAS DE LEYDEN (Ecole de) —Le Christ soutenu par un pontife.,180,75.8,False,title_direct,LUCAS DE LEYDEN,,,,
+BO0624_83679,746599,26,26,"MANTEGNA (Andrea) (Ecole de) —— Le Christ en Croix, des anges et plusieurs saints personnages. Fond de paysage avec ville fortifiee et soldats entrant dans une citadelle. Bois cintre dans sa partie superieure.",190,54.4,False,title_direct,MANTEGNA (Andrea),,OGGETTI IN LEGNO,,
+BO0624_83679,746600,27,27,"MATSYS (Quentin) (Attribuéa) Le Christ a mi-corps, soutenu par sainte Madeleine.",199,79.7,False,title_direct,MATSYS (Quentin),,,,
+BO0624_83679,746601,28,28,"MORALES (Genre de) — Le Christ, en buste.",207,71.2,False,title_direct,MORALES,,,,
+BO0624_83679,746602,29,29,"MOSTAERT(Jean) (Genre de) L'Adoration des Mages.Dans un temple a colonnes, ouvert sur la campagne. Fin tableau. A droite, on remarque un papillon, qui pourrait etre la signature du peintre.",216,58.3,False,title_direct,MOSTAERT(Jean),,,,
+BO0624_83679,746603,30,30,ORLEY (Bernard van) —La Vierge et l'Enfant aux raisins.,221,80.9,False,title_direct,ORLEY (Bernard van),,,,
+BO0624_83679,746604,31,31,"ORLEY(Bernard van) (Attribue a) Triptyque. Get interessant triptyque nous semble etre une oeuvre authentique de B.Van Orley, executee par l'artiste avant son voyage en Italie. Le panneau du centre mesure : Haut., 1 m.26; larg, 8o cer.t. Chacun des volets:Haut.,1 m.3o; larg.,36 cent.",244,65.3,False,title_direct,ORLEY(Bernard van),,PANNELLI,,
+BO0624_83679,746605,32,32,"ORRIZONTI —Paysages avec figures, constructions et cours d’eau.",249,91.2,False,title_direct,ORRIZONTI,,,,
+BO0624_83679,746606,33,33,PERUGIN (Ecole du) —Saint Sebastien. Fond de paysage.,257,52.9,False,title_direct,PERUGIN,Scuola del Perugino,,,
+BO0624_83679,746607,34,34,RAPHAEL (D'apres) La Transfiguration.,267,70.2,False,title_direct,RAPHAEL,,,,
+BO0624_83679,746608,35,35,REMBRANDT (Ecole de)—Portrait dun jeune homme.,275,75.0,False,title_direct,REMBRANDT,Scuola di Rembrandt,,,
+BO0624_83679,746609,36,36,"ROOS DE TIVOLI (DEUX PENDANTS) Chevres et Moutons.
+R. V. S.",280,52.6,False,title_direct,ROOS DE TIVOLI,,,,
+BO0624_83679,746610,37,37,"ROOS DE TIVOLI (DEUX PENDANTS) Eveque tenant un Evangile. Cuivre. Signe: R. V. S., 1604.",284,50.0,False,title_direct,ROOS DE TIVOLI,,,,Sec. XVII
+BO0624_83679,746611,38,38,SALERNE (Andre de) (Attribuea)——L'Adoration des bergers. Fond de paysage avec architecture.,296,56.4,False,title_direct,SALERNE (Andre de),,,,
+BO0624_83679,746612,39,39,SEGHERS (Daniel) —Fleurs ornant un bas-relief. Au centre duquel se presente une figure de femme. Fine peinture sur toile.,304,77.0,False,title_direct,SEGHERS (Daniel),,BASSORILIEVI,,
+BO0624_83679,746613,40,40,SEGHERS (Daniel)—Fleurs ornant un motif d’architecture. Au centre duquel on remarque la Vierge et l'Enfant Jesus.,311,67.9,False,title_direct,SEGHERS (Daniel),,,,
+BO0624_83679,746614,41,41,"SWANEVELDT (Hermann)—Paysage accidente anime de figures. Signe a gauche en toutes lettres, et date : 1640.",319,62.5,False,title_direct,SWANEVELDT (Hermann),,,,Sec. XVII
+BO0624_83679,746615,42,42,"TERBURG (Gerard) (Attribuea)—Portrait de femme. Debout devant une table, vue a mi-jambes,les mains croisees tenant un éventail. Joli petit portrait.",329,71.0,False,title_direct,TERBURG (Gerard),,,,
+BO0624_83679,746616,43,43,VERNET (Joseph) (D'apres)  Marine avec bateau echoue a lentree d’un port.,339,83.1,False,title_direct,VERNET (Joseph),,,,
+BO0624_83679,746617,44,44,VOLAIRE (Jacques) —Vue de Civita-Vecchia.,342,73.0,False,title_direct,VOLAIRE Jacques),,,,
+BO0624_83679,746618,45,45,"WEENIX (Jean-Baptiste) — Halte devant l'auberge.Tres bon tableau, d’une execution vigoureuse et d'un ton lumineux. Signe en toutes lettres et date.",350,62.7,False,title_direct,WEENIX (Jean-Baptiste),,,,
+BO0624_83679,746619,46,46,"WEYDEN (Roger van der) (Ecole de) —Le Christ descendu de la Croix, pleure par la Vierge, saint Jean et sainte Madeleine.",360,85.4,False,title_direct,WEYDEN (Roger van der),,,,
+BO0624_83679,746620,47,47,ECOLE DE BRUGES—La Nativite. Fond d'architecture et de paysage.,368,70.2,False,title_direct,,ECOLE DE BRUGES,,,
+BO0624_83679,746621,48,48,ECOLE ESPAGNOLE — Portrait de femme tenant un eventail.,373,81.8,False,title_direct,,ECOLE ESPAGNOLE,,,
+BO0624_83679,746622,49,49,"ECOLE FLAMANDE (xvII siecle) —La Vierge couronnee, en adoration devant l'Enfant Jesus.",381,80.6,False,title_direct,,ECOLE FLAMANDE,,,
+BO0624_83679,746623,50,50,ECOLE HOLLANDAISE-Paysage d Italie avec figures et animaux. Signe a droite du monogramme : L ws.,385,63.8,False,title_direct,,ECOLE HOLLANDAISE,,,
+BO0624_83679,746624,51,51,"ECOLE HOLLANDAISE (xvre siecle)—Le Christ descendu de la Croi. Vers le fond, le Calvaire et des montagnes bleuies.",397,62.0,False,title_direct,,ECOLE HOLLANDAISE,,,
+BO0624_83679,746626,52,52,"ECOLE ITALIENNE (xve siecle)—La Vierge, I'Enfant Jesus et de saints personnages. Triptyque sur fond d'or.",406,56.1,False,title_direct,,ECOLE ITALIENNE,,,
+BO0624_83679,746627,53,53,"ECOLE ITALIENNE (XVIIe siecle)—Saint Jean ecrivant l'Apocalypse. Au premier plan, un ermite en prieres.",416,53.7,False,title_direct,,ECOLE ITALIENNE,,,
+BO0624_83679,746628,54,54,ECOLE ITALIENNE (XVIIe siecle) - Saint Ignace de Loyola. Tableau en broderie de soie.,426,50.9,False,title_direct,,ECOLE ITALIENNE,,,
+BO0624_83679,746629,55,55,Double terme de Jupiter Ammon. Marbre blanc.,432,55.2,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,746630,56,56,Tete d'Apollon. Replique antique de la tete de l'Apollon du Belvedere. Tres bonne conservation.-Ariccia. Marbre blanc.,446,85.9,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,746631,57,57,"Tete de Bacchus jeune, Jole sculpture d'apres un modele cree a lepoque hellenistique. Marbre blanc.——Ariccia.",457,55.0,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,746632,58,58,"Tete de Silene, couronnee de lierre en feurs. Tres jolie sculpture d'apres un original grec. Marbre blanc.-—Ariccia.",467,80.4,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,746633,59,59,"Buste d'Hadrien, Marbre blanc.——Ariccia.",469,71.4,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,746634,60,60,"Buste de Sabine, Marbre blanc.——Ariccia.",479,71.4,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,746635,61,61,"Buste de Faustine mere, presque a mi-corps. Tres bon portrait, les prunelles ciselees.— Marbre blanc.",500,71.6,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,746636,62,62,Buste de Faustine mere. Marbre blanc.——Ariccia.,512,63.5,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,746637,63,63,Buste d'un personnage romain de la fin de la Republique ou du commencement de l'Empire. Marbre blanc.—Ariccia,518,40.0,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,746638,64,64,"Mercure grec, Marbre blanc.",535,61.1,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,746639,65,65,Silene. Replique d'une excellente sculpture grecque du IVe siecle. Statuette en marbre blanc.- Ariccia.,546,49.2,False,positional,,,MARBRES ANTIQUES,,Sec. IV
+BO0624_83679,746640,66,66,"Jeune athlete. C’est un adolescent debout, sans draperie,les cheveux crepus, Marbre blanc.",554,81.4,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,746641,67,67,Silvain. Belle statuette de l'époque d'Hadrien. Marbre blanc.,575,43.8,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,746642,68,68,"Fleuve couche, Statuette romaine en marbre blanc; Ille siecle.",581,86.5,False,positional,,Scuola Romana,MARBRES ANTIQUES,,
+BO0624_83679,746643,69,69,Venus d'Aphrodisias.,586,86.4,False,positional,,,MARBRES ANTIQUES,,
+BO0624_83679,746644,70,70,"Genie mithriaque, Sculpture romaine du IIIe siecle, en marbre blanc.",609,81.4,False,positional,,Scuola Romana,MARBRES ANTIQUES,,Sec. III

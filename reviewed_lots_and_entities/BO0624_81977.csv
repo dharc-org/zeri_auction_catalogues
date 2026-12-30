@@ -1,122 +1,136 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_81977,689364,1,1,PROCACCINI G.C.(Bologna 1560-1625),9,100.0,False,none,PROCACCINI ERCOLE,Scuola Bolognese,,,Sec. XVI
-BO0624_81977,689365,2,2,## SCUOLA TOSCANA del XVII secolo.,17,100.0,False,title_direct,,SCUOLA TOSCANA,,,Sec. XVII
-BO0624_81977,689366,3,3,## PITTORE IGNOTO del Sec.XVII.,23,100.0,False,none,,,,,
-BO0624_81977,689367,4,4,## FURINI FRANCESCO (?)(Firenze 1600-1646),29,100.0,False,title_direct,FURINI FRANCESCO,,,,Sec. XVII
-BO0624_81977,689368,5,6,## SCUOLA TOSCANA del XVI Secolo.,38,100.0,False,title_direct,,SCUOLA TOSCANA,,,Sec. XVI
-BO0624_81977,689369,6,8,OPERA FIAMMINGA.Seconda meta del Sec.XVI.,48,100.0,False,positional,,SCUOLA VENETA,,,
-BO0624_81977,689370,7,9,"## SCUOLA NAPOLETANA. Sec.XVIII. l pentimento di S. Pietro --Il santo e raffigurato a mezzo busto,pone la destra al petto e volge al cielo il volto attri- stato.Restaurato e rintelato.m.055 x 0,43.",56,92.2,False,title_direct,,SCUOLA NAPOLETANA,,,
-BO0624_81977,689371,8,10,FRACANZANO FRANCESCO (Napoli Sec. XVII).,60,100.0,False,title_direct,ZUGNO FRANCESCO,,,,
-BO0624_81977,689372,9,I,"l Presepio Copia con variante, da G. Ferrari (Racc. Holford di Londra).Rintelato m.1,29 x 0,93.",65,99.4,False,positional,FERRARI GAUDENZIO,,,,
-BO0624_81977,689373,10,12,SCUOLA DEL MARATTA.(Sec. XVII -XVIII).,71,100.0,False,none,MARATTI CARLO,,,,
-BO0624_81977,689374,11,13,## CAMPI GIULIO?(Cremona 1502-1572).,79,100.0,False,title_direct,CAMPI GIULIO,,,,Sec. XVI
-BO0624_81977,689375,12,14,## GIOVENONE GIROLAMO (?) Sec. XVI.,85,100.0,False,title_direct,GIOVENONE GIROLAMO,,,,Sec. XVI
-BO0624_81977,689376,13,15,ZANGUIDI GIACOMO detto il Bertoia (Parma 1544-1574).,93,100.0,False,none,,,,,Sec. XVI
-BO0624_81977,689377,14,16,## RIBERA GIUSEPPE detto lo Spagnoletto.,102,100.0,False,title_direct,RIBERA GIUSEPPE,,,,
-BO0624_81977,689378,15,17,## SCUOLA TOSCANA del XV Secolo,110,100.0,False,title_direct,,SCUOLA TOSCANA,,,Sec. XV
-BO0624_81977,689379,16,17,## SALVATOR ROSA (Napoli 1615 -Roma 1671).,116,100.0,False,title_direct,SALVATOR ROSA,,,,Sec. XVII
-BO0624_81977,689380,17,I,"l matrimonio di S.ta Caterina -La Vergine e seduta ed ha in grembo il Bambino,che pone Panello a S.ta Caterina da Siena, mentre S.ta Caterina di Alessandria un poco piu indietro,assiste alla scena —Dietro in piedi,S. Domenico,m.0,60 per O,45. Cornice legno intagliato e dorato di fine esecuzione.",127,99.8,False,positional,SCARSELLA IPPOLITO,Scuola Senese,,,
-BO0624_81977,689381,18,20,"## DOSSI BATTISTA (Ferrara 1548 -1590). l matrimonio di S.ta Caterina —La Vergine e seduta in un recesso architettonico,ha in grembo il Bambino che pone .lanello a S.ta Caterina di Alessandria. Dietro a Lei, S. Do- menico. Buona conservazione m.047 x 0,60.Straordinaria cornice in legno scolpita finemente e dorata (rara).",133,94.5,False,title_direct,DOSSI BATTISTA,,,,Sec. XVI
-BO0624_81977,689382,19,21,"## GIROLAMO MAZZOLA BEDOLI (?) Sec. XV. matrimonio mistico di S.ta Caterina vola di buona conservazione,m.0,77 x 0,61.",141,84.5,False,title_direct,GIROLAMO MAZZOLA BEDOLI,,,,Sec. XV
-BO0624_81977,689383,20,22,BAZZANI GIUSEPPE (R.Emilia 1690 -Mantova 1769),147,100.0,False,none,,,,,Sec. XVII
-BO0624_81977,689384,21,24,"ZUCCARELLI FRANCESCO (Pitigliano 1702-1788). n sfondo di paesaggio con architetture,in un armonioso insieme di colori vivaci si vedono alcuni pastori con vacche al pascolo. Ben conservato.m. 0,40 x 0,35.",160,88.4,False,title_direct,ZUCCARELLI FRANCESCO,,,,Sec. XVIII
-BO0624_81977,689385,22,25,GIAN LORENZO BERNINI (Napoli 1598 -Roma 1680).,164,100.0,False,none,BERNINI GIOVANNI LORENZO,,,,Sec. XVI
-BO0624_81977,689386,23,26,GIOVANNI ROSSO (operoso nella meta del Sec.XVI a Belluno),170,100.0,False,none,,,,,
-BO0624_81977,689387,24,27,SALVI GIOVANNI BATTISTA detto,176,100.0,False,none,"SASSOFERRATO, GIOV. BATTISTA SALVI",,,,
-BO0624_81977,689388,25,28,## MAESTRO DELL'ITALIA CENTRALE del Sec. XIV.,187,100.0,False,title_direct,,MAESTRO DELL'ITALIA CENTRALE,,,Sec. XIV
-BO0624_81977,689389,26,29,## FARINATI PAOLO (Verona 1524-1606).,193,100.0,False,title_direct,FARINATI PAOLO,,,,Sec. XVI
-BO0624_81977,689390,27,30,SCHIAVONE ANDREA (Meldolla A. detto Schiavone) (Zara 1522 -Venezia 1563).,201,100.0,False,none,"SCHIAVONE, MELDOLLA ANDREA",,,,Sec. XVI
-BO0624_81977,689391,28,31,## SCUOLA DELL'ITALIA CENTRALE Sec.XIV n basso l'iscrizione gotica: S. Milunus (S. Milone) m.143x0.32,222,76.8,False,title_direct,,SCUOLA DELL'ITALIA CENTRALE,,,
-BO0624_81977,689392,29,32,SCUOLA VENETA Sec.XVII,224,93.6,False,title_direct,,SCUOLA VENETA,,,
-BO0624_81977,689393,30,33,## LUCA GIORDANO ((Napoli 1632-1705).,234,100.0,False,title_direct,LUCA GIORDANO,,,,Sec. XVII
-BO0624_81977,689394,31,35,## MANIERISTA TOSCANO del Sec. XVI.,247,100.0,False,title_direct,,MANIERISTA TOSCANO,,,Sec. XVI
-BO0624_81977,689395,32,36,CARBONE GIOV.BERNARDO (AIbaro 1614 -Genova 1683).,255,100.0,False,none,,,,,Sec. XVII
-BO0624_81977,689396,33,37,"Predella di altare,in legno,di stile quattrocentesco, policroma.",261,100.0,False,none,,,,,
-BO0624_81977,689397,34,38,SEGUACE DI PONTORMO (Carucci Jacopo detto il Pontormo 1494-1557).,265,100.0,False,none,,,,,Sec. XVI
-BO0624_81977,689398,35,39,## SCUOLA LOMBARDA deI Sec.XVII.,274,100.0,False,title_direct,,SCUOLA LOMBARDA,,,
-BO0624_81977,689399,36,40,## SCUOLA UMBRA del Sec.XV.,280,100.0,False,title_direct,,SCUOLA UMBRA,,,
-BO0624_81977,689400,37,41,"## FRANCIABIGIO MARC'ANTONIO Firenze 1483-1524. nteressante dipinto da Collezione e ben conservato. Ta- volam.0,79x0,59.",292,76.5,False,title_direct,FRANCIABIGIO MARC'ANTONIO,,,,Sec. XVI
-BO0624_81977,689401,38,42,CARPIONI GIULIO (?)(Venezia 1611 -Verona 1674).,296,100.0,False,none,,,,,Sec. XVII
-BO0624_81977,689402,39,44,SCUOLA MARCHIGIANA del XV secolo.,311,100.0,False,title_direct,,SCUOLA UMBRA,,,Sec. XV
-BO0624_81977,689403,40,45,## BAGLI0NI GI0VANNI (Roma 1571-1644).,319,100.0,False,title_direct,BAGLIONI GIOVANNI,,,,Sec. XVI
-BO0624_81977,689404,41,47,## SCUOLA TOSCANA del XVI Secolo.,334,100.0,False,title_direct,,SCUOLA TOSCANA,,,Sec. XVI
-BO0624_81977,689405,42,48,PITTORE TOSCO-EMILIANO del Sec. XVI,340,95.8,False,title_direct,,PITTORE TOSCO-EMILIANO,,,Sec. XVI
-BO0624_81977,689406,43,49,## COSTANZI PLACIDO (Napoli 1690 -Roma 1749).,348,100.0,False,title_direct,COSTANZI PLACIDO,,,,Sec. XVII
-BO0624_81977,689407,44,51,## SCUOLA VENETA Sec. XV.,365,100.0,False,title_direct,,SCUOLA VENETA,,,Sec. XV
-BO0624_81977,689408,45,52,## SCUOLA PIEMONTESE del Sec. XVIII.,371,100.0,False,title_direct,,SCUOLA PIEMONTESE,,,Sec. XVIII
-BO0624_81977,689409,46,53,## SCUOLA BOLOGNESE del Sec. XVIII.,377,100.0,False,title_direct,,SCUOLA BOLOGNESE,,,Sec. XVIII
-BO0624_81977,689410,47,54,## MAESTRO del Sec. XIV.,383,100.0,False,none,,,,,Sec. XIV
-BO0624_81977,689411,48,56,## FRANCIA GIACOMO (?) 1487-1557,396,100.0,False,title_direct,FRANCIA GIACOMO,,,,Sec. XVI
-BO0624_81977,689412,49,57,Ritratto di Clemente Ix --Copia antica del ritratto dello stesso Pontefice dipinto dal Gaulli (Galleria di San Luca).,402,100.0,False,none,,,,,
-BO0624_81977,689413,50,58,## SCUOLA VENETA Sec. XVI.,406,100.0,False,title_direct,,SCUOLA VENETA,,,Sec. XVI
-BO0624_81977,689414,51,59,SCARSELLI IPPOLITO detto Scarsellino -Ferrara 1551-1620,412,100.0,False,title_direct,SCARSELLA IPPOLITO,,,,Sec. XVI
-BO0624_81977,689415,52,61,La Fustigazione -Antica placchetta in bronzo.,427,100.0,False,positional,,SCUOLA VENETA,,,
-BO0624_81977,689416,53,62,Antica scultura in legno michelangiolesca.,431,100.0,False,none,,,,,
-BO0624_81977,689417,54,63,Altra statuina in legno. Secolo XvI.,435,100.0,False,none,,,,,
-BO0624_81977,689418,55,64,Putto in legno come sopra.,439,100.0,False,none,,,,,
-BO0624_81977,689419,56,65,Il Redentore  Grande busto in bronzo del xVII Secolo.,443,100.0,False,none,,,,,
-BO0624_81977,689420,57,66,San Lorenzo —Bustino in terracotta.,447,100.0,False,none,,,,,
-BO0624_81977,689421,58,67,Grande vaso cinquecentesco in maiolica di Pesaro.,451,100.0,False,none,,,VASI,,
-BO0624_81977,689422,59,68,Tre piatti cinquecenteschi in maiolica di Pesaro.,457,100.0,False,none,,,PIATTI,,
-BO0624_81977,689423,60,69,Due piatti concavi in maiolica di Faenza.,461,100.0,False,none,,Scuola Faentina,PIATTI,,
-BO0624_81977,689424,61,70,Boraccetta scolpita romanica.,465,100.0,False,none,,,,,
-BO0624_81977,689425,62,71,IGNOTO Sec.XVII,474,100.0,False,none,,,,,
-BO0624_81977,689426,63,72,SCUOLA VENETA Fine XVI Secolo,480,100.0,False,title_direct,,SCUOLA VENETA,,,Sec. XVI
-BO0624_81977,689427,64,73,SCUOLA DELL'ITALIA CENTRALE Sec. XVI,486,100.0,False,title_direct,,SCUOLA DELL'ITALIA CENTRALE,,,Sec. XVI
-BO0624_81977,689428,65,74,SCUOLA BOLOGNESE del Sec.XVII.,492,100.0,False,title_direct,,SCUOLA BOLOGNESE,,,
-BO0624_81977,689429,66,75,ALGARDI,498,100.0,False,none,,,,,
-BO0624_81977,689430,67,77,PITTORE NAPOLETANO SOLIMENESCO del Sec. XVIII,503,100.0,False,title_direct,,PITTORE NAPOLETANO SOLIMENESCO,,,Sec. XVIII
-BO0624_81977,689431,68,78,SCUOLA DELL'ITALIA MERIDIONALE (Sec.XVII),517,100.0,False,title_direct,,SCUOLA DELL'ITALIA CENTRALE,,,
-BO0624_81977,689432,69,79,Ercole — Scultura in bronzo. Secolo xVI.,525,100.0,False,none,,,,,
-BO0624_81977,689433,70,80,MEDESIMO PITTORE DEL NUMERO 78 (Sec.XVII).,529,100.0,False,none,,,,,
-BO0624_81977,689434,71,82,## SCUOLA FIAMMINGA (Sec. XVII),536,100.0,False,title_direct,,SCUOLA FIAMMINGA,,,
-BO0624_81977,689435,72,83,## PULZONE SCIPIONE da Gaeta (1550-1580),542,100.0,False,title_direct,PULZONE SCIPIONE,,,,Sec. XVI
-BO0624_81977,689436,73,84,Campanello bronzo del xVI Secolo.,548,100.0,False,none,,,,,
-BO0624_81977,689437,74,85,## IGNOTO MANIERISTA del XVI Secolo,554,100.0,False,title_direct,,IGNOTO MANIERISTA,,,Sec. XVI
-BO0624_81977,689438,75,86,## SCUOLA ROMANA del XVI Secolo,562,100.0,False,title_direct,,SCUOLA ROMANA,,,Sec. XVI
-BO0624_81977,689439,76,88,I Quattro Evangelisti -Bassorilievo in argento. Sec. XVI.,571,100.0,False,positional,MICHELANGELO CERQUOZZI,,,,Sec. XVI
-BO0624_81977,689440,77,89,GIOVAN BATTISTA GAULLI detto il 《Baciccia》 (Genova 1639-Roma 1709),575,100.0,False,none,,,,,Sec. XVII
-BO0624_81977,689441,78,90,TURCHI ALESSANDRO detto lOrbetto (Verona 1581-1648),583,100.0,False,none,,,,,Sec. XVII
-BO0624_81977,689442,79,91,## STEFANO DA CALCAR (Maniera),589,100.0,False,title_direct,STEFANO DA CALCAR,,,,
-BO0624_81977,689443,80,93,"GANDOLFI GAETANO (S. Matteo della Decima, prov. Bolo- gna1734-1802)",598,100.0,False,positional,,,Bronzo,,Sec. XIX
-BO0624_81977,689444,81,94,## IGNOTO PITTORE del Sec.XVII,608,100.0,False,positional,,,Bronzo,,
-BO0624_81977,689445,82,95,LUCA GIORDANO (deito 《Fa presto》-Napoli 1632-1705),616,100.0,False,title_direct,LUCA GIORDANO,,,,Sec. XVII
-BO0624_81977,689446,83,97,Scultura in bronzo dellepoca dell'Impero.,627,100.0,False,positional,MAGNASCO ALESSANDRO,,,,
-BO0624_81977,689447,84,98,"Perseo ritorna a Serifo con la testa di Medusa  Al centro,con la celeste scorta di Mercurio, Perseo solleva la testa di Medusa e sconfigge un esercito. Intorno cadono o fuggono combattenti. Nel fondo Parrivo di Perseo scompiglia una mensa da cui fuggono due personaggi regali. Buona conservazione.",633,100.0,False,none,,,,,
-BO0624_81977,689448,85,99,## LUCA GIORDANO,641,100.0,False,title_direct,LUCA GIORDANO,,,,
-BO0624_81977,689449,86,100,Cristo —Scultura in bronzo. Attr.al Giambologna.,647,100.0,False,none,,,,,
-BO0624_81977,689450,87,101,PALMA IL GIOVANE (Giacomo Palma di Giov. -Venezia 1544-1628),651,100.0,False,none,,,,,Sec. XVI
-BO0624_81977,689451,88,103,## SEGUACE DITINTORETTO.,662,100.0,False,title_direct,TINTORETTO,,,,
-BO0624_81977,689452,89,104,Crocifissione -Scultura in marmo del secolo xv.,668,100.0,False,none,,,,,
-BO0624_81977,689453,90,105,MARESCALCO (Pietro Marescalchi detto 《Lo Spada) (Friuli 1503-1581).,672,100.0,False,none,,,,,Sec. XVI
-BO0624_81977,689454,91,106,SEGUACE DI PIERRE MIGNARD (Troyes 1612-Parigi 1695),680,100.0,False,none,MIGNARD PIERRE,,,,Sec. XVII
-BO0624_81977,689455,92,108,## PITTORE FIAMMINGO del Sec.XVIHI,687,100.0,False,title_direct,,PITTORE FIAMMINGO,,,
-BO0624_81977,689456,93,109,## SCUOLA INGLESE fine del Sec.XVIII,695,100.0,False,title_direct,,SCUOLA INGLESE,,,
-BO0624_81977,689457,94,110,CARLO DE M00R (Leida 1656-1738),703,100.0,False,none,,,,,Sec. XVII
-BO0624_81977,689458,95,111,## DE MABUSE GIOVANNI(1499-1562)(Bottega),711,100.0,False,title_direct,DE MABUSE GIOVANNI,,,,Sec. XVI
-BO0624_81977,689459,96,112,La deposizione di Cristo -Deliziosa porcellana bianca di Capodimonte eseguita su modello del Bernini. Urna in vetro.,718,100.0,False,none,BERNINI GIOVANNI LORENZO,,,,
-BO0624_81977,689460,97,113,Cassone nunziale in noce scolpita. Sec. xVI.,722,100.0,False,none,,,,,
-BO0624_81977,689461,98,114,GIOVANNI BELLINI ed aiuti (Padova 1426-1516),726,100.0,False,none,,,,,Sec. XV
-BO0624_81977,689462,99,115,## BRONZINO (seguace di),734,100.0,False,title_direct,BRONZINO,,,,
-BO0624_81977,689463,100,116,Cassone nunziale in noce scolpita. Sec. XVI. Detto.,742,100.0,False,none,,,,,Sec. XVI
-BO0624_81977,689464,101,118,## PITTORE FIAMMINGO del Sec.XVI,753,100.0,False,title_direct,,PITTORE FIAMMINGO,,,
-BO0624_81977,689465,102,119,## SCUOLA TEDESCA fine del Sec. XVIII,763,100.0,False,title_direct,,SCUOLA TEDESCA,,,Sec. XVIII
-BO0624_81977,689466,103,120,## MANCINI DOMENICO (Treviso. Sec. XVI),773,100.0,False,title_direct,MANCINI DOMENICO,,,,
-BO0624_81977,689467,104,121,Amorino - Frammento di scultura in marmo del xVI se-,782,100.0,False,none,,,,,
-BO0624_81977,689468,105,122,"SAFTLEVEN CORNELIO. Sec. XVIII. Olandese l figliol prodigo —Interno di una stalla.Il figliol prodigo dei maiali,A destra una donna munge una vacca. Tavola. Buo-",788,86.2,False,none,,,,,Sec. XVIII
-BO0624_81977,689469,106,123,TIZIANO VECELLIO (bottega) (Pieve di Cadore 1477-1576),798,100.0,False,none,TIZIANO VECELLIO,,,,Sec. XVI
-BO0624_81977,689470,107,124,"PELLEGRINO DA S.DANIELE (d.Martino di Udine, Sec.XVII)",804,100.0,False,none,,,,,
-BO0624_81977,689471,108,126,LAMBERT VON NOORT (Sc.di Anversa 1520-1570),821,100.0,False,none,,,,,Sec. XVI
-BO0624_81977,689472,109,127,## BRANDI GIACINTO (Roma 1623-1691),827,100.0,False,title_direct,BRANDI GIACINTO,,,,Sec. XVII
-BO0624_81977,689473,110,128,Antica poltrona a braccioli dritti del xVI secolo coperta in velluto in seta colore cremisi.,835,100.0,False,none,,,POLTRONE,,
-BO0624_81977,689474,111,129,## ARTISTA FIAMMINGO Sec.XVII,843,100.0,False,title_direct,,ARTISTA FIAMMINGO,,,
-BO0624_81977,689475,112,131,Antica poltrona a braccioli dritti coperta in cuoio di Cordova con bulloni. Secolo XVI.,858,100.0,False,positional,AGNOLO BRONZINO,,POLTRONE,,Sec. XVI
-BO0624_81977,689476,113,132,IGNOTO PITTORE del Sec.XIX,866,92.9,False,none,,,,,
-BO0624_81977,689477,114,133,## CITTADINI PIER FRANCESCO (Milano 1626-81),872,100.0,False,title_direct,CITTADINI PIER FRANCESCO,,,,Sec. XVII
-BO0624_81977,689478,115,134,Il Cenacolo -Antica scultura in legno di finissima esecuzione e ben conservata.,878,100.0,False,none,,,,,
-BO0624_81977,689479,116,136,BECCAFUMI DOMENICO (Ancaiano 1484),887,100.0,False,positional,MAGGIOTTO DOMENICO,,,,Sec. XV
-BO0624_81977,689480,117,137,Due torcere. Secolo xV. Due dette. Secolo XVII.,893,100.0,False,none,,,,,Sec. XVII
-BO0624_81977,689481,118,138,CERESA CARLO (?)(Bergamo 1609-1679),897,100.0,False,none,,,,,Sec. XVII
-BO0624_81977,689482,119,139,Campanello bronzo. Secolo xvIll.,903,100.0,False,none,,,,,
-BO0624_81977,689483,120,140,Reliquario in legno scolpito. Secolo xvII.,909,100.0,False,none,,,,,
-BO0624_81977,689484,121,I,N QUESTO GIORNO SARANNO POSTI IN VENDITA I QUADRI E GLI ALTRI OGGETTI RIMASTI EVENTUAL MENTE INVENDUTI NELLE GIORNATE PRECEDENTI O SFUGGITI ALCATALOGO.,914,99.7,False,none,,,OGGETTI VARI,,
+BO0624_81977,689364,1,1,"PROCACCINI G.C.(Bologna 1560-1625). Matrimonio di Santa Caterina -La Vergine,il Bambino e la Santa in primo piano, tre figure nello sfondo. Buona con- servazione,rintelato,m.1,53x 1,30.Cornice legno dorata. Sec. XVI-XVII",11,87.8,False,none,PROCACCINI ERCOLE,Scuola Bolognese,,,Sec. XVI
+BO0624_81977,689365,2,2,SCUOLA TOSCANA del XVII secolo. La Vergine col Bambino,17,72.3,False,title_direct,,SCUOLA TOSCANA,,,Sec. XVII
+BO0624_81977,689366,3,3,PITTORE IGNOTO del Sec. XVII. Pieta -La Vergine e S. Giovanni sostengono il corpo di Cristo su di uno sfondo di paese notturno.,25,74.9,False,none,,,,,Sec. XVII
+BO0624_81977,689367,4,4,"FURINI FRANCESCO (?)(Firenze 1600-1646). La Pieta -La Vergine sostiene il corpo di Gesu; ai piedi di Lui si vedono due angeli. m.1,28x 1,50. Cornice dorata. Da A. Carracci.",31,87.6,False,title_direct,FURINI FRANCESCO,,,,Sec. XVII
+BO0624_81977,689368,5,5,"SEGUACE DI DE MURA Sec. XVIII. La incredulita di S.Tommaso.—m.0,60 x 040.Cornice dorata.",34,79.1,False,title_direct,DE MURA,,,,Sec. XVIII
+BO0624_81977,689369,6,6,"SCUOLA TOSCANA del XVI Secolo. Danae Tavola m.1.07 x0,75.Cornice dorata.",40,69.7,False,title_direct,,SCUOLA TOSCANA,,,Sec. XVI
+BO0624_81977,689370,7,7,"SCUOLA VENETA, Sec.XVI. S.Sebastiano— Su un fondo di cielo, tra due quinte di vegetazione, il Santo frecciato e legato ad un tronco d'albero. Tavola.",44,87.0,False,title_direct,,SCUOLA VENETA,,,
+BO0624_81977,689371,8,8,OPERA FIAMMINGA. Seconda meta del Sec. XVI. Madonna col Bambino e S. Giuseppe.,48,70.8,False,none,,,,,Sec. XVI
+BO0624_81977,689372,9,9,"SCUOLA NAPOLETANA. Sec. XVIII. l pentimento di S. Pietro --Il santo e raffigurato a mezzo busto,pone la destra al petto e volge al cielo il volto attri- stato. Restaurato e rintelato. m.055 x 0,43.",56,92.2,False,title_direct,,SCUOLA NAPOLETANA,,,Sec. XVIII
+BO0624_81977,689373,10,10,FRACANZANO FRANCESCO (Napoli Sec. XVII). Ritratto di vecchio.,60,78.3,False,title_direct,ZUGNO FRANCESCO,,,,
+BO0624_81977,689374,11,11,"l Presepio Copia con variante, da G. Ferrari (Racc. Holford di Londra).Rintelato m.1,29 x 0,93.",65,99.4,False,positional,FERRARI GAUDENZIO,,,,
+BO0624_81977,689375,12,12,SCUOLA DEL MARATTA.(Sec. XVII -XVIII). Ritratto di un biografo,71,73.3,False,none,MARATTI CARLO,,,,
+BO0624_81977,689376,13,13,CAMPI GIULIO?(Cremona 1502-1572). Seppellimento di Gesu.,79,73.2,False,title_direct,CAMPI GIULIO,,,,Sec. XVI
+BO0624_81977,689377,14,14,GIOVENONE GIROLAMO (?) Sec. XVI. Adorazione del Bambino con i Santi Michele e Lorenzo Pala d'altare.,87,68.4,False,title_direct,GIOVENONE GIROLAMO,,,,Sec. XVI
+BO0624_81977,689378,15,15,ZANGUIDI GIACOMO detto il Bertoia (Parma 1544-1574). Adorazione dei pastori,93,81.0,False,none,,,,,Sec. XVI
+BO0624_81977,689379,16,16,RIBERA GIUSEPPE detto lo Spagnoletto. L'apostolo Mattia,102,80.0,False,title_direct,RIBERA GIUSEPPE,,,,
+BO0624_81977,689380,17,17,SCUOLA TOSCANA del XV Secolo. La Madonna col Bambino e due angeletti,110,58.9,False,title_direct,,SCUOLA TOSCANA,,,Sec. XV
+BO0624_81977,689381,18,17 bis,## SALVATOR ROSA (Napoli 1615 -Roma 1671). La caduta di Fetonte,116,76.9,False,title_direct,SALVATOR ROSA,,,,Sec. XVII
+BO0624_81977,689382,19,19,"SCARSELLA IPPOLITO,detto lo Scarsellino, l matrimonio di S.ta Caterina -La Vergine e seduta ed ha in grembo il Bambino,che pone Panello a S.ta Caterina da Siena, mentre S.ta Caterina di Alessandria un poco piu indietro,assiste alla scena —Dietro in piedi,S. Domenico,m.0,60 per O,45. Cornice legno intagliato e dorato di fine esecuzione.",127,93.7,False,title_direct,SCARSELLA IPPOLITO,Scuola Senese,,,
+BO0624_81977,689383,20,20,"DOSSI BATTISTA (Ferrara 1548 -1590). l matrimonio di S.ta Caterina —La Vergine e seduta in un recesso architettonico,ha in grembo il Bambino che pone .lanello a S.ta Caterina di Alessandria. Dietro a Lei, S. Do- menico. Buona conservazione m.047 x 0,60.Straordinaria cornice in legno scolpita finemente e dorata (rara).",133,94.5,False,title_direct,DOSSI BATTISTA,,,,Sec. XVI
+BO0624_81977,689384,21,21,GIROLAMO MAZZOLA BEDOLI (?) Sec. XV. Il matrimonio mistico di S.ta Caterina.,137,60.6,False,title_direct,GIROLAMO MAZZOLA BEDOLI,,,,Sec. XV
+BO0624_81977,689385,22,22,BAZZANI GIUSEPPE (R.Emilia 1690 -Mantova 1769). L'annunciazione.,147,84.3,False,none,,,,,Sec. XVII
+BO0624_81977,689386,23,23,"ZUCCARELLI FRANCESCO (Pitigliano 1702-1788). Scena campestre -In deliziosa composizione, su sfondo di paesaggio un gruppo di fanciulli con caprette e due figurine muliebri Una versa acqua in un mastello, Paltra sostiene con una bilanciera due cestini di fiori. Buona conservazione e colorito vivace.m.040x0,15. Cornice legno dorato.",152,93.0,False,title_direct,ZUCCARELLI FRANCESCO,,,,Sec. XVIII
+BO0624_81977,689387,24,24,"ZUCCARELLI FRANCESCO (Pitigliano 1702-1788). Scena campestre. n sfondo di paesaggio con architetture,in un armonioso insieme di colori vivaci si vedono alcuni pastori con vacche al pascolo. Ben conservato.m. 0,40 x 0,35.",160,84.6,False,title_direct,ZUCCARELLI FRANCESCO,,,,Sec. XVIII
+BO0624_81977,689388,25,25,GIAN LORENZO BERNINI (Napoli 1598 -Roma 1680). Ritratto virile.,164,84.0,False,none,BERNINI GIOVANNI LORENZO,,,,Sec. XVI
+BO0624_81977,689389,26,26,GIOVANNI ROSSO (operoso nella meta del Sec.XVI a Belluno). Madonna in trono con i Santi Rocco e Sebastiano -Tavola.,170,66.7,False,none,,,,,
+BO0624_81977,689390,27,27,SALVI GIOVANNI BATTISTA detto. Madonna col Bambino,176,74.4,False,none,"SASSOFERRATO, GIOV. BATTISTA SALVI",,,,
+BO0624_81977,689391,28,28,MAESTRO DELL'ITALIA CENTRALE del Sec. XIV. Madonna in trono e Santi,187,76.2,False,title_direct,,MAESTRO DELL'ITALIA CENTRALE,,,Sec. XIV
+BO0624_81977,689392,29,29,FARINATI PAOLO (Verona 1524-1606). L'Epifania.,193,84.9,False,title_direct,FARINATI PAOLO,,,,Sec. XVI
+BO0624_81977,689393,30,30,SCHIAVONE ANDREA (Meldolla A. detto Schiavone) (Zara 1522 -Venezia 1563). Ebbrezza di Noe.,201,89.2,False,none,"SCHIAVONE, MELDOLLA ANDREA",,,,Sec. XVI
+BO0624_81977,689394,31,31,SCUOLA DELL'ITALIA CENTRALE Sec.XIV. Santo Vescovo -Tavola. In basso l'iscrizione gotica: S. Milunus (S. Milone) m.143x0.32,222,67.1,False,title_direct,,SCUOLA DELL'ITALIA CENTRALE,,,
+BO0624_81977,689395,32,32,SCUOLA VENETA Sec.XVII. Allegoria.,224,77.2,False,title_direct,,SCUOLA VENETA,,,
+BO0624_81977,689396,33,33,LUCA GIORDANO (Napoli 1632-1705). Cristo e il Fariseo.,234,75.0,False,title_direct,LUCA GIORDANO,,,,Sec. XVII
+BO0624_81977,689397,34,35,MANIERISTA TOSCANO del Sec. XVI. Madonna col Bambino e S.ta Anna.,247,65.2,False,title_direct,,MANIERISTA TOSCANO,,,Sec. XVI
+BO0624_81977,689398,35,36,CARBONE GIOV.BERNARDO (AIbaro 1614 -Genova 1683). Ritratto di Gentiluomo.,255,79.6,False,none,,,,,Sec. XVII
+BO0624_81977,689399,36,37,"Predella di altare,in legno,di stile quattrocentesco, policroma.",261,100.0,False,none,,,,,
+BO0624_81977,689400,37,38,SEGUACE DI PONTORMO (Carucci Jacopo detto il Pontormo 1494-1557). Madonna col Bambino.,265,86.1,False,none,,,,,Sec. XVI
+BO0624_81977,689401,38,39,SCUOLA LOMBARDA deI Sec.XVII. Sacrificio d'Isacco.,274,73.7,False,title_direct,,SCUOLA LOMBARDA,,,
+BO0624_81977,689402,39,40,"SCUOLA UMBRA del Sec. XV. La crocifissione coi SS.ti Lucia e Lorenzo— Affresco distaccato, riportato su tela applicata su tavola.",284,68.7,False,title_direct,,SCUOLA UMBRA,,,Sec. XV
+BO0624_81977,689403,40,41,"FRANCIABIGIO MARC'ANTONIO Firenze 1483-1524. Interessante dipinto da Collezione e ben conservato. Tavola m.0,79x0,59.",292,75.0,False,title_direct,FRANCIABIGIO MARC'ANTONIO,,,,Sec. XVI
+BO0624_81977,689404,41,42,CARPIONI GIULIO (?)(Venezia 1611 -Verona 1674). Bacco ebbro.,296,87.0,False,none,,,,,Sec. XVII
+BO0624_81977,689405,42,44,SCUOLA MARCHIGIANA del XV secolo. S.ta Lucia Frammento di polittico.,311,65.3,False,title_direct,,SCUOLA UMBRA,,,Sec. XV
+BO0624_81977,689406,43,45,BAGLI0NI GI0VANNI (Roma 1571-1644). Madonna allattante.,319,77.1,False,title_direct,BAGLIONI GIOVANNI,,,,Sec. XVI
+BO0624_81977,689407,44,47,SCUOLA TOSCANA del XVI Secolo. Ritratto di Tommaso di Lorenzo Soderini,334,59.2,False,title_direct,,SCUOLA TOSCANA,,,Sec. XVI
+BO0624_81977,689408,45,48,PITTORE TOSCO-EMILIANO del Sec. XVI. Ritratto di dama con l'attributo della Maddalena.,340,56.7,False,title_direct,,PITTORE TOSCO-EMILIANO,,,Sec. XVI
+BO0624_81977,689409,46,49,COSTANZI PLACIDO (Napoli 1690 -Roma 1749). Episodio di storia antica bozzetto.,348,68.5,False,title_direct,COSTANZI PLACIDO,,,,Sec. XVII
+BO0624_81977,689410,47,50,SOLIMENA FRANCESCO. Pentecoste. Sec. XVII-XVIII,357,59.1,False,none,,,,,
+BO0624_81977,689411,48,51,SCUOLA VENETA Sec. XV. Madonna col Bambino,365,66.7,False,title_direct,,SCUOLA VENETA,,,Sec. XV
+BO0624_81977,689412,49,52,SCUOLA PIEMONTESE del Sec. XVIII. Bozzetto per soffitto - Assunzione in cielo di S. Francesco di Paola,371,48.4,False,title_direct,,SCUOLA PIEMONTESE,,,Sec. XVIII
+BO0624_81977,689413,50,53,SCUOLA BOLOGNESE del Sec. XVIII. L'uccisione di Pompeo.,377,73.2,False,title_direct,,SCUOLA BOLOGNESE,,,Sec. XVIII
+BO0624_81977,689414,51,54,MAESTRO del Sec. XIV. Crocefissione e Santi,383,63.3,False,none,,,,,Sec. XIV
+BO0624_81977,689415,52,56,FRANCIA GIACOMO (?) 1487-1557. San Lorenzo.,396,80.6,False,title_direct,FRANCIA GIACOMO,,,,Sec. XVI
+BO0624_81977,689416,53,57,Ritratto di Clemente IX --Copia antica del ritratto dello stesso Pontefice dipinto dal Gaulli (Galleria di San Luca).,402,100.0,False,none,,,,,
+BO0624_81977,689417,54,58,## SCUOLA VENETA Sec. XVI. Ritratto di un magistrato.,406,61.8,False,title_direct,,SCUOLA VENETA,,,Sec. XVI
+BO0624_81977,689418,55,59,SCARSELLI IPPOLITO detto Scarsellino -Ferrara 1551-1620. Martirio di S. Alessandro.,412,81.2,False,title_direct,SCARSELLA IPPOLITO,,,,Sec. XVI
+BO0624_81977,689419,56,61,La Fustigazione -Antica placchetta in bronzo.,427,100.0,False,positional,,SCUOLA VENETA,,,
+BO0624_81977,689420,57,62,Antica scultura in legno michelangiolesca.,431,100.0,False,none,,,,,
+BO0624_81977,689421,58,63,Altra statuina in legno. Secolo XVI.,435,100.0,False,none,,,,,Sec. XVI
+BO0624_81977,689422,59,64,Putto in legno come sopra.,439,100.0,False,none,,,,,
+BO0624_81977,689423,60,65,Il Redentore. Grande busto in bronzo del XVII Secolo.,443,100.0,False,none,,,,,Sec. XVII
+BO0624_81977,689424,61,66,San Lorenzo —Bustino in terracotta.,447,100.0,False,none,,,,,
+BO0624_81977,689425,62,67,Grande vaso cinquecentesco in maiolica di Pesaro.,451,100.0,False,none,,,VASI,,
+BO0624_81977,689426,63,68,Tre piatti cinquecenteschi in maiolica di Pesaro.,457,100.0,False,none,,,PIATTI,,
+BO0624_81977,689427,64,69,Due piatti concavi in maiolica di Faenza.,461,100.0,False,none,,Scuola Faentina,PIATTI,,
+BO0624_81977,689428,65,70,Boraccetta scolpita romanica.,465,100.0,False,none,,,,,
+BO0624_81977,689429,66,71,IGNOTO Sec. XVII. Ritratto virile - Sua cornice,476,77.1,False,none,,,,,Sec. XVII
+BO0624_81977,689430,67,72,SCUOLA VENETA Fine XVI Secolo. Probabile ritratto di Jacopo da Ponte (detto 《il Bas- sano &gt;). Dipinto su tela. Cornice dorata.,482,85.6,False,title_direct,BASSANO GIACOMO,SCUOLA VENETA,,,Sec. XVI
+BO0624_81977,689431,68,73,SCUOLA DELL'ITALIA CENTRALE Sec. XVI. Ritratto di Cardinale - Cornice dorata.,488,66.7,False,title_direct,,SCUOLA DELL'ITALIA CENTRALE,,,Sec. XVI
+BO0624_81977,689432,69,74,SCUOLA BOLOGNESE del Sec.XVII. Maddalena penitente.,492,74.4,False,title_direct,,SCUOLA BOLOGNESE,,,
+BO0624_81977,689433,70,75,ALGARDI. Santa Caterina — Bronzo del Secolo XVII. —Ercole —bronzo del XVI Secolo.,500,66.7,False,title_direct,,,Bronzo,,Sec. XVII
+BO0624_81977,689434,71,76,PITTORE NAPOLETANO SOLIMENESCO del Sec. XVIII. Epifania.,503,90.7,False,title_direct,,PITTORE NAPOLETANO SOLIMENESCO,,,Sec. XVIII
+BO0624_81977,689435,72,77,PITTORE NAPOLETANO SOLIMENESCO del Sec. XVIII. La Nativita.,511,88.0,False,title_direct,,PITTORE NAPOLETANO SOLIMENESCO,,,Sec. XVIII
+BO0624_81977,689436,73,78,SCUOLA DELL'ITALIA MERIDIONALE (Sec.XVII). S. Agostino.,517,87.6,False,title_direct,,SCUOLA DELL'ITALIA CENTRALE,,,
+BO0624_81977,689437,74,79,Ercole — Scultura in bronzo. Secolo XVI.,525,100.0,False,none,,,,,Sec. XVI
+BO0624_81977,689438,75,80,MEDESIMO PITTORE DEL NUMERO 78 (Sec.XVII). Platone,529,90.7,False,none,,,,,
+BO0624_81977,689439,76,81,Ciborio veneto dorato con pitture. Secolo XVI.,532,100.0,False,none,,,,,Sec. XVI
+BO0624_81977,689440,77,82,SCUOLA FIAMMINGA (Sec. XVII). Scena di genere.,536,75.8,False,title_direct,,SCUOLA FIAMMINGA,,,
+BO0624_81977,689441,78,83,"PULZONE SCIPIONE da Gaeta (1550-1580). Madonna, S.Elisabetta,il Bambin Gesu e S.Giovanni.",542,58.8,False,title_direct,PULZONE SCIPIONE,,,,Sec. XVI
+BO0624_81977,689442,79,84,Campanello bronzo del XVI Secolo. Musa. Bronzo del XVI Secolo.,548,70.3,False,title_direct,,,Bronzo,,Sec. XVI
+BO0624_81977,689443,80,85,IGNOTO MANIERISTA del XVI Secolo. Sacra Famiglia.,554,81.0,False,title_direct,,IGNOTO MANIERISTA,,,Sec. XVI
+BO0624_81977,689444,81,86,SCUOLA ROMANA del XVI Secolo. Lavandaie.,562,84.8,False,title_direct,,SCUOLA ROMANA,,,Sec. XVI
+BO0624_81977,689445,82,87,Scuola Romana sec. XVI. Santa Francesca Romana e l’Angelo.,564,42.6,False,none,,Scuola Romana,,,Sec. XVI
+BO0624_81977,689446,83,88,I Quattro Evangelisti -Bassorilievo in argento. Sec. XVI.,571,100.0,False,positional,MICHELANGELO CERQUOZZI,,,,Sec. XVI
+BO0624_81977,689447,84,89,GIOVAN BATTISTA GAULLI detto il 《Baciccia》 (Genova 1639-Roma 1709). Ritratto di G.L. Bernini.,575,83.8,False,none,BERNINI GIOVANNI LORENZO,,,,Sec. XVII
+BO0624_81977,689448,85,90,TURCHI ALESSANDRO detto lOrbetto (Verona 1581-1648). Cristo deposto.,583,86.7,False,none,,,,,Sec. XVII
+BO0624_81977,689449,86,91,STEFANO DA CALCAR (Maniera). Ritratto virile.,589,75.8,False,title_direct,STEFANO DA CALCAR,,,,
+BO0624_81977,689450,87,92,Amorino – Bronzo del XVI secolo. Uno detto del XVII secolo. Attr. Mochi.,594,66.7,False,title_direct,,,Bronzo,,Sec. XVI
+BO0624_81977,689451,88,93,"GANDOLFI GAETANO (S. Matteo della Decima, prov. Bolo- gna1734-1802). S.ta Caterina incoronata dagli Angeli.",598,76.2,False,positional,,,Bronzo,,Sec. XIX
+BO0624_81977,689452,89,94,IGNOTO PITTORE del Sec. XVII. Ritratto virile.,608,77.1,False,positional,,,Bronzo,,Sec. XVII
+BO0624_81977,689453,90,95,LUCA GIORDANO (deito 《Fa presto》-Napoli 1632-1705). Moltiplicazione dei pani.,616,78.6,False,title_direct,LUCA GIORDANO,,,,Sec. XVII
+BO0624_81977,689454,91,96,MAGNASCO ALESSANDRO ? Monaco in preghiera.,621,64.0,False,title_direct,MAGNASCO ALESSANDRO,,,,
+BO0624_81977,689455,92,97,Scultura in bronzo dell epoca dell'Impero.,627,98.8,False,none,,,,,
+BO0624_81977,689456,93,98,"Perseo ritorna a Serifo con la testa di Medusa.  Al centro, con la celeste scorta di Mercurio, Perseo solleva la testa di Medusa e sconfigge un esercito. Intorno cadono o fuggono combattenti. Nel fondo l'arrivo di Perseo scompiglia una mensa da cui fuggono due personaggi regali. Buona conservazione.",633,99.5,False,none,,,,,
+BO0624_81977,689457,94,99,LUCA GIORDANO. Giuditta libera Betulia dall'assedio mostrando ai nemici la testa di Oloferne.,643,41.8,False,title_direct,LUCA GIORDANO,,,,
+BO0624_81977,689458,95,100,Cristo —Scultura in bronzo. Attr.al Giambologna.,647,100.0,False,none,,,,,
+BO0624_81977,689459,96,101,PALMA IL GIOVANE (Giacomo Palma di Giov. -Venezia 1544-1628). Madonna e Santi,651,87.5,False,none,,,,,Sec. XVI
+BO0624_81977,689460,97,102,GIOV. BATT. PITTONI. S. Giuseppe col Bambino e un cherubo.,654,52.3,False,title_direct,GIOV.BATT.PITTONI,,,,
+BO0624_81977,689461,98,103,SEGUACE DITINTORETTO. Battesimo di Gesu.,662,69.0,False,title_direct,TINTORETTO,,,,
+BO0624_81977,689462,99,104,Crocifissione -Scultura in marmo del secolo XV.,668,100.0,False,none,,,,,Sec. XV
+BO0624_81977,689463,100,105,MARESCALCO (Pietro Marescalchi detto 《Lo Spada) (Friuli 1503-1581). Lapidazione di S. Stefano.,672,83.0,False,none,,,,,Sec. XVI
+BO0624_81977,689464,101,106,SEGUACE DI PIERRE MIGNARD (Troyes 1612-Parigi 1695). Ritratto di Signora.,680,83.1,False,none,MIGNARD PIERRE,,,,Sec. XVII
+BO0624_81977,689465,102,107,Busto di Leonardo – Terracotta eseguita sulla scuola del Cellini.,683,100.0,False,none,DA VINCI LEONARDO,,,,
+BO0624_81977,689466,103,108,PITTORE FIAMMINGO del Sec.XVIII. Scena di genere.,687,76.9,False,title_direct,,PITTORE FIAMMINGO,,,
+BO0624_81977,689467,104,109,SCUOLA INGLESE fine del Sec.XVIII. Naufragio.,695,86.8,False,title_direct,,SCUOLA INGLESE,,,
+BO0624_81977,689468,105,110,CARLO DE MOOR (Leida 1656-1738). Tarantella.,703,78.3,False,none,,,,,Sec. XVII
+BO0624_81977,689469,106,111,DE MABUSE GIOVANNI(1499-1562)(Bottega). Madonna delle ciliegie,711,75.8,False,title_direct,DE MABUSE GIOVANNI,,,,Sec. XVI
+BO0624_81977,689470,107,112,La deposizione di Cristo -Deliziosa porcellana bianca di Capodimonte eseguita su modello del Bernini. Urna in vetro.,718,100.0,False,none,BERNINI GIOVANNI LORENZO,,,,
+BO0624_81977,689471,108,113,Cassone nunziale in noce scolpita. Sec. XVI.,722,100.0,False,none,,,,,Sec. XVI
+BO0624_81977,689472,109,114,GIOVANNI BELLINI ed aiuti (Padova 1426-1516). La Vergine col Bambino tra il Battista e S. Pietro.,726,62.7,False,none,,,,,Sec. XV
+BO0624_81977,689473,110,115,BRONZINO (seguace di). Sacra Famiglia.,734,71.7,False,title_direct,BRONZINO,,,,
+BO0624_81977,689474,111,116,Cassone nunziale in noce scolpita. Sec. XVI. Detto.,742,100.0,False,none,,,,,Sec. XVI
+BO0624_81977,689475,112,117,PITTORE VENETO-FIAMMINGO del Sec. XVIII. Scena Campestre.,743,80.4,False,title_direct,,PITTORE VENETO-FIAMMINGO,,,Sec. XVIII
+BO0624_81977,689476,113,118,PITTORE FIAMMINGO del Cristo servito dagli Angeli -Rame.,753,62.7,False,title_direct,,PITTORE FIAMMINGO,,,
+BO0624_81977,689477,114,119,SCUOLA TEDESCA fine del Sec. XVIII. Fanciullo che osserva una lucertola.,763,64.7,False,title_direct,,SCUOLA TEDESCA,,,Sec. XVIII
+BO0624_81977,689478,115,120,MANCINI DOMENICO (Treviso. Sec. XVI). Marta e Maddalena annunciano a Gesù la morte di Lazzaro.,773,53.3,False,title_direct,MANCINI DOMENICO,,,,
+BO0624_81977,689479,116,121,Amorino - Frammento di scultura in marmo del XVI secolo.,782,96.1,False,none,,,,,Sec. XVI
+BO0624_81977,689480,117,122,"SAFTLEVEN CORNELIO. Sec. XVIII. Olandese l figliol prodigo —Interno di una stalla.Il figliol prodigo dei maiali,A destra una donna munge una vacca. Tavola. Buo-",788,86.2,False,none,,,,,Sec. XVIII
+BO0624_81977,689481,118,123,TIZIANO VECELLIO (bottega) (Pieve di Cadore 1477-1576). Resurrezione.,798,88.5,False,none,TIZIANO VECELLIO,,,,Sec. XVI
+BO0624_81977,689482,119,124,"PELLEGRINO DA S.DANIELE (d.Martino di Udine, Sec.XVII). Madonna col Bambino e Santi.",804,78.5,False,none,,,,,
+BO0624_81977,689483,120,125,Scatola in legno sec. XV. Due piatti in metallo Sec. XVI.,817,97.2,False,none,,,PIATTI,,Sec. XV
+BO0624_81977,689484,121,126,LAMBERT VON NOORT (Sc.di Anversa 1520-1570). Cristo fra i dottori.,821,79.6,False,none,,,,,Sec. XVI
+BO0624_81977,741647,122,127,BRANDI GIACINTO (Roma 1623-1691). Cristo deposto.,827,80.0,False,title_direct,BRANDI GIACINTO,,,,Sec. XVII
+BO0624_81977,741648,123,128,Antica poltrona a braccioli dritti del xVI secolo coperta in velluto in seta colore cremisi.,835,100.0,False,none,,,POLTRONE,,
+BO0624_81977,741656,124,129,ARTISTA FIAMMINGO Sec. XVII. Scena di genere.,843,76.5,False,title_direct,,ARTISTA FIAMMINGO,,,Sec. XVII
+BO0624_81977,741658,125,130,AGNOLO BRONZINO ?. S. Sebastiano.,846,60.3,False,title_direct,AGNOLO BRONZINO,,,,
+BO0624_81977,741659,126,131,Antica poltrona a braccioli dritti coperta in cuoio di Cordova con bulloni. Secolo XVI.,858,100.0,False,none,,,POLTRONE,,Sec. XVI
+BO0624_81977,741660,127,132,IGNOTO PITTORE del Sec.XIX,866,92.9,False,none,,,,,
+BO0624_81977,741661,128,133,CITTADINI PIER FRANCESCO (Milano 1626-81). Ritratto di dama.,872,82.1,False,title_direct,CITTADINI PIER FRANCESCO,,,,Sec. XVII
+BO0624_81977,741662,129,134,Il Cenacolo -Antica scultura in legno di finissima esecuzione e ben conservata.,878,100.0,False,none,,,,,
+BO0624_81977,741663,130,135,MAGGIOTTO DOMENICO (?).  Scena di genere.,881,68.6,False,title_direct,MAGGIOTTO DOMENICO,,,,
+BO0624_81977,741664,131,136,BECCAFUMI DOMENICO (Ancaiano 1484). Pentecoste.,887,85.3,False,none,,,,,Sec. XV
+BO0624_81977,741667,132,137,Due torcere. Secolo XV. Due dette. Secolo XVII.,893,100.0,False,none,,,,,Sec. XV
+BO0624_81977,741669,133,138,CERESA CARLO (?)(Bergamo 1609-1679). Ritratto di dama.,897,77.9,False,none,,,,,Sec. XVII
+BO0624_81977,741670,134,139,Campanello bronzo. Secolo XVIll. Piatto in bronzo sec. XVII,903,69.8,False,none,,,,,Sec. XVII
+BO0624_81977,741671,135,140,Reliquario in legno scolpito. Secolo XVII.,909,100.0,False,none,,,,,Sec. XVII

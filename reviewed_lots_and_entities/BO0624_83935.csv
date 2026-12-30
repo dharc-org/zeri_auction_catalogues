@@ -1,65 +1,129 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_83935,22463,1,I,"l est couche,les pattes pliees, la tete appuyee sur le sol.",26,99.1,False,positional,BARYE,,,,
-BO0624_83935,22464,2,3,—La Jeune fille rousse.,35,95.5,False,positional,BESNARD,,,,
-BO0624_83935,22465,3,6,Buste de jeune fille.,68,95.2,False,positional,CALS,,,,
-BO0624_83935,22466,4,13,— Le Chemin du village.,145,93.0,False,positional,D'ESPAGNAT,,,,
-BO0624_83935,22467,5,15,16—,163,100.0,False,positional,FANTIN-LATOUR,Scuola di Antwerp,,,
-BO0624_83935,22468,6,18,—Une Madeleine.,204,89.7,False,positional,HENNER,,,,
-BO0624_83935,22469,7,20,Les Porcs.,211,85.7,False,none,,,,,
-BO0624_83935,22470,8,21,"Prunes et Peches. Jeune femme vue de dos, devant une che- minee.",231,83.0,False,positional,HUGONNET,,,,
-BO0624_83935,22471,9,22,Un Canal en Hollande.,246,93.0,False,positional,JONGKIND,,,,
-BO0624_83935,22472,10,23,## JUSTE,259,100.0,False,title_direct,JUSTE,,,,
-BO0624_83935,22473,11,25,## LEBOURG,271,100.0,False,title_direct,LEBOURG,,,,
-BO0624_83935,22474,12,26,Environs de Rouen.,300,91.9,False,positional,LEBOURG,,,,
-BO0624_83935,22475,13,28,— Le Bas-Meudon.,329,89.7,False,positional,LEBOURG,,,,
-BO0624_83935,22476,14,29,## LEBOURG,338,100.0,False,title_direct,LEBOURG,,,,
-BO0624_83935,22477,15,30,—Bords de la Seine.,352,91.9,False,positional,LEBOURG,,,,
-BO0624_83935,22478,16,31,Vue de Hollande. ## LEBOURG Vue du Pont-Neuf.,375,57.6,False,title_direct,LEBOURG,,,,
-BO0624_83935,22479,17,34,一,394,40.0,False,positional,LEBOURG,,,,
-BO0624_83935,22480,18,35,"Le Canal. l est traverse par un pont devant une usine. Un bateau charge de paille est remorque au centre.A droite,une route bordee de peupliers.",398,96.4,False,none,CANALE ANTONIO,,,,
-BO0624_83935,22481,19,36,## LEBOURG,404,100.0,False,title_direct,LEBOURG,,,,
-BO0624_83935,22482,20,38,—La Route de Bonnieres.,449,93.3,False,positional,LEBOURG,,,,
-BO0624_83935,22483,21,I,"ls sont alignes sur la Seine, pres d'une large berge bordee de maisons. Des troncs d'arbres sont deposes sur la rive. Dans le fond,on distingue les deux arches d'un pont.",492,99.7,False,positional,LEBOURG,,,,
-BO0624_83935,22484,22,45,## 一,511,100.0,False,positional,LEBOURG,,,,
-BO0624_83935,22485,23,46,一 Vue de Rouen.,556,90.3,False,positional,LEBOURG,,,,
-BO0624_83935,22486,24,50,—Le Calvaire.,589,88.0,False,positional,LEGROS,,,,
-BO0624_83935,22487,25,54,—La Route du village.,635,92.7,False,positional,LEPINE,,,,
-BO0624_83935,22488,26,55,Vue de Venise.,650,89.7,False,positional,MEISSONIER,,,,
-BO0624_83935,22489,27,56,L'Hiver.,657,82.4,False,none,,,,,
-BO0624_83935,22490,28,57,ranee.,670,76.9,False,positional,MONET,,,,
-BO0624_83935,22491,29,58,—La Jardiniere.,679,89.7,False,positional,PISSARRO,,,,
-BO0624_83935,22492,30,59,— La Promenade du soir.,692,93.0,False,positional,REGOYOS,,,,
-BO0624_83935,22493,31,60,一 Trois figures de femmes.,700,94.3,False,positional,RIBOT,,,,
-BO0624_83935,22494,32,19,## ROUSSEAU,709,100.0,False,title_direct,ROUSSEAU,,,,
-BO0624_83935,22495,33,62,## SISLEY,722,100.0,False,title_direct,SISLEY,,,,
-BO0624_83935,22496,34,63,-La Soupe.,735,84.2,False,none,,,,,
-BO0624_83935,22497,35,66,"— Plat d'huitres, cotelettes et objets inanimes.",763,96.7,False,positional,VILLAIN,,OGGETTI VARI,,
-BO0624_83935,22498,36,68,—— Etudes de lions. -La Famille au perroquet:,813,73.8,False,positional,BONINGTON,,,,
-BO0624_83935,22499,37,69,## BONVIN,822,100.0,False,title_direct,BONVIN,,,,
-BO0624_83935,22500,38,I,SABEY,893,90.9,False,title_direct,ISABEY,,,,
-BO0624_83935,22501,39,81,82,908,100.0,False,none,,,,,
-BO0624_83935,22502,40,80,— Une Rue de village.,924,92.3,False,positional,JONGKIND,,,,
-BO0624_83935,22503,41,85,a 89,949,72.7,False,positional,LEPERE,,,,
-BO0624_83935,22504,42,83,Paysanne et son enfant.,955,93.6,False,positional,MILCENDEAU,,,,
-BO0624_83935,22505,43,84,— Femmes dEspagne.,969,90.9,False,positional,MILCENDEAU,,,,
-BO0624_83935,22506,44,16,## PIGAL,1002,100.0,False,title_direct,PIGAL,,,,
-BO0624_83935,22507,45,92,一 La Consultation-du medecin.,1008,94.9,False,none,,,,,
-BO0624_83935,22508,46,93,Le Bain de pieds.,1010,91.4,False,none,,,,,
-BO0624_83935,22509,47,97,Arbres et rochers.,1055,91.9,False,positional,ROUSSEAU,,,,
-BO0624_83935,22510,48,I0,I,1080,50.0,False,title_direct,BIDA,ECOLE FRANCAISE,,,
-BO0624_83935,22511,49,100,一 Bords de la Seine.,1086,90.5,False,positional,TROYON,,,,
-BO0624_83935,22512,50,104,Composition allegorique.,1137,92.0,False,positional,BOUCHER,,,,
-BO0624_83935,22513,51,103,## 105,1148,100.0,False,none,,,,,
-BO0624_83935,22514,52,106,Portrait du maitre.,1168,90.0,False,positional,GOYA Y LUCIENTES,,,,
-BO0624_83935,22515,53,107,La Salutation. ## HUET,1182,74.3,False,title_direct,HUET,,,,
-BO0624_83935,22516,54,108,La Route du marche.,1197,90.0,False,positional,HUET,,,,
-BO0624_83935,22517,55,113,Jeune femme assise.,1290,90.0,False,positional,PATER,,,,
-BO0624_83935,22518,56,115,Portrait de l'Imperatrice Josephine.,1321,94.6,False,positional,PRUD'HON,,,,
-BO0624_83935,22519,57,116,Cour de ferme.,1338,86.7,False,positional,ROBERT,,,,
-BO0624_83935,22520,58,118,ii9 —Deux croquis sur la mort de Montcalm. Dessins au lavis d'encre de Chine.,1364,97.4,False,title_direct,,,Dessins,,
-BO0624_83935,22521,59,120,Vitellius Germanicus.,1373,90.9,False,positional,SAINT-AUBIN,,,,
-BO0624_83935,22522,60,122,123,1386,100.0,False,none,,,,,
-BO0624_83935,22523,61,126,## TRINQUESSE,1427,100.0,False,title_direct,TRINQUESSE,,,,
-BO0624_83935,22524,62,125,"Jeune femme assise dans un interieur, les pieds sur un tabouret de paille.",1447,97.3,False,positional,TRINQUESSE,,ARREDAMENTI,,
-BO0624_83935,22525,63,128,Portrait de femme.,1482,89.5,False,positional,VAN LOO,,,,
-BO0624_83935,22526,64,129,Les Amateurs de whist.,1498,91.3,False,positional,,ECOLE FRANCAISE,,,
+BO0624_83935,22463,1,1,André (Albert) Le repos sur la terrasse. Signé et daté: 1903,14,60.0,False,positional,,,Tableaux Modernes,,Sec. XX
+BO0624_83935,22464,2,2,Barye (Alfred) Leopard au repos. Signé à gauche.,24,53.3,False,positional,BARYE,,,,
+BO0624_83935,22465,3,3,"BESNARD (PAUL-ALBERT) La Jeune fille rousse. Signé en haut, à droite,et daté:1893",39,56.6,False,title_direct,BESNARD,,,,Sec. XIX
+BO0624_83935,22466,4,4,"Boudin (Eugène) Vue d’Anvers. Signé à gauche et daté: Anvers, 1871.",50,67.4,False,positional,BOUDIN,,,,Sec. XIX
+BO0624_83935,22467,5,5,CALS (ADOLPHE-FELIX) — Une Paysanne. Signé à droite et daté: 1875.,61,58.1,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83935,22468,6,6,CALS (ADOLPHE-FELIX) Buste de jeune fille.,68,68.9,False,title_direct,CALS,,,,
+BO0624_83935,22469,7,7,COMESLUCHO (C) La Danseuse espagnole. Signé à gauche.,80,60.0,False,none,,,,,
+BO0624_83935,22470,8,8,COROT (JEAN-BAPTISTE-CAMILLE) L'Etang. Signé à droite.,87,59.2,False,title_direct,COROT,,,,
+BO0624_83935,22471,9,9,DAUBIGNY (CHARLES-FRANCOIS) La Fenaison. Signé à droite.,106,56.4,False,title_direct,DAUBIGNY,,,,
+BO0624_83935,22472,10,10,DE GOUMOIS (H.) Signé à droite et daté: 1899.,117,71.6,False,title_direct,DE GOUMOIS,,,,Sec. XIX
+BO0624_83935,22473,11,11,DELACROIX (EUGENE) Lion dechirant sa proie.,125,73.0,False,title_direct,DELACROIX,,,,
+BO0624_83935,22474,12,12,"DIAZ DE LA PENA (NARCISSE) La Petite fille au chien. A gauche, le cachet de la vente Diaz.",138,58.3,False,title_direct,DIAZ DE LA PENA,,,,
+BO0624_83935,22475,13,13,D'ESPAGNAT (GEORGES) Le Chemin du village.,145,67.7,False,title_direct,D'ESPAGNAT,,,,
+BO0624_83935,22476,14,14,FANTIN-LATOUR (HENRI) Le jeu,158,66.7,False,title_direct,FANTIN-LATOUR,,,,
+BO0624_83935,22477,15,15,GAUGUIN (PAUL) Paysannes bretonnes. Signé à gauche.,169,57.6,False,title_direct,GAUGUIN,,,,
+BO0624_83935,22478,16,16,GUILLAUMIN (ARMAND) Le Verger. Signé à gauche.,173,42.9,False,title_direct,GUILLAUMIN,,,,
+BO0624_83935,22479,17,17,HALE (P.-L.) l'Eté,197,44.4,False,title_direct,HALE,,,,
+BO0624_83935,22480,18,18,HENNER (JEAN-JACQUES) Une Madeleine.,204,57.1,False,title_direct,HENNER,,,,
+BO0624_83935,22481,19,19,"Hugonnet (Aloys). Jeune femme vue de dos, devant une cheminée.",231,81.6,False,positional,HUGONNET,,,,
+BO0624_83935,22482,20,20,Jacques (Charles) Les Porcs. Signé a droite.,235,33.8,False,none,,,,,
+BO0624_83935,22483,21,21,JEANNIN (GEORGES) Prunes et Peches. Signé à gauche.,241,35.9,False,title_direct,JEANNIN,,,,
+BO0624_83935,22484,22,22,Un Canal en Hollande.,246,93.0,False,positional,JONGKIND,,,,
+BO0624_83935,22485,23,23,"JUSTE (RENE) Effet de neige, a Montigny. Signé à droite.",263,65.8,False,title_direct,JUSTE,,,,
+BO0624_83935,22486,24,24,"LEBOURG (ALBERT) Vue de Croisset, pres de Rouen. Signé à droite.",275,65.9,False,title_direct,LEBOURG,,,,
+BO0624_83935,22487,25,25,LEBOURG (ALBERT) L'Hiver en Auvergne. Signé à droite.,288,55.9,False,title_direct,LEBOURG,,,,
+BO0624_83935,22488,26,26,LEBOURG (ALBERT) Environs de Rouen. Signé à gauche.,300,53.7,False,title_direct,LEBOURG,,,,
+BO0624_83935,22489,27,27,"LEBOURG (ALBERT) Lever de soleil par la neige. Exposition Centennale (1900),n°409. Vente Viau, n 33.",323,68.6,False,title_direct,LEBOURG,,,,Sec. XX
+BO0624_83935,22490,28,28,"LEBOURG (ALBERT) Le Bas-Meudon. Signé à gauche et daté: Bas-Meudon, 1900.",333,66.7,False,title_direct,LEBOURG,,,,Sec. XX
+BO0624_83935,22491,29,29,LEBOURG (ALBERT) Les Laveuses.,342,63.4,False,title_direct,LEBOURG,,,,
+BO0624_83935,22492,30,30,LEBOURG (ALBERT) Bords de la Seine.,352,69.2,False,title_direct,LEBOURG,,,,
+BO0624_83935,22493,31,31,LEBOURG (ALBERT) Vue de Hollande.,364,66.7,False,title_direct,LEBOURG,,,,
+BO0624_83935,22494,32,32,LEBOURG (ALBERT) — Vue du Pont-Neuf. Signé à gauche.,375,52.3,False,title_direct,LEBOURG,,,,
+BO0624_83935,22495,33,33,LEBOURG (ALBERT) 一 Un Village pres de Rouen. Signé à gauche.,387,63.4,False,title_direct,LEBOURG,,,,
+BO0624_83935,22496,34,35,LEBOURG (ALBERT) Le Canal. Signé et daté: 1898.,400,53.3,False,title_direct,LEBOURG,,,,Sec. XIX
+BO0624_83935,22497,35,36,LEBOURG (ALBERT) L'inondation. Signé à gauche et daté: 1891.,412,58.5,False,title_direct,LEBOURG,,,,Sec. XIX
+BO0624_83935,22498,36,37,LEBOURG (ALBERT) Route à travers champs. Signé à droite.,437,56.8,False,title_direct,LEBOURG,,,,
+BO0624_83935,22499,37,38,"LEBOURG (ALBERT) La Route de Bonnieres. Signé à gauche et date: Bonnieres,1895.",453,63.1,False,title_direct,LEBOURG,,,,Sec. XIX
+BO0624_83935,22500,38,39,LEBOURG (ALBERT) Le Port de Boulogne. Signé à droite.,461,55.9,False,title_direct,LEBOURG,,,,
+BO0624_83935,22501,39,40,LEBOURG (ALBERT) Route aux environs de Rouen. Signé à droite.,474,64.3,False,title_direct,LEBOURG,,,,
+BO0624_83935,22502,40,41,LEBOURG (ALBERT) Les Chalands. Signé à droite et daté: 1891.,494,58.5,False,title_direct,LEBOURG,,,,Sec. XIX
+BO0624_83935,22503,41,42,LEBOURG (ALBERT) Riviere a l'entree d'une ville. Signé à gauche.,502,66.7,False,title_direct,LEBOURG,,,,
+BO0624_83935,22504,42,43,LEBOURG (ALBERT) L'Allier a Pont-du-Chateau. Signé et daté: 1885.,517,60.5,False,title_direct,LEBOURG,,,,Sec. XIX
+BO0624_83935,22505,43,44,LEBOURG (ALBERT) Vue de Pont-du-Chateau. Signé à gauche.,531,59.5,False,title_direct,LEBOURG,,,,
+BO0624_83935,22506,44,45,LEBOURG (ALBERT) La Tombée du jour. Signé et daté: 1889.,543,47.1,False,title_direct,LEBOURG,,,,Sec. XIX
+BO0624_83935,22507,45,46,LEBOURG (ALBERT) Vue de Rouen. Signé à droite.,556,47.5,False,title_direct,LEBOURG,,,,
+BO0624_83935,22508,46,47,LEBOURG (ALBERT) Les Pontons. Signé à gauche.,572,43.6,False,title_direct,LEBOURG,,,,
+BO0624_83935,22509,47,48,"LEGROS (ALPHONSE) La Lecon de geographie. Signé en haut et à gauche.
+Vente Dalou, n 7.",584,54.8,False,title_direct,LEGROS,,,,
+BO0624_83935,22510,48,49,LEGROS (ALPHONSE) Portrait de l'artiste et du sculpteur Rodin. Signé à droite.,586,29.1,False,title_direct,LEGROS,,,,
+BO0624_83935,22511,49,50,LEPINE (STANISLAS) Le Calvaire.,589,57.1,False,title_direct,LEPINE,,,,
+BO0624_83935,22512,50,51,LEGROS (ALPHONSE) Buste de femme. Signé des initiales.,603,52.2,False,title_direct,LEGROS,,,,
+BO0624_83935,22513,51,52,LEMAITRE (DEUX PENDANTS) La Marchande de pain arabe. Signés à gauche.,611,57.4,False,title_direct,LEMAITRE,,,,
+BO0624_83935,22514,52,53,LEMAITRE (DEUX PENDANTS) Le Joueur de flute. Signés à gauche.,612,46.2,False,title_direct,LEMAITRE,,,,
+BO0624_83935,22515,53,54,LEPINE (STANISLAS) La Route du village. Signé à droite.,635,54.8,False,title_direct,LEPINE,,,,
+BO0624_83935,22516,54,55,"MEISSONIER (JEAN-LOUIS-ERNEST) Vue de Venise. Signé à gauche, du monogramme.",654,52.5,False,title_direct,MEISSONIER,,,,
+BO0624_83935,22517,55,56,MONET (CLAUDE) L'Hiver. Signé à droite.,663,49.0,False,title_direct,MONET,,,,
+BO0624_83935,22518,56,57,OLIVIER Porte de peche au bord de la Méditerranée.,683,43.9,False,title_direct,OLIVIER,,,,
+BO0624_83935,22519,57,58,"PISSARRO (CAMILLE) La Jardiniere. Dans le fond, des maisons rustiques entourees d'arbres. Signé à gauche et daté: 1892.",685,80.8,False,title_direct,PISSARRO,,,,Sec. XIX
+BO0624_83935,22520,58,59,REGOYOS (DE) La Promenade du soir.,692,77.8,False,title_direct,REGOYOS,,,,
+BO0624_83935,22521,59,60,RIBOT (THEODULE) Trois figures de femmes. Signé à gauche.,700,61.7,False,title_direct,RIBOT,,,,
+BO0624_83935,22522,60,61,ROUSSEAU (THEODORE) La Mare dans la foret.,713,70.0,False,title_direct,ROUSSEAU,,,,
+BO0624_83935,22523,61,62,SISLEY (ALFRED) —La Machine de Marly. Signé à gauche et daté: 88.,732,54.8,False,title_direct,SISLEY,,,,
+BO0624_83935,22524,62,63,VEUILLARD (E.) La Soupe.,741,62.1,False,title_direct,VEUILLARD,,,,
+BO0624_83935,22525,63,64,VEUILLARD (E.) Nature morte. Signé à droite.,745,48.1,False,title_direct,VEUILLARD,,,,
+BO0624_83935,22526,64,65,"VILLAIN Fleurs, fromage et jambon. Signé à gauche.",755,67.6,False,title_direct,VILLAIN,,,,
+BO0624_83935,751660,65,66,"VILLAIN Plat d'huitres, cotelettes et objets inanimes.",763,90.9,False,title_direct,VILLAIN,,OGGETTI VARI,,
+BO0624_83935,751665,66,67,ZIEM (FELIX) Environs de Venise. Signé à gauche.,774,58.1,False,title_direct,ZIEM,,,,
+BO0624_83935,751666,67,68,BARYE (ALFRED) Etudes de lions. Deux dessins au crayon noir dans un cadre.,795,73.9,False,title_direct,BARYE,,Dessins,,
+BO0624_83935,751667,68,69,BIDA (ALEXANDRE) Dessin pour illustration. Signé à droite.,801,61.5,False,title_direct,BIDA,,Dessins,,
+BO0624_83935,751672,69,70,BONINGTON (RICHARD PARKES La Famille au perroquet. Aquarelle signée des initiales.,819,53.2,False,title_direct,BONINGTON,,Aquarelles,,
+BO0624_83935,751739,70,71,BONVIN (FRANCOIS) La tricoteuse. Signé à droite et daté: 1891,832,54.8,False,title_direct,BONVIN,,,,Sec. XIX
+BO0624_83935,751740,71,72,CALS (ADOLPHE-FELIX) Paysan attable. Dessin au crayon noir et a l'estompe. Signé et daté: 1871.,842,73.6,False,title_direct,CALS,,Dessins,,Sec. XIX
+BO0624_83935,751741,72,73,"CALS (ADOLPHE-FELIX) - Vieille femme assise devant une fenetre. Dessin au crayon noir et a l'estompe, rehausse de blanc. Signé et daté: 1878.",852,69.3,False,title_direct,CALS,,Dessins,,Sec. XIX
+BO0624_83935,751742,73,74,CAMBON (CHARLES-ANTOINE) Decor des a Chevaliers du brouillard . Dessin au fusain.,860,82.2,False,title_direct,CAMBON,,Dessins,,
+BO0624_83935,751743,74,75,COROT (JEAN-BAPTISTE-CAMILLE) La Charrette. Dessin au fusain et a l'estompe. Signé à droite.,871,66.2,False,title_direct,COROT,,Dessins,,
+BO0624_83935,751744,75,76,DECAMPS (ALEXANDRE-GABRIEL) Le Fumeur turc. Dessin a la pierre d'Italie. Signe des initiales.,881,69.6,False,title_direct,DECAMPS,,Dessins,,
+BO0624_83935,751745,76,77,"HUARD (PIERRE) Paysanne assise. Dessin au crayon noir, rehausse de sanguine et de blanc. Signé à gauche.",889,71.1,False,title_direct,HUARD,,Dessins,,
+BO0624_83935,751746,77,78,"ISABEY (EUGENE) Bateaux de peche echoues sur une plage. Dessin au crayon noir,rehausse de blanc. Signé du monogramme.",899,67.8,False,title_direct,ISABEY,,Dessins,,
+BO0624_83935,751747,78,79,JACQUE (CHARLES) Patre et animaux devant une ferme. Dessin au crayon noir. Signe à droite.,916,57.9,False,title_direct,JACQUE,,Dessins,,
+BO0624_83935,751748,79,80,JONGKIND (JEAN-BERTHOLD) Une Rue de village. Aquarelle signée et datée: 57.,928,53.1,False,title_direct,JONGKIND,,Aquarelles,,
+BO0624_83935,751749,80,81,LEGROS (ALPHONSE) La Fillette à la poupée. Dessin au crayon noir. Signé et dedié: A mon ami Brandon.,938,70.3,False,title_direct,LEGROS,,Dessins,,
+BO0624_83935,751765,81,82,"LEPERE (V) Les Fortifications, a Grenelle. Aquarelle signée et datée:1903.",946,89.9,False,title_direct,LEPERE,,Aquarelles,,Sec. XX
+BO0624_83935,751766,82,83,MILCENDEAU (G.) Paysanne et son enfant. Pastel. Signé à gauche et daté: 1901.,955,48.4,False,title_direct,MILCENDEAU,,Pastel,,Sec. XX
+BO0624_83935,751767,83,84,MILCENDEAU (G.) Femmes d'Espagne. Pastel. Signé et daté: 1901.,961,48.8,False,title_direct,MILCENDEAU,,Pastel,,Sec. XX
+BO0624_83935,751768,84,85-89,"MONNIER (HENRI) Les Solliciteurs. Suite de cinq aquarelles signees, datees et dediees a Mene. Cette suite sera divisee.",985,67.1,False,title_direct,MONNIER,,Aquarelles,,
+BO0624_83935,751769,85,90,"PIGAL (EDME-JEAN) L'Avocat. Aquarelle. Signée et datée: Juin 1866, et dediee A mon vieux Carrier.",994,65.7,False,title_direct,PIGAL,,Aquarelles,,Sec. XIX
+BO0624_83935,751774,86,91,PIGAL (EDME-JEAN) La Cranioscopie du D Gall.,1006,75.8,False,title_direct,PIGAL,,,,
+BO0624_83935,751775,87,92,PIGAL (EDME-JEAN) La Consultation-du medecin.,1008,76.7,False,title_direct,PIGAL,,,,
+BO0624_83935,751776,88,93,PIGAL (EDME-JEAN) Le Bain de pieds. Trois aquarelles.,1010,50.0,False,title_direct,PIGAL,,Aquarelles,,
+BO0624_83935,751777,89,94,PIGAL (EDME-JEAN) La Perruque enlevee.,1018,56.7,False,title_direct,PIGAL,,,,
+BO0624_83935,751778,90,95,RIBOT (THEODULE) Bacchanales. Dessin au lavis d'encre de Chine. Signé à droite et daté: 1872.,1036,53.8,False,title_direct,RIBOT,,Dessins,,Sec. XIX
+BO0624_83935,751779,91,96,RODIN (AUGUSTE) Etude de femme. Dessin au crayon noir lave d'aquarelle. Signe a droite.,1047,78.5,False,title_direct,RODIN,,Dessins,,
+BO0624_83935,751780,92,97,ROUSSEAU (THEODORE) Arbres et rochers. Dessin au crayon noir.,1057,53.8,False,title_direct,ROUSSEAU,,Dessins,,
+BO0624_83935,751781,93,98,ROYBET (FERDINAND) Le Joueur d'echecs. Dessin au crayon noir.,1067,53.8,False,title_direct,ROYBET,,Dessins,,
+BO0624_83935,751782,94,99,ROYBET (FERDINAND) Un Musicien. Dessin a la plume.,1075,54.0,False,title_direct,ROYBET,,Dessins,,
+BO0624_83935,751783,95,100,"TROYON (CONSTANT) Bords de la Seine. Pastel. Signé en bas, à gauche: C. T.",1092,50.5,False,title_direct,TROYON,,Pastel,,
+BO0624_83935,751784,96,101,VIBERT (JULES-LOUIS) L'Apothicaire. Dessin a la plume et au lavis d'encre de Chine.,1102,73.6,False,title_direct,VIBERT,,Dessins,,
+BO0624_83935,751785,97,102,"Dessins et aquarelles par: BiDa, CicERI, FORTUNY, FROMENTIN, GAY, GRANDVILLE, LEGROS, MARLET, NUMA, TRAVIER, etc. Ce numero sera divisé.",1106,88.6,False,title_direct,LEGROS,,Dessins,,
+BO0624_83935,751786,98,103,"BOUCHER (FRANCOIS) Paris,1703-1770. Le Bain de la bergere. Dessin sur papier jaune, à la pierre d'Italie, rehausse de craie. Vente de Goncourt, n. 27.",1127,60.4,False,title_direct,BOUCHER,,Dessins,,Sec. XVIII
+BO0624_83935,751787,99,104,BOUCHER (Ecole de)  Composition allegorique. Dessus de porte.,1137,57.8,False,title_direct,BOUCHER,Scuola di F. Boucher,,,
+BO0624_83935,751788,100,105,"GOCHIN (CHARLES-NICOLAS) Paris,1715-1790. Que faites-vous? Il n'est pas Italien! C'est un Florentin... Scene d'illustration. Dessin a la sanguine. Signé et daté: 1772.",1158,54.0,False,title_direct,GOCHIN,,Dessins,,Sec. XVIII
+BO0624_83935,751789,101,106,"GOYA Y LUCIENTES (FRANCOIS) Aragon,1746-1828. Portrait du maitre. Vente Muhlbacher,1907, n°31.",1174,45.6,False,title_direct,GOYA Y LUCIENTES,,,,Sec. XVIII
+BO0624_83935,751790,102,107,"GREUZE (JEAN-BAPTISTE) Tournus,1725-1805. La Salutation. Dessin au crayon noir et a Pestompe, rehausse de sanguine.",1186,67.9,False,title_direct,GREUZE,,Dessins,,Sec. XVIII
+BO0624_83935,751791,103,108,"HUET (JEAN-BAPTISTE) Paris,1745-1811. La Route du marche. Dessin a la sanguine, rehausse de blanc. Signe et date : 1770.",1205,51.0,False,title_direct,HUET,,Dessins,,Sec. XVIII
+BO0624_83935,751792,104,109,"LANCRET (NICOLAS) Paris,1690-1743. Feuille d'etudes. Dessin a la sanguine. Vente Defer-Dumesnil, n° 167.",1229,42.6,False,title_direct,LANCRET,,Dessins,,Sec. XVIII
+BO0624_83935,751807,105,110,"LENOIR (SIMON-BERNARD) Paris,1729-1789. Portrait d'un officier. Pastel, signé à droite et daté: 1766.",1240,48.4,False,title_direct,LENOIR,,Pastel,,Sec. XVIII
+BO0624_83935,751808,106,111,"MEISSONNIER (JUSTE-AURELE) Ecole francaise, XVIIIe siecle. Projet d'un grand chandelier pour le Roy. Dessin au crayon noir,a la plume et a lencre de Chine,lave d'une teinte jaune. Ila ete mis au carreau. Grave dans l'oeuvre de Meissonnier sous le titre:Projet dun grand chandelier pour le Roy. A figure a l'Exposition de l'Ecole des Beaux-Arts, en 1879 sous le n. 495.",1264,51.1,False,title_direct,JUSTE,,CANDELABRI,,Sec. XVIII
+BO0624_83935,751810,107,112,"MOREAU LE JEUNE (JEAN-MICHEL) Paris,1741-1814. L'Enlevement des Sabines. Dessin au lavis d'encre de Chine et de bistre.",1279,56.6,False,title_direct,MOREAU LE JEUNE,,Dessins,,Sec. XVIII
+BO0624_83935,751811,108,113,"PATER (JEAN-BAPTISTE) Valenciennes,1696-1736. Jeune femme assise.",1288,53.0,False,title_direct,PATER,,,,Sec. XVIII
+BO0624_83935,751812,109,114,"PRUD'HON (PIERRE-PAUL) Cluny,1758-1823. Modele du bras de fauteuil, pour lameu- blement de lImperatrice Marie-Louise. Dessin a la pierre d'Italie, sur papier jaunatre. Grave par Jules de Goncourt. ll porte la marque de M. His de la Salle, qui avait fait un echange avec Blaisot. Vente de Goncourt,n°243.",1312,45.7,False,title_direct,PRUD'HON,,SCOMPARTI,,Sec. XVIII
+BO0624_83935,751813,110,115,PRUD'HON (PIERRE-PAUL) Portrait de l'Imperatrice Josephine. Etude. Dessin au crayon noir et a l'estompe.,1327,53.3,False,title_direct,PRUD'HON,,Dessins,,
+BO0624_83935,751814,111,116,"ROBERT (HUBERT) Paris,1733-1806. Cour de ferme. Dessin a la sanguine, avec lavis de bistre et traits de plume.",1344,73.2,False,title_direct,ROBERT,,Dessins,,Sec. XVIII
+BO0624_83935,751815,112,117,"SAINT-AUBIN (GABRIEL DE) Paris,1724-1780. Etudes de femmes. Dessin a la pierre d'Italie.",1356,49.1,False,title_direct,SAINT-AUBIN,,Dessins,,Sec. XVIII
+BO0624_83935,751818,113,118-119,SAINT-AUBIN (GABRIEL DE) Deux croquis sur la mort de Montcalm. Dessins au lavis d'encre de Chine. Signes et dates : 1779.,1364,77.1,False,title_direct,SAINT-AUBIN,,Dessins,,Sec. XVIII
+BO0624_83935,751819,114,120,"SAINT-AUBIN (GABRIEL DE) Vitellius Germanicus. On lit en marge du dessin une longue inscription de l'artiste et la date: 27mai 1766. Dessin a la sanguine et au crayon noir avee lavis de bistre. Signe a gauche, du",1375,56.4,False,title_direct,SAINT-AUBIN,,Dessins,,Sec. XVIII
+BO0624_83935,751821,115,121,"SCHENEAU (JEAN-ELEAZAR) Schenau,1745-1807. La Partie de cartes. 
+Dessin au lavis d'enere de Chine et d'aquarelle. Cadre en bois sculpte.",1400,53.4,False,title_direct,SCHENEAU,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83935,751822,116,122,"TOUZE (JACQUES) Ecole francaise, XVIIIe siecle. (DEUX PENDANTS)
+Le Montreur de Marionnettes.",1414,48.2,False,title_direct,JACQUE,,,,Sec. XVIII
+BO0624_83935,751824,117,123,"TOUZE (JACQUES) Ecole francaise, XVIIIe siecle. (DEUX PENDANTS) Le Montreur de Singes. Dessins a la pierre d'Italie.",1435,42.9,False,title_direct,JACQUE,,Dessins,,Sec. XVIII
+BO0624_83935,751825,118,124,"TRINQUESSE (LOUIS)  Eccole francaise, XVIIIe siècle. Portrait de l'artiste.
+Dessin de forme ronde, a la sanguine. Signé: L.-R. Trinquesse, par lui-meme, en 1794, An II.",1439,47.0,False,title_direct,TRINQUESSE,,Dessins,,Sec. XVIII
+BO0624_83935,751826,119,125,"TRINQUESSE (LOUIS) Jeune femme assise dans un interieur, les pieds sur un tabouret de paille. Dessin a la sanguine. 
+Collection de Goncourt, n. 321.",1447,67.9,False,title_direct,TRINQUESSE,,ARREDAMENTI,,
+BO0624_83935,751828,120,126,"VAN LOO (CARLE) Nice,1705-1765. Jeune femme assise,tenant un devidoir. Dessin au crayon noir rehausse de blanc sur papier bleu.",1465,62.1,False,title_direct,VAN LOO,,Dessins,,Sec. XVIII
+BO0624_83935,751829,121,127,VAN LOO (CARLE) Portrait d’'un architecte. Dessin au crayon noir rehausse de blanc sur papier bleu.,1474,73.8,False,title_direct,VAN LOO,,Dessins,,
+BO0624_83935,751830,122,128,VAN LOO (CARLE) Portrait de femme. Dessin au crayon noir sur papier bleu. Signe a droite.,1486,61.2,False,title_direct,VAN LOO,,Dessins,,
+BO0624_83935,751832,123,129,ECOLE FRANCAISE (XVIIIe siecle) Les Amateurs de whist.,1498,57.9,False,title_direct,,ECOLE FRANCAISE,,,

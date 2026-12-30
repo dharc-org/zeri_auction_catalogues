@@ -1,5 +1,16 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_50119,253844,1,I,La Vierge et l'Enfant.,9,97.7,False,positional,SANDRO BOTTICELLI,,,,
+BO0624_50119,253844,1,I,SANDRO BOTTICELLI (1444-1510). La Vierge et l'Enfant.,7,71.1,False,title_direct,SANDRO BOTTICELLI,,,,Sec. XV
 BO0624_50119,253845,2,II,"La Vierge,l'Enfant et le epetit saint Jean.",25,96.6,False,positional,FILIPPINO LIPPI,,,,
-BO0624_50119,253846,3,I,L'Adoration des Bergers.,38,95.8,False,positional,LORENZO LOTTO,,,,
-BO0624_50119,253847,4,I,V L'Adoration des Bergers.,50,98.0,False,positional,MATTEO DI GIOVANNI,,,,
+BO0624_50119,253846,3,III,FILIPPINO LIPPI. (1457—1504) L'Adoration des Bergers.,38,67.6,False,title_direct,FILIPPINO LIPPI,,,,Sec. XV
+BO0624_50119,253847,4,IV,"MATTEO DI GIOVANNI. (Sienne, XVe siecle). L'Adoration des Bergers.",50,60.5,False,title_direct,MATTEO DI GIOVANNI,,,,Sec. XV
+BO0624_50119,742491,5,V,MAITRE DE FERRARE VERS 1500. Le Calvaire.,64,81.8,False,title_direct,,MAITRE DE FERRARE VERS 1500,,,Sec. XVI
+BO0624_50119,742492,6,VI,MAITRE FRANCAIS DU XVe SIECLE. Portrait d'une dame noble,71,69.0,False,title_direct,,MAITRE FRANCAIS DU XVe SIECLE,,,Sec. XV
+BO0624_50119,742493,7,VII,REMBRANDT. (1606-1667). La Resurrection de Lazare.,97,71.2,False,title_direct,REMBRANDT,,,,Sec. XVII
+BO0624_50119,742494,8,VIII,A.VICTORIJNS. (Milieu du XVIle siecle). L'Ecole Villageoise.,109,60.8,False,title_direct,A.VICTORIJNS,,,,
+BO0624_50119,742495,9,IX,BECCAFUMI (DOMENICO DI PACE) -Quintus Curtius.Un cavalier agauche et deux femmes a droite.,118,98.3,False,none,,,,,
+BO0624_50119,742496,10,X,"MAITRE ANONYME. Le Songe du grand échan son. Le grand echanson explique son reve a deux personnages, dont l'un est assis sur son lit, les fers aux pieds.",122,99.3,False,none,,,,,
+BO0624_50119,742497,11,XI,MAITRE FLORENTIN DU XVe SIECLE (COPIE D'APRES)-L'Annonciation.,130,95.2,False,none,,Scuola Fiorentina,,,Sec. XV
+BO0624_50119,742498,12,XII,"G. V. PANNINI. Pyramide de Cestius. Dans les ruines d'un temple romain anime de plusieurs figures,la statue d'Hercule se dresse au milieu tandis qu'au lointain une pyramide se profile contre le ciel bleu. Signe et date 1744.",134,94.5,False,none,PANNINI GIOVANNI PAOLO,,,,Sec. XVIII
+BO0624_50119,742499,13,XIII,"FRANCESCO RIBALTA. Saint Francois d'Assise stygmatise,en extase,lesyeux leves vers le ciel.",140,97.3,False,none,,,,,
+BO0624_50119,742500,14,XIV,LUCA SIGNORELLI-Saint Jean Baptiste.-Vu de profil tourne vers la gauche. l est vetu d'une tunique rouge. Un fond de paysage avec une riviere et des collines. Collection Oppolzer.,144,92.7,False,none,,,,COLLEZIONE EGON RITTER VON OPPOLZER,
+BO0624_50119,742501,15,XV,"BELLANO. La Vierge et l'Enfant entourees d'Anges. La Vierge au nimbe d'or tient sur son bras gauche lEnfant, qui presse sa joue contre la sienne.",150,98.9,False,none,,,,,

@@ -1,28 +1,252 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_83654,702039,1,1825,1897,63,61.5,False,positional,Eugene Boudin,,,,Sec. XIX
-BO0624_83654,702040,2,1810,1880,133,61.5,False,positional,Adolphe-Felix Cals,Scuola di Monaco,,,Sec. XIX
-BO0624_83654,702041,3,I,"nterieur de Cour,a Honfleur.",229,98.2,False,positional,CALS,,,,
-BO0624_83654,702042,4,I,"l est assis, de trois quarts a droite, les mains sappuyant aux genoux,la tete penchee en avant,le front cache par le rebord du large chapeau de marin. Il dort. A gauche, sur un fut, son écuelle de soupe;a droite, au fond, la fenetre ouverte, par ou lui viennent le vent du large et la chanson des reves. Sur le rebord de la fenetre, un chat sommeille egalement.",334,99.9,False,positional,CALS,,,,
-BO0624_83654,702043,5,I,"l est assis, vu presque de face, coiffe d'un bonnet de coton, vetu d'une blouse bleue; de la main gauche, il s'appuie a son baton.",516,99.6,False,positional,CALS,,,,
-BO0624_83654,702044,6,4,## CALS,521,100.0,False,title_direct,CALS,,,,
-BO0624_83654,702045,7,1796,1875,898,61.5,False,positional,Camille Corot,,,,Sec. XIX
-BO0624_83654,702046,8,I,"l semble qu'on ait tout dit au sujet de Corot, et que l'eloge a l'adresse de son genie soit une superfetation. Pourtant il y a,dans l'euvre si considerable du maitre,des morceaux auxquels on n'accorde pas assez d'attention,cette attention etant tout entiere absorbee,chez la majeure partie du public, par les paysages qui ont etabli la gloire du peintre, apres lui avoir valu tous les sarcasmes; ce sont les morceaux de la premiere epoque, correspondant aux voyages en Italie, et",900,99.9,False,none,COROT JEAN-BAPTISTE-CAMILLE,,,,
-BO0624_83654,702047,9,I,"ci, c'est un moine qu'il presente sous une lumiere telle qu'elle joue sur les plis de la bure;la,ce sont des etudes de femmes assises, debout, accoudees, en costumes d'Italiennes ou de Grecques; dans l'expression du regard, dans le signe frissonnant des levres, dans le geste du bras et de la main, dans le penche du torse, c'est toute la vie qui est traduite, la vie intime, la vie refechie qui trahit ce quelle ne dit pas par des mots, la vie affirmee par des nuances; et il s'en degage, pour ceux qui etudieront ces ceuvres dans la collection du Comte Armand Doria, que Corot,avec son eil fin,plein de spirituelle bonhomie,etait, en meme temps qu'un magnifique ecouteur de choses,un grand liseur d'ames. Lui qui se vantait avec raison de ne pas faire le portrait d'un arbre, il etait, devant une figure humaine qui se presentait a lui, extremement portraitiste,et, dans toutes les ceuvres de cette categorie,on releve la meme audace de verite,la meme cranerie de touche,le meme eclat harmonieux,les memes trouvailles heureuses,les memes secrets d'informations psychologiques qui nous etonnent et nous ravissent.",924,100.0,False,none,COROT JEAN-BAPTISTE-CAMILLE,,,COLLEZIONE ARMAND DORIA,
-BO0624_83654,702048,10,I,talienne.,990,94.1,False,positional,COROT,,,,
-BO0624_83654,702049,11,I,"l est debout, presque de face,vu jusqu'a mi-jambes,vetu de bure, le visage au teint anime, a la barbe blonde, encapu- chonne, un chapelet passe a la corde qui lui sert de ceinture.",1095,99.7,False,positional,COROT,,,,
-BO0624_83654,702050,12,I,talienne portant une cruche.,1431,98.2,False,positional,COROT,,,,
-BO0624_83654,702051,13,16,N,1494,50.0,False,title_direct,BOUDIN,Scuola di Nicolas Poussin,,,
-BO0624_83654,702052,14,I,"l est vetu d'une peau de mouton bordee de rouge, d'un gilet rouge, d'une culotte brune; les jambes sont prises dans des manieres de guetres, les pieds chausses de lourds brodequins.",1639,99.7,False,positional,COROT,,,,
-BO0624_83654,702053,15,I,"l est assis,de profl a gauche,vetu de bure, les pieds dans des sabots.",2154,99.3,False,positional,DANTAN,,,,
-BO0624_83654,702054,16,I,"l tient un livre ouvert de la main gauche, et le lit, tandis que, de la main droite, il appuie sur la cuisse gauche deux bouquins a reliure rouge.",2156,99.6,False,none,,,,,
-BO0624_83654,702055,17,I,"l est renverse,navrant,navre,calamiteux,dans sonfauteuil, es mains a demi crispees aux accoudoirs,la chemise ouverte, la tete prise dans un bonnet a ruban bleu,la bouche beante,les paupieres tombantes. Pres de lui, a droite, une table sur laquelle s'accumulent les remedes impuissants.",2266,99.8,False,positional,DAUMIER,,,,
-BO0624_83654,702056,18,I,"ls sont en train de presenter sur l'enclume un morceau de fer rouge, qu'ils battent a grands coups de masses. Au fond, le fourneau a soufflet.Au fond egalement, a gauche et dans l'ombre, un quatrieme forgeron, debout, la main droite a la hanche, les regarde.",2374,99.8,False,positional,DAUMIER,,,,
-BO0624_83654,702057,19,I,ncredulite de saint Thomas.,2438,98.1,False,positional,DELACROIX,,,,
-BO0624_83654,702058,20,I,"l est assis et songe,le front dans la main; derriere lui, des formes de femmes s'évoquent, l'une dansant,l'autre jouant du tambour de basque, d'autres adressant au nuage qui passe le regard attendri des ames inquietes,et c'est un reve exquis de chairs frissonnantes, de passion elevee,un poeme vivant de la beaute haussee jusqu'a l'ideal,un regard humain ouvert sur le royaume de l'infini.",2527,99.9,False,positional,FANTIN-LATOUR,,,,
-BO0624_83654,702059,21,1748,1828,2728,61.5,False,positional,Johann-Barthold Jongkind,,,,Sec. XIX
-BO0624_83654,702060,22,1822,18j1,3154,66.7,False,positional,LEPINE,,,,
-BO0624_83654,702061,23,I,"l ne faut donc attribuer l'action de Jongkind sur lart de ses contemporains qu'a la tres rare puissance de son talent,a son originalite qui eclate aussi precise dans ses dessins et ses aquarelles,que dans ses peintures.",3450,47.8,False,positional,PISSARRO,,STAMPE E INCISIONI,,
-BO0624_83654,702062,24,I,"ly a, dans cette chair de dix-huit ans, des frissons de seve et des clartes de reve.",3546,99.4,False,positional,RENOIR,,,,
-BO0624_83654,702063,25,I,'azur est voile par des vapeurs torrides.,3734,97.5,False,positional,ROUSSEAU,,,,
-BO0624_83654,702064,26,I,"l aime les horizons étendus, les longues portees de regard par dela les champs et les prairies, au-dessus des collines, dont l'epaule s'offre complaisante a soutenir la voute du ciel; et il aime la melancolie des automnes aux arbres revetus de leurs frondaisons, aux branches ou ne pesent plus les nids, et la tristesse des hivers, ou le soleil, quand il se montre, semble un sourire ironique et froid sur la detresse des choses.",4011,99.9,False,positional,Victor Vignon,,,,
-BO0624_83654,702065,27,I,"'unique rue du village, aux maisons coiffees de tuiles.",4278,98.1,False,positional,VIGNON,,,,
+BO0624_83654,702039,1,1,BARYE (ANTONIN LOUIS). Biches au repos. Vente Barye.,11,48.4,False,title_direct,BARYE,,,,
+BO0624_83654,702040,2,2,"BARYE (ANTONIN LOUIS). George d'Apresmont, Foret de Fontainebleu.  Vente Barye.",27,67.9,False,title_direct,BARYE,,,,
+BO0624_83654,702041,3,3,BERCHERE (NARCISSE). Cotes de Syrie.,42,60.9,False,title_direct,BERCHERE,,,,
+BO0624_83654,702042,4,4,BERCHERE (NARCISSE). Le Nil.,48,50.0,False,title_direct,BERCHERE,,,,
+BO0624_83654,702043,5,5,BOUDIN (EUGENE). La sortie du port a Honfleur.,78,80.0,False,title_direct,BOUDIN,,,,
+BO0624_83654,702044,6,6,BOUDIN (EUGENE). Coup de vent.,93,63.2,False,title_direct,BOUDIN,,,,
+BO0624_83654,702045,7,7,BOULARD (AUGUSTE). Un Grain.,110,50.0,False,title_direct,BOULARD,,,,
+BO0624_83654,702046,8,8,BOULARD (AUGUSTE). Mer demontee. Panneau.,124,50.0,False,title_direct,BOULARD,,PANNELLI,,
+BO0624_83654,702047,9,9,"CALS (ADOLPHE-FELIX). L'Anxiete. Signe a gauche, en bas : Cals. Honfleur, 1877.",220,73.4,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,702048,10,10,"CALS (ADOLPHE-FELIX).  Interieur de Cour,a Honfleur. 1872.",229,70.0,False,title_direct,CALS,,ARREDAMENTI,,Sec. XIX
+BO0624_83654,702049,11,11,CALS (ADOLPHE-FELIX). La Veillee. 1872,244,55.3,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,702050,12,12,CALS (ADOLPHE-FELIX). Ferme normande.,266,59.6,False,title_direct,CALS,,,,
+BO0624_83654,702051,13,13,CALS (ADOLPHE-FELIX). La mere Barberye (1869).,287,68.9,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,702052,14,14,CALS (ADOLPHE-FELIX). Cueillette des pommes. 1876.,305,63.6,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,702053,15,15,CALS (ADOLPHE-FELIX). A la fenetre.,314,59.1,False,title_direct,CALS,,,,
+BO0624_83654,702054,16,16,(ADOLPHE-FELIX). Le pere Louvel. 1872.,332,59.6,False,positional,CALS,,,,Sec. XIX
+BO0624_83654,702055,17,17,CALS (ADOLPHE-FELIX). Chalands au bord d'un canal. 1859.,345,69.2,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,702056,18,18,CALS (ADOLPHE-FELIX). Tete de paysanne. 1874.,361,57.1,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,702057,19,19,CALS (ADOLPHE-FELIX). Tete de jeune fille. 1872.,374,61.3,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,702058,20,20,CALS (ADOLPHE-FELIX). Tete de jeune femme. 1878.,384,46.4,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,702059,21,21,CALS (ADOLPHE-FELIX). Tete de jeune femme. 1878.,388,61.3,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,702060,22,22,CALS (ADOLPHE-FELIX). Falaise pres le Puys (Environs de Dieppe). 1862.,419,76.5,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,702061,23,23,CALS (ADOLPHE-FELIX). Vue prise pres de Puys (Environs de Dieppe). 160.,436,78.1,False,title_direct,CALS,,,,
+BO0624_83654,702062,24,24,CALS (ADOLPHE-FELIX). Tete de femme. 1877.,446,52.0,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,702063,25,25,"CALS (ADOLPHE-FELIX). Tete de jeune fille. Cals. Honfleur, 1872.",471,63.3,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,702064,26,26,CALS (ADOLPHE-FELIX). L'Enfant a la pomme.,481,66.7,False,title_direct,CALS,,,,
+BO0624_83654,702065,27,27,"CALS (ADOLPHE-FELIX). Le vieux Marin,1872.",500,53.8,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,750605,28,28,CALS (ADOLPHE-FELIX). Octogenaire.,510,60.5,False,title_direct,CALS,,,,
+BO0624_83654,750606,29,29,CALS (ADOLPHE-FELIX). Rue de Honfleur. 1872.,533,59.5,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,751354,30,30,CALS (ADOLPHE-FELIX). Port de Honfleur. 1878.,551,57.5,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,751355,31,31,CALS (ADOLPHE-FELIX). Jeune Mere et son enfant.,560,71.6,False,title_direct,CALS,,,,
+BO0624_83654,751357,32,32,"CALS (ADOLPHE-FELIX). Lavoir au Butin, Honfleur. 1877.",576,64.9,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,751358,33,33,CALS (ADOLPHE-FELIX). La petite Idiote. 1875.,591,57.1,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,751359,34,34,CALS (ADOLPHE-FELIX). Tete de femme. 1876.,601,52.0,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,751360,35,35,CALS (ADOLPHE-FELIX). Tete de a Claudine. 1876.,618,60.0,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,751363,36,36,CALS (ADOLPHE-FELIX). Tete de vieux marin. 1875.,632,61.3,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,751364,37,37,"CALS (ADOLPHE-FELIX). Foret de Compiegne, Chemin d'Orrouy. 1859.",646,73.9,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,751365,38,38,CALS (ADOLPHE-FELIX) Paysage normand,659,61.2,False,title_direct,CALS,,,,
+BO0624_83654,751366,39,39,## CALS (ADOLPHE-FELIX). Saint-Simeon. 1879.,669,53.1,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,751367,40,40,"CALS (ADOLPHE-FELIX). Entree du Grand Trou, a Grlocourt (Oise). 1865.",688,75.5,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,751368,41,41,"CALS (ADOLPHE-FELIX). Maison Messerat, aux Eluats. 1863.",706,68.4,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,751369,42,42,CALS (ADOLPHE-FELIX). Femme au sein. 1875.,729,52.2,False,title_direct,CALS,,,,Sec. XIX
+BO0624_83654,751370,43,43,CARPEAUX (JEAN-BAPTISTE). Le Pont Soleno.,739,54.9,False,title_direct,CARPEAUX,,,,
+BO0624_83654,751371,44,44,CARPEAUX (JEAN-BAPTISTE). Ponte Milvio.,750,54.2,False,title_direct,CARPEAUX,,,,
+BO0624_83654,751372,45,45,CEZANNE. La Neige fondante (Etude de la foret de Fontainebleau). Collection Choquet.,770,79.4,False,title_direct,CEZANNE,,,,
+BO0624_83654,751373,46,46,COLIN (GUSTAVE). Courses de Novillos (Jeunes taureaux).,806,83.3,False,title_direct,COLIN,,,,
+BO0624_83654,751374,47,47,COLIN (GUSTAVE). Cabaret en Navarre.,827,72.0,False,title_direct,COLIN,,,,
+BO0624_83654,751375,48,48,"COLIN (GUSTAVE). La Scarpe canalise, pres d'Arras.",842,81.6,False,title_direct,COLIN,,,,
+BO0624_83654,751376,49,49,"COLIN (GUSTAVE). Un soir a Lezo, Guipuscoa (Pays basque).",860,83.7,False,title_direct,COLIN,,,,
+BO0624_83654,751605,50,50,COLIN (GUSTAVE). Honfleur.,873,53.3,False,title_direct,COLIN,,,,
+BO0624_83654,751606,51,51,COLIN (GUSTAVE) Une Course de taureaux.,887,75.9,False,title_direct,COLIN,,,,
+BO0624_83654,751608,52,52,COROT (CAMILLE). Le Moulin d'Etretat.,931,73.1,False,title_direct,COROT,,,,
+BO0624_83654,751610,53,53,COROT (CAMILLE). Petite ferme en Bretagne.,956,77.4,False,title_direct,COROT,,,,
+BO0624_83654,751615,54,54,COROT (CAMILLE) Nymphes sortant du bain.,971,76.7,False,title_direct,COROT,,,,
+BO0624_83654,751617,55,55,COROT (CAMILLE). Italienne.,990,56.2,False,title_direct,COROT,,,,
+BO0624_83654,751620,56,56,COROT (CAMILLE). Plage du Treport.,1009,69.6,False,title_direct,COROT,,,,
+BO0624_83654,751629,57,57,COROT (CAMILLE). La jeune Grecque.,1028,69.6,False,title_direct,COROT,,,,
+BO0624_83654,751630,58,58,COROT (CAMILLE). Ville et Lac de Come.,1047,74.1,False,title_direct,COROT,,,,
+BO0624_83654,751631,59,59,COROT (CAMILLE). Lac en Italie.,1072,60.0,False,title_direct,COROT,,,,
+BO0624_83654,751632,60,60,"COROT (CAMILLE). Le Moine (1855-186o). Vente Corot, n 119.",1093,52.9,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751641,61,61,"COROT (CAMILLE) Chemin, pres Quimper.",1116,73.1,False,title_direct,COROT,,,,
+BO0624_83654,751642,62,62,COROT (CAMILLE) La vieille Fileuse. Vente Charles Blanc.,1143,53.5,False,title_direct,COROT,,,,
+BO0624_83654,751643,63,63,"COROT (CAMILLE). Le Colisee, a Rome.",1150,70.8,False,title_direct,COROT,,,,
+BO0624_83654,751644,64,64,COROT (CAMILLE). Le quai des Celestins.,1167,75.0,False,title_direct,COROT,,,,
+BO0624_83654,751646,65,65,"COROT (CAMILLE). Narni,Ruines pres d’un aqueduc (1822-1824).",1186,85.1,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751648,66,66,"COROT (CAMILLE) Papigno, Soleil couchant (1825-1828).",1204,82.5,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751655,67,67,"COROT (CAMILLE). Geneve, le Petit-Saleve. Vente Corot,n°123.",1227,57.9,False,title_direct,COROT,,,,
+BO0624_83654,751656,68,68,"COROT (CAMILLE). Environs d'Arras, la Scarpe a Blangy. Vente Corot.",1245,72.9,False,title_direct,COROT,,,,
+BO0624_83654,751657,69,69,## COROT (CAMILLE). Les Fabriques de Papigno (1825-1828).Vente Corot.,1266,72.3,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751659,70,70,COROT (CAMILLE). Orleans.,1282,50.0,False,title_direct,COROT,,,,
+BO0624_83654,751661,71,71,COROT (CAMILLE) Chateau de Pau.,1301,66.7,False,title_direct,COROT,,,,
+BO0624_83654,751662,72,72,COROT (CAMILLE). La Colonne Trajane.,1317,72.0,False,title_direct,COROT,,,,
+BO0624_83654,751663,73,73,COROT (CAMILLE). Village dans la montagne.,1334,77.4,False,title_direct,COROT,,,,
+BO0624_83654,751664,74,74,COROT (CAMILLE) Campagne de Rome. Vente Corot.,1354,51.7,False,title_direct,COROT,,,,
+BO0624_83654,751668,75,75,"COROT (CAMILLE), Un Haleur (Etude).",1371,68.2,False,title_direct,COROT,,,,
+BO0624_83654,751669,76,76,COROT (CAMILLE).  Foret de Fontainebleau.,1385,75.9,False,title_direct,COROT,,,,
+BO0624_83654,751674,77,77,"COROT(CAMILLE) A Marino, pres Albano (1827-1828). Vente Corot, n 279.",1400,65.2,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751675,78,78,COROT (CAMILLE) Civita Castellana (1825).,1416,72.4,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751676,79,79,COROT (CAMILLE) Italienne portant une cruche.,1431,80.0,False,title_direct,COROT,,,,
+BO0624_83654,751677,80,80,COROT (CAMILLE). Hollande (Marine).,1449,68.2,False,title_direct,COROT,,,,
+BO0624_83654,751680,81,81,COROT (CAMILLE) Pise.,1462,56.0,False,title_direct,COROT,,,,
+BO0624_83654,751681,82,82,COROT (CAMILLE). Chemin creux.,1480,63.2,False,title_direct,COROT,,,,
+BO0624_83654,751682,83,83,"COROT (CAMILLE). Villa Borghese (1825-1828). Vente Corot,n 30.",1496,60.8,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751683,84,84,COROT (CAMILLE). Un Berger.,1509,56.2,False,title_direct,COROT,,,,
+BO0624_83654,751684,85,85,COROT (CAMILLE). Vue prise au Pre-Saint-Gervais (Seine).,1525,83.7,False,title_direct,COROT,,,,
+BO0624_83654,751685,86,86,"COROT (CAMILLE) Civita Castellana, Rochers (1825-1828). Vente Corot, n 31.",1538,69.3,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751686,87,87,COROT (CAMILLE). Paysage italien.,1552,68.2,False,title_direct,COROT,,,,
+BO0624_83654,751704,88,88,"COROT(CAMILLE) Montagne, a Civita Castellana (Campagne romaine).Vente Corot,n. 14.",1567,72.7,False,title_direct,COROT,Scuola Romana,,,
+BO0624_83654,751707,89,89,"COROT(CAMILLE) Montagne, a Civita Castellana (Campagne romaine).Vente Corot,n. 14.",1569,40.7,False,title_direct,COROT,Scuola Romana,,,
+BO0624_83654,751708,90,90,COROT(CAMILLE). Villa Medicis.,1600,65.0,False,title_direct,COROT,,,,
+BO0624_83654,751709,91,91,COROT(CAMILLE). Chemin tournant en Foret.,1618,77.4,False,title_direct,COROT,,,,
+BO0624_83654,751710,92,92,COROT(CAMILLE). Jeune Patre.,1635,61.1,False,title_direct,COROT,,,,
+BO0624_83654,751711,93,93,"COROT (CAMILLE). Environs de Rome, Aqueduc de Claude.",1653,82.9,False,title_direct,COROT,,,,
+BO0624_83654,751716,94,94,COROT (CAMILLE) Les Rochers rouges.,1676,72.0,False,title_direct,COROT,,,,
+BO0624_83654,751717,95,95,COROT (CAMILLE). Village de Picardie.,1696,73.1,False,title_direct,COROT,,,,
+BO0624_83654,751864,96,96,"COROT (CAMILLE) Village de Picardie. Vente Corot, n 328.",1723,56.5,False,title_direct,COROT,,,,
+BO0624_83654,751865,97,97,"COROT (CAMILLE) Rochers en Auvergne (1829-1840). Vente Corot,n 340.",1735,62.9,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751866,98,98,COROT (CAMILLE). Vue prise au Pre-Saint-Gervais (Seine).,1750,83.7,False,title_direct,COROT,,,,
+BO0624_83654,751870,99,99,"COROT (CAMILLE) Lausanne. Vente Corot, n. 231.",1772,57.1,False,title_direct,COROT,,,,
+BO0624_83654,751871,100,100,"COROT(CAMILLE). La Basilique de Constantin. Vente Corot, n°282.",1779,61.9,False,title_direct,COROT,,,,
+BO0624_83654,751905,101,101,"COROT(CAMILLE). Cascade pres Tivoli (1843).Vente Corot,n° 101.",1799,60.0,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751906,102,102,"COROT (CAMILLE). Les Rochers verts (1825-1828). Vente Corot, n. 277.",1814,62.8,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751907,103,103,"COROT (CAMILLE). La Nuit (1861-1869). Vente posthume de Corot, n 440.",1846,64.4,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751908,104,104,"COROT (CAMILLE) N°104. Montagnes d'Auvergne (1841-1842). Vente Corot,n 363.",1853,61.2,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751909,105,105,"COROT (CAMILLE). En Auvergne (1844-1853). Vente Corot,n 395.",1869,56.8,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751910,106,106,COROT (CAMILLE). Rochers gris.,1884,63.2,False,title_direct,COROT,,,,
+BO0624_83654,751911,107,107,"COROT (CAMILLE). Campagne de Rome (1825-1828). Vente Corot, n 309.",1898,61.9,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751913,108,108,"COROT (CAMILLE). Pierrefonds, au pied du chateau (1829-1840). Vente Corot, n. 329.",1915,71.4,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751914,109,109,"COROT(CAMILLE) Montagnes de l'Auvergne (1844-1853). Vente Corot, n 394.",1925,43.6,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751916,110,110,"COROT(CAMILLE) Montagnes de l'Auvergne (1844-1853). Vente Corot, n 394.",1948,67.3,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751917,111,111,"COROT (CAMILLE). Le Colisee a travers une arche. Vente Corot, n 66.",1966,65.9,False,title_direct,COROT,,,,
+BO0624_83654,751918,112,112,COROT (CAMILLE). Sous bois.,1979,56.2,False,title_direct,COROT,,OGGETTI IN LEGNO,,
+BO0624_83654,751919,113,113,COROT (CAMILLE). Le Facteur.,1999,58.8,False,title_direct,COROT,,,,
+BO0624_83654,751996,114,114,"COROT(CAMILLE)Au lac d''Albano, Rochers verdoyants (1825-1828). Vente Corot, n. 302.",2012,73.3,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751997,115,115,"COROT (CAMILLE). A Civita Castellana (1825-1828).Vente Corot, n 264.",2030,64.4,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751998,116,116,"COROT (CAMILLE) Un Arbre (1823-1824). Vente Corot,n° 246.",2043,52.9,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,751999,117,117,"COROT (CAMILLE). Mare dans la Foret (1861-1869). Vente Corot, n. 465",2061,63.6,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,752000,118,118,"COROT (CAMILLE). A Tivoli, villa d'Este. Vente Corot, n 364.",2076,56.8,False,title_direct,COROT,,,,
+BO0624_83654,752002,119,119,"COROT (CAMILLE) Rochers a Papigno (1825-1829). Vente Corot,n 285.",2092,62.8,False,title_direct,COROT,,,,Sec. XIX
+BO0624_83654,752003,120,120,"COROT (CAMILLE). Les Cheminees (1822). Vente Corot, n°226.",2109,52.9,False,title_direct,COROT,,CAMINI,,Sec. XIX
+BO0624_83654,752005,121,121,"COURBET (GUSTAVE).Le Puits noir (Doubs). Vente Mazaroz-Ribalier,1890,n°23",2131,60.0,False,title_direct,COURBET,,,,Sec. XIX
+BO0624_83654,752006,122,122,"COURBET (GUSTAVE). Pierre druidique, Soleil couchant.",2139,80.0,False,title_direct,COURBET,,,,
+BO0624_83654,752007,123,123,DANTAN (EDOUARD). Moine lisant. 1880.,2152,54.5,False,title_direct,DANTAN,,,,Sec. XIX
+BO0624_83654,752008,124,124,DAUBIGNY (CHARLES). Une Vallee.,2162,45.7,False,title_direct,DAUBIGNY,,,,
+BO0624_83654,752013,125,125,DAUBIGNY (CHARLES). Une Vallee.,2168,54.1,False,title_direct,DAUBIGNY,,,,
+BO0624_83654,752014,126,126,DAUBIGNY (CHARLES) Vue prise pres de Chateau-Chinon.,2179,79.0,False,title_direct,DAUBIGNY,,,,
+BO0624_83654,752304,127,127,"DAUBIGNY (CHARLES)- Un Coin de Bois, que traverse un sentier.",2199,82.1,False,title_direct,DAUBIGNY,,OGGETTI IN LEGNO,,
+BO0624_83654,752305,128,128,"DAUMIER (HONORE). Le Premier Bain. Vente Arosa,1878.",2255,50.8,False,title_direct,DAUMIER,,,,Sec. XIX
+BO0624_83654,752306,129,129,DAUMIER (HONORE). Le Malade immaginaire.,2264,71.4,False,title_direct,DAUMIER,,,,
+BO0624_83654,752307,130,130,DAUMIER (HONORE) La Sortie de l'Ecole.,2279,72.7,False,title_direct,DAUMIER,,,,
+BO0624_83654,752308,131,131,DAUMIER (HONORE). Tete de Pasquin.,2293,66.7,False,title_direct,DAUMIER,,,,
+BO0624_83654,752315,132,132,DAUMIER (HONORE). Page jouant de la Mandoline.,2310,78.3,False,title_direct,DAUMIER,,,,
+BO0624_83654,752317,133,133,DAUMIER (HONORE). Femme portant un Enfant (Esquisse).,2324,81.0,False,title_direct,DAUMIER,,,,
+BO0624_83654,752318,134,134,DAUMIER (HONORE). Le Meunier.,2341,57.1,False,title_direct,DAUMIER,,,,
+BO0624_83654,752319,135,135,DAUMIER (HONORE). Le Liseur.,2359,54.5,False,title_direct,DAUMIER,,,,
+BO0624_83654,752320,136,136,DAUMIER (HONORE). Forgerons. (Esquisse).,2372,70.6,False,title_direct,DAUMIER,,,,
+BO0624_83654,752321,137,137,DEGAS (EDGAR). La Danseuse chez le Photographe.,2398,83.8,False,title_direct,DEGAS,,,,
+BO0624_83654,752322,138,138,DELACROIX (EUGENE). Chasse aux Lions.,2417,65.3,False,title_direct,DELACROIX,,,,
+BO0624_83654,752323,139,139,DELACROIX (EUGENE). Incredulite de saint Thomas.,2438,76.1,False,title_direct,DELACROIX,,,,
+BO0624_83654,752324,140,140,DELACROIX (EUGENE) Tete de Femme,2456,60.5,False,title_direct,DELACROIX,,,,
+BO0624_83654,752325,141,141,DELACROIX (EUGENE) Paysage.,2469,54.5,False,title_direct,DELACROIX,,,,
+BO0624_83654,752326,142,142,DIAZ (NARCISSE). La Foret. Collection Bollet.,2500,59.6,False,title_direct,DIAZ,,,,
+BO0624_83654,752327,143,143,FANTIN-LATOUR (HENRI). Apres le Bain.,2506,56.5,False,title_direct,FANTIN-LATOUR,,,,
+BO0624_83654,752329,144,144,FANTIN-LATOUR (HENRI). Le Reve du Poete.,2525,61.5,False,title_direct,FANTIN-LATOUR,,,,
+BO0624_83654,752330,145,145,FANTIN-LATOUR (HENRI). Les Peches.,2531,60.5,False,title_direct,FANTIN-LATOUR,,,,
+BO0624_83654,752331,146,146,"GOYA Y LUCIENTES. (Caprices,73.)",2544,72.7,False,title_direct,GOYA Y LUCIENTES,,,,
+BO0624_83654,752332,147,147,"GOYA Y LUCIENTES. (Caprices,72.)",2550,72.7,False,title_direct,GOYA Y LUCIENTES,,,,
+BO0624_83654,752333,148,148,GUILLAUMIN. Le Cap Long.,2587,66.7,False,title_direct,GUILLAUMIN,,,,
+BO0624_83654,752334,149,149,"GUILLAUMIN. Le bout des Mares, a Saint-Cheron (Juin 1891).",2599,88.4,False,title_direct,GUILLAUMIN,,,,Sec. XIX
+BO0624_83654,752338,150,150,"GUILLAUMIN. Le quai Saint-Bernard, a Paris (4 h. du soir).",2608,88.2,False,title_direct,GUILLAUMIN,,,,
+BO0624_83654,752339,151,151,GUILLAUMIN. Le Moulin Brigand et les Ruines du Chateau des Sept- Tours.,2624,91.2,False,title_direct,GUILLAUMIN,,,,
+BO0624_83654,752340,152,152,GUILLAUMIN. Route de Damiette.,2635,75.6,False,title_direct,GUILLAUMIN,,,,
+BO0624_83654,752341,153,153,"GUILLAUMIN. Chemin des Carrieres, a Miregouden.",2651,85.7,False,title_direct,GUILLAUMIN,,,,
+BO0624_83654,752342,154,154,GUILLAUMIN. Chenes verts a Saint-Palais (Maree basse).,2664,87.6,False,title_direct,GUILLAUMIN,,,,
+BO0624_83654,752348,155,155,GUILLAUMIN. Ferme de Peschadoire (Auvergne).,2678,84.1,False,title_direct,GUILLAUMIN,,,,
+BO0624_83654,752349,156,156,"GUILLAUMIN. Le Clos de la Douane, a Palais-sur-Mer (Soleil d'aout).",2689,90.3,False,title_direct,GUILLAUMIN,,,,
+BO0624_83654,752350,157,157,GUILLAUMIN. La Liseuse.,2695,64.5,False,title_direct,GUILLAUMIN,,,,
+BO0624_83654,752351,158,158,HEREAU (JULES). La Place Clichy.,2715,69.8,False,title_direct,HEREAU,,,,
+BO0624_83654,752353,159,159,"JONGKIND (JOHANN). Une Rue de Delft, le soir.",2762,75.0,False,title_direct,JONGKIND,,,,
+BO0624_83654,752355,160,160,JONGKIND (JOHANN). Les Patineurs.,2777,61.9,False,title_direct,JONGKIND,,,,
+BO0624_83654,752356,161,161,JONGKIND (JOHANN). Canal en Hollande au clair de Lune.,2794,81.0,False,title_direct,JONGKIND,,,,
+BO0624_83654,752357,162,162,JONGKIND (JOHANN). Estacade.,2807,50.0,False,title_direct,JONGKIND,,,,
+BO0624_83654,752358,163,163,JONGKIND (JOHANN). Panorama de Rouen (Soleil couchant).,2836,80.5,False,title_direct,JONGKIND,,,,
+BO0624_83654,752359,164,164,JONGKIND (JOHANN). Eglise au Cadran,2851,66.7,False,title_direct,JONGKIND,,,,
+BO0624_83654,752360,165,165,JONGKIND (JOHANN). Le Fardier.,2866,55.6,False,title_direct,JONGKIND,,,,
+BO0624_83654,752361,166,166,JONGKIND (JOHANN). Clair de Lune (1868).,2883,69.2,False,title_direct,JONGKIND,,,,Sec. XIX
+BO0624_83654,752362,167,167,JONGKIND (JOHANN). Clair de lune sur un Canal (Hollande).,2901,81.4,False,title_direct,JONGKIND,,,,
+BO0624_83654,752363,168,168,"JONGKIND (JOHANN). Boulevard exterieur (Paris, 1878).",2916,78.9,False,title_direct,JONGKIND,,,,Sec. XIX
+BO0624_83654,752364,169,169,LEPINE (STANISLAS). Le Ganal Saint-Martin.,2947,71.2,False,title_direct,LEPINE,,,,
+BO0624_83654,752365,170,170,"LEPINE (STANISLAS). La Seine, a Paris.",2968,65.3,False,title_direct,LEPINE,,,,
+BO0624_83654,752366,171,171,LEPINE (STANISLAS). Confluent de la Seine et de la Marne.,2987,80.9,False,title_direct,LEPINE,,,,
+BO0624_83654,752367,172,172,LEPINE (STANISLAS). Un Canal en Hollande (Glair de lune).,2999,80.0,False,title_direct,LEPINE,,,,
+BO0624_83654,752369,173,173,LEPINE (STANISLAS). Restaurant au bord de l'eau.,3016,76.1,False,title_direct,LEPINE,,,,
+BO0624_83654,752370,174,174,LEPINE (STANISLAS). La Seine pres des Tuileries (Clair de lune).,3032,82.8,False,title_direct,LEPINE,,,,
+BO0624_83654,752371,175,175,LEPINE (STANISLAS). Quai de Bercy.,3049,60.5,False,title_direct,LEPINE,,,,
+BO0624_83654,752372,176,176,"LEPINE (STANISLAS). La Rue du Mont-Cenis, a Montmartre.",3067,79.5,False,title_direct,LEPINE,,,,
+BO0624_83654,752373,177,177,LEPINE (STANISLAS). Clair de lune.,3086,60.5,False,title_direct,LEPINE,,,,
+BO0624_83654,752374,178,178,"LEPINE (STANISLAS). L'Estacade, a Paris.",3100,67.9,False,title_direct,LEPINE,,,,
+BO0624_83654,752375,179,179,"LEPINE (STANISLAS). La Seine, a Paris.",3139,65.3,False,title_direct,LEPINE,,,,
+BO0624_83654,752376,180,180,LEPINE (STANISLAS). L'Estacade.,3152,50.0,False,title_direct,LEPINE,,,,
+BO0624_83654,752377,181,181,LEPINE (STANISLAS). L'Estacade.,3156,54.1,False,title_direct,LEPINE,,,,
+BO0624_83654,752378,182,182,"LEPINE (STANISLAS). Cotes de Normandie, pres Luc et Bernieres (Calvados).—Novembre.",3172,87.2,False,title_direct,LEPINE,,,,
+BO0624_83654,752379,183,183,LEPINE STANISLAS). Conflans.,3183,52.9,False,title_direct,LEPINE,,,,
+BO0624_83654,752380,184,184,LEPINE (STANISLAS). Bords de Riviere.,3203,65.3,False,title_direct,LEPINE,,,,
+BO0624_83654,752381,185,185,LEPINE (STANISLAS). Le Trocadero.,3220,58.5,False,title_direct,LEPINE,,,,
+BO0624_83654,752382,186,186,"LEPINE (STANISLAS). Le Petit Bras de la Seine, au Pont-Neuf.",3236,81.7,False,title_direct,LEPINE,,,,
+BO0624_83654,752383,187,187,"LEPINE (STANISLAS). Terrassiers, au Trocadero.",3251,73.8,False,title_direct,LEPINE,,,,
+BO0624_83654,752384,188,188,MANET (EDOUARD). Jeune femme.,3268,61.1,False,title_direct,MANET,,,,
+BO0624_83654,752385,189,189,MANET (EDOUARD). La Femme a lepingle d'or.,3293,77.4,False,title_direct,MANET,,,,
+BO0624_83654,752386,190,190,MANET (EDOUARD). Pelouse du Champ de courses de Longchamps.,3314,85.4,False,title_direct,MANET,,,,
+BO0624_83654,752387,191,191,MICHEL. Plaine.,3326,63.2,False,title_direct,MICHEL,,,,
+BO0624_83654,752388,192,192,MILLET (JEAN-FRANCOIS). 1Jesus remis a sa Mere.,3345,65.6,False,title_direct,MILLET,,,,
+BO0624_83654,752389,193,193,MONET (CLAUDE). Bateaux sur un fleuve.,3360,76.4,False,title_direct,MONET,,,,
+BO0624_83654,752390,194,194,MORIZOT (BERTHE). Femme cousant.,3379,63.4,False,title_direct,MORIZOT,,,,
+BO0624_83654,752391,195,195,MORIZOT (BERTHE). Bateaux.,3389,48.3,False,title_direct,MORIZOT,,,,
+BO0624_83654,752392,196,196,PISSARRO (CAMILLE). Matinee de Printemps. 1874.,3427,64.5,False,title_direct,PISSARRO,,,,Sec. XIX
+BO0624_83654,752393,197,197,PISSARRO (CAMILLE). La Charrette.,3446,58.5,False,title_direct,PISSARRO,,,,
+BO0624_83654,752394,198,198,PISSARRO (CAMILLE). Moutons rentrant a la Bergerie.,3462,77.9,False,title_direct,PISSARRO,,,,
+BO0624_83654,752395,199,199,"PISSARRO (CAMILLE). Effet de Brouillard, en Novembre.",3477,78.5,False,title_direct,PISSARRO,,,,
+BO0624_83654,752396,200,200,POTEMONT (ADOLPHE). Au Bois de Meudon.,3491,66.7,False,title_direct,POTEMONT,,OGGETTI IN LEGNO,,
+BO0624_83654,752397,201,201,"PRUD'HON (PIERRE). Esquisse du portrait de M. de Sommariva. Vente de Boisfremont,15avril 1864,n°10.",3508,58.0,False,title_direct,PRUD'HON,,,,Sec. XIX
+BO0624_83654,752398,202,202,RENOIR (PIERRE-AUGUSTE). La Pensee.,3515,65.4,False,title_direct,RENOIR,,,,
+BO0624_83654,752399,203,203,RENOIR (PIERRE-AUGUSTE). Cafe-concert,3534,58.3,False,title_direct,RENOIR,,,,
+BO0624_83654,752400,204,204,RENOIR (PIERRE-AUGUSEE). Jeune Femme.,3570,59.6,False,title_direct,RENOIR,,,,
+BO0624_83654,752401,205,205,RENOIR (PIERRE-AUGUSTE). Tete de femme.,3589,57.1,False,title_direct,RENOIR,,,,
+BO0624_83654,752402,206,206,RENOIR (PIERRE-AUGUSTE). La jeune Fille au Banc.,3609,66.7,False,title_direct,RENOIR,,,,
+BO0624_83654,752403,207,207,RENOIR (PIERRE-AUGUSTE). La jeune Fille au longs cheveux,3626,73.8,False,title_direct,RENOIR,,,,
+BO0624_83654,752404,208,208,RENOIR (PIERRE-AUGUSTE). Les Grands Boulevards (Paris).,3640,71.1,False,title_direct,RENOIR,,,,
+BO0624_83654,752405,209,209,RENOIR (PIERRE-AUGUSTE). Tete d'Enfant.,3649,57.1,False,title_direct,RENOIR,,,,
+BO0624_83654,752406,210,210,RENOIR (PIERRE-AUGUSTE). Glaieuls.,3661,63.6,False,title_direct,RENOIR,,,,
+BO0624_83654,752407,211,211,RENOIR (PIERRE-AUGUSTE). Verger a Louveciennes (Seine-et-Oise).—187 5.,3679,78.8,False,title_direct,RENOIR,,,,
+BO0624_83654,752408,212,212,RIBOT (THEODULE). La Lecture.,3692,57.1,False,title_direct,RIBOT,,,,
+BO0624_83654,752409,213,213,ROUSSEAU (THEODORE). Le Puy. Vente Beurnonville.,3723,59.0,False,title_direct,ROUSSEAU,,,,
+BO0624_83654,752410,214,214,ROUSSEAU (THEODORE). Petite Vallee des Rouars.,3730,72.7,False,title_direct,ROUSSEAU,,,,
+BO0624_83654,752411,215,215,ROUSSEAU (THEODORE). Vallee d' Auvergne.,3751,65.4,False,title_direct,ROUSSEAU,,,,
+BO0624_83654,752412,216,216,ROUSSEAU (THEODORE). Automne.,3766,48.5,False,title_direct,ROUSSEAU,,,,
+BO0624_83654,752413,217,217,ROUSSEAU (THEODORE). Le Monastere.,3794,57.1,False,title_direct,ROUSSEAU,,,,
+BO0624_83654,752415,218,218,ROUSSEAU (THEODORE). Peupliers d’ Italie.,3809,66.7,False,title_direct,ROUSSEAU,,,,
+BO0624_83654,752416,219,219,ROUSSEAU (THEODORE). Peupliers d’ Italie.,3833,44.7,False,title_direct,ROUSSEAU,,,,
+BO0624_83654,752417,220,220,ROUSSEAU (THEODORE). Soleil couchant.,3840,62.5,False,title_direct,ROUSSEAU,,,,
+BO0624_83654,752419,221,221,"ROUSSEAU (THEODORE). Vallee Saint- Vincent;au fond, chaine du Cantal (1830). Vente Sensier, decembre 1877,n°97.",3854,66.2,False,title_direct,ROUSSEAU,,,,Sec. XIX
+BO0624_83654,752420,222,222,SISLEY (ALFRED). Premiere gelee blanche.,3880,75.9,False,title_direct,SISLEY,,,,
+BO0624_83654,752421,223,223,SISLEY (ALFRED). Effet de Neige.,3907,66.7,False,title_direct,SISLEY,,,,
+BO0624_83654,752422,224,224,SISLEY (ALFRED). La Prairie.,3923,58.8,False,title_direct,SISLEY,,,,
+BO0624_83654,752423,225,225,SISLEY (ALFRED). Soleil couchant.,3942,68.2,False,title_direct,SISLEY,,,,
+BO0624_83654,752424,226,226,TASSAERT (OCTAVE). La Convalescente et ses Enfants.,3963,79.5,False,title_direct,TASSAERT,,,,
+BO0624_83654,752425,227,227,TASSAERT (OCTAVE). La Pensee.,3982,52.9,False,title_direct,TASSAERT,,,,
+BO0624_83654,752426,228,228,"TROYON (CONSTANT). Vache rousse, vue de dos.",3998,74.2,False,title_direct,TROYON,,,,
+BO0624_83654,752427,229,229,VIGNON (VICTOR). Chateau de Croissy.,4030,72.0,False,title_direct,VIGNON,,,,
+BO0624_83654,752428,230,230,VIGNON (VICTOR). Noroy (Aisne).,4045,61.1,False,title_direct,VIGNON,,,,
+BO0624_83654,752429,231,231,VIGNON (VICTOR). Sucrier et Oranges.,4063,72.0,False,title_direct,VIGNON,,,,
+BO0624_83654,752430,232,232,"VIGNON (VICTOR). Vaux, pres de Champagne (Seine-et-Oise) (1885).",4076,85.4,False,title_direct,VIGNON,,,,Sec. XIX
+BO0624_83654,752431,233,233,VIGNON (VICTOR). Chaumieres a Chenival.,4096,75.0,False,title_direct,VIGNON,,,,
+BO0624_83654,752432,234,234,VIGNON (VICTOR). Chemin du Cimetiere a Jouy-le-Comte (Seine-et-Oise).,4111,87.5,False,title_direct,VIGNON,,,,
+BO0624_83654,752433,235,235,"VIGNON (VICTOR). Vallee du Saussiron, vue de la plaine de Fontenille.",4127,75.7,False,title_direct,VIGNON,,,,
+BO0624_83654,752434,236,236,"VIGNON (VICTOR). Le Chemin des Vignes, a Hedouville (Seine-et-Oise).",4144,87.0,False,title_direct,VIGNON,,,,
+BO0624_83654,752435,237,237,"VIGNON (VICTOR). La Maison du pere Mayeux, a Varangeville.",4162,84.8,False,title_direct,VIGNON,,,,
+BO0624_83654,752436,238,238,"VIGNON (VICTOR). Plaine des Chaines, pres Val-Hermay.",4177,82.9,False,title_direct,VIGNON,,OGGETTI VARI,,
+BO0624_83654,752437,239,239,VIGNON (VICTOR). Pot et Fruits.,4191,65.0,False,title_direct,VIGNON,,,,
+BO0624_83654,752438,240,240,"VIGNON (VICTOR). Dans la Prairie (Saint-Waast, pres la Ferte-Milon).",4204,87.0,False,title_direct,VIGNON,,,,
+BO0624_83654,752439,241,241,VIGNON (VICTOR). Les Saules. Vente J.Hereau.,4230,52.8,False,title_direct,VIGNON,,,,
+BO0624_83654,752440,242,242,"VIGNON (VICTOR). Hameau de Vaux, pres de Champagne (Seine-et-Oise).",4237,86.8,False,title_direct,VIGNON,,,,
+BO0624_83654,752441,243,243,VIGNON (VICTOR). Les Falaises de Varangeville.,4257,80.0,False,title_direct,VIGNON,,,,
+BO0624_83654,752442,244,244,VIGNON (VICTOR). Jouy-le-Comte (Seine-et-Oise).,4272,79.4,False,title_direct,VIGNON,,,,
+BO0624_83654,752443,245,245,VIGNON (VICTOR). Jouy-le-Comte (La Cavee).,4290,75.9,False,title_direct,VIGNON,,,,
+BO0624_83654,752444,246,246,"VIGNON (VICTOR). Saint-Nicolas, efft de brouillard (Vallee de I Oise).",4305,87.5,False,title_direct,VIGNON,,,,
+BO0624_83654,752445,247,247,VIGNON (VICTOR). Parmain (Seine-et-Oise). 1886.,4321,78.8,False,title_direct,VIGNON,,,,Sec. XIX
+BO0624_83654,752446,248,248,VIGNON (VICTOR). L'Eglise de Jouy-le-Comte (Vue du Chemin du Cimetiere).,4334,88.1,False,title_direct,VIGNON,,,,
+BO0624_83654,752447,249,249,VIGNON (VICTOR). Femme epluchant des pommes de terre.,4352,83.3,False,title_direct,VIGNON,,,,
+BO0624_83654,752448,250,250,VIGNON (VICTOR). Le Chemin de la Plaine de Fontenelle.,4371,83.7,False,title_direct,VIGNON,,,,
+BO0624_83654,752449,251,251,VILLEVIELLE (LEON). Soleil couchant en foret.,4385,73.8,False,title_direct,VILLEVIELLE,,,,

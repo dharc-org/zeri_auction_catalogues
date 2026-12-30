@@ -1,4 +1,6 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_5514,139564,1,I,NHALTS-VERZEICHNIS.,30,97.3,False,none,,,,,
-BO0624_5514,139565,2,1,n,140,100.0,False,title_direct,Scuola di Nicolas Lavreince,Scuola di Nicolas Poussin,Bronzen,,
-BO0624_5514,139566,3,I,llustrierte Bucher.,206,97.3,False,positional,,,Aquarelle; Handzeichnungen,,
+BO0624_5514,139564,1,1,"AUS JAPAN: Lackarbeiten, Porzellane, Fayencen, Satsuma, Arbeiten in Bronze, Eisen und Silber, Elfenbeinschnitzereien, Emaillen, Netsukes,Textile, Kostime und Stickereien, Waffen und Schwertstichblatter, Kultgegenstande, Mobel, Paravents, Kakemonos, Makimonos, Farbenholzschnitte, Aquarelle, illustrierte Bucher, verschiedene Gegenstande",34,96.2,False,title_direct,EISEN CHARLES,Satsuma,ARREDAMENTI,,
+BO0624_5514,139565,2,2,"AUS CHINA: Lackarbeiten, Porzellane, Bronzen, Cloisonne und Maleremail, Arbeiten aus Halbedelstein, Textile und Stickereien, Mobel, Silber- und verschiedene Gegenstande.",36,98.1,False,title_direct,,,OGGETTI LACCATI,,
+BO0624_5514,139566,3,3,"AUS COCHINCHINA: Eingelegte Mobel, Silber und Bronzegegenstande.",37,97.6,False,title_direct,,,Mobel,,
+BO0624_5514,750025,4,4,"AUS BORNEO UND JAVA: Ethnographische Gegenstande, Bucher, Manuskripte, Musikinstrumente, Textile und Kostime, Bronzen, Porzellane, Fayencen, Silberarbeiten, Gotter-figuren, Kultgegenstande, Waffen, Mobel, Gongs, Glockenspiele, Masken, Bilder, Elfenbeinarbeiten etc.",38,100.0,False,title_direct,,,FOTOGRAFIE,,
+BO0624_5514,750026,5,5,"AUS BIRMA UND SIAM: Gewebe und Stickereien, Musikinstrumente, Mobel, Paravents, Gotterfiguren, Bronzen,Silberarbeiten,Elfenbeinschnitzereien,Waffen und ethnographische Gegenstande.",39,98.3,False,title_direct,,,ARREDAMENTI,,

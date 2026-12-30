@@ -1,200 +1,317 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_83648,57079,1,I,Quatre Personnages autour d’une table.,41,97.4,False,positional,AUGUSTIN,,,,
-BO0624_83648,57080,2,2,Costumes d’opera. Vieillard debout.,56,66.7,False,positional,BERAIN,,,,
-BO0624_83648,57081,3,3,Jeune Homme debout.,68,94.7,False,positional,BOILLY,,,,
-BO0624_83648,57082,4,4,Vue d'Italie.,74,92.3,False,none,,,,,
-BO0624_83648,57083,5,6,Figures mythologiques.,93,95.5,False,positional,BOUCHARDON,,,,
-BO0624_83648,57084,6,7,Projet pour un Tombeau.,103,95.7,False,positional,BOUCHARDON,,,,
-BO0624_83648,57085,7,8,Trois medaillons d’apres des bas-reliefs antiques.,113,98.0,False,positional,BOUCHARDON,,BASSORILIEVI,,
-BO0624_83648,57086,8,9,Paysanne et son enfant.,124,95.7,False,positional,BOUCHER,,,,
-BO0624_83648,57087,9,10,Nymphe au repos.,136,90.9,False,positional,BOUCHER,,,,
-BO0624_83648,57088,10,I,La Mere de famille.,148,94.7,False,positional,BOUCHER,,,,
-BO0624_83648,57089,11,12,Femme couchee.,155,89.7,False,none,,,,,
-BO0624_83648,57090,12,13,"Personnages groupes s sur un port, pres d'une fontaine monumentale.",167,97.7,False,positional,BOUCHER,,OGGETTI VARI,,
-BO0624_83648,57091,13,14,La Jeune Musicienne. ## BOUCHER,179,77.6,False,title_direct,BOUCHER,,,,
-BO0624_83648,57092,14,15,Psyche visitant lAmour endormi.,196,95.2,False,positional,BOUCHER,,,,
-BO0624_83648,57093,15,16,—Amours sur des nuages.,208,93.3,False,positional,BOUCHER,,,,
-BO0624_83648,57094,16,18,La Fontaine.,227,88.0,False,positional,BOUCHER,,,,
-BO0624_83648,57095,17,20,La Cene.,253,82.4,False,positional,BOUCHER,,,,
-BO0624_83648,57096,18,22,Le Diner.,264,84.2,False,positional,BOUCHER,,,,
-BO0624_83648,57097,19,23,—Figure de Triton.,276,91.4,False,positional,BOUCHER,,,,
-BO0624_83648,57098,20,21,Jeux d'Enfants chinois.,288,93.6,False,positional,BOUCHER,,,,
-BO0624_83648,57099,21,25,Sujet historique.,301,91.4,False,positional,BOUCHER,,,,
-BO0624_83648,57100,22,26,Jupiter et Leda. Interieur de Ferme.,325,69.1,False,positional,BOUCHER,,ARREDAMENTI,,
-BO0624_83648,57101,23,27,— Chocs de Cavalerie.,342,92.3,False,positional,CASANOVA,,,,
-BO0624_83648,57102,24,28,Ie Garde-Manger.,352,90.9,False,positional,CHARDIN,,,,
-BO0624_83648,57103,25,29,——Le petit Ecolier.,364,91.4,False,positional,CHASSELAT,,,,
-BO0624_83648,57104,26,3,"o—Projet du Theatre de lOdeon, facade principale.",379,98.9,False,positional,CHATELET,,,,
-BO0624_83648,57105,27,31,32——Bacchantes et Satyres.,389,94.1,False,positional,CLODION,,,,
-BO0624_83648,57106,28,33,Portrait de Femme.,401,91.9,False,positional,COCHIN,,,,
-BO0624_83648,57107,29,34,Portrait d'Homme.,416,91.4,False,positional,COCHIN,,,,
-BO0624_83648,57108,30,35,Nrmphe et Chasseur.,428,92.3,False,positional,COCHIN,,,,
-BO0624_83648,57109,31,36,Le Triomphe de la Noblesse.,440,94.5,False,positional,COCHIN,,,,
-BO0624_83648,57110,32,37,Le Triomphe de lAmour.,455,93.3,False,positional,COYPEL,,,,
-BO0624_83648,57111,33,38,Renaud et Armide.,469,91.4,False,positional,COYPEL,,,,
-BO0624_83648,57112,34,39,Jeune Femme en buste.,479,93.0,False,positional,DARMANCOURT,,,,
-BO0624_83648,57113,35,40,Buste de Jeune Femme.,492,95.2,False,positional,DARMANCOURT,,,,
-BO0624_83648,57114,36,41,L'Heureux accident.,502,92.3,False,positional,DEBUCOURT,,,,
-BO0624_83648,57115,37,42,"Vue de Stockholm. mportante aquarelle, pleine de vie et de mouvement.",516,84.5,False,positional,DESPREZ,,,,
-BO0624_83648,57116,38,43,"Place du marche,a Catane.",523,94.1,False,positional,DESPREZ,,,,
-BO0624_83648,57117,39,44,— Triomphe d'Amphitrite aux abords d’une grotte.,533,96.8,False,positional,DOYEN,,,,
-BO0624_83648,57118,40,45,La Promeneuse.,545,89.7,False,positional,DUCHE DE VANCY,,,,
-BO0624_83648,57119,41,47,"—Pacification de la Vendee, le 20 avril 1795.",568,96.6,False,positional,DUPLESSIS-BERTAUX,,,,Sec. XVIII
-BO0624_83648,57120,42,48,Le Concert.,580,87.0,False,positional,EISEN,,,,
-BO0624_83648,57121,43,49,— Etude de Femme.,589,90.3,False,positional,FALCONNET,,,,
-BO0624_83648,57122,44,50,“Ma chemise brile”,603,91.4,False,positional,FRAGONARD,,,,
-BO0624_83648,57123,45,5,Le Petit Frere.,614,93.3,False,none,,,,,
-BO0624_83648,57124,46,I,"l est monte sur une fenetre, debout, vu de face, souriant et fier, tendant les bras par dessus la balustrade,les cheveux boucles, vetu d'une veste et d'un pantalon bouffant.",616,99.7,False,none,,,,,
-BO0624_83648,57125,47,52,Parc d'Italie.,628,89.7,False,positional,FRAGONARD,,,,
-BO0624_83648,57126,48,53,"—Paysage boise, avec figures et fontaines.",630,96.3,False,none,,,,,
-BO0624_83648,57127,49,54,Portrait de Jeune Femme. Le Reveil.,636,78.0,False,positional,FREDOU,,,,
-BO0624_83648,57128,50,55,Portrait deJ.-A.Portail.,657,93.6,False,positional,FREDOU,,,,
-BO0624_83648,57129,51,56,Portrait delArtiste.,667,92.7,False,positional,FREDOU,,,,
-BO0624_83648,57130,52,I1,"s'est represente, a l'age de quinze ans, assis, vu jusqu'aux genoux, et dessinant.",669,98.1,False,none,,,,,
-BO0624_83648,57131,53,58,"Vue perspective du jardin de M. de Saint-James,a",678,96.9,False,positional,GALIMARD,,,,
-BO0624_83648,57132,54,59,Jeux de Singes.,690,90.3,False,none,,,,,
-BO0624_83648,57133,55,61,Jeux d’enfants.,707,90.3,False,positional,GILLOT,,,,
-BO0624_83648,57134,56,62,Bacchanale.,719,87.0,False,positional,GILLOT,,,,
-BO0624_83648,57135,57,60,La Toilette des Artistes.,729,94.1,False,positional,GILLOT,,OGGETTI VARI,,
-BO0624_83648,57136,58,64,Panneau decoratif.,744,91.9,False,positional,GILLOT,,PANNELLI,,
-BO0624_83648,57137,59,65,"Femme assise, vue de profil. Prince oriental devant son palais.",768,70.8,False,positional,GILLOT,,,,
-BO0624_83648,57138,60,66,Quatre vignettes.,783,91.4,False,positional,GILLOT,,,,
-BO0624_83648,57139,61,67,—— Composition allegorique.,797,93.9,False,positional,GREUZE,,,,
-BO0624_83648,57140,62,68,La Baigneuse.,811,88.9,False,positional,GREUZE,,,,
-BO0624_83648,57141,63,6,g ——Les Laveuses.,822,96.6,False,positional,GRAVELOT,,,,
-BO0624_83648,57142,64,70,7i ——Paysages avec ruines.,836,93.9,False,positional,HOUEL,,,,
-BO0624_83648,57143,65,72,- Le Concert.,842,87.0,False,none,,,,,
-BO0624_83648,57144,66,74,La Lessiveuse.,859,89.7,False,positional,HOIN,,,,
-BO0624_83648,57145,67,75,L'Homme a la brouette. Petit Chien epagneul.,885,64.6,False,positional,HUET,,,,
-BO0624_83648,57146,68,76,La Convalescence.,896,91.4,False,positional,HUTIN,,,,
-BO0624_83648,57147,69,77,— Femme couchee sur un lit de repos.,908,95.7,False,positional,JEAURAT,,,,
-BO0624_83648,57148,70,78,La Dentelliere.,920,90.3,False,positional,JEAURAT,,,,
-BO0624_83648,57149,71,79,—— Bacchanale.,933,87.0,False,positional,JEAURAT,,,,
-BO0624_83648,57150,72,8,o-Composition allegorique.,943,98.0,False,positional,LAJOUE,,,,
-BO0624_83648,57151,73,81,"Arabesques, Oiseaux et Amours.",959,94.9,False,positional,LAJOUE,,,,
-BO0624_83648,57152,74,82,—Etude de quatre figures.,972,93.9,False,positional,LANCRET,,,,
-BO0624_83648,57153,75,83,Etude de Femme remettant sa jarretiere.,984,96.2,False,positional,LANCRET,,,,
-BO0624_83648,57154,76,84,La Toilette.,990,88.0,False,none,,,OGGETTI VARI,,
-BO0624_83648,57155,77,85,Dame et Gentilhomme.,1011,92.7,False,positional,LANCRET,,,,
-BO0624_83648,57156,78,86,Jeune Femme debout.,1025,92.3,False,positional,LANCRET,,,,
-BO0624_83648,57157,79,87,"Un Joueur de mandoline. l est assis, coiffe d’une toque et couvert dun ample manteau. La tete penchee vers la gauche.",1038,89.2,False,positional,LANCRET,,,,
-BO0624_83648,57158,80,88,-Figures pour le Gascon puni.,1048,94.7,False,positional,LANCRET,,,,
-BO0624_83648,57159,81,8,g—Jeune Femme assise.,1060,97.6,False,positional,LANCRET,,,,
-BO0624_83648,57160,82,92,## LAVREINCE —— Bergers et Bergeres.,1089,78.4,False,title_direct,LAVREINCE,,POLTRONE,,
-BO0624_83648,57161,83,93,Jeune Femme assise devant une cheminee.,1112,96.2,False,positional,LEBEL,,,,
-BO0624_83648,57162,84,94,"Jeune Femme debout, vue de dos. —Paysage boise.",1128,77.3,False,none,,,,,
-BO0624_83648,57163,85,95,—Composition allegorique.,1149,93.9,False,positional,LE BRUN,,,,
-BO0624_83648,57164,86,96,Portrait d’un Ecrivain.,1161,93.6,False,positional,LEMIRE,,,,
-BO0624_83648,57165,87,98,Jupiter et Leda.,1172,90.9,False,positional,LEMPEREUR,,,,
-BO0624_83648,57166,88,99,Le Rosier.,1182,85.7,False,positional,LE PRINCE,,,,
-BO0624_83648,57167,89,101,Sujet biblique.,1205,87.5,False,positional,LEMOINE,,,,
-BO0624_83648,57168,90,102,"—Paysan sur une route. l soutient un coffre sous son bras gauche et tient un veste rose, un pantalon a raies et des guetres.",1219,90.0,False,positional,LUTHERBOURG,,BAULI,,
-BO0624_83648,57169,91,103,Sujet mythologique.,1231,90.0,False,positional,MARILLIER,,,,
-BO0624_83648,57170,92,104,Famille reunie autour d'une table.,1248,94.3,False,positional,MOITTE,,,,
-BO0624_83648,57171,93,105,"—Route de Vaudreuil,a Rouen, sur les Malettes.",1262,95.6,False,positional,MOREAU LE JEUNE,,,,
-BO0624_83648,57172,94,106,—Ils saluent la mer.,1264,90.0,False,none,,,,,
-BO0624_83648,57173,95,107,一 Adieux et Embarquement.,1266,92.3,False,none,,,,,
-BO0624_83648,57174,96,108,Ils passent la nuit a fond de cale.,1268,94.4,False,none,,,,,
-BO0624_83648,57175,97,109,一 Debarquement en Angleterre.,1270,93.3,False,none,,,,,
-BO0624_83648,57176,98,I1,o-Route de Londres.,1272,94.7,False,none,,,,,
-BO0624_83648,57177,99,111,Vue de la Tamise.,1274,88.9,False,none,,,,,
-BO0624_83648,57178,100,I12,—Ils manquent essentiellement a deux Dames.,1276,95.3,False,none,,,,,
-BO0624_83648,57179,101,113,"—La Mort d’un guerrier. mportant dessin a la sepia, sur traits de plume.",1289,81.7,False,positional,MOREAU LE JEUNE,,,,
-BO0624_83648,57180,102,114,—Ferme dans un paysage.,1299,91.3,False,positional,MOREAU,,,,
-BO0624_83648,57181,103,115,La Musique.,1315,83.3,False,positional,NATOIRE,,,,
-BO0624_83648,57182,104,116,--Junon commande a Eole de dechainer les vents.,1326,95.7,False,positional,NATOIRE,,,,
-BO0624_83648,57183,105,I17,Portrait presume de Dandre-Bardon.,1338,94.3,False,positional,NATOIRE,,,,
-BO0624_83648,57184,106,118,—Paysage avec figures et animaux.,1352,93.9,False,positional,NATOIRE,,,,
-BO0624_83648,57185,107,1,g —Etude de Femme tenant un masque.,1365,98.5,False,positional,NATOIRE,,,,
-BO0624_83648,57186,108,120,Vue d'Italie.,1379,85.7,False,positional,NATOIRE,,,,
-BO0624_83648,57187,109,121,Portrait d'un Gentilhomme.,1396,92.6,False,positional,NATTIER,,,,
-BO0624_83648,57188,110,122,Portrait d'un Marechal.,1408,91.7,False,positional,NATTIER,,,,
-BO0624_83648,57189,111,123,--Femme tenant un livre.,1420,91.3,False,positional,NATTIER,,,,
-BO0624_83648,57190,112,124,—Oratoire dans une ruine romaine.,1431,93.9,False,positional,NICOLLE,Scuola Romana,,,
-BO0624_83648,57191,113,125,Jeune Femme en pied.,1443,90.5,False,positional,OLIVIER,,,,
-BO0624_83648,57192,114,126,"—Femme assise, vue de profil.",1459,92.9,False,positional,OLIVIER,,,,
-BO0624_83648,57193,115,127,"——Le Repas de chasse. mportant dessin, a l'encre de Chine.",1476,77.3,False,positional,OUDRY,,,,
-BO0624_83648,57194,116,128,— Gibier pendu contre un mur.,1486,92.9,False,positional,OUDRY,,,,
-BO0624_83648,57195,117,129,—La Querelle dangereuse.,1497,91.7,False,positional,OUDRY,,,,
-BO0624_83648,57196,118,13,o —Jeune Femme a sa toilette.,1517,96.4,False,positional,OUDRY,,OGGETTI VARI,,
-BO0624_83648,57197,119,131,—Portrait de Femme avec un Enfant portant une corbeille de fleurs.,1528,97.0,False,positional,OUDRY,,,,
-BO0624_83648,57198,120,132,Portrait de Femme.,1540,89.5,False,positional,OUDRY,,,,
-BO0624_83648,57199,121,133,Escalier de Parc.,1553,88.9,False,positional,OUDRY,,,,
-BO0624_83648,57200,122,134,Une Villa aux environs de Rome.,1565,93.8,False,positional,PANINI,,,,
-BO0624_83648,57201,123,135,Cavaliers au manege.,1575,90.5,False,positional,PARROCEL,,,,
-BO0624_83648,57202,124,136,Jeune Femme couchee.,1584,90.5,False,positional,PATER,,,,
-BO0624_83648,57203,125,137,"—Etude de Femme debout, vue de dos.",1600,94.1,False,positional,PATER,,,,
-BO0624_83648,57204,126,138,Etude de Femme penchee sur elle-meme.,1612,94.7,False,positional,PATER,,,,
-BO0624_83648,57205,127,139,—Etude de Femme accroupie sur le sol.,1623,94.6,False,positional,PATER,,,,
-BO0624_83648,57206,128,140,Interieur de Parc.,1635,89.5,False,positional,PERIGNON,,ARREDAMENTI,,
-BO0624_83648,57207,129,141,-La Devideuse. LeMarche.,1641,64.9,False,none,,,,,
-BO0624_83648,57208,130,142,Projet de monument au roi Louis XVI.,1666,94.6,False,positional,PEYRE,,,,
-BO0624_83648,57209,131,146,Fleurs et Fruits.,1677,88.9,False,positional,PIERRE,,,,
-BO0624_83648,57210,132,144,——Gentilhomme debout.,1689,90.0,False,positional,PORTAIL,,,,
-BO0624_83648,57211,133,145,Femme et Fillette.,1701,89.5,False,positional,PORTAIL,,,,
-BO0624_83648,57212,134,147,Dame et Gentilhomme.,1718,90.5,False,positional,PORTAIL,,,,
-BO0624_83648,57213,135,148,"——Dame debout,vue de dos.",1732,91.7,False,positional,PORTAIL,,,,
-BO0624_83648,57214,136,149,—Dame tenant un eventail.,1744,92.0,False,positional,PORTAIL,,,,
-BO0624_83648,57215,137,150,—Duo de musique.,1751,87.5,False,none,,,,,
-BO0624_83648,57216,138,151,Le Petit Chiffonnier.,1763,90.9,False,positional,PORTAIL,,,,
-BO0624_83648,57217,139,152,Gentilhomme saluant deux Dames.,1775,93.8,False,positional,PORTAIL,,,,
-BO0624_83648,57218,140,153,Tetes d'Homme et de Femme.,1785,92.6,False,positional,PORTAIL,,,,
-BO0624_83648,57219,141,154,Portrait d’un Gentilhomme.,1800,92.6,False,positional,REHN,,,,
-BO0624_83648,57220,142,155,—Composition allegorique.,1812,92.0,False,positional,REHN,,,,
-BO0624_83648,57221,143,156,—Interieur de cloitre.,1824,90.9,False,positional,REHN,,ARREDAMENTI,,
-BO0624_83648,57222,144,157,Portrait de la Brinvilliers.,1837,93.1,False,positional,RESTOUT,,,,
-BO0624_83648,57223,145,158,Mercure et Diane.,1855,88.9,False,positional,RESTOUT,,,,
-BO0624_83648,57224,146,I,ls sont assis et couverts de draperies.,1857,98.7,False,none,,,BIANCHERIA,,
-BO0624_83648,57225,147,15,g —Etudes d'Hommes et de Femmes.,1868,96.8,False,positional,RESTOUT,,,,
-BO0624_83648,57226,148,16,o —Portrait d'un Gentilhomme.,1878,96.4,False,positional,RIGAUD,,,,
-BO0624_83648,57227,149,161,— Une Prisonniere dans sa cellule.,1890,93.9,False,positional,ROBERT,,,,
-BO0624_83648,57228,150,162,Monument de Rome.,1907,88.9,False,positional,ROBERT,,,,
-BO0624_83648,57229,151,163,"Vue d’un Palais. l est orne de colonnes et de statues. Au premier plan, des ouvriers trainent une statue de Minerve. A gauche, une colonne surmontee d'un empereur romain.",1915,95.2,False,none,,,,,
-BO0624_83648,57230,152,164,"—Vue de lEscalier des cent marches et de l'Orangerie,a Versailles.",1925,97.0,False,positional,ROBERT,,,,
-BO0624_83648,57231,153,165,"Temple de la Sibylle, a Tivoli.",1944,93.5,False,positional,ROBERT,,,,
-BO0624_83648,57232,154,166,—Vue du Pont du Gard.,1956,90.5,False,positional,ROBERT,,,,
-BO0624_83648,57233,155,167,-- Jeune Fille a la colombe.,1968,92.3,False,positional,ROSALBA CARRIERA,,,,
-BO0624_83648,57234,156,168,Une Bacchante en buste.,1979,91.7,False,positional,SAINT-AUBIN,,,,
-BO0624_83648,57235,157,16,g -Portrait de la Princesse de Lamballe.,1993,97.4,False,positional,SAINT-AUBIN,,,,
-BO0624_83648,57236,158,17,o --Femmes adorant lAmour.,2005,95.8,False,positional,SAINT-AUBIN,,,,
-BO0624_83648,57237,159,I,nterieur rustique.,2007,97.1,False,none,,,,,
-BO0624_83648,57238,160,17,I -La Promenade en traineau.,2022,96.3,False,positional,SAINT-AUBIN,,,,
-BO0624_83648,57239,161,172,Sujets religieux.,2034,88.9,False,positional,SAINT-AUBIN,,,,
-BO0624_83648,57240,162,173,—Feuille de croquis.,2048,90.0,False,positional,SAINT-AUBIN,,,,
-BO0624_83648,57241,163,174,——Le Sabot brise.,2059,87.5,False,none,,,,,
-BO0624_83648,57242,164,75,—Le Depart pour la guerre.,2071,94.1,False,positional,SCHWEBACH-DESFONTAINES,,,,
-BO0624_83648,57243,165,176,— Reprise de Toulon par les troupes francaises le 1o De- cembre 1793.,2087,97.0,False,positional,SCHWEBACH-DESFONTAINES,,,,Sec. XVIII
-BO0624_83648,57244,166,177,La Recreation.,2098,86.7,False,positional,SCHENAU,,,,
-BO0624_83648,57245,167,178,Encadrement decoratif.,2116,91.3,False,positional,TORO,,,,
-BO0624_83648,57246,168,179,— Etude de Femme.,2128,87.5,False,positional,TOURNIERES,,,,
-BO0624_83648,57247,169,18,o —Portrait de Femme.,2141,95.0,False,positional,TOURNIERES,,,,
-BO0624_83648,57248,170,18,"i-i82 —Fetes donnees a Rome,en lhonneur de la Naissance du Dauphin, par le cardinal de Polignac, au palais de l' Ambassade.",2153,99.2,False,positional,TRAPANI,,,,
-BO0624_83648,57249,171,I,"mportantes compositions architecturales, d’un decor somptueux et animees d’une multitude de figures.",2155,99.5,False,none,,,,,
-BO0624_83648,57250,172,183,Jeunes Bacchants.,2163,88.9,False,positional,TREMOLLIERES,,,,
-BO0624_83648,57251,173,184,Jeune Femme etendue sur un canape.,2172,94.3,False,positional,TRINQUESSE,,,,
-BO0624_83648,57252,174,185,Jeune Femme assise.,2184,90.0,False,positional,TRINQUESSE,,,,
-BO0624_83648,57253,175,186,-La Collation.,2193,85.7,False,none,,,,,
-BO0624_83648,57254,176,187,"—Institution de l'Ordre du Saint-Esprit,par Henri III.",2207,96.3,False,positional,VAN LOO,,,,
-BO0624_83648,57255,177,188,-.Etude academique.,2232,88.9,False,positional,VAN LOO,,,,
-BO0624_83648,57256,178,18,"g —Composition allegorique,representant le Triomphe de la Revolution.",2246,98.5,False,positional,VIEN,,,,
-BO0624_83648,57257,179,1,go — Diane decouvrant la grossesse de Calisto.,2258,98.9,False,positional,VLEUGHEL,,,,
-BO0624_83648,57258,180,191,Un Turc.,2265,77.8,False,none,,,,,
-BO0624_83648,57259,181,I92,"—Femme assise, vue de dos.",2277,92.0,False,positional,WATTEAU,,,,
-BO0624_83648,57260,182,193,——Le Repos dans le parc.,2289,91.3,False,positional,WATTEAU,,,,
-BO0624_83648,57261,183,194,—Paysage accidente.,2304,89.5,False,positional,WATTEAU,,,,
-BO0624_83648,57262,184,195,"—Femme assise, vue de dos.",2316,92.0,False,positional,WATTEAU,,,,
-BO0624_83648,57263,185,196,—Le Rendez-Vous.,2328,87.5,False,positional,WATTEAU,,,,
-BO0624_83648,57264,186,197,— Scene de la Comedie italienne.,2341,93.5,False,positional,WATTEAU,,,,
-BO0624_83648,57265,187,198,Mezzetin entoure d'arabesques.,2353,93.5,False,positional,WATTEAU,,,,
-BO0624_83648,57266,188,199,—Femme agenouillee et relevant sa jupe. Jeune Fille en buste. Jeux d'Enfants.,2367,85.9,False,positional,WATTEAU,,,,
-BO0624_83648,57267,189,200,- Etude de mains et de pieds.,2390,92.9,False,positional,WATTEAU,,,,
-BO0624_83648,57268,190,201,—Fontaine monumentale.,2404,90.9,False,positional,WATTEAU,,,,
-BO0624_83648,57269,191,203,——Femme allaitant un enfant.,2419,92.6,False,positional,WATTEAU,,,,
-BO0624_83648,57270,192,204,—Dames et Gentilshommes. nteressants costumes de la fin du siecle dernier.,2441,81.7,False,positional,WATTEAU,,,,
-BO0624_83648,57271,193,205,—Personnages de la Comedie italienne.,2450,94.6,False,positional,WATTEAU,,,,
-BO0624_83648,57272,194,206,—Femme assise dans un fauteuil.,2462,93.5,False,positional,WATTEAU,,SCOMPARTI,,
-BO0624_83648,57273,195,207,"— Vue du Chateau de Dreux, en 1779.",2474,93.9,False,none,,,,,Sec. XVIII
-BO0624_83648,57274,196,208,Buffet du Bal de l'Hotel-de-Ville,2487,94.3,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83648,57275,197,209,—Les Adieux a la Mariee a la sortie de leglise.,2497,95.7,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83648,57276,198,210,— Jeune Femme vue a mi-corps.,2507,92.9,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83648,57277,199,211,—Les Plaisirs champetres.,2516,92.0,False,positional,,ECOLE FRANCAISE,,,
+BO0624_83648,57079,1,1,"AUGUSTIN. Quatre Personnages autour d’une table. Dessin a la sepia. Haut., 26 cent.; larg., 20 cent.",41,60.5,False,title_direct,AUGUSTIN,,,,
+BO0624_83648,57080,2,2,"BERAIN. Costumes d’opera. Neuf importants dessins a lencre de Chine, les uns rehausses d'aquarelle.",49,85.5,False,title_direct,BERAIN,,,,
+BO0624_83648,57081,3,3,"BOILLY (LOUIS). Jeune Homme debout. Beau et important dessin,au crayon noir et a lestompe,rehausse de blanc. Haut., 50 cent.; larg., 34 cent.",72,71.0,False,title_direct,BOILLY,,,,
+BO0624_83648,57082,4,4,"BOISSIEU (J.-J. DE). Vue d'Italie. Fin dessin a l'encre de Chine. Haut.,25 cent.;larg.,34 cent.",78,51.3,False,title_direct,BOISSIEU,,,,
+BO0624_83648,57083,5,5,"BOISSIEU (J.-J.DE). Vieillard debout. Dessin a la sepia. Haut., 16 cent.; larg., 10 cent.",80,41.6,False,title_direct,BOISSIEU,,,,
+BO0624_83648,57084,6,6,"BOUCHARDON. Figures mythologiques. Dessin a la sanguine. Haut.,29 cent.;larg.,45 cent.",99,48.1,False,title_direct,BOUCHARDON,,,,
+BO0624_83648,57085,7,7,"BOUCHARDON. Projet pour un Tombeau. Dessin a la sanguine portant la marque de la collection Mariette.
+Haut.,48 cent.;larg.,33 cent.",107,68.1,False,title_direct,BOUCHARDON,,,,
+BO0624_83648,57086,8,8,"BOUCHARDON.  Trois medaillons d’apres des bas-reliefs antiques. Petits dessins a la sanguine,dans le meme cadre,",113,62.9,False,title_direct,BOUCHARDON,,BASSORILIEVI,,
+BO0624_83648,57087,9,9,"BOUCHER (FRANCOIS).  Paysanne et son enfant. Beau dessin au crayon noir largement rehausse de blanc. Haut.,30 cent.;larg.,20 cent.",128,62.1,False,title_direct,BOUCHER,,,,
+BO0624_83648,57088,10,10,"BOUCHER (FRANCOIS).  Nymphe au repos. Joli dessin au crayon noir, rehausse de blanc. Signe a droite. Haut.,29 cent.;larg., 41 cent.",140,66.7,False,title_direct,BOUCHER,,,,
+BO0624_83648,57089,11,11,"BOUCHER (FRANCOIS). La Mere de famille. Beau dessin au crayon noir,rehausse de blanc, sur papier jaune. Haut., 30 cent.; larg., 20 cent.",152,66.3,False,title_direct,BOUCHER,,,,
+BO0624_83648,57090,12,12,"BOUCHER (FRANCOIS). Femme couchee. Dessin au crayon noir, rehausse de blanc, sur papier bleu.
+Haut.,27 cent.;larg.,49 cent.",159,65.9,False,title_direct,BOUCHER,,,,
+BO0624_83648,57091,13,13,"BOUCHER (FRANCOIS). Personnages groupes s sur un port, pres d'une fontaine monumentale. Dessin a la pierre d'Italie.
+Haut., 29 cent.; larg.,33 cent.",167,64.7,False,title_direct,BOUCHER,,OGGETTI VARI,,
+BO0624_83648,57092,14,14,"BOUCHER (FRANCOIS).  La Jeune Musicienne. Gracieux dessin a la sanguine.
+Haut.,22 cent.;larg.,24 cent.",183,47.9,False,title_direct,BOUCHER,,,,
+BO0624_83648,57093,15,15,"BOUCHER (FRANCOIS). Psyche visitant lAmour endormi. Dessin, de forme ovale, au crayon noir et a l'estompe. Signe dans la marge. Haut., 30 cent.; larg., 23 cent.",200,65.7,False,title_direct,BOUCHER,,,,
+BO0624_83648,57094,16,16,"BOUCHER (FRANCOIS). Amours sur des nuages. Charmant dessin au crayon noir et au bistre.
+Haut., 28 cent.; larg.,22 cent.",212,57.0,False,title_direct,BOUCHER,,,,
+BO0624_83648,57095,17,17,"BOUCHER (FRANCOIS).  Le Moulin a eau. Joli dessin au crayon noir. Haut., 23 cent.; larg., 38 cent.",224,46.8,False,title_direct,BOUCHER,,,,
+BO0624_83648,57096,18,18,"BOUCHER (FRANCOIS)  La Fontaine. Charmant dessin au crayon noir. Haut., 20 cent.; larg.,27 cent.",231,52.2,False,title_direct,BOUCHER,,,,
+BO0624_83648,57097,19,19,"BOUCHER (FRANCOIS). L'Adoration des Bergers. 
+Beau dessin au crayon noir et au bistre, rehausse de blanc. Haut., 24 cent.,; larg.,29 cent.",245,63.0,False,title_direct,BOUCHER,,,,
+BO0624_83648,57098,20,20,"BOUCHER (FRANCOIS).  La Cene. Beau dessin au bistre, cintre du haut. Haut.,22 cent.;larg., 33 cent.",257,58.5,False,title_direct,BOUCHER,,,,
+BO0624_83648,57099,21,21,"BOUCHER (FRANCOIS).  Jeux d'Enfants chinois. Signe a droite, en toutes lettres. Dessin a la pierre d’Italie. Haut.,20 cent.;larg, 15 cent.",266,41.0,False,title_direct,BOUCHER,,,,
+BO0624_83648,57100,22,22,"BOUCHER (FRANCOIS)  Le Diner. Dessin a la sanguine. Haut.,22 cent.;larg.,24 cent.",270,51.5,False,title_direct,BOUCHER,,,,
+BO0624_83648,57101,23,23,"BOUCHER (FRANCOIS)  Figure de Triton. Beau dessin au crayon noir et a lestompe,rehausse de blanc
+Haut.,34 cent.larg.,37 cent.",280,65.9,False,title_direct,BOUCHER,,,,
+BO0624_83648,57102,24,24,"BOUCHER (FRANCOIS)  Interieur de Ferme. Charmant dessin, au crayon noir, legerement rehausse de blanc.
+Haut., 19 cent.; larg., 25 cent.",331,65.6,False,title_direct,BOUCHER,,ARREDAMENTI,,
+BO0624_83648,57103,25,25,"BOUCHER (Attribue a F.)   Sujet historique. Dessin a la pierre d'Italie. Haut.,18cent.;larg.,15 cent.",333,38.3,False,title_direct,BOUCHER,,,,
+BO0624_83648,57104,26,26,"BOUNIEU (M.-H.). Jupiter et Leda. Dessin a la sanguine. Signe a gauche. Haut., 21 cent.; larg., 28 cent.",346,38.6,False,title_direct,BOUNIEU,,,,
+BO0624_83648,57105,27,27,"CASANOVA (DEUX PENDANTS). Chocs de Cavalerie. Dessins au bistre. Haut.,24 cent.; larg.,36 cent.",354,43.5,False,title_direct,CASANOVA,,,,
+BO0624_83648,57106,28,28,"CHARDIN (J.-B.-S.)  Le Garde-Manger. Beau dessin au crayon noir, rehausse de sanguine et lave d’aqua- relle, d’un maitre dont les dessins sont fort rares.
+Haut., 21 cent.; larg., 17 cent.",356,80.1,False,title_direct,CHARDIN,,,,
+BO0624_83648,57107,29,29,"CHASSELAT (P.). Le petit Ecolier. Joli petit dessin d'une naivete charmante. Crayon noir de forme ronde.
+Signe a droite. Diam.,12 cent.",368,49.4,False,title_direct,CHASSELAT,,,,
+BO0624_83648,57108,30,30,"CHATELET (Attribue a). Projet du Theatre de lOdeon, facade principale. Aquarelle. Haut.,30 cent.;larg.,50 cent.",379,61.7,False,title_direct,CHATELET,,,,
+BO0624_83648,57109,31,31-32,"CLODION (DEUX PENDANTS). Bacchantes et Satyres. Etudes pour des groupes en terre cuite.
+Dessins au crayon noir. Haut., 35 cent.;larg.,21 cent.",391,45.0,False,title_direct,CLODION,,OGGETTI VARI,,
+BO0624_83648,57110,32,33,"COCHIN (C.-N.). Portrait de Femme. Dessin au crayon noir d’une remarquable finesse. Signe et date 1782.
+Haut., 14 cent.; larg., 10 cent.",405,56.0,False,title_direct,COCHIN,,,,Sec. XVIII
+BO0624_83648,57111,33,34,"COCHIN (C.-N.) (PENDANT DU PRECEDENT). Portrait d'Homme. Dessin au crayon noir de la plus remarquable finesse. Signe et date 1783.
+Haut., 14 cent.; larg., 10 cent.",420,65.4,False,title_direct,COCHIN,,,,Sec. XVIII
+BO0624_83648,57112,34,35,"COCHIN (C.-N.). Nrmphe et Chasseur. Beau dessin, a la mine de plomb. Haut.,18 cent.;larg.,26 cent.",432,51.7,False,title_direct,COCHIN,,,,
+BO0624_83648,57113,35,36,"COCHIN (C.-N.). Le Triomphe de la Noblesse. Dessin au crayon noir, rehausse d’aquarelle. Signe et date 1725. Haut., 18 cent.; larg.,13 cent.",446,50.3,False,title_direct,COCHIN,,,,Sec. XVIII
+BO0624_83648,57114,36,37,"COYPEL (ANTOINE). Le Triomphe de lAmour. Etude inachevee pour un plafond. Aquarelle. Haut., 45 cent.; larg, 41 cent.",459,45.9,False,title_direct,COYPEL,,,,
+BO0624_83648,57115,37,38,"COYPEL (CHARLES).  Renaud et Armide. Dessin a la pierre d’Italie. Haut.,20 cent.; larg.,39 cent.",473,48.2,False,title_direct,COYPEL,,,,
+BO0624_83648,57116,38,39,"DARMANCOURT. Jeune Femme en buste. Dessin de forme ovale a l'estompe et a la sanguine. Signe et date 1779. Haut., 45 cent.; larg., 35 cent.",483,56.2,False,title_direct,DARMANCOURT,,,,Sec. XVIII
+BO0624_83648,57117,39,40,"DARMANCOURT (PENDANT DU PRECEDENT). Buste de Jeune Femme. Dessin de forme ovale et a la sanguine, legerement rehausse de blanc. Haut., 45 cent,; larg., 36 cent.",496,58.7,False,title_direct,DARMANCOURT,,,,
+BO0624_83648,57118,40,41,"DEBUCOURT. L'Heureux accident. Dessin a la plume et al'encre de Chine. Haut., 19 cent.; larg., 28 cent.",506,58.0,False,title_direct,DEBUCOURT,,,,
+BO0624_83648,57119,41,42,"DESPREZ.  Vue de Stockholm.  Importante aquarelle, pleine de vie et de mouvement. Haut., 43 cent.; larg., 92 cent.",516,66.2,False,title_direct,DESPREZ,,,,
+BO0624_83648,57120,42,43,"DESPREZ.  Place du marche,a Catane. Aquarelle.
+Haut., 15 cent.; larg., 25 cent.",529,53.8,False,title_direct,DESPREZ,,,,
+BO0624_83648,57121,43,44,"DOYEN. Triomphe d'Amphitrite aux abords d’une grotte. Beau et important dessin a la sanguine.
+Haut., 45 cent.; larg., 34 cent.",533,56.1,False,title_direct,DOYEN,,,,
+BO0624_83648,57122,44,45,"DUCHE DE VANCY. La Promeneuse. Dessin a la plume et a la sanguine. Haut., 21 cent.; larg., 15 cent.",549,55.3,False,title_direct,DUCHE DE VANCY,,,,
+BO0624_83648,57123,45,46,"DUPLESSIS-BERTAUX (JOSEPH). Carrosses arrivant a l'entree d’un village. Plume et encre de Chine. Haut., 19 cent.; larg., 25 cent. (Provenant de la vente de la fille de l'artiste).",576,43.8,False,title_direct,DUPLESSIS-BERTAUX,,,,
+BO0624_83648,57124,46,47,"DUPLESSIS-BERTAUX (JOSEPH). Pacification de la Vendee, le 20 avril 1795. Composition gravee. Plume et encre de Chine. Haut., 20 cent.; larg., 25 cent.
+(Provenant de la vente de la fille de l'artiste).",582,42.8,False,title_direct,DUPLESSIS-BERTAUX,,,,Sec. XVIII
+BO0624_83648,57125,47,48,"EISEN. Le Concert. Dessin a l'encre de Chine, rehausse de blanc, sur papier bleute. Haut.,20 cent.;larg.,20 cent.",584,73.9,False,title_direct,EISEN,,OGGETTI IN FERRO,,
+BO0624_83648,57126,48,49,"FALCONNET. Etude de Femme. Dessin a la sanguine et au crayon noir, legerement rehausse de blanc. Haut.,31 cent.;larg.,24 cent. (Vente Cazals, de Montpellier).",593,62.9,False,title_direct,FALCONNET,,,,
+BO0624_83648,57127,49,50,"FRAGONARD (HONORE).  “Ma chemise brile”. Superbe dessin a la sepia. Grave par Legrand avec quelques variantes. Haut., 24 cent.; larg.,37 cent.",611,48.8,False,title_direct,FRAGONARD,,,,
+BO0624_83648,57128,50,51,"FRAGONARD (HONORE). Le Petit Frere. Charmant dessin a la sepia, de la plus belle qualite du maitre.
+Haut., 23 cent.; larg., 17 cent.",620,67.8,False,title_direct,FRAGONARD,,,,
+BO0624_83648,57129,51,52-53,"FRAGONARD (HONORE). Parc d'Italie..Paysage boise, avec figures et fontaines. Deux charmants croquis, a la sepia et au crayon noir.",632,59.0,False,title_direct,FRAGONARD,,,,
+BO0624_83648,57130,52,54,"FREDOU. Portrait de Jeune Femme. Dessin au crayon noir et a lestompe,legerement rehausse de blanc, sur papier bleute. Haut.,32 cent.;larg.,22 cent.",640,74.2,False,title_direct,FREDOU,,,,
+BO0624_83648,57131,53,55,"FREDOU. Portrait deJ.-A.Portail. Pastel. Haut., 37 cent.; larg., 26 cent.",642,52.9,False,title_direct,FREDOU,,,,
+BO0624_83648,57132,54,56,"FREDOU.  Portrait de l'Artiste. Dessin au crayon noir, a la sanguine, rehausse de blanc. Haut., 32 cent.;larg., 25 cent.",649,40.1,False,title_direct,FREDOU,,,,
+BO0624_83648,57133,55,57,"FREUDEBERG. La Reveil. Gracieux petit dessin a l'encre de Chine, signe en toutes lettres.
+Haut.,14 cent.; larg.,10 cent.",651,73.1,False,title_direct,FREUDEBERG,,,,
+BO0624_83648,57134,56,58,"GALIMARD. Vue perspective du jardin de M. de Saint-James,a Neuilly.Dediee a Madame de Saint-James. Aquarelle. Signee a gauche. Haut., 27 cent.; larg., 34 cent.",678,48.7,False,title_direct,GALIMARD,,,,
+BO0624_83648,57135,57,59,"GILLOT (CLAUDE). Jeux de Singes. Fin et spirituel dessin a la sanguine, rehausse de blanc. Haut., 9 cent.; larg., 10 cent. (Collection Lempereur.)",696,59.5,False,title_direct,GILLOT,,,,
+BO0624_83648,57136,58,60,"GILLOT (CLAUDE). La Toilette des Artistes. Dessin a la plume et a lencre de Chine. Haut., 15 cent.; larg., 20 cent.",735,53.9,False,title_direct,GILLOT,,OGGETTI VARI,,
+BO0624_83648,57137,59,61,"GILLOT (CLAUDE). Jeux d’enfants. Dessin a la sanguine. Haut., 16 cent.; larg., 21 cent.",737,46.0,False,title_direct,GILLOT,,,,
+BO0624_83648,57138,60,62,"GILLOT (CLAUDE) . Bacchanale. Dessin a la plume. Haut., 18 cent.; larg., 24 cent.",743,53.8,False,title_direct,GILLOT,,,,
+BO0624_83648,57139,61,63,"GILLOT (CLAUDE). Prince oriental devant son palais.
+Dessin a la plume et a l'encre de Chine. Haut.,20 cent.;larg., 15 cent.",746,42.2,False,title_direct,GILLOT,,,,
+BO0624_83648,57140,62,64,"GILLOT (CLAUDE). Panneau decoratif. Dessin a la plume. Haut., 41 cent.; larg., 30 cent.",750,48.0,False,title_direct,GILLOT,,PANNELLI,,
+BO0624_83648,57141,63,65,"GRAVELOT (HUBERT). Femme assise, vue de profil. Dessin au crayon noir et a l'estompe, rehausse de blanc. Haut.,35 cent.；larg.,28 cent.",760,61.0,False,title_direct,GRAVELOT,,,,
+BO0624_83648,57142,64,66,"GRAVELOT (HUBERT).  Quatre vignettes. Fins dessins a la mine de plomb. Chacun mesure: Haut., 13 cent.; larg., 8 cent.",787,46.3,False,title_direct,GRAVELOT,,,,
+BO0624_83648,57143,65,67,"GREUZE (J.-B.). Composition allegorique. Esquisse.
+Dessin a la plume et a l'encre de Chine. Haut., 26 cent.; larg., 37 cent.",803,52.7,False,title_direct,GREUZE,,,,
+BO0624_83648,57144,66,68,"GREUZE (J.-B.). La Baigneuse. Dessin a Iencre de Chine. Haut., 23 cent.; larg., 24 cent.",821,50.5,False,title_direct,GREUZE,,,,
+BO0624_83648,57145,67,69,"HOIN (Attribue a). Les Laveuses. Aquarelle.
+Haut.,24 cent.;larg.,35 cent.",828,56.2,False,title_direct,HOIN,,,,
+BO0624_83648,57146,68,70-71,"HOUEL (C.-H.) (DEUX PENDANTS)——Paysages avec ruines. Aquarelles. Haut., 42 cent.; larg., 55 cent.",836,41.1,False,title_direct,HOUEL,,,,
+BO0624_83648,57147,69,72,"HOUEL. Le Concert. Dessine par Houel, le 21 juillet 1774,en allant a Saint-Maur. Dessin de forme ronde a l'encre de Chine. Diam.,22 cent.",846,62.4,False,title_direct,HOUEL,,,,Sec. XVIII
+BO0624_83648,57148,70,73,"HUET (J.-B.). Petit Chien epagneul. Dessin au crayon noir sur papier vegetal. Signe et date 1770. Haut., 31 cent.; larg, 40 cent.",861,40.3,False,title_direct,HUET,,,,Sec. XVIII
+BO0624_83648,57149,71,74,"HUTIN (CH.). La Lessiveuse. Beau dessin au crayon noir et estompe, rehausse de blanc. Haut.,40 cent.; larg., 33 cent.",863,69.2,False,title_direct,HUTIN,,,,
+BO0624_83648,57150,72,75,"HUTIN (CH.) (PENDANT DU PRECEDENT).  L'Homme a la brouette.  Beau dessin au crayon noir, rehausse de blanc. Haut., 50 cent.;larg., 33 cent.",877,53.0,False,title_direct,HUTIN,,,,
+BO0624_83648,57151,73,76,"JEAURAT (ET.)  La Convalescence. Dessin au crayon noir et a lestompe, legerement rehausse de sanguine.
+Haut.,39 cent.;larg., 48 cent.",900,71.3,False,title_direct,JEAURAT,,,,
+BO0624_83648,57152,74,77,"JEAURAT (ET.). Femme couchee sur un lit de repos. Dessin au crayon noir rehausse de blanc. Haut., 23 cent.;larg., 30 cent.",912,52.3,False,title_direct,JEAURAT,,,,
+BO0624_83648,57153,75,78,"JEAURAT (ET.).  La Dentelliere. Dessin a la plume, au crayon noir et a l'estompe. Haut., 30 cent.; larg., 24 cent.",926,64.4,False,title_direct,JEAURAT,,,,
+BO0624_83648,57154,76,79,"LAFAGE. Bacchanale. Dessin a la plume et a l'encre de Chine. Haut., 10 cent.; larg., 35 cent.",937,63.9,False,title_direct,LAFAGE,,,,
+BO0624_83648,57155,77,80,"LAJOUE. Composition allegorique. Dessin a l'encre de Chine. Signe en toutes lettres. Haut., 18 cent.; larg., 32 cent.",945,42.0,False,title_direct,LAJOUE,,,,
+BO0624_83648,57156,78,81,"LAJOUE. Arabesques, Oiseaux et Amours. Dessin a la pierre d’Italie et a l'encre de Chine. Haut., 30 cent.; larg., 18 cent.",963,60.4,False,title_direct,LAJOUE,,,,
+BO0624_83648,57157,79,82,"LANCRET (NICOLAS). Etude de quatre figures. Sanguine. Haut.,16 cent.;larg.,22 cent.",978,50.5,False,title_direct,LANCRET,,,,
+BO0624_83648,57158,80,83,"LANCRET (NICOLAS). Etude de Femme remettant sa jarretiere. Sanguine. Haut., 17 cent.; larg., 19 cent.",984,60.0,False,title_direct,LANCRET,,,,
+BO0624_83648,57159,81,84,"LANCRET (NICOLAS).  La Toilette. Gracieux dessin au crayon noir rehausse de blanc. Haut.,25 cent.;larg.,27 cent.",998,64.0,False,title_direct,LANCRET,,OGGETTI VARI,,
+BO0624_83648,57160,82,85,"LANCRET (NICOLAS). Dame et Gentilhomme. Dessin a la sanguine. Au verso: un spirituel croquis d'un mezzetin assis. Haut., 20 cent.; larg.,18 cent.",1017,54.1,False,title_direct,LANCRET,,,,
+BO0624_83648,57161,83,86,"LANCRET (NICOLAS) Jeune Femme debout. Dessin a la sanguine. Haut.,24 cent.; larg.,18 cent.",1031,47.2,False,title_direct,LANCRET,,,,
+BO0624_83648,57162,84,87,"LANCRET (NICOLAS).  Un Joueur de mandoline. Dessin au crayon noir legerement rehausse de blanc.
+Haut., 21 cent.; larg., 18 cent.",1040,60.6,False,title_direct,LANCRET,,,,
+BO0624_83648,57163,85,88,"LANCRET (NICOLAS).. Figures pour le Gascon puni. Dessin a la sanguine. Haut.,16 cent.;larg.,22 cent.",1048,46.7,False,title_direct,LANCRET,,,,
+BO0624_83648,57164,86,89,"LANCRET (Attribue a N.) Jeune Femme assise. Dessin au crayon noir et a la sanguine, rehausse de blanc. Haut.,16 cent.;larg.,17 cent.",1066,62.9,False,title_direct,LANCRET,,,,
+BO0624_83648,57165,87,90,"LAVREINCE (Attribue a) Portraits de Gustave 1ll et de son fils. Gouache. Haut., 29 cent.; larg., 22 cent.",1075,58.8,False,title_direct,LAVREINCE,,,,
+BO0624_83648,57166,88,91,"LEBAS (P.-H.) Bergers et Bergeres. Dessin au crayon noir. Haut.,19 cent.;larg.,3 cent.",1095,48.0,False,title_direct,LEBAS,,POLTRONE,,
+BO0624_83648,57167,89,92,"LEBARBIER (L'AINE). Citadelle au bord d’un cours deau. Aquarelle signee en toutes lettres et datee 1768.
+Haut.,28 cent.;larg.,39 cent.",1105,55.5,False,title_direct,LEBARBIER,,,,Sec. XVIII
+BO0624_83648,57168,90,93,"LEBEL (ANTOINE). Jeune Femme assise devant une cheminee. Gracieux dessin au crayon noir et a la sanguine rehausse de blanc. Signe a gauche: Antoine Lebel fait en 1744. Haut., 40 cent.; larg., 29 cent. (Vente Gigoux.)",1116,49.2,False,title_direct,LEBEL,,,,Sec. XVIII
+BO0624_83648,57169,91,94,"LE BRUN (Mm L.E.VIGEE) Jeune Femme debout, vue de dos. Gracieux dessin a la sanguine.
+Signe a droite. Haut.,15 cent.;larg.,24 cent",1130,45.2,False,title_direct,LE BRUN,,,,
+BO0624_83648,57170,92,95,"LE BRUN (CH.). Composition allegorique. Dessin au crayon noir du mari de Mme Vigee-Le Brun.
+Haut., 41 cent.; larg., 27 cent.",1153,62.1,False,title_direct,LE BRUN,,,,
+BO0624_83648,57171,93,96,"LEMIRE (N.). Portrait d’un Ecrivain. Fin dessin a la mine de plomb. Signe a droite et date 1752.
+Haut.,15 cent.larg.,13 cent.",1161,32.9,False,title_direct,LEMIRE,,,,Sec. XVIII
+BO0624_83648,57172,94,97,"LEMPEREUR.  Paysage boise. Dessin au crayon noir legerement rehausse de blanc. Oeuvre du celebre collectionneur. Haut., 23 cent.; larg., 29 cent.",1163,40.1,False,title_direct,LEMPEREUR,,,,
+BO0624_83648,57173,95,98,"LEMOINE (FRANçOIS). Jupiter et Leda. Dessin au crayon noir dans un medaillon de forme ronde. Haut.,17 cent.;larg., 16 cent.",1174,64.7,False,title_direct,LEMOINE,,,,
+BO0624_83648,57174,96,99,"LE PRINCE (J.-B.)  Le Rosier. Tres gracieux dessin au crayon noir et a la sanguine. Haut., 32 cent.; larg., 24 cent.",1186,67.5,False,title_direct,LE PRINCE,,,,
+BO0624_83648,57175,97,100,"LE PRINCE (J.-B.). Vue d'un Village russe. Dessin a la sepia. Signe et date 1759. Haut., 25 cent.; larg., 36 cent.",1204,40.3,False,title_direct,LE PRINCE,,,,Sec. XVIII
+BO0624_83648,57176,98,101,"LESUEUR (J.-F.). Sujet biblique. Dessin a l'estompe et au crayon noir, rehausse de blanc. Haut., 37 cent.; larg., 45 cent.",1209,67.1,False,title_direct,LESUEUR,,,,
+BO0624_83648,57177,99,102,"LUTHERBOURG. Paysan sur une route.  Aquarelle.
+Haut., 12 cent.; larg, 9 cent.",1225,52.7,False,title_direct,LUTHERBOURG,,,,
+BO0624_83648,57178,100,103,"MARILLIER (C.-P.). Sujet mythologique. Beau dessin a la mine de plomb. Signe en toutes lettres et date 1773.
+Haut., 19 cent.;larg., 14 cent.",1237,44.4,False,title_direct,MARILLIER,,,,Sec. XVIII
+BO0624_83648,57179,101,104,"MOITTE (Mme). Famille reunie autour d'une table. Dessin a la plume. Haut., 10 cent.; larg., 28 cent.",1248,54.4,False,title_direct,MOITTE,,,,
+BO0624_83648,57180,102,105,"MOREAU LE JEUNE (J.-M.). Route de Vaudreuil,a Rouen, sur les Malettes.",1262,80.0,False,title_direct,MOREAU,,,,
+BO0624_83648,57181,103,106,MOREAU LE JEUNE (J.-M.). Ils saluent la mer.,1264,63.3,False,title_direct,MOREAU,,,,
+BO0624_83648,57182,104,107,MOREAU LE JEUNE (J.-M.). Adieux et Embarquement.,1266,68.6,False,title_direct,MOREAU,,,,
+BO0624_83648,57183,105,108,MOREAU LE JEUNE (J.-M.). Ils passent la nuit a fond de cale.,1268,76.1,False,title_direct,MOREAU,,,,
+BO0624_83648,57184,106,109,MOREAU LE JEUNE (J.-M.). Debarquement en Angleterre.,1270,71.8,False,title_direct,MOREAU,,,,
+BO0624_83648,57185,107,110,MOREAU LE JEUNE (J.-M.).  Route de Londres.,1272,64.3,False,title_direct,MOREAU,,,,
+BO0624_83648,57186,108,111,MOREAU LE JEUNE (J.-M.). Vue de la Tamise.,1274,60.7,False,title_direct,MOREAU,,,,
+BO0624_83648,57187,109,112,"MOREAU LE JEUNE (J.-M.). Ils manquent essentiellement a deux Dames. Huit charmantes compositions de la plus remarquable finesse, pour illustrer un Voyage en Angleterre. Dessins a lencre de Chine.
+Chacun mesure:Haut., 11 cent.; larg., 15 cent.",1278,60.5,False,title_direct,MOREAU,,,,
+BO0624_83648,57188,110,113,"MOREAU LE JEUNE (J.-M.). La Mort d’un guerrier. Important dessin a la sepia, sur traits de plume. Signe et date 1769. Haut., 36 cent.; larg., 46 cent.",1289,51.9,False,title_direct,MOREAU,,,,Sec. XVIII
+BO0624_83648,57189,111,114,"MOREAU (LOUIS). Ferme dans un paysage. Fine aquarelle gouachee. Signee des initiales.
+Haut., 14 cent.; larg., 20 cent.",1301,42.7,False,title_direct,MOREAU,,,,
+BO0624_83648,57190,112,115,"NATOIRE (CHARLES). La Musique. Dessin au crayon noir, rehausse de pastel.
+Haut., 29 cent.; larg., 37 cent.",1319,60.2,False,title_direct,NATOIRE,,,,
+BO0624_83648,57191,113,116,"NATOIRE (CHARLES). Junon commande a Eole de dechainer les vents. Dessin de forme ovale,au crayon noir et a la sepia, rehausse de blanc.
+Haut., 32 cent.; larg., 27 cent.",1330,61.0,False,title_direct,NATOIRE,,,,
+BO0624_83648,57192,114,117,"NATOIRE (CHARLES). Portrait presume de Dandre-Bardon. Dessin au crayon noir, legerement rehausse de blanc, sur papier bleu. Signe en toutes lettres, a gauche.
+Haut., 20 cent.; larg., 16 cent.",1342,54.8,False,title_direct,NATOIRE,,,,
+BO0624_83648,57193,115,118,"NATOIRE (CHARLES). Paysage avec figures et animaux. Dessin au crayon noir, rehausse de blanc et de sanguine, sur papier bleu. Signe en toutes lettres, a droite, et date 1760. Haut., 28 cent.; larg,47 cent.",1356,53.8,False,title_direct,NATOIRE,,,,Sec. XVIII
+BO0624_83648,57194,116,119,"NATOIRE (CHARLES). Etude de Femme tenant un masque. Dessin au crayon noir, legerement rehausse de blanc, sur papier
+Haut., 30 cent.; larg., 22 cent.",1369,62.2,False,title_direct,NATOIRE,,,,
+BO0624_83648,57195,117,120,"NATOIRE (CHARLES). Vue d'Italie. Aquarelle.
+Haut., 31 cent.; larg., 45 cent.",1391,56.2,False,title_direct,NATOIRE,,,,
+BO0624_83648,57196,118,121,"NATTIER (J.-M.). Portrait d'un Gentilhomme. Beau dessin au crayon noir, rehausse de blanc. Signe a gauche en toutes lettres.
+Haut., 44 cent.; larg., 31 cent.",1400,70.6,False,title_direct,NATTIER,,,,
+BO0624_83648,57197,119,122,"NATTIER (J.-M.).  Portrait d'un Marechal. Dessin au crayon noir et a la sanguine, legerement rehausse de blanc.
+Haut., 42 cent.; larg., 29 cent.",1412,68.7,False,title_direct,NATTIER,,,,
+BO0624_83648,57198,120,123,"NATTIER (J.-M.). Femme tenant un livre. Dessin au crayon noir et a la sanguine.
+Haut., 27 cent.; larg., 24 cent.",1426,55.9,False,title_direct,NATTIER,,,,
+BO0624_83648,57199,121,124,NICOLLE. Oratoire dans une ruine romaine. Deux aquarelles dans le meme cadre.,1437,63.0,False,title_direct,NICOLLE,Scuola Romana,,,
+BO0624_83648,57200,122,125,"OLIVIER (B.)  Jeune Femme en pied. Dessin au crayon noir, rehausse de blanc et de sanguine, sur papier bleu.
+Haut., 28 cent.;larg., 15 cent.",1451,71.4,False,title_direct,OLIVIER,,,,
+BO0624_83648,57201,123,126,"OLIVIER (B.). Femme assise, vue de profil. Dessin a la sanguine et au crayon noir.
+Haut., 14 cent.; larg, 11 cent.",1465,54.7,False,title_direct,OLIVIER,,,,
+BO0624_83648,57202,124,127,"OUDRY (JEAN-BAPTISTE). Le Repas de chasse. Important dessin, a l'encre de Chine. Signe en toutes lettres et date 1728.
+Haut., 27 cent.; larg., 43 cent.",1478,41.6,False,title_direct,OUDRY,,,,Sec. XVIII
+BO0624_83648,57203,125,128,"OUDRY (JEAN-BAPTISTE). Gibier pendu contre un mur. Beau dessin au crayon noir, rehausse de blanc, sur papier bleu. Signe en toutes lettres, a droite, et date 1713. Haut.,27 cent.; larg., 2o cent.",1490,74.4,False,title_direct,OUDRY,,,,Sec. XVIII
+BO0624_83648,57204,126,129,"OUDRY (JEAN-BAPTISTE). La Querelle dangereuse. Crayon noir, sur papier bleu, legerement rehausse de blanc. Signe en toutes lettres.
+Dessin pour illustrer un ceuvre de La Fontaine.
+Haut., 22 cent.,; larg., 18 cent.
+(Vente Guichardot.)",1503,41.6,False,title_direct,OUDRY,,,,
+BO0624_83648,57205,127,130,"OUDRY (JEAN-BAPTISTE). Jeune Femme a sa toilette. Dessin de forme cintree, au crayon noir, sur papier bleu. Haut.,15 cent.; larg., 12 cent.",1521,60.0,False,title_direct,OUDRY,,OGGETTI VARI,,
+BO0624_83648,57206,128,131,"OUDRY (JEAN-BAPTISTE). Portrait de Femme avec un Enfant portant une corbeille de fleurs. Dessin a la plume et a lencre de Chine, rehausse de blanc.
+Haut., 14 cent.;larg., 11 cent.",1528,55.3,False,title_direct,OUDRY,,,,
+BO0624_83648,57207,129,132,"OUDRY (JEAN-BAPTISTE). Portrait de Femme. Dessin a l'encre de Chine, rehausse de blanc, sur papier bleu.
+Haut.,12 cent.;larg.,8 cent.",1546,65.2,False,title_direct,OUDRY,,,,
+BO0624_83648,57208,130,133,"OUDRY (JEAN-BAPTISTE). Escalier de Parc. Dessin au crayon noir,legerement rehausse de blanc, sur papier bleu. Haut.,26 cent.;larg.,21 cent.
+(Collection Lempereur.)",1557,61.1,False,title_direct,OUDRY,,,,
+BO0624_83648,57209,131,134,"PANINI.  Une Villa aux environs de Rome. Dessin a l'encre de Chine.
+Haut.,27 cent.;larg.,21 cent.",1565,50.4,False,title_direct,PANINI,,,,
+BO0624_83648,57210,132,135,"PARROCEL (CH.)   Cavaliers au manege. Dessin a la sanguine.
+Haut.,33 cent.;larg.,26 cent.",1579,48.5,False,title_direct,PARROCEL,,,,
+BO0624_83648,57211,133,136,"PATER (J.-B.)  Jeune Femme couchee. On lit au verso la fin d’une lettre autographe et la signature de Pater.
+Beau dessin a la sanguine.
+Haut., 14 cent.; larg., 16 cent.",1588,59.6,False,title_direct,PATER,,,,
+BO0624_83648,57212,134,137,"PATER (J.-B.). Etude de Femme debout, vue de dos. Dessin a la sanguine.
+Haut., 20 cent.; larg., 14 cent.",1600,52.8,False,title_direct,PATER,,,,
+BO0624_83648,57213,135,138,"PATER (J.-B.). Etude de Femme penchee sur elle-meme. Dessin a la sanguine.
+Haut., 19 cent.; larg., 14 cent.",1612,55.6,False,title_direct,PATER,,,,
+BO0624_83648,57214,136,139,"PATER (J.-B.). Etude de Femme accroupie sur le sol. Dessin a la sanguine.
+Haut.,18 cent.;larg.,15 cent.",1623,55.0,False,title_direct,PATER,,,,
+BO0624_83648,57215,137,140,"PERIGNON.  Interieur de Parc. Aquarelle. haut., 11 cent.; larg., 22 cent.",1647,57.5,False,title_direct,PERIGNON,,ARREDAMENTI,,
+BO0624_83648,57216,138,141,"PETERS (A. DE). -La Devideuse. Beau dessin a la sanguine.
+Haut., 11 cent.;larg.,22 cent.",1653,47.5,False,title_direct,PETERS,,,,
+BO0624_83648,57217,139,142,"PEYRE. Projet de monument au roi Louis XVI. Dessin a l'encre de Chine.
+Haut., 32 cent.; larg.,22 cent.",1666,54.5,False,title_direct,PEYRE,,,,
+BO0624_83648,57218,140,143,"PIERRE. La Marché. Sanguine. Signee a droite. Haut., 17 cent.; larg., 29 cent.",1676,54.3,False,title_direct,PIERRE,,,,
+BO0624_83648,57219,141,144,"PORTAIL (J.-A.). Gentilhomme debout. Dessin au crayon noir et a la sanguine, de la plus belle qualite de l'artiste. Haut., 35 cent.; larg.,20 cent.",1693,66.3,False,title_direct,PORTAIL,,,,
+BO0624_83648,57220,142,145,"PORTAIL (J.-A.).  Femme et Fillette. Tres joli dessin a la sanguine et au crayon noir.
+Haut., 29 cent.; larg., 22 cent.",1705,63.2,False,title_direct,PORTAIL,,,,
+BO0624_83648,57221,143,146,"PORTAIL (J.-A.). Fleurs et Fruits.
+Fine aquarelle de lartiste, dont le titre officiel etait celui de peintre de feurs et de legumes.
+Haut., 25 cent.;larg., 31 cent.",1720,43.2,False,title_direct,PORTAIL,,,,
+BO0624_83648,57222,144,147,"PORTAIL (J.-A.).  Dame et Gentilhomme. Gracieux dessin, au crayon noir et a la sanguine.
+Haut., 27 cent.; larg., 19 cent.",1724,61.8,False,title_direct,PORTAIL,,,,
+BO0624_83648,57223,145,148,"PORTAIL (J.-A.). Dame debout,vue de dos. Dessin a la sanguine et au crayon noir.
+Haut., 20 cent.; larg., 13 cent.",1736,55.5,False,title_direct,PORTAIL,,,,
+BO0624_83648,57224,146,149,"PORTAIL (J.-A.). Dame tenant un eventail. Dessin au crayon noir et a la sanguine.
+Haut., 20 cent.; larg, 12 cent.",1748,55.1,False,title_direct,PORTAIL,,,,
+BO0624_83648,57225,147,150,"PORTAIL (J.-A.). Duo de musique. Dessin au crayon noir et a la sanguine.
+Haut., 29 cent.; larg., 22 cent.",1755,58.9,False,title_direct,PORTAIL,,,,
+BO0624_83648,57226,148,151,"PORTAIL (J.-A.). Le Petit Chiffonnier. Dessin au crayon noir et a la sanguine.
+Haut., 22 cent.; larg., 12 cent.",1767,56.3,False,title_direct,PORTAIL,,,,
+BO0624_83648,57227,149,152,"PORTAIL (J.-A.). Gentilhomme saluant deux Dames. Nymphe et Amours tenant un ecusson. Deux dessins, dans le meme cadre, lun a la pierre d'Italie, lautre a la sanguine et a la pierre d'Italie.",1779,72.1,False,title_direct,PORTAIL,,,,
+BO0624_83648,57228,150,153,PORTAIL (J.-A.).  Tetes d'Homme et de Femme. Deux dessins au crayon noir et a la sanguine.,1791,69.8,False,title_direct,PORTAIL,,,,
+BO0624_83648,57229,151,154,"REHN (T.-E.)  Portrait d’un Gentilhomme. Dessin a l'encre de Chine.
+Haut., 18 cent.; larg., 14 cent.",1800,45.2,False,title_direct,REHN,,,,
+BO0624_83648,57230,152,155,"REHN (T.-E.). Composition allegorique. Dessin a la plume et a l'encre de Chine.
+Haut., 18 cent.;larg., 13 cent.",1816,56.9,False,title_direct,REHN,,,,
+BO0624_83648,57231,153,156,"REHN (T.-E.). Interieur de cloitre. Village au bord d'un cours d'eau. Deux dessins a lencre de Chine,le premier legerement rehausse de sepia.
+Signes en toutes lettres.
+Dans le meme cadre.",1828,56.7,False,title_direct,REHN,,ARREDAMENTI,,
+BO0624_83648,57232,154,157,"RESTOUT (J.). Portrait de la Brinvilliers. Dessin au crayon noir, rehausse de blanc.
+Haut., 30 cent.;larg.,25 cent.",1847,54.9,False,title_direct,RESTOUT,,,,
+BO0624_83648,57233,155,158,"RESTOUT (J.) Mercure et Diane. Dessin au crayon noir, rehausse de blanc. Haut., 24 cent.; larg., 32 cent.",1861,59.5,False,title_direct,RESTOUT,,,,
+BO0624_83648,57234,156,159,"RESTOUT (J.). Etudes d'Hommes et de Femmes. Deux dessins au crayon noir, rehausses de blanc, dans un meme cadre.",1872,76.9,False,title_direct,RESTOUT,,,,
+BO0624_83648,57235,157,160,"RIGAUD (H.). Portrait d'un Gentilhomme. Dessin au crayon noir et a l'estompe.
+Haut., 36 cent.; larg.,28 cent.",1882,54.1,False,title_direct,RIGAUD,,,,
+BO0624_83648,57236,158,161,"ROBERT (HUBERT). Une Prisonniere dans sa cellule. Aquarelle. Haut., 18 cent.; larg., 24 cent.",1890,55.2,False,title_direct,ROBERT,,,,
+BO0624_83648,57237,159,162,"ROBERT (HUBERT).  Monument de Rome. Belle aquarelle. Haut., 42 cent.; larg., 35 cent.",1892,45.7,False,title_direct,ROBERT,,,,
+BO0624_83648,57238,160,163,"ROBERT (HUBERT). Vue d’un Palais. Aquarelle.
+Haut., 36 cent.; larg.,50 cent.",1919,53.3,False,title_direct,ROBERT,,,,
+BO0624_83648,57239,161,164,"ROBERT (HUBERT). Vue de l'Escalier des cent marches et de l'Orangerie,a Versailles. Dessin a la sepia, de forme ronde. Diam., 39 cent.",1925,67.4,False,title_direct,ROBERT,,,,
+BO0624_83648,57240,162,165,"ROBERT (HUBERT)  Temple de la Sibylle, a Tivoli. Beau dessin a la sanguine.
+Haut.,40 cent.;larg.,54 cent.",1944,46.9,False,title_direct,ROBERT,,,,
+BO0624_83648,57241,163,166,"ROBERT (HUBERT). Vue du Pont du Gard. Sepia.
+Signe:RoBERT,1783.
+Haut., 31 cent.; larg., 55 cent.",1964,46.3,False,title_direct,ROBERT,,,,Sec. XVIII
+BO0624_83648,57242,164,167,"ROSALBA CARRIERA. Jeune Fille a la colombe. Gracieux et beau pastel, dans un parfait etat de conservation. Haut.,59 cent.,larg.,45 cent.",1972,63.8,False,title_direct,ROSALBA CARRIERA,,,,
+BO0624_83648,57243,165,168,"SAINT-AUBIN (AUGUSTIN DE). Une Bacchante en buste.Deux Jeunes Femmes a leur toilette. Dame et Gentilhomme. Jeune Femme accoudee sur un balcon.
+Quatre dessins a la mine de plomb et au crayon dans le meme cadre.",1987,45.2,False,title_direct,AUGUSTIN,,OGGETTI VARI,,
+BO0624_83648,57244,166,169,"SAINT-AUBIN (AUGUSTIN DE) . Portrait de la Princesse de Lamballe. Fin dessin a l'estompe,legerement colorie au carmin.
+Haut.,20 cent.;larg.,16 cent.",1997,54.0,False,title_direct,AUGUSTIN,,,,
+BO0624_83648,57245,167,170,"SAINT-AUBIN (GABRIEL DE). Femmes adorant l'Amour. Interieur rustique. Deux dessins: lun a l'encre de Chine et a l'estompe, l'autre au crayon noir.",2011,69.2,False,title_direct,SAINT-AUBIN,,ARREDAMENTI,,
+BO0624_83648,57246,168,171,"SAINT-AUBIN (GABRIEL DE). La Promenade en traineau. Aquarelle. Haut., 16 cent.; larg., 10 cent.",2022,46.8,False,title_direct,SAINT-AUBIN,,,,
+BO0624_83648,57247,169,172,SAINT-AUBIN (GABRIEL DE). Sujets religieux. Aquarelle et Dessin au crayon noir.,2042,63.0,False,title_direct,SAINT-AUBIN,,,,
+BO0624_83648,57248,170,173,"SAINT-AUBIN (GABRIEL DE). Feuille de croquis. Dessin a la plume et a la sanguine.
+Haut., 22 cent.; larg., 18 cent.",2056,50.0,False,title_direct,SAINT-AUBIN,,,,
+BO0624_83648,57249,171,174,"SCHENAU. Le Sabot brise. Beau dessin, a l'encre de Chine, rehausse d’'aquarelle. Signe et date 1770.
+Haut., 25 cent.; larg., 29 cent.",2063,60.0,False,title_direct,SCHENAU,,,,Sec. XVIII
+BO0624_83648,57250,172,175,"SCHWEBACH-DESFONTAINES. Le Depart pour la guerre. Spirituelle aquarelle. Haut., 17 cent.; larg., 30 cent.",2079,41.9,False,title_direct,SCHWEBACH-DESFONTAINES,,,,
+BO0624_83648,57251,173,176,"SCHWEBACH-DESFONTAINES. Reprise de Toulon par les troupes francaises le 10 Decembre 1793. Plume et encre de Chine. Haut., 19 cent.; larg., 24 cent.
+(Provenant de la vente de la fille de l'artiste).",2087,50.6,False,title_direct,SCHWEBACH-DESFONTAINES,,,,Sec. XVIII
+BO0624_83648,57252,174,177,"TAUNAY. La Recreation. Dessin a la sepia. Signe en toutes lettres.
+Haut., 18 cent.; larg.,24 cent.",2110,44.2,False,title_direct,TAUNAY,,,,
+BO0624_83648,57253,175,178,"TORO (BARTHELEMY). Encadrement decoratif. Fin et gracieux dessin a l'encre de Chine et a la sepia.
+Haut., 34 cent.; larg., 22 cent.",2120,63.2,False,title_direct,TORO,,,,
+BO0624_83648,57254,176,179,"TOURNIERES (ROBERT).  Etude de Femme. Dessin au crayon noir, legerement rehausse de blanc.
+Haut.,25 cent.;larg.,17 cent,",2132,62.9,False,title_direct,ROBERT,,,,
+BO0624_83648,57255,177,180,"TOURNIERES (ROBERT). Portrait de Femme. Dessin au crayon noir rehausse de blanc.
+Haut., 29 cent.; larg., 22 cent.",2145,55.7,False,title_direct,ROBERT,,,,
+BO0624_83648,57256,178,181-182,"TRAPANI (DEUX PENDANT'S). Fetes donnees a Rome,en lhonneur de la Naissance du Dauphin, par le cardinal de Polignac, au palais de l' Ambassade. Importantes compositions architecturales, d’un decor somptueux et animees d’une multitude de figures.
+Aquarelles. Haut., 41 cent.; larg.,40 cent.",2153,58.7,False,title_direct,TRAPANI,,,,
+BO0624_83648,57257,179,183,"TREMOLLIERES. Jeunes Bacchants. Dessin de forme ovale au crayon noir, sur papier bleu. Haut.,27 cent.; larg., 21 cent.",2167,65.0,False,title_direct,TREMOLLIERES,,,,
+BO0624_83648,57258,180,184,"TRINQUESSE. Jeune Femme etendue sur un canape. Tres gracieux dessin a la sanguine, de la plus belle qualite de l'artiste.
+Haut.,30 cent.;larg.,22 cent.",2178,67.0,False,title_direct,TRINQUESSE,,,,
+BO0624_83648,57259,181,185,"TRINQUESSE  Jeune Femme assise. Dessin a la sanguine. Signe et date:27 octobre 1773.
+Haut., 34 cent.; larg., 23 cent.",2190,43.0,False,title_direct,TRINQUESSE,,,,Sec. XVIII
+BO0624_83648,57260,182,186,"UBELINSKI (A.). La Collation. Dessin a la sanguine et au crayon noir. Haut.,28 cent.; larg., 24 cent.",2199,59.8,False,title_direct,UBELINSKI,,,,
+BO0624_83648,57261,183,187,"VAN LOO (JEAN-BAPTISTE). Institution de l'Ordre du Saint-Esprit,par Henri III. Dessin a l'encre de Chine.
+Signe en toutes lettres. Cadre orne aux armes de France.
+Haut., 46 cent.; larg, 41 cent. (Vente Descamps.)",2213,58.1,False,title_direct,VAN LOO,,,,
+BO0624_83648,57262,184,188,"VAN LOO (CARLE). Etude academique. Dessin a la sanguine. Signe en toutes lettres, a droite.
+Haut.,33 cent.;larg.,13 cent.",2234,47.3,False,title_direct,VAN LOO,,,,
+BO0624_83648,57263,185,189,"VIEN (J.-M.). Composition allegorique,representant le Triomphe de la Revolution. Beau et important dessin.
+Plume et sepia.
+Signe a gauche.
+Haut.,34 cent.;larg.,48 cent.",2246,58.9,False,title_direct,VIEN,,,,
+BO0624_83648,57264,186,190,"VLEUGHEL. Diane decouvrant la grossesse de Calisto. Dessin a la sanguine.
+Haut.,15 cent.;larg.,23 cent.",2258,60.0,False,title_direct,VLEUGHEL,,,,
+BO0624_83648,57265,187,191,"WATTEAU (ANTOINE). Un Turc. Superbe dessin a la sanguine portant le plus bel accent du maitre.
+Haut.,30 cent.;larg.,21 cent.",2269,72.2,False,title_direct,WATTEAU,,,,
+BO0624_83648,57266,188,192,"WATTEAU (ANTOINE). Femme assise, vue de dos. Beau dessin au crayon noir et a la sanguine.
+Haut.,16 cent.;larg.,12 cent.",2281,56.6,False,title_direct,WATTEAU,,,,
+BO0624_83648,57267,189,193,"WATTEAU (ANTOINE). Le Repos dans le parc. Spirituel dessin a la sanguine. Haut., 20 cent.,larg., 27 cent.",2293,48.4,False,title_direct,WATTEAU,,,,
+BO0624_83648,57268,190,194,"WATTEAU (ANTOINE). Paysage accidente. Beau et interessant dessin a la sanguine, d'apres le Titien. Haut.,29 cent.;larg.,39 cent.",2308,65.1,False,title_direct,WATTEAU,,,,
+BO0624_83648,57269,191,195,"WATTEAU (ANTOINE). Femme assise, vue de dos. Dessin a la sanguine.
+Haut., 16 cent.; larg., 18 cent.",2322,45.0,False,title_direct,WATTEAU,,,,
+BO0624_83648,57270,192,196,"WATTEAU (ANTOINE). Le Rendez-Vous. Dessin a la sanguine. Haut., 21 cent.; larg., 29 cent.",2336,49.0,False,title_direct,WATTEAU,,,,
+BO0624_83648,57271,193,197,"WATTEAU (ANTOINE). Scene de la Comedie italienne. Dessin a la sanguine. Haut., 14 cent.; larg., 18 cent.",2341,48.0,False,title_direct,WATTEAU,,,,
+BO0624_83648,57272,194,198,"WATTEAU (ANTOINE). Mezzetin entoure d'arabesques. Etude pour un panneau decoratif. Dessin a la sanguine.
+Haut., 18 cent.; larg., 28 cent.",2343,40.4,False,title_direct,WATTEAU,,PANNELLI,,
+BO0624_83648,57273,195,199,"WATTEAU (ANTOINE). Femme agenouillee et relevant sa jupe. Jeune Fille en buste. Deux dessins:
+L'un, a la sanguine. L'autre, au crayon noir.
+(Collection Desperet.)",2367,55.9,False,title_direct,WATTEAU,,,,
+BO0624_83648,57274,196,200,"WATTEAU (ANTOINE). Etude de mains et de pieds. Superbe etude, d’une remarquable facilite d’execution.
+Dessin a la sanguine. Haut.,23 cen1.;larg.,35 cent.",2394,53.6,False,title_direct,WATTEAU,,,,
+BO0624_83648,57275,197,201,"WATTEAU (ANTOINE). Fontaine monumentale. Dessin a la sanguine. Haut., 30 cent.,; larg., 18 cent.",2410,44.4,False,title_direct,WATTEAU,,,,
+BO0624_83648,57276,198,202,"WATTEAU (ANTOINE). Jeux d'Enfants.
+Dessin a la sanguine, rehausse de blanc.
+Haut., 24 cent.; larg., 16 cent.",2427,41.0,False,title_direct,WATTEAU,,,,
+BO0624_83648,57277,199,203,WATTEAU (ANTOINE). Femme allaitant un enfant..Un Homme accroupi. Un Joueur de flite. Trois dessins a la sanguine.,2435,48.3,False,title_direct,WATTEAU,,,,
+BO0624_83648,751312,200,204,"WATTEAU (FRANCOIS). Dames et Gentilshommes. Interessants costumes de la fin du siecle dernier. Dessin a la plume et a la mine de plomb.
+Haut.,11 cent.;larg.,25 cent.",2441,48.0,False,title_direct,WATTEAU,,,,
+BO0624_83648,751314,201,205,"WATTEAU (ANTOINE). Personnages de la Comedie italienne. Dessin a la sanguine et au crayon noir.
+Haut.,18 cent.; larg.,19 cent.",2454,49.4,False,title_direct,WATTEAU,,,,
+BO0624_83648,751315,202,206,"WATTEAU (FRANCOIS). Femme assise dans un fauteuil. Dessin a la sanguine.
+Haut., 17 cent.; larg., 13 cent.",2462,47.6,False,title_direct,WATTEAU,,SCOMPARTI,,
+BO0624_83648,751333,203,207,"WILL (J.-G.). Vue du Chateau de Dreux, en 1779. On lit, en haut, de la main de l'artiste: Chateau de Dreux. Dessine par J. G. Will, 1779. Dessin a la sepia.
+Haut., 26 cent.; larg., 36 cent.",2480,65.6,False,none,,,,,Sec. XVIII
+BO0624_83648,751334,204,208,"ECOLE FRANCAISE.  Buffet du Bal de l'Hotel-de-Ville Gracieuse composition. Aquarelle. Haut., 11 cent.; larg., 19 cent.",2487,47.2,False,title_direct,,ECOLE FRANCAISE,,,
+BO0624_83648,751336,205,209,"ECOLE FRANCAISE. Les Adieux a la Mariee a la sortie de l'eglise. Dessin au crayon noir et a l'encre de Chine, sur papier teinte.
+Haut.,20 cent.;larg.,14 cent.",2501,57.8,False,title_direct,,ECOLE FRANCAISE,,,
+BO0624_83648,751337,206,210,"ECOLE FRANCAISE. Jeune Femme vue a mi-corps. Dessin a la pierre d'Italie et a la sanguine.
+Haut.,25 cent.;larg.,10 cent.",2511,56.1,False,title_direct,,ECOLE FRANCAISE,,,
+BO0624_83648,751340,207,211,"ECOLE FRANCAISE. Les Plaisirs champetres. Dessin a la plume, sur papier teinte. Haut., 18 cent.; larg., 26 cent.",2520,51.5,False,title_direct,,ECOLE FRANCAISE,,,

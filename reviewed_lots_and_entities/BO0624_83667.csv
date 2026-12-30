@@ -1,315 +1,271 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_83667,84793,1,1,Portrait presume de Catherine de Medicis. (?),10,97.6,False,positional,CLOUET,,,,
-BO0624_83667,84794,2,2,Rixe dans un cabaret.,22,95.2,False,positional,CRAESBECK,,,,
-BO0624_83667,84795,3,3,Ferme au bord d'une riviere. 1829,31,88.5,False,positional,DECKER,,,,Sec. XIX
-BO0624_83667,84796,4,4,Une Grande Route.,45,94.1,False,positional,DE MARNE,,,,
-BO0624_83667,84797,5,5,"Un Canal. l s'etend au centre jusqu'a l'horizon. Un coche vient d'atterrir, de nombreux passagers en debarquent et se disposent, pour la plupart, a monter dans une charrette.",57,97.0,False,none,CANALE ANTONIO,,,,
-BO0624_83667,84798,6,6,Portrait presume de Mlle Mayer.,74,96.8,False,positional,DROLLING,,,,
-BO0624_83667,84799,7,7,Maison a vendre.,84,93.8,False,positional,DROLLING,,,,
-BO0624_83667,84800,8,1596,1666,112,61.5,False,positional,GOYEN,,,,Sec. XVII
-BO0624_83667,84801,9,9,Paysage anime de figures. 1836,114,87.3,False,none,,,,,Sec. XIX
-BO0624_83667,84802,10,10,La Surprise agreable. 0001,128,83.3,False,none,,,,,
-BO0624_83667,84803,11,11,Fleurs dans un vase.,142,92.7,False,none,,,VASI,,
-BO0624_83667,84804,12,12,Fruits et fleurs.,149,91.4,False,none,,,,,
-BO0624_83667,84805,13,13,L'Immaculee Conception.,163,93.6,False,positional,JOHANNES,,,,
-BO0624_83667,84806,14,14,Conversation galante.,177,93.0,False,positional,LA HAYE,,,,
-BO0624_83667,84807,15,1682,1749,189,61.5,False,positional,HUYSUM,,,,Sec. XVIII
-BO0624_83667,84808,16,1619,1690,194,61.5,False,positional,LE BRUN,,,,Sec. XVII
-BO0624_83667,84809,17,15,Portrait de lartiste.,196,93.0,False,none,,,,,
-BO0624_83667,84810,18,16,— Paysage d’ Italie. 1766,206,80.0,False,positional,MOUCHERON,,,,Sec. XVIII
-BO0624_83667,84811,19,17,"Portrait de Mue Sylvia,de l'Opera.",220,95.7,False,positional,NATTIER,,,,
-BO0624_83667,84812,20,18,Interieur deglise.,229,91.9,False,none,,,ARREDAMENTI,,
-BO0624_83667,84813,21,19,Un Cheval au pré.,245,91.4,False,positional,POTTER,,,,
-BO0624_83667,84814,22,20,Interieur d’artiste.,259,95.0,False,positional,PRUD'HOMME,,ARREDAMENTI,,
-BO0624_83667,84815,23,2,obis—La Dispute au cabaret.,261,98.1,False,none,,,,,
-BO0624_83667,84816,24,1570,1551,273,61.5,False,positional,NEEFS,,,,Sec. XVI
-BO0624_83667,84817,25,23,Un Combat.,274,85.7,False,none,,,,,
-BO0624_83667,84818,26,1542,1619,288,61.5,False,positional,QUESNEL,,,,Sec. XVII
-BO0624_83667,84819,27,21,Portrait d'Henriette de Balsac marquise de Verneuil.,290,97.1,False,none,,,,,
-BO0624_83667,84820,28,22,Saint Jean l'Evangeliste.,304,94.1,False,positional,ROTTENHAMER,,,,
-BO0624_83667,84821,29,1755,1830,314,61.5,False,positional,TAUNAY,Scuola Viennese,,,Sec. XIX
-BO0624_83667,84822,30,24,Religieux secourant un blesse.,319,95.1,False,positional,TAUNAY,,,,
-BO0624_83667,84823,31,25,Villageois dans un interieur. 1693,329,87.5,False,positional,TENIERS,,ARREDAMENTI,,Sec. XVII
-BO0624_83667,84824,32,26,Une Dame a sa toilette. 1809,345,84.6,False,positional,VERKOLJE,,OGGETTI VARI,,Sec. XIX
-BO0624_83667,84825,33,27,Inauguration de la statue de Louis XV.,356,96.1,False,positional,VIEN,Periodo di Luigi XV,,,
-BO0624_83667,84826,34,28,La Vierge et IEnfant Jesus.,368,94.5,False,positional,,ECOLE FLORENTINE,,,
-BO0624_83667,84827,35,29,La Vierge et l'Enfant Jesus.,381,94.7,False,positional,,ECOLE FLORENTINE,,,
-BO0624_83667,84828,36,3,o—Vue de la ville de Lyon sous la Domination des Calvinistes.,395,99.2,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83667,84829,37,31,Pastorale.,404,85.7,False,none,,,,,
-BO0624_83667,84830,38,32,Portrait presume de Bianca Capello. I-1528,414,87.2,False,positional,,ECOLE ITALIENNE,,,Sec. XVI
-BO0624_83667,84831,39,33,"Portrait de Jacob Muffel, bourginestre de Nuremberg.",436,97.1,False,positional,,ECOLE ALLEMANDE,,,
-BO0624_83667,84832,40,34,"Portrait de Bilibad Pirkeimer, senateur de Nuremberg.",455,97.1,False,positional,DURER,,,,
-BO0624_83667,84833,41,35,La Vierge et deux saintes femmes.,471,95.5,False,positional,DURER,,,,
-BO0624_83667,84834,42,36,Jeune Apotre debout.,488,92.7,False,none,,,,,
-BO0624_83667,84835,43,38,Le Christ descendu de la croix.,523,95.2,False,positional,DURER,,,,
-BO0624_83667,84836,44,39,Le Christ devant Caiphe.,539,93.9,False,positional,DURER,,,,
-BO0624_83667,84837,45,40,—— Quatre tetes de profil. 1788,558,84.6,False,positional,DURER,,,,Sec. XVIII
-BO0624_83667,84838,46,41,Offrande au Dieu des jardins.,574,94.9,False,positional,GESSNER,,,,
-BO0624_83667,84839,47,42,Encadrement. 1620,583,73.3,False,none,,,,,Sec. XVII
-BO0624_83667,84840,48,43,Un Groupe de personnages. 1552,605,85.7,False,positional,ELSHEIMER,,,,Sec. XVI
-BO0624_83667,84841,49,44,——Judith et Holopherne.,624,93.0,False,positional,STIMMER,,,,
-BO0624_83667,84842,50,45,Etude d'ornements.,636,91.9,False,positional,STIMMER,,OGGETTI VARI,,
-BO0624_83667,84843,51,46,Projet de vitrail.,647,91.9,False,positional,,ECOLE ALLEMANDE,,,
-BO0624_83667,84844,52,47,"——Projet de vitrail. mportante composition. On lit la date et le monogramme HB. Dessin a la plume, lave d'encre de Chine et de bistre.",673,92.8,False,positional,,ECOLE ALLEMANDE,,,
-BO0624_83667,84845,53,48,——Les Rois Mages.,680,90.3,False,positional,,ECOLE ALLEMANDE,,,
-BO0624_83667,84846,54,49,——Composition pour un vitrail. 1682,690,87.1,False,positional,,ECOLE DE BALE,,,Sec. XVII
-BO0624_83667,84847,55,50,Apotheose d’un saint. 1708,709,83.3,False,positional,MURILLO,,,,Sec. XVIII
-BO0624_83667,84848,56,51,Marine. 1683,728,60.0,False,positional,BACKHUYSEN,,,,Sec. XVII
-BO0624_83667,84849,57,52,Troupeau au bord d’une riviere. ——Coq et poules.,742,77.9,False,positional,BERGHEM,,,,
-BO0624_83667,84850,58,53,—Le Passage du gue.,767,91.9,False,positional,BERGHEM,,,,
-BO0624_83667,84851,59,54,Le Depart pour la chasse.,779,94.1,False,positional,BLOEMEN,,,,
-BO0624_83667,84852,60,56,Paysage.,790,82.4,False,positional,BORSUM,,,,
-BO0624_83667,84853,61,58,Entree de village.,796,91.9,False,none,,,,,
-BO0624_83667,84854,62,1610,1652,808,61.5,False,positional,BOTH,,,,Sec. XVII
-BO0624_83667,84855,63,57,—Pecheurs au bord d'une riviere.,816,95.2,False,none,,,,,
-BO0624_83667,84856,64,1658,1719,831,61.5,False,positional,BOUT,,,,Sec. XVIII
-BO0624_83667,84857,65,59,Le Depart pour la promenade en traineau.,833,96.3,False,none,,,,,
-BO0624_83667,84858,66,60,Portrait de lartiste.,847,93.0,False,positional,BRUEGHEL,,,,
-BO0624_83667,84859,67,61,--Le Christ tente par le Demon.,862,94.9,False,positional,BRUEGHEL,,,,
-BO0624_83667,84860,68,62,— Le Passage du gue. (?)-1675,876,81.0,False,none,,,,,Sec. XVII
-BO0624_83667,84861,69,63,Un Jeune Seigneur.,890,91.9,False,positional,DIEPENBEEK,,,,
-BO0624_83667,84862,70,64,Troupeau en marche.,901,92.3,False,positional,DOES,,,,
-BO0624_83667,84863,71,65,Troupeau en marche.,915,92.3,False,positional,DOES,,,,
-BO0624_83667,84864,72,66,"Eliezer et Rebecca a la fontaine. nteressante composition dans la maniere de Rembrandt, maitre",929,78.9,False,positional,DOOMER,,,,
-BO0624_83667,84865,73,67,Portrait equestre.,938,91.9,False,none,,,,,
-BO0624_83667,84866,74,68,Le Christ entre les larrons.,952,94.7,False,positional,DYCK,,,,
-BO0624_83667,84867,75,1640,1723,966,61.5,False,positional,GENOELS,,,,Sec. XVIII
-BO0624_83667,84868,76,6,g—Paysage d’une vaste etendue.,968,98.3,False,none,,,,,
-BO0624_83667,84869,77,1640,1723,983,61.5,False,positional,GENOELS,,,,Sec. XVIII
-BO0624_83667,84870,78,70,-Vue d’un chateau entoure d’'arbres. 1666,985,89.2,False,none,,,,,Sec. XVII
-BO0624_83667,84871,79,71,——Une Fete au village.,999,92.7,False,none,,,,,
-BO0624_83667,84872,80,73,Marine.,1006,80.0,False,none,,,,,
-BO0624_83667,84873,81,74,Un Canal glace.,1010,90.3,False,none,CANALE ANTONIO,,,,
-BO0624_83667,84874,82,I,"l est anime de nombreuses figures. A droite, un traineau attele d'un cheval.",1012,99.3,False,none,,,,,
-BO0624_83667,84875,83,72,Un Marche de village.,1024,93.0,False,positional,GOYEN,,,,
-BO0624_83667,84876,84,1590,1656,1041,61.5,False,positional,HONTHORST,,,,Sec. XVII
-BO0624_83667,84877,85,75,Un Joueur de tambour de basque.,1043,95.2,False,none,,,,,
-BO0624_83667,84878,86,76,Animaux au repos.,1053,91.4,False,none,,,,,
-BO0624_83667,84879,87,1632,"Haut., 25 cent.;larg., 38 cent.",1067,100.0,False,none,,,,,
-BO0624_83667,84880,88,1646,1723,1073,61.5,False,none,,,,,Sec. XVIII
-BO0624_83667,84881,89,77,—— Portrait d'un homme de guerre. 1674,1075,87.9,False,none,,,,,Sec. XVII
-BO0624_83667,84882,90,78,Portrait de Rubens.,1088,92.3,False,positional,LIEVENS,Scuola di Rubens,,,
-BO0624_83667,84883,91,79,—Paysage montueux.,1104,91.4,False,positional,MOLYN,,,,
-BO0624_83667,84884,92,1633,1686,1116,61.5,False,positional,MOUCHERON,,,,Sec. XVII
-BO0624_83667,84885,93,8,o—Vue d’une cascade.,1118,97.4,False,none,,,,,
-BO0624_83667,84886,94,1670,1744,1131,61.5,False,positional,MOUCHERON,,,,Sec. XVIII
-BO0624_83667,84887,95,81,Paysage avec monuments et figures.,1133,95.7,False,none,,,,,
-BO0624_83667,84888,96,82,Paysage d'hiver.,1145,90.9,False,none,,,,,
-BO0624_83667,84889,97,83,-Femme assise. 1685,1159,75.0,False,positional,NETSCHER,,,,Sec. XVII
-BO0624_83667,84890,98,84,Les Musiciens ambulants.,1172,93.9,False,positional,OSTADE,,,,
-BO0624_83667,84891,99,85,Un Cabaret hollandais. 1657,1188,84.0,False,positional,OSTADE,,,,Sec. XVII
-BO0624_83667,84892,100,86,Vue d’un canal glace. 1669,1203,83.3,False,positional,OSTADE,,,,Sec. XVII
-BO0624_83667,84893,101,87,"——Tobie recouvrant la vue. l est assis, a gauche, dans un fauteuil; son fils en présence de sa mere et de l'Ange lui frotte les yeux avec le fiel de poisson.",1223,91.7,False,positional,REMBRANDT,,SCOMPARTI,,
-BO0624_83667,84894,102,88,Le Bapteme de l'eunuque.,1236,93.9,False,positional,REMBRANDT,,,,
-BO0624_83667,84895,103,8,g—Jesus et la Madeleine.,1254,97.9,False,positional,REMBRANDT,,,,
-BO0624_83667,84896,104,90,—Vue de Hollande.,1267,90.9,False,positional,REMBRANDT,,,,
-BO0624_83667,84897,105,91,Saint Pierre Nolasque.,1281,93.3,False,positional,REMBRANDT,,,,
-BO0624_83667,84898,106,92,Vue d’une ville au-dessus d'une riviere.,1293,96.3,False,positional,REMBRANDT,,,,
-BO0624_83667,84899,107,93,Vue de Hollande.,1300,90.9,False,none,,,,,
-BO0624_83667,84900,108,94,——L'Enlevement des Sabines.,1314,94.1,False,positional,RUBENS,,,,
-BO0624_83667,84901,109,1597,1687,1328,61.5,False,positional,ROGMAN,,,,Sec. XVII
-BO0624_83667,84902,110,96,## RUBENS Cortege de Venus Aphrodite.,1337,87.1,False,title_direct,RUBENS,Scuola di Rubens,,,
-BO0624_83667,84903,111,97,-—Les Trois Graces. 1682,1371,80.0,False,positional,RUBENS,,,,Sec. XVII
-BO0624_83667,84904,112,98,Paysage hollandais.,1386,92.3,False,positional,RUISDAEL,,,,
-BO0624_83667,84905,113,160,g-1685,1414,80.0,False,positional,SAFTLEVEN,,,,Sec. XVII
-BO0624_83667,84906,114,100,Vue des bords du Rhin.,1416,91.3,False,none,,,,,
-BO0624_83667,84907,115,101,Marines. 1639,1423,60.9,False,none,,,,,Sec. XVII
-BO0624_83667,84908,116,102,Marine hollandaise. 1690,1443,80.0,False,positional,STORCK,,,,Sec. XVII
-BO0624_83667,84909,117,103,—L'Artiste et sa famille.,1457,92.0,False,positional,TENIERS,,,,
-BO0624_83667,84910,118,105,Etude de tetes. vers 1688,1464,66.7,False,none,,,,,Sec. XVII
-BO0624_83667,84911,119,106,Paysages d’'Italie.,1478,89.5,False,positional,ULFT,,,,
-BO0624_83667,84912,120,104,—— Paysans jouant aux quilles.,1490,92.9,False,positional,TENIERS,,,,
-BO0624_83667,84913,121,I,"ls sont sur une route devant la porte d'une maison, Un joueur va lancer sa boule, ses compagnons font cercle autour de lui.",1492,99.6,False,none,,,,,
-BO0624_83667,84914,122,108,Marine.,1503,75.0,False,positional,TENIERS,,,,
-BO0624_83667,84915,123,10,g -Un Patre jouant de la flite.,1515,96.7,False,none,,,,,
-BO0624_83667,84916,124,I,"l est assis, vu de profil et dirige vers la droite.",1517,99.0,False,none,,,,,
-BO0624_83667,84917,125,1610,1693,1527,61.5,False,positional,VELDE,,,,Sec. XVII
-BO0624_83667,84918,126,1627,1690,1544,61.5,False,positional,VERSCHURING,,,,Sec. XVII
-BO0624_83667,84919,127,110,Un Campement.,1546,85.7,False,none,,,,,
-BO0624_83667,84920,128,1629,1702,1558,61.5,False,positional,VINNE,,,,Sec. XVIII
-BO0624_83667,84921,129,III,bis,1566,66.7,False,none,,,,,
-BO0624_83667,84922,130,1610,1670,1581,61.5,False,positional,VISSCHER,,,,Sec. XVII
-BO0624_83667,84923,131,I12,Une Jeune Dame de qualite.,1583,92.6,False,none,,,,,
-BO0624_83667,84924,132,113,Portrait de la mere de lartiste.,1597,93.9,False,positional,VISSCHER,,,,
-BO0624_83667,84925,133,115,Le Mariage. 1677,1610,69.0,False,none,,,,,Sec. XVII
-BO0624_83667,84926,134,116,"Paysage,effet d'hiver.",1624,93.3,False,positional,WATERLOO,,,,
-BO0624_83667,84927,135,114,Les Porteurs de lait.,1636,90.9,False,positional,WAEL,,,,
-BO0624_83667,84928,136,I,"ls se dirigent vers la droite, les uns charges sur la tete, les autres sur lépaule; deux d'entre eux,portant un seau a l'aide d’un baton, marchent en avant.",1638,99.7,False,none,,,,,
-BO0624_83667,84929,137,1619,1668,1651,61.5,False,positional,WOUWERMANS,,,,Sec. XVII
-BO0624_83667,84930,138,117,—Etude de cheval tourne vers la gauche.,1653,94.9,False,none,,,,,
-BO0624_83667,84931,139,18,Vaisseau a l'entree d’un port.,1669,95.1,False,positional,ZEEMAN,,,,
-BO0624_83667,84932,140,1703,1770,1686,61.5,False,positional,BOUCHER,,,,Sec. XVIII
-BO0624_83667,84933,141,II9,—— Joseph vendu par ses freres.,1688,93.1,False,none,,,,,
-BO0624_83667,84934,142,120,——Un Ange.,1708,77.8,False,positional,BOUCHER,,,,
-BO0624_83667,84935,143,121,Marine.,1715,75.0,False,none,,,,,
-BO0624_83667,84936,144,1592,1635,1725,61.5,False,positional,CALLOT,,,,Sec. XVII
-BO0624_83667,84937,145,1602,1674,1737,61.5,False,positional,CHAMPAIGNE,,,,Sec. XVII
-BO0624_83667,84938,146,122,—La Vierge et l'Enfant Jesus. 1779,1739,85.7,False,none,,,,,Sec. XVIII
-BO0624_83667,84939,147,123,"—L'Academie de peinture,le soir. (?)-1572(2)",1758,84.5,False,positional,CHARDIN,,,,Sec. XVI
-BO0624_83667,84940,148,124,"—Portrait d’Isabelle de la Paix, femme de Philippe I, roi 1790",1776,92.3,False,positional,CLOUET DIT JANET,,,,Sec. XVIII
-BO0624_83667,84941,149,125,Portrait dhomme.,1789,88.2,False,positional,COCHIN,,,,
-BO0624_83667,84942,150,126,Portrait du duc de Valliere.,1801,93.1,False,positional,COCHIN,,,,
-BO0624_83667,84943,151,127,-Portrait de Gaspard Duchange.,1813,93.3,False,positional,COCHIN,,,,
-BO0624_83667,84944,152,128,—Portrait de Jean-Baptiste Mace.,1826,93.8,False,positional,COCHIN,,,,
-BO0624_83667,84945,153,129,13o ——Deux Vignettes.,1838,90.0,False,positional,COCHIN,,,,
-BO0624_83667,84946,154,1501,1589,1854,61.5,False,positional,COUSIN,,,,Sec. XVI
-BO0624_83667,84947,155,131,Une Bataille.,1858,85.7,False,none,,,,,
-BO0624_83667,84948,156,134,-Paris et Helene.,1875,88.2,False,none,,,,,
-BO0624_83667,84949,157,1761,1835,1885,61.5,False,positional,DABOS,,,,Sec. XIX
-BO0624_83667,84950,158,132,"Portrait de Philippot, agent de lAcademie de peinture.",1887,96.3,False,none,,,,,
-BO0624_83667,84951,159,133,Vue du Moulin Joli.,1899,90.0,False,positional,DAUBIGNI,,,,
-BO0624_83667,84952,160,I,"l est situe dans un parc entoure de grands arbres. Au centre, une ile reliee a la rive droite par un pont de bois.",1901,99.6,False,none,,,OGGETTI IN LEGNO,,
-BO0624_83667,84953,161,1516,1583,1916,61.5,False,positional,DELAULNE,,,,Sec. XVI
-BO0624_83667,84954,162,135,Le Temple des Sciences. 1675,1918,83.0,False,none,,,,,Sec. XVII
-BO0624_83667,84955,163,136,—Paysage. 1646,1934,60.9,False,positional,DUGHET,,,,Sec. XVII
-BO0624_83667,84956,164,137,Portrait d’une dame de qualite.,1947,93.8,False,positional,DUMONSTIER,,,,
-BO0624_83667,84957,165,38,"Portrait d Anne d’ Autriche,reine de France.",1965,96.6,False,positional,DUMONSTIER,,,,
-BO0624_83667,84958,166,141,-Le Concert.,1972,83.3,False,none,,,,,
-BO0624_83667,84959,167,13,g -Portrait d’un jeune homme.,1984,96.4,False,positional,DUMONSTIER,,,,
-BO0624_83667,84960,168,140,— La Declaration interrompue.,1996,92.9,False,positional,DUTAILLY,,,,
-BO0624_83667,84961,169,142,—La Vigilance endormie. 1682,2009,82.4,False,positional,FRAGONARD,,,,Sec. XVII
-BO0624_83667,84962,170,143,-Vue du fort Saint-Ange a Rome.,2031,93.5,False,positional,GELEE DIT LE LORRAIN,,,,
-BO0624_83667,84963,171,144,—— Paysage boise.,2042,86.7,False,positional,GELEE DIT LE LORRAIN,,,,
-BO0624_83667,84964,172,145,Trois Vaisseaux par un temps calme.,2056,94.4,False,positional,GELEE DIT LE LORRAIN,,,,
-BO0624_83667,84965,173,146,Etudes d’arbres.,2068,88.2,False,positional,GELEE DIT LE LORRAIN,,,,
-BO0624_83667,84966,174,147,— Costumes d'opera.,2073,88.9,False,none,,,,,
-BO0624_83667,84967,175,148,8—Cartouche orne de figures masquees,2077,100.0,False,none,,,,,
-BO0624_83667,84968,176,149,"—Napoleon et la Famille imperiale au bal donne par la ville de Paris, en decembre 1807. 1773",2085,94.9,False,positional,GODEFROY,,,,Sec. XIX
-BO0624_83667,84969,177,150,—— Apollon et les Muses.,2099,90.9,False,positional,GRAVELOT,,,,
-BO0624_83667,84970,178,1673,1722,2111,61.5,False,positional,GILLOT,,,,Sec. XVIII
-BO0624_83667,84971,179,1725,1805,2116,61.5,False,positional,GREUZE,,,,Sec. XIX
-BO0624_83667,84972,180,151,La Visite a la fermiere. 1805,2118,83.6,False,none,,,,,Sec. XIX
-BO0624_83667,84973,181,152,Portrait de M.de La Borde.,2132,92.6,False,positional,GREUZE,,,,
-BO0624_83667,84974,182,153,Buste dhomme. 1835,2145,72.7,False,none,,,,,Sec. XIX
-BO0624_83667,84975,183,154,—Napoleon visitant le champ de bataille d Eylau.,2163,95.8,False,none,,,,,
-BO0624_83667,84976,184,1725,1805,2175,61.5,False,positional,GREUZE,,,,Sec. XIX
-BO0624_83667,84977,185,1675,## 155—Portrait equestre de Philippe V.,2186,100.0,False,positional,HALLE,,,,
-BO0624_83667,84978,186,1750,1817,2200,61.5,False,positional,HOIN,,,,Sec. XIX
-BO0624_83667,84979,187,156,"Le Moulin a eau. l tourne pres d'une ecluse ou bouillonne la riviere. Une lavandiere et un enfant sont sur la rive, au premier plan.",2204,93.8,False,none,,,,,
-BO0624_83667,84980,188,157,—Le Pont rustique.,2217,88.9,False,positional,HOIN,,,,
-BO0624_83667,84981,189,158,"— Vue de la Colombiere, appartenant au Prince de Conde, a Dijon.",2229,96.7,False,positional,HOIN,,,,
-BO0624_83667,84982,190,159,—Vue de lavenue de l'Arquebuse et de la Chartreuse de Dijon.,2243,96.7,False,positional,HOIN,,,,
-BO0624_83667,84983,191,1735,1813,2254,61.5,False,positional,HOUEL,,,,Sec. XIX
-BO0624_83667,84984,192,161,—Portrait du cardinal Duperron (?).,2264,93.5,False,positional,LAGNEAU,,,,
-BO0624_83667,84985,193,162,Portrait du cardinal de Bourbon. Deux Mendiants.,2274,76.5,False,positional,LAGNEAU,,,,
-BO0624_83667,84986,194,163,Portrait dhomme.,2295,88.2,False,positional,LAGNEAU,,,,
-BO0624_83667,84987,195,1710,1803,2309,61.5,False,positional,LALLEMAND,,,,Sec. XIX
-BO0624_83667,84988,196,165,—Vue de lancien Chateau de Chantilly.,2311,94.6,False,none,,,,,
-BO0624_83667,84989,197,166,-Vue de Bareges.,2324,87.5,False,positional,LALLEMAND,,,,
-BO0624_83667,84990,198,167,Feuille d’'etude.,2332,88.2,False,none,,,,,
-BO0624_83667,84991,199,168,Etude pour u la Partie de plaisir .,2346,94.3,False,none,,,,,
-BO0624_83667,84992,200,171,- Etude de Gille.,2361,87.5,False,positional,LANCRET,,,,
-BO0624_83667,84993,201,16,g —Etude pour α la Belle Grecque ).,2375,96.9,False,positional,LANCRET,,,,
-BO0624_83667,84994,202,170,—Etude de Gentilhomme.,2389,90.9,False,positional,LANCRET,,,,
-BO0624_83667,84995,203,172,—Etude d’homme. 1778,2400,74.3,False,positional,LANCRET,,,,Sec. XVIII
-BO0624_83667,84996,204,173,—Paysage traverse par une riviere.,2414,94.1,False,positional,LANTARA,,,,
-BO0624_83667,84997,205,174,——Bachanale d’enfants.,2426,90.5,False,positional,LARUE,,,,
-BO0624_83667,84998,206,10,## LANCRET,2436,100.0,False,title_direct,LANCRET,Scuola di Nicolas Lancret,,,
-BO0624_83667,84999,207,176,-Portrait de Charles Perrault de lAcademie Francaise.,2459,96.2,False,positional,LE BRUN,,,,
-BO0624_83667,85000,208,177,— Portrait de Mme de Montespan.,2471,93.3,False,positional,LE BRUN,,,,
-BO0624_83667,85001,209,178,—Etudes d’'anges. 1785,2480,75.7,False,none,,,,,Sec. XVIII
-BO0624_83667,85002,210,179,— Revue de la Maison du Roi au Trou d' Enfer. 1781 ——Bords de riviere. 1803,2492,72.6,False,positional,LE PAON,,,,Sec. XVIII
-BO0624_83667,85003,211,181,"-Vue de Versailles, prise des hauteurs de Satory.",2535,95.8,False,positional,LESPINASSE,,,,
-BO0624_83667,85004,212,182,"Vue de Versailles, prise de la butte de Picardie.",2547,95.9,False,positional,LESPINASSE,,,,
-BO0624_83667,85005,213,185,Saint Laurent.,2556,86.7,False,none,,,,,
-BO0624_83667,85006,214,186,"——Figure drapee, vue de dos.",2564,92.3,False,none,,,,,
-BO0624_83667,85007,215,183,Vue du Chateau de Madrid.,2574,92.3,False,positional,LESPINASSE,,,,
-BO0624_83667,85008,216,184,Autre Vue du Chateau de Madrid.,2586,93.8,False,positional,LESPINASSE,,,,
-BO0624_83667,85009,217,1616,1655,2598,61.5,False,positional,LESUEUR,,,,Sec. XVII
-BO0624_83667,85010,218,187,"Vue de la maison de Mansard et Lebrun, a Montmorency. 1690",2605,91.9,False,positional,MARECHAL,,,,Sec. XVII
-BO0624_83667,85011,219,188,Un Camp de cavalerie.,2619,90.9,False,positional,MEULEN,,,,
-BO0624_83667,85012,220,1655,1734,2630,61.5,False,positional,MEUNIER,,,,Sec. XVIII
-BO0624_83667,85013,221,18,g —Les Grandes Eaux a Saint-Cloud.,2632,97.0,False,none,,,,,
-BO0624_83667,85014,222,I,"go—Vue du chateau de Saint-Cloud, prise au-dessus de la",2650,99.1,False,positional,MEUNIER,,,,
-BO0624_83667,85015,223,161,Vue de la cascade duparc de Sceaux.,2665,94.4,False,positional,MEUNIER,,,,
-BO0624_83667,85016,224,192,1 Vue du chateau de Sceaux.,2677,92.9,False,positional,MEUNIER,,,,
-BO0624_83667,85017,225,193,Vue de leglise Sainte-Genevieve.,2690,93.9,False,positional,MEUNIER,,,,
-BO0624_83667,85018,226,194,—Vue de la cour du Louvre prise sous le vestibule de la,2702,96.4,False,positional,MEUNIER,,,,
-BO0624_83667,85019,227,195,Interieur de foret.,2719,90.0,False,positional,MILLET,,ARREDAMENTI,,
-BO0624_83667,85020,228,196,Vue de leglise de Montmorency.,2731,93.5,False,positional,MOREAU,,,,
-BO0624_83667,85021,229,197,Vue d’une porte a Montmorency.,2745,93.5,False,positional,MOREAU,,,,
-BO0624_83667,85022,230,198,—Portrait du cardinal de Richelieu.,2758,94.3,False,positional,MORIN,,,,
-BO0624_83667,85023,231,199,—Portrait de Michel Le Tellier.,2770,93.5,False,positional,NANTEUIL,,,,
-BO0624_83667,85024,232,200,—Paysage traverse par un pont.,2782,93.3,False,positional,OUDRY,,,,
-BO0624_83667,85025,233,201,Vases grecs et objets de style antique.,2793,95.0,False,positional,PERCIER,,OGGETTI VARI,,
-BO0624_83667,85026,234,202,Vue de la rue Saint-Antoine.,2807,93.1,False,positional,PERELLE,,,,
-BO0624_83667,85027,235,203,"Le Mariage. fait partie de la suite des Sept Sacrements, les six autres sont",2827,92.9,False,positional,POUSSIN,,,,
-BO0624_83667,85028,236,204,—— Naissance de Bacchus.,2836,90.9,False,positional,POUSSIN,,,,
-BO0624_83667,85029,237,205,Apollon au Parnasse. 1619,2850,80.9,False,positional,POUSSIN,,,,Sec. XVII
-BO0624_83667,85030,238,206,— Portrait d'homme agé.,2864,90.9,False,positional,QUESNEL,,,,
-BO0624_83667,85031,239,1763,207 一 Figures de l'Exposition de l'Academie Royale a Londres en1787.,2877,100.0,False,positional,RAMBERG,,,,
-BO0624_83667,85032,240,208,—Portrait d’un marechal.,2887,91.7,False,none,,,,,
-BO0624_83667,85033,241,I,"l est debout, en armure,vu a mi-jambes et tourne vers la gauche, le visage presque de face, la main droite posee sur son casque.",2889,99.6,False,none,,,,,
-BO0624_83667,85034,242,20,g —L'Entree d’un palais a Rome.,2899,96.7,False,positional,ROBERT,,,,
-BO0624_83667,85035,243,1650,1700,2910,61.5,False,positional,SEVIN,Scuola Veneziana,,,Sec. XVIII
-BO0624_83667,85036,244,210,"—Monument funeraire de Gaston de Foix, duc de Nemours.",2912,96.2,False,none,,,,,
-BO0624_83667,85037,245,211,"—Portrait de L. M.Van Loo,pere de lartiste.",2930,95.2,False,positional,VAN LOO,,,,
-BO0624_83667,85038,246,212,1 Premiere vue de la Salle d'introduction du Musee des Monuments francais(couvent des Petits-Augustins).,2943,98.1,False,positional,VAUZELLE,,,,
-BO0624_83667,85039,247,2,° Seconde vue de la Salle d’introduction.,2947,97.4,False,none,,,,,
-BO0624_83667,85040,248,3,Vue de la Salle du XVesiecle.,2953,98.2,False,none,,,,,
-BO0624_83667,85041,249,4,Vue de la Salle du XVII siecle.,2957,98.4,False,none,,,,,Sec. XVII
-BO0624_83667,85042,250,213,"Batelier au bord de la mer. l tire son bateau sur la greve; pres de lui, une femme assise et tenant un panier. Au large, des bateaux a voile.",2972,89.3,False,positional,VERNET,,,,
-BO0624_83667,85043,251,214,"—Pecheur au bord dune riviere. l suit la rive, son filet sur l'epaule. Au dela du cours d'eau, un chateau fort sur un rocher.",2976,86.7,False,none,,,,,
-BO0624_83667,85044,252,215,Muletiers dans un defile.,2986,92.3,False,positional,VERNET,,,,
-BO0624_83667,85045,253,I,mportante aquarelle.,2992,97.4,False,none,,,,,
-BO0624_83667,85046,254,12,## WATTEAU,3001,100.0,False,title_direct,WATTEAU,Scuola Di J. A. Watteau,,,
-BO0624_83667,85047,255,1684,1721,3005,61.5,False,none,,,,,Sec. XVIII
-BO0624_83667,85048,256,216,—Portrait d’Angelo Constantini dit le Mezzetin.,3007,95.7,False,none,,,,,
-BO0624_83667,85049,257,217,— Tete de femme a cheveux releves.,3021,93.9,False,positional,WATTEAU,,,,
-BO0624_83667,85050,258,218,Tete de femme a cheveux courts.,3035,100.0,False,positional,WATTEAU,,,,
-BO0624_83667,85051,259,219,—— Trois Etudes de femmes.,3046,91.7,False,positional,WATTEAU,,,,
-BO0624_83667,85052,260,220,"Etude de jeune garcon a cheveux longs. l est repete trois fois sur la meme feuille: A droite, represente a mi-corps, un bras relevé; a gauche, en buste et de profil; au centre, vu de dos, un genou en terre.",3060,89.0,False,positional,WATTEAU,,,,
-BO0624_83667,85053,261,221,Portrait de jeune femme.,3070,92.0,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83667,85054,262,222,—Tete de jeune femme.,3081,90.5,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83667,85055,263,223,Portrait dejeune homme.,3093,91.7,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83667,85056,264,224,Buste de jeune femme.,3105,90.9,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83667,85057,265,225,— Costumes du XVIIe siecle.,3116,92.3,False,positional,,ECOLE FRANCAISE,,,Sec. XVII
-BO0624_83667,85058,266,I,l renferme:,3120,95.2,False,none,,,,,
-BO0624_83667,85059,267,42,"costumes de personnages de toutes conditions: dames allant en litiere, chevaliers du Saint-Esprit, gentilshommes et dames de la cour, membres du clerge et de I'Universite de Paris, bourgeois, bourgeoises et paysans, gentilshommes et dames nobles Hollandais et",3124,99.4,False,none,,,,,
-BO0624_83667,85060,268,I,"taliens; doge, dogaresse, etc.",3126,98.1,False,none,,,,,
-BO0624_83667,85061,269,226,—Portrait d’un jeune homme.,3134,92.6,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83667,85062,270,227,—Un Cartouche.,3149,85.7,False,positional,CORTONE,,,,
-BO0624_83667,85063,271,228,La Nativite.,3161,84.6,False,positional,"BARBIERI, DIT LE GUERCHIN",,,,
-BO0624_83667,85064,272,229,—Saint Jean prechant.,3174,90.5,False,positional,"BARBIERI,DIT LE GUERCHIN",,,,
-BO0624_83667,85065,273,230,— Etude de paysage. 1612,3186,78.0,False,positional,"BARBIERI,DITLE GUERCHIN",,,,Sec. XVII
-BO0624_83667,85066,274,231,—Tete de saint Francois.,3202,91.7,False,positional,BAROCHE,,,,
-BO0624_83667,85067,275,232,Les Saintes Femmes aux pieds du Christ. 1642,3215,89.4,False,positional,BANDINELLI,,,,Sec. XVII
-BO0624_83667,85068,276,233,Sainte Famille.,3231,87.5,False,none,,,,,
-BO0624_83667,85069,277,234,—Portrait d’une dame florentine. 1665,3245,87.0,False,none,,Scuola Fiorentina,,,Sec. XVII
-BO0624_83667,85070,278,235,La Madeleine dans le desert.,3270,93.1,False,positional,MOLA,,,,
-BO0624_83667,85071,279,236,—Le Sejour des Bienheureux.,3282,92.6,False,positional,PALMA,,,,
-BO0624_83667,85072,280,240,## PERINO DEL VAGA,3299,100.0,False,title_direct,PERINO DEL VAGA,,,,
-BO0624_83667,85073,281,1501,I447,3303,61.5,False,none,,,,,
-BO0624_83667,85074,282,238,— Quatre etudes sur une feuille. 1778,3305,86.6,False,none,,,,,Sec. XVIII
-BO0624_83667,85075,283,239,—Monuments anciens.,3321,89.5,False,positional,PIRANESI,,,,
-BO0624_83667,85076,284,1570,Etude de cariatide.,3335,100.0,False,positional,PRIMATICE,,,,
-BO0624_83667,85077,285,241,Feuille d'etude.,3344,90.9,False,none,,,,,
-BO0624_83667,85078,286,242,— Etude de deux eveques.,3358,91.3,False,positional,ROMAIN,,,,
-BO0624_83667,85079,287,243,— Etude d’arbre.,3364,86.7,False,none,,,,,
-BO0624_83667,85080,288,1615,1673,3378,61.5,False,none,,,,,Sec. XVII
-BO0624_83667,85081,289,1496,1551,3385,61.5,False,positional,ROSSO,,,,Sec. XVI
-BO0624_83667,85082,290,244,—— Panneau grotesque. 1530,3387,79.1,False,none,,,PANNELLI,,Sec. XVI
-BO0624_83667,85083,291,245,"—La Vierge, lEnfant Jesus et saint Jean. 1582",3401,89.2,False,positional,SARTE,,,,Sec. XVI
-BO0624_83667,85084,292,246,Encadrement d’un portrait de Philippe II. 1769,3415,89.9,False,positional,SCHIAVONE,,,,Sec. XVIII
-BO0624_83667,85085,293,247,—— Tete de vieillard.,3432,89.5,False,positional,TIEPOLO,,,,
-BO0624_83667,85086,294,248,—Saint Francois en adoration.,3444,93.1,False,positional,TIEPOLO,,,,
-BO0624_83667,85087,295,1727,249 ——Projet de plafond.,3460,100.0,False,positional,TIEPOLO,,,,
-BO0624_83667,85088,296,1528,1588,3473,61.5,False,positional,VERONESE,,,,Sec. XVI
-BO0624_83667,85089,297,25,o-La Benediction de Jacob.,3475,96.2,False,none,,,,,
-BO0624_83667,85090,298,1452,1519,3489,61.5,False,positional,VINCI,,,,Sec. XVI
-BO0624_83667,85091,299,254,Etude de draperie.,3510,91.9,False,none,,,,,
-BO0624_83667,85092,300,255,--Etude de draperie. 1641,3514,79.1,False,none,,,,,Sec. XVII
-BO0624_83667,85093,301,256,—Le Buisson ardent. 1788,3540,79.1,False,positional,"ZAMPIERI,DIT LE DOMINIQUIN",,,,Sec. XVIII
-BO0624_83667,85094,302,257,Paysage avec figures.,3553,90.9,False,positional,ZUCCHARELLI,,,,
-BO0624_83667,85095,303,258,— Paysage montagneux. 1609,3563,80.0,False,positional,ZUCCHARELLI,,,,Sec. XVII
-BO0624_83667,85096,304,259,——Portrait de Michel-Ange.,3577,92.0,False,positional,ZUCCHARO,,,,
-BO0624_83667,85097,305,260,——Etudes de chiens.,3592,88.9,False,positional,ZUCCHARO,,,,
-BO0624_83667,85098,306,261,—Les Trois Morts et les Trois Vifs. (Derniere scene de la Danse des morts.),3604,97.2,False,positional,,ECOLE ITALIENNE,,,
-BO0624_83667,85099,307,262,Quatre Vues de la Villa Madame decoree des fresques de Raphael. mportantes compositions animees de figures.,3614,72.5,False,positional,SANZIO RAFFAELLO,ECOLE ITALIENNE,,,
-BO0624_83667,85100,308,263,Le Satyre amoureux. 1734,3627,80.0,False,positional,CHARLIER,,,,Sec. XVIII
-BO0624_83667,85101,309,264,"Portrait de Charles Il,roi dAngleterre.",3641,95.0,False,positional,CHATILLON,,,,
-BO0624_83667,85102,310,I,SABEY,3648,90.9,False,title_direct,ISABEY,,,,
-BO0624_83667,85103,311,1767,1855,3652,61.5,False,none,,,,,Sec. XIX
-BO0624_83667,85104,312,265,—Portrait du Prince Eugene.,3654,92.6,False,none,,,,,
-BO0624_83667,85105,313,I,MPRIME,3663,92.3,False,none,,,,,
-BO0624_83667,85106,314,I9,",RUE DES SAINTS-PERES,19",3669,93.9,False,none,,,,,
+BO0624_83667,84793,1,1,CLOUET (ECOLE DES) Portrait presume de Catherine de Medicis (?) Bois.,10,78.8,False,title_direct,CLOUET,Scuola di Francois Clouet,OGGETTI IN LEGNO,,
+BO0624_83667,84794,2,2,CRAESBECK (JOSEPH VAN) Rixe dans un cabaret. Bois,22,61.8,False,title_direct,CRAESBECK,,OGGETTI IN LEGNO,,
+BO0624_83667,84795,3,3,DECKER (CORNEILLE) Ferme au bord d'une riviere.,31,76.7,False,title_direct,DECKER,,,,
+BO0624_83667,84796,4,4,DE MARNE (LOUIS) (DEUX PENDANTS) 1744-1829 Une Grande Route.,45,49.3,False,title_direct,DE MARNE,,,,Sec. XVIII
+BO0624_83667,84797,5,5,DE MARNE (LOUIS) (DEUX PENDANTS) 1744-1829 Un Canal.,63,49.0,False,title_direct,DE MARNE,,,,Sec. XVIII
+BO0624_83667,84798,6,6,DROLLING (MARTIN) Portrait presume de Mlle Mayer.,74,79.5,False,title_direct,DROLLING,,,,
+BO0624_83667,84799,7,7,DROLLING (MARTIN) Maison a vendre. Toile.,84,59.3,False,title_direct,DROLLING,,,,
+BO0624_83667,84800,8,8,DUBOIS (FRANCOIS) Erection de lobelisque de Louqsor sur la place de la Concorde. Toile.,98,77.4,False,title_direct,DUBOIS,,,,
+BO0624_83667,84801,9,9,GOYEN (JEAN VAN) Paysage anime de figures. Bois,114,71.4,False,title_direct,GOYEN,,OGGETTI IN LEGNO,,
+BO0624_83667,84802,10,10,"GUERIN (JEAN) La Surprise agreable. Signe et date, 1786.",128,56.8,False,none,,,,,Sec. XVIII
+BO0624_83667,84803,11,11,HEEM (DAVID DE) Fleurs dans un vase. Toile.,142,65.6,False,none,DE HEEM JAN DAVIDZ,,VASI,,
+BO0624_83667,84804,12,12,HUYSUM (JEAN VAN) Fruits et fleurs. Toile.,149,59.6,False,title_direct,HUYSUM,,,,
+BO0624_83667,84805,13,13,JOHANNES (VINCENT) L'Immaculee Conception.,163,71.9,False,title_direct,JOHANNES,,,,
+BO0624_83667,84806,14,14,LA HAYE (ROBERT) Conversation galante. Signe et date 1682. Cuivre.,177,50.0,False,title_direct,LA HAYE,,,,Sec. XVII
+BO0624_83667,84807,15,15,LE BRUN (CHARLES) Portrait de lartiste. Bois de forme ovale. Collection Marcus Lincx 1847.,200,67.6,False,title_direct,LE BRUN,,OGGETTI IN LEGNO,,Sec. XIX
+BO0624_83667,84808,16,16,MOUCHERON (FREDERIC) Paysage d’ Italie. Toile.,206,56.7,False,title_direct,MOUCHERON,,,,
+BO0624_83667,84809,17,17,"NATTIER (JEAN-MARC) Portrait de Mue Sylvia,de l'Opera. Toile.",220,73.1,False,title_direct,NATTIER,,,,
+BO0624_83667,84810,18,18,NEEFS (PETER) Interieur deglise. Signe en toutes lettres et date 1637. Bois. Collection du general Gazan.,235,53.3,False,title_direct,NEEFS,,ARREDAMENTI,,Sec. XVII
+BO0624_83667,84811,19,19,POTTER (PAUL). Un Cheval au pré. Bois. Collection de Calonne.,255,55.3,False,title_direct,POTTER,,OGGETTI IN LEGNO,,
+BO0624_83667,84812,20,20,PRUD'HOMME. Interieur d’artiste. Signees et datees 1797.,259,51.4,False,title_direct,PRUD'HOMME,,ARREDAMENTI,,Sec. XVIII
+BO0624_83667,84813,21,20 bis,PRUD'HOMME. La Dispute au cabaret. Signees et datees 1797.,265,57.1,False,title_direct,PRUD'HOMME,,,,Sec. XVIII
+BO0624_83667,84814,22,21,QUESNEL (FRANCOIS). Portrait d'Henriette de Balsac marquise de Verneuil. Bois.,290,81.9,False,title_direct,QUESNEL,,OGGETTI IN LEGNO,,
+BO0624_83667,84815,23,22,ROTTENHAMER (JEAN). Saint Jean l'Evangeliste. Cuivre.,304,66.7,False,title_direct,ROTTENHAMER,,,,
+BO0624_83667,84816,24,23,TAUNAY (NICOLAS-ANT.). Un Combat. Bois. Provient du Cabinet du roi Louis-Philippe.,306,39.7,False,title_direct,TAUNAY,,OGGETTI IN LEGNO,,
+BO0624_83667,84817,25,24,TAUNAY (NICOLAS-ANT.). Religieux secourant un blesse. Bois.,319,70.6,False,title_direct,TAUNAY,,OGGETTI IN LEGNO,,
+BO0624_83667,84818,26,25,TENIERS (DAVID). Villageois dans un interieur. Toile,329,73.4,False,title_direct,TENIERS,,ARREDAMENTI,,
+BO0624_83667,84819,27,26,VERKOLJE (JEAN). Une Dame a sa toilette. Toile,345,68.7,False,title_direct,VERKOLJE,,OGGETTI VARI,,
+BO0624_83667,84820,28,27,VIEN (JOSEPH-MARIE). Inauguration de la statue de Louis XV.,356,80.0,False,title_direct,VIEN,Periodo di Luigi XV,,,
+BO0624_83667,84821,29,28,"ECOLE FLORENTINE (COMMENCEMENT DU XV.SIECLE) La Vierge et I'Enfant Jesus. Haut., 47 cent.; larg., 30 cent.",370,45.5,False,title_direct,,ECOLE FLORENTINE,,,
+BO0624_83667,84822,30,29,ECOLE FLORENTINE (XV SIECLE). La Vierge et l'Enfant Jesus. Collection Artaud de Montord.,389,50.5,False,title_direct,,ECOLE FLORENTINE,,,
+BO0624_83667,84823,31,30,ECOLE FRANCAISE (XVI SIECLE). Vue de la ville de Lyon sous la Domination des Calvinistes. Bois,395,79.5,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83667,84824,32,31,ECOLE FRANCAISE (XVIII SIECLE). Pastorale. Bois. Collection Brunet Denon.,410,51.1,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83667,84825,33,32,ECOLE ITALIENNE. Portrait presume de Bianca Capello. Toile.,414,75.3,False,title_direct,,ECOLE ITALIENNE,,,
+BO0624_83667,84826,34,33,"ECOLE ALLEMANDE DURER (ALBERT). Portrait de Jacob Muffel, bourginestre de Nuremberg. Dessin au fusain sur fond noir. Collections Richardson, Spencer et sir Thomas Lawrence.",448,48.8,False,title_direct,DURER,ECOLE ALLEMANDE,,,
+BO0624_83667,84827,35,34,"DURER (ALBERT). Portrait de Bilibad Pirkeimer, senateur de Nuremberg. Dessin au fusain. A figure en 1879 al'Exposition de l'Ecole des Beaux-Arts sous le n°243.",450,59.5,False,title_direct,DURER,Scuola di Norimberga,,,Sec. XIX
+BO0624_83667,84828,36,35,DURER (ALBERT). La Vierge et deux saintes femmes. Crayon noir et legers rehauts de blanc sur papier de couleur verte. Collection de sir Thomas Lawrence.,475,62.3,False,title_direct,DURER,,,,
+BO0624_83667,84829,37,36,"DURER (ALBERT). Jeune Apotre debout. Tres beau dessin au crayon noir avec legers rehauts deblanc, sur papier de couleur verte. Collection de sir Thomas Lawrence.",492,72.2,False,title_direct,DURER,,,,
+BO0624_83667,84830,38,37,DURER (ALBERT). La Madeleine au pied de la croix. Dessin a la mine de plomb sur papier teinte de couleur verte. Collection de sir Thomas Lawrence.,512,60.0,False,title_direct,DURER,,,,
+BO0624_83667,84831,39,38,DURER (ALBERT). Le Christ descendu de la croix. Dessin a la plume. Collection de sir Thomas Lawrence.,518,51.6,False,title_direct,DURER,,,,
+BO0624_83667,84832,40,39,DURER (ALBERT). Le Christ devant Caiphe. Dessin a la plume. Collection de sir Thomas Lawrence.,533,54.5,False,title_direct,DURER,,,,
+BO0624_83667,84833,41,40,DURER (ALBERT). Quatre tetes de profil. Dessin a la plume. Collection de sir Thomas Lawrence.,566,65.0,False,title_direct,DURER,,,,
+BO0624_83667,84834,42,41,GESSNER (SALOMON). Offrande au Dieu des jardins. Signee et datee 1787.,574,60.4,False,title_direct,GESSNER,,,,Sec. XVIII
+BO0624_83667,84835,43,42,Encadrement. 1620,583,73.3,False,none,,,,,Sec. XVII
+BO0624_83667,84836,44,43,Un Groupe de personnages. 1552,605,85.7,False,positional,ELSHEIMER,,,,Sec. XVI
+BO0624_83667,84837,45,44,"STIMMER (TOBIE). Judith et Holopherne. Dessin a lencre de Chine, rehausse de blanc, sur papier teinte.",628,77.4,False,title_direct,STIMMER,,,,
+BO0624_83667,84838,46,45,"STIMMER (TOBIE). Etude d'ornements. Dessin a l'encre de Chine, rehausse de blanc, sur papier teinte.",640,79.2,False,title_direct,STIMMER,,OGGETTI VARI,,
+BO0624_83667,84839,47,46,"ECOLE ALLEMANDE (XVI SIECLE). Projet de vitrail. Dessin a la plume et au lavis de bistre,d'encre de Chine et d'aquarelle.",659,75.9,False,title_direct,LALLEMAND,ECOLE ALLEMANDE,,,
+BO0624_83667,84840,48,47,"ECOLE ALLEMANDE (XVI SIECLE). Projet de vitrail. Dessin a la plume, lave d'encre de Chine et de bistre.",673,68.6,False,title_direct,LALLEMAND,ECOLE ALLEMANDE,,,
+BO0624_83667,84841,49,48,"ECOLE ALLEMANDE (FIN DU XV SIECLE). Les Rois Mages. Dessin au crayon noir sur papier a la Tete debouf,marque habi tuelle des estampes de Durer.",684,78.9,False,title_direct,LALLEMAND,ECOLE ALLEMANDE,STAMPE E INCISIONI,,Sec. XV
+BO0624_83667,84842,50,49,ECOLE DE BALE. Composition pour un vitrail. Dessin a la plume lave d'encre de Chine et de bistre.,694,71.2,False,title_direct,,ECOLE DE BALE,,,
+BO0624_83667,84843,51,50,"ECOLE ESPAGNOLE. MURILLO (ESTEBAN). Apotheose d’un saint. Dessin a la sanguine et au lavis, passe au carreau.",713,64.9,False,title_direct,MURILLO,ECOLE ESPAGNOLE,,,
+BO0624_83667,84844,52,51,ECOLES FLAMANDE ET HOLLANDAISE. BACKHUYSEN (LUDOLF). Marine. Dessin a l'encre de Chine.,720,54.1,False,title_direct,BACKHUYSEN,ECOLES FLAMANDE ET HOLLANDAISE,,,
+BO0624_83667,84845,53,52,"BERGHEM (NICOLAS). Troupeau au bord d’une riviere. Dessin a la plume et au bistre. 
+Signe en haut a droite et date 1655. Collection Revil.",769,45.2,False,title_direct,BERGHEM,,,,Sec. XVII
+BO0624_83667,84846,54,53,BERGHEM (NICOLAS). Le Passage du gue. Dessin a la plume et au bistre. Signee et datee 1656.,771,63.7,False,title_direct,BERGHEM,,,,Sec. XVII
+BO0624_83667,84847,55,54,BLOEMEN (PIERRE VAN) Le Depart pour la chasse. Dessin lave a l'encre de Chine.,783,57.7,False,title_direct,BLOEMEN,,,,
+BO0624_83667,84848,56,55,BORSUM (ABRAHAM). Coq et poules. Dessin en bistre legerment colorie.,798,45.5,False,title_direct,BORSUM,,,,
+BO0624_83667,84849,57,56,BOTH JEAN. Paysage. Encre de Chine.,800,60.9,False,title_direct,BOTH,,,,
+BO0624_83667,84850,58,57,BOTH JEAN. Pecheurs au bord d'une riviere. Dessin a l'encre de Chine. Signe au centre.,820,66.7,False,title_direct,BOTH,,,,
+BO0624_83667,84851,59,58,BOTH (ANDRE). Entree de village. Dessin au bistre et a lencre de Chine.,835,45.1,False,title_direct,BOTH,,,,
+BO0624_83667,84852,60,59,BOUT (PIERRE). Le Depart pour la promenade en traineau. Dessin a la plume lave a l'encre et au bistre.,837,63.4,False,title_direct,BOUT,,,,
+BO0624_83667,84853,61,60,BRUEGHEL (PIERRE). Portrait de l'artiste. Tres rare dessin a la plume et au bistre.,851,67.8,False,title_direct,BRUEGHEL,,,,
+BO0624_83667,84854,62,61,"BRUEGHEL (JEAN, DIT BREUGHEL DE VELOURS). Le Christ tente par le Demon. A la plume et au bistre. Signe et date Brueghel 1595.",864,48.6,False,title_direct,BRUEGHEL,,,,Sec. XVI
+BO0624_83667,84855,63,62,CUYP (ALBERT). Le Passage du gue. Dessin a la pierre d'Italie.,880,64.3,False,none,CUIJP ALBERT,,,,
+BO0624_83667,84856,64,63,"DIEPENBEEK (ABRAHAM VAN) Un Jeune Seigneur. Dessin au crayon noir rehausse de blanc, sur papier gris.",894,72.8,False,title_direct,DIEPENBEEK,,,,
+BO0624_83667,84857,65,64,DOES (JACQUES VAN DER). Troupeau en marche. Dessin au lavis de bistre et d'encre de Chine. Signe et date 1652.,905,60.4,False,title_direct,DOES,,,,Sec. XVII
+BO0624_83667,84858,66,65,DOES (JACQUES VAN DER). Troupeau en marche. Dessin a la plume et au bistre lave d'encre de Chine.,919,72.2,False,title_direct,DOES,,,,
+BO0624_83667,84859,67,66,"DOOMER. Eliezer et Rebecca a la fontaine. nteressante composition dans la maniere de Rembrandt, maitre. Dessin a la plume lave de bistre et d'aquarelle. Signe et date 1696.",929,53.1,False,title_direct,DOOMER,,,,Sec. XVII
+BO0624_83667,84860,68,67,"DYCK (ANTOINE VAN). Portrait equestre. Dessin vigoureusement lave de bistre. Collections Coypel, marechal de Tallard et van der Pot",942,55.0,False,title_direct,DYCK,,,,
+BO0624_83667,84861,69,68,DYCK (ANTOINE VAN). Le Christ entre les larrons. Dessin a la plume.,952,60.9,False,title_direct,DYCK,,,,
+BO0624_83667,84862,70,69,GENOELS (ABRAHAM). Paysage d’une vaste etendue. Dessin a la plume et a l'encre de Chine.,972,63.9,False,title_direct,GENOELS,,,,
+BO0624_83667,84863,71,70,GENOELS (ABRAHAM). Vue d’un chateau entoure d’'arbres. 1666,985,75.6,False,title_direct,GENOELS,,,,Sec. XVII
+BO0624_83667,84864,72,71,GOYEN (ABRAHAM). Une Fete au village. Dessin au crayon noir et au lavis d'encre de Chine. Signe du monogramme et date 1658.,1003,83.0,False,title_direct,GOYEN,,,,Sec. XVII
+BO0624_83667,84865,73,72,GOYEN (ABRAHAM). Un Marche de village. Dessin au crayon noir et au lavis d'encre de Chine. Signe des initiales et date 1659,1012,40.6,False,title_direct,GOYEN,,,,Sec. XVII
+BO0624_83667,84866,74,73,"GOYEN (ABRAHAM). Marine. Deux dessins au crayon noir et laves d'encre de Chine, sur la meme monture.",1014,87.4,False,title_direct,GOYEN,,,,
+BO0624_83667,84867,75,74,"GOYEN (ABRAHAM). Un Canal glace. Deux dessins au crayon noir et laves d'encre de Chine, sur la meme monture.",1032,59.5,False,title_direct,GOYEN,,,,
+BO0624_83667,84868,76,75,HONTHORST (GERARD). Un Joueur de tambour de basque. Dessin au crayon noir sur papier gris.,1047,60.7,False,title_direct,HONTHORST,,,,
+BO0624_83667,84869,77,76,KLOMP (ALBERT). Animaux au repos. Aquarelle.,1053,58.6,False,none,,,,,
+BO0624_83667,84870,78,77,KLOMP (ALBERT). Portrait d'un homme de guerre. Dessin a la sanguine,1075,63.2,False,none,,,,,
+BO0624_83667,84871,79,78,LIEVENS (JEAN). Portrait de Rubens. Dessin a la plume et au bistre.,1092,76.4,False,title_direct,LIEVENS,Scuola di Rubens,,,
+BO0624_83667,84872,80,79,MOLYN (PIERRE). Paysage montueux. Dessin au crayon noir et au bistre.,1108,69.4,False,title_direct,MOLYN,,,,
+BO0624_83667,84873,81,80,MOUCHERON (FREDERIC). Vue d’une cascade. Dessin au lavis d'encre de Chine. Collection Mariette.,1122,52.9,False,title_direct,MOUCHERON,,,,
+BO0624_83667,84874,82,81,MOUCHERON (ISAAC). Paysage avec monuments et figures. Dessin a la plume lave d'encre de Chine.,1137,60.9,False,title_direct,MOUCHERON,,,,
+BO0624_83667,84875,83,82,NEER (AART VAN DER). Paysage d'hiver. Dessin au bistre. Collection V. H.,1149,44.6,False,none,VAN DER NEER A.,,,COLLEZIONE FRANZ MERKENS,
+BO0624_83667,84876,84,83,NETSCHER (GASPARD). Femme assise. Dessin au lavis de bistre.,1163,62.5,False,title_direct,NETSCHER,,,,
+BO0624_83667,84877,85,84,OSTADE (ADRIEN VAN). Les Musiciens ambulants. Dessin a la plume et au bistre. Collection William Esdaile.,1178,46.5,False,title_direct,OSTADE,,,,
+BO0624_83667,84878,86,85,OSTADE (ADRIEN VAN). Un Cabaret hollandais. Dessin a la plume et au lavis d'encre de Chine.,1194,69.7,False,title_direct,OSTADE,,,,
+BO0624_83667,84879,87,86,OSTADE (ISAAC VAN). Vue d’un canal glace. Dessin au lavis d'encre de Chine.,1209,62.7,False,title_direct,OSTADE,,,,
+BO0624_83667,84880,88,87,REMBRANDT (HARMENSZ VAN RYN). Tobie recouvrant la vue. Tres beau dessin a la plume et au bistre. Collections Revil et Van Os.,1225,50.3,False,title_direct,REMBRANDT,,,,
+BO0624_83667,84881,89,88,REMBRANDT (HARMENSZ VAN RYN). Le Bapteme de l'eunuque. Dessin a la plume et au bistre. Collection du chevalier de Claussin.,1248,46.1,False,title_direct,REMBRANDT,,,,
+BO0624_83667,84882,90,89,REMBRANDT (HARMENSZ VAN RYN). Jesus et la Madeleine. Dessin a la plume et au bistre.,1258,55.0,False,title_direct,REMBRANDT,,,,
+BO0624_83667,84883,91,90,REMBRANDT (HARMENSZ VAN RYN). Vue de Hollande. Dessin a la sanguine.,1271,48.2,False,title_direct,REMBRANDT,,,,
+BO0624_83667,84884,92,91,REMBRANDT (HARMENSZ VAN RYN). Saint Pierre Nolasque. Dessin au bistre.,1281,49.4,False,title_direct,REMBRANDT,,,,
+BO0624_83667,84885,93,92,REMBRANDT (HARMENSZ VAN RYN). Vue d’une ville au-dessus d'une riviere. Dessin au crayon noir et au lavis d'encre de Chine.,1297,59.9,False,title_direct,REMBRANDT,,,,
+BO0624_83667,84886,94,93,ROGMAN (ROELAND). Vue de Hollande. Joli dessin au crayon noir et a l'encre de Chine sur velin. Collection du chevalier de Claussin.,1304,63.4,False,title_direct,ROGMAN,,,,
+BO0624_83667,84887,95,94,RUBENS (PIERRE-PAUL). L'Enlevement des Sabines. Tres beau dessin au bistre rehausse de blanc. Collection Mariette.,1318,57.9,False,title_direct,RUBENS,Scuola di Rubens,,,
+BO0624_83667,84888,96,95,"RUBENS (PIERRE-PAUL). Cortege de Venus Aphrodite. Tres beau dessin a la plume et au lavis rehausse de blanc, d'apres un bas-relief antique. Collection Mariette.",1343,72.5,False,title_direct,RUBENS,Scuola di Rubens,BASSORILIEVI,,
+BO0624_83667,84889,97,96,RUBENS (PIERRE-PAUL). Rubens et sa famille. Dessin au crayon noir et a la sanguine.,1363,46.4,False,title_direct,RUBENS,Scuola di Rubens,,,
+BO0624_83667,84890,98,97,RUBENS (PIERRE-PAUL). Les Trois Graces. Dessin a la sanguine.,1375,52.6,False,title_direct,RUBENS,Scuola di Rubens,,,
+BO0624_83667,84891,99,98,"RUISDAEL (JACQUES). Paysage hollandais. A droite, le monogramme et la date 1649.",1392,67.9,False,title_direct,RUISDAEL,,,,Sec. XVII
+BO0624_83667,84892,100,99,RUISDAEL (JACQUES). Paysage traverse par une riviere. Dessin au crayon noir.,1402,62.3,False,title_direct,RUISDAEL,,,,
+BO0624_83667,84893,101,100,SAFTLEVEN (CORNELIUS). Vue des bords du Rhin. Dessin au crayon noir et a l'encre de Chine.,1420,67.2,False,title_direct,SAFTLEVEN,,,,
+BO0624_83667,84894,102,101,"SAVERY (RELANDT). Marines. Deux dessins a la plume, au bistre et a lindigo.",1433,80.0,False,title_direct,SAVERY,,,,
+BO0624_83667,84895,103,102,STORCK (ABRAHAM). Marine hollandaise. Dessin au lavis d'encre de Chine. Signe a gauche.,1447,73.4,False,title_direct,STORCK,,,,
+BO0624_83667,84896,104,103,TENIERS (DAVID). L'Artiste et sa famille. Tres interessant dessin a la mine de plomb.,1461,68.9,False,title_direct,TENIERS,,,,
+BO0624_83667,84897,105,104,TENIERS (DAVID). Paysans jouant aux quilles. Dessin a la mine de plomb.,1466,52.3,False,title_direct,TENIERS,,,,
+BO0624_83667,84898,106,105,TENIERS (DAVID). Etude de tetes. Dessin colore au pinceau sur papier bleu.,1468,73.4,False,title_direct,TENIERS,,,,
+BO0624_83667,84899,107,106,ULFT (J.VAN DER). Paysages d’'Italie. Dessins au bistre.,1484,50.7,False,title_direct,ULFT,,,,
+BO0624_83667,84900,108,107,VELDE (ADRIEN VAN DE). Marines par un temps calme. Deux dessins a lencre de Chine sur la meme monture.,1505,45.6,False,title_direct,VELDE,,,,
+BO0624_83667,84901,109,108,VELDE (ADRIEN VAN DE). Marine. Plume et bistre.,1507,52.6,False,title_direct,VELDE,,,,
+BO0624_83667,84902,110,109,VELDE (ADRIEN VAN DE). Un Patre jouant de la flite. Tres bon dessin a la sanguine.,1519,54.7,False,title_direct,VELDE,,,,
+BO0624_83667,84903,111,110,VERSCHURING (HENRI). Un Campement. Beau dessin a la plume et au lavis d'encre de Chine,1550,70.8,False,title_direct,VERSCHURING,,,,
+BO0624_83667,84904,112,111,VINNE (VINCENT VAN DER). DEUX PENDANTS. Chaumiere dans un bois.,1562,59.5,False,title_direct,VINNE,,OGGETTI IN LEGNO,,
+BO0624_83667,84905,113,111-bis,Un Vallon. Dessins a l'encre de Chine.,1572,83.9,False,none,,,,,
+BO0624_83667,84906,114,112,"VISSCHER (CORNELIS DE). Une Jeune Dame de qualite. Tres beau et important dessin au crayon noir et a la mine de plomb, sur velin.",1589,76.4,False,title_direct,VISSCHER,,,,
+BO0624_83667,84907,115,113,"VISSCHER (CORNELIS DE). Portrait de la mere de l'artiste. Dessin a la mine de plomb, survelin, d’apres nature et de la plus belle qualite du maitre. Collection Revil.",1601,57.0,False,title_direct,VISSCHER,,,,
+BO0624_83667,84908,116,114,WAEL (CORNEILLE DE) Les Porteurs de lait. Dessin a la plume et au bistre.,1605,39.1,False,title_direct,WAEL,,,,
+BO0624_83667,84909,117,115,WOUWERMANS (PHILIPPE). Le Mariage. Dessin a la plume et au bistre.,1614,65.9,False,title_direct,WOUWERMANS,,,,
+BO0624_83667,84910,118,116,"WATERLOO (ANTOINE). Paysage, effet d'hiver. Au crayon noir rehausse de blanc, sur papier gris. Collection Dupan de Geneve.",1628,79.4,False,title_direct,WATERLOO,,,,
+BO0624_83667,84911,119,117,"WOUWERMANS (PHILIPPE). Etude de cheval tourne vers la gauche. Rare dessin a la mine de plomb. 
+Signe: Ph. W. Collection Stroganoff.",1671,47.4,False,title_direct,WOUWERMANS,,,COLLEZIONE GREGORIO STROGANOFF,
+BO0624_83667,84912,120,118,ZEEMAN (RENIER). Vaisseau a l'entree d’un port. Dessin au lavis d'encre de Chine.,1673,59.3,False,title_direct,ZEEMAN,,,,
+BO0624_83667,84913,121,119,"ECOLE FRANCAISE. BOUCHER (FRANCOIS). Joseph vendu par ses freres. Dessin a la plume, vigoureusement lave de bistre. Provient d’une vente faite par Alexis Paillet en 1779.",1698,50.0,False,title_direct,BOUCHER,ECOLE FRANCAISE,,,Sec. XVIII
+BO0624_83667,84914,122,120,BOUCHER (FRANCOIS). Un Ange. Dessin au lavis de bistre.,1712,62.1,False,title_direct,BOUCHER,,,,
+BO0624_83667,84915,123,121,CALLOT (JACQUES). Marine. Dessin a la plume. Collections Mariette et Callet.,1731,60.0,False,title_direct,CALLOT,,,,
+BO0624_83667,84916,124,122,CHAMPAIGNE (PHILIPPE DE). La Vierge et l'Enfant Jesus. Dessin a la sanguine. Cabinet Vien.,1733,21.3,False,title_direct,CHAMPAIGNE,,,,
+BO0624_83667,84917,125,122,—La Vierge et l'Enfant Jesus. 1779,1739,85.7,False,none,,,,,Sec. XVIII
+BO0624_83667,84918,126,123,"CHARDIN (JEAN-BAPTISTE-SIMEON). L'Academie de peinture,le soir. Tres remarquable dessin a la plume et a la sanguine, lave",1762,65.1,False,title_direct,CHARDIN,,,,
+BO0624_83667,84919,127,124,"CLOUET DIT JANET (FRANCOIS). Portrait d’Isabelle de la Paix, femme de Philippe I, roi. Dessin aux crayons de couleurs.",1776,65.1,False,title_direct,CLOUET,,,,
+BO0624_83667,84920,128,125,COCHIN (CHARLES-NICOLAS). Portrait dhomme. Fin dessin a la mine de plomb. Signe et date 1788.,1793,71.1,False,title_direct,COCHIN,,,,Sec. XVIII
+BO0624_83667,84921,129,126,COCHIN (CHARLES-NICOLAS). Portrait du duc de Valliere. Dessin a la mine de plomb avec rehauts de sanguine.,1805,66.2,False,title_direct,COCHIN,,,,
+BO0624_83667,84922,130,127,COCHIN (CHARLES-NICOLAS). Portrait de Gaspard Duchange. Dessin a la mine de plomb.,1813,53.2,False,title_direct,COCHIN,,,,
+BO0624_83667,84923,131,128,COCHIN (CHARLES-NICOLAS). Portrait de Jean-Baptiste Mace. Dessin a la mine de plomb.,1826,54.9,False,title_direct,COCHIN,,,,
+BO0624_83667,84924,132,129-130,COCHIN (CHARLES-NICOLAS).  Deux Vignettes: Frontispice du Catalogue de la vente du Mis de Menard. Frontispice du Catalogue de la vente Le Bas. Dessins a la plume ou a la mine de plomb.,1840,46.3,False,title_direct,COCHIN,,,,
+BO0624_83667,84925,133,131,COUSIN (JEAN). Une Bataille. Bistre.,1858,55.3,False,title_direct,COUSIN,,,,
+BO0624_83667,84926,134,132,"DABOS (LAURENT). Portrait de Philippot, agent de l'Academie de peinture. Dessin au crayon noir.",1887,73.1,False,title_direct,DABOS,,,,
+BO0624_83667,84927,135,133,DAUBIGNI (J.). Vue du Moulin Joli. Dessin au lavis d'encre de Chine.,1903,68.1,False,title_direct,DAUBIGNI,,,,
+BO0624_83667,84928,136,134,DAVID (LOUIS). Paris et Helene. Dessin a la plume.,1918,42.3,False,positional,DELAULNE,,,,
+BO0624_83667,84929,137,135,"DELAULNE (ETIENNE). Le Temple des Sciences. Sur velin, a la plume avec un léger lavis d’encre de Chine.",1922,74.0,False,title_direct,DELAULNE,,,,
+BO0624_83667,84930,138,136,"DUGHET (GASPARD, DIT GASPARD POUSSIN). Paysage. A la plume et au bistre lave d’encre de Chine.",1938,67.7,False,title_direct,DUGHET,,,,
+BO0624_83667,84931,139,137,DUMONSTIER (DANIEL). Portrait d’une dame de qualite. Crayons de couleurs. On lit en haut a droite: Ce premier septembre 1629.,1951,58.7,False,title_direct,DUMONSTIER,,,,Sec. XVII
+BO0624_83667,84932,140,138,"DUMONSTIER (DANIEL). Portrait d Anne d’ Autriche,reine de France. Crayons de couleurs.",1965,68.8,False,title_direct,DUMONSTIER,,,,
+BO0624_83667,84933,141,139,"DUMONSTIER (DANIEL). Portrait d’un jeune homme. On lit en haut, écrit a la mine de plomb: Fait ce 14 septembre 1637. Tres beau et important dessin aux crayons de couleurs.",1988,57.0,False,title_direct,DUMONSTIER,,,,Sec. XVII
+BO0624_83667,84934,142,140,DUTAILLY. La Declaration interrompue. Dessin a lencre de Chine de forme ovale.,2000,68.4,False,title_direct,DUTAILLY,,,,
+BO0624_83667,84935,143,141,DUTAILLY. Le Concert. Dessin au lavis d'encre de Chine.,2019,43.3,False,title_direct,DUTAILLY,,,,
+BO0624_83667,84936,144,142,GELEE DIT LE LORRAIN (CLAUDE). La Vigilance endormie. Dessin au lavis de sepia du plus eblouissant eclat et de la plus large execution du maitre.,2021,78.3,False,title_direct,GELEE DIT LE LORRAIN,,,,
+BO0624_83667,84937,145,143,GELEE DIT LE LORRAIN (CLAUDE). Vue du fort Saint-Ange a Rome. Dessin a la plume et au bistre lave d'encre de Chine.,2035,64.2,False,title_direct,GELEE DIT LE LORRAIN,,,,
+BO0624_83667,84938,146,144,GELEE DIT LE LORRAIN (CLAUDE). Paysage boise. Dessin au bistre lave d’encre de Chine sur papier bleu. Collections de sir Thomas Lawrence et William Esdaile.,2046,52.9,False,title_direct,GELEE DIT LE LORRAIN,,,,
+BO0624_83667,84939,147,145,GELEE DIT LE LORRAIN (CLAUDE). Trois Vaisseaux par un temps calme. Dessin au lavis de bistre.,2056,55.6,False,title_direct,GELEE DIT LE LORRAIN,,,,
+BO0624_83667,84940,148,146,GELEE DIT LE LORRAIN (CLAUDE). Etudes d’arbres. Bistre.,2064,57.1,False,title_direct,GELEE DIT LE LORRAIN,,,,
+BO0624_83667,84941,149,147,GILLOT (CLAUDE). Costumes d'opera. Dessins a la sanguine.,2073,47.2,False,title_direct,GILLOT,,,,
+BO0624_83667,84942,150,148,GILLOT (CLAUDE). Cartouche orne de figures masquees. Dessins a la sanguine.,2077,66.0,False,title_direct,GILLOT,,,,
+BO0624_83667,84943,151,149,"GODEFROY (JEAN). Napoleon et la Famille imperiale au bal donne par la ville de Paris, en decembre 1807. Dessin a la plume et au bistre.",2085,78.3,False,title_direct,GODEFROY,,,,Sec. XIX
+BO0624_83667,84944,152,150,GRAVELOT (HUBERT). Apollon et les Muses. Charmants dessins au bistre.,2099,47.7,False,title_direct,GRAVELOT,,,,
+BO0624_83667,84945,153,151,GREUZE (JEAN-BAPTISTE). La Visite a la fermiere. Dessin a l'encre de Chine rehausse de blanc.,2122,65.6,False,title_direct,GREUZE,,,,
+BO0624_83667,84946,154,152,GREUZE (JEAN-BAPTISTE). Portrait de M.de La Borde. Sanguine. Collection Marcille.,2132,50.0,False,title_direct,GREUZE,,,,
+BO0624_83667,84947,155,153,GREUZE (JEAN-BAPTISTE). Buste d'homme. Dessin a la sanguine.,2149,45.5,False,title_direct,GREUZE,,,,
+BO0624_83667,84948,156,154,GROS (BARON A.-L.). Napoleon visitant le champ de bataille d Eylau. Dessin a la plume.,2163,72.9,False,none,,,,,
+BO0624_83667,84949,157,155,HALLE (DANIEL). Portrait equestre de Philippe V. Dessin a l'encre de Chine rehausse de blanc sur papier bleu.,2192,72.4,False,title_direct,HALLE,,,,
+BO0624_83667,84950,158,156,HOIN (CLAUDE-JOSEPH). Le Moulin a eau. Charmante petite gouache de la plus fine execution de l'artiste. Signee des initiales et datee 1784.,2206,63.6,False,title_direct,HOIN,,,,Sec. XVIII
+BO0624_83667,84951,159,157,HOIN (CLAUDE-JOSEPH). (PENDANT DU PRECEDENT). Le Pont rustique. Gouache.,2215,69.4,False,title_direct,HOIN,,,,
+BO0624_83667,84952,160,158,"HOIN (CLAUDE-JOSEPH). Vue de la Colombiere, appartenant au Prince de Conde, a Dijon. Gouache.",2229,80.5,False,title_direct,HOIN,,,,
+BO0624_83667,84953,161,159,HOIN (CLAUDE-JOSEPH). (PENDANT DU PRECEDENT). Vue de lavenue de l'Arquebuse et de la Chartreuse de Dijon. Gouache.,2243,70.2,False,title_direct,HOIN,,,,
+BO0624_83667,84954,162,160,"HOUEL (JEAN-PIERRE-LOUIS-LAURENT) Vue a la Villa Micene. Gouache, signee et datee, a droite : J. Houel f. R. 1772.",2258,64.5,False,title_direct,HOUEL,,,,Sec. XVIII
+BO0624_83667,84955,163,161,LAGNEAU. Portrait du cardinal Duperron (?). Tres beau dessin au crayon noir et a la sanguine.,2268,71.6,False,title_direct,LAGNEAU,,,,
+BO0624_83667,84956,164,162,LAGNEAU. Portrait du cardinal de Bourbon. Deux Mendiants. Dessin a la sanguine et au crayon noir.,2274,50.0,False,title_direct,LAGNEAU,,,,
+BO0624_83667,84957,165,163,LAGNEAU. Portrait dhomme. Dessin aux crayons de couleurs.,2278,45.7,False,title_direct,LAGNEAU,,,,
+BO0624_83667,84958,166,164,LAGNIET. Deux Mendiants. Dessin a la plume lave d'encre de Chine.,2285,77.2,False,title_direct,LAGNIET,,,,
+BO0624_83667,84959,167,165,LALLEMAND (JEAN-BAPTISTE). Vue de lancien Chateau de Chantilly. Aquarelle gouachee. Signee a droite.,2311,54.1,False,title_direct,LALLEMAND,,,,
+BO0624_83667,84960,168,166,LALLEMAND (JEAN-BAPTISTE). Vue de Bareges. Aquarelle.,2326,49.5,False,title_direct,LALLEMAND,,,,
+BO0624_83667,84961,169,167,LANCRET (NICOLAS). Feuille d’'etude. Joli dessin a la sanguine.,2338,61.0,False,title_direct,LANCRET,,,,
+BO0624_83667,84962,170,168,LANCRET (NICOLAS). Etude pour u la Partie de plaisir . Dessin a la sanguine d’une grande fraicheur.,2350,63.2,False,title_direct,LANCRET,,,,
+BO0624_83667,84963,171,169,"LANCRET (NICOLAS). Etude pour ""la Belle Grecque"". Dessin a la sanguine.",2375,57.7,False,title_direct,LANCRET,,,,
+BO0624_83667,84964,172,170,LANCRET (NICOLAS). Etude de Gentilhomme. Dessin a la sanguine.,2381,51.9,False,title_direct,LANCRET,,,,
+BO0624_83667,84965,173,171,LANCRET (NICOLAS). Etude de Gille. Dessin a la sanguine.,2393,56.3,False,title_direct,LANCRET,,,,
+BO0624_83667,84966,174,172,—Etude d’homme. 1778,2400,74.3,False,positional,LANCRET,,,,Sec. XVIII
+BO0624_83667,84967,175,173,—Paysage traverse par une riviere.,2414,94.1,False,positional,LANTARA,,,,
+BO0624_83667,84968,176,174,LARUE (JACQUES DE). Bachanale d’enfants. Dessin a la plume et au bistre.,2430,61.9,False,title_direct,LARUE,,,,
+BO0624_83667,84969,177,175,"LAVREINCE (NICOLAS). La Derniere Resistance. Charmante petite gouache sur velin de la plus fine execution, et dans un remarquable etat de conservation.",2449,83.5,False,title_direct,LAVREINCE,,,,
+BO0624_83667,84970,178,176,LE BRUN (CHARLES). Portrait de Charles Perrault de l'Academie Francaise. Beau dessin au pastel.,2459,71.7,False,title_direct,LE BRUN,,,,
+BO0624_83667,84971,179,177,"LE BRUN (CHARLES). Portrait de Mme de Montespan. Pastel. Provient du cabinet Silvestre,vendu en 1810.",2479,62.3,False,title_direct,LE BRUN,,,,Sec. XIX
+BO0624_83667,84972,180,178,"LE BRUN (CHARLES). Etudes d’'anges. Au crayon noir, legerement rehausse de blanc, sur papier gris.",2484,66.7,False,title_direct,LE BRUN,,,,
+BO0624_83667,84973,181,179,"LE PAON (JEAN-BAPTISTE). Revue de la Maison du Roi au Trou d'Enfer. Dessin a l'encre de Chine et au bistre. Provient du cabinet de Ph. Le Bas, qui la gravee.",2506,72.6,False,title_direct,LE PAON,,,,
+BO0624_83667,84974,182,180,LE PRINCE (JEAN-BAPTISTE). Bords de riviere. Fin petit dessin a la mine de plomb.,2525,63.1,False,title_direct,LE PRINCE,,,,
+BO0624_83667,84975,183,181,"LESPINASSE (LE CHEVALIER D.DE). Vue de Versailles, prise des hauteurs de Satory. Tres jolie aquarelle.",2535,64.4,False,title_direct,LESPINASSE,,,,
+BO0624_83667,84976,184,182,"LESPINASSE (LE CHEVALIER D.DE). Vue de Versailles, prise de la butte de Picardie. Tres jolie aquarelle.",2547,64.9,False,title_direct,LESPINASSE,,,,
+BO0624_83667,84977,185,183,LESPINASSE (LE CHEVALIER D.DE). Vue du Chateau de Madrid. Aquarelle de la plus fine execution.,2549,42.7,False,title_direct,LESPINASSE,,,,
+BO0624_83667,84978,186,184,LESPINASSE (LE CHEVALIER D.DE). Autre Vue du Chateau de Madrid. Aquarelle de la plus fine execution. Signee et datee 1753.,2558,41.3,False,title_direct,LESPINASSE,,,,Sec. XVIII
+BO0624_83667,84979,187,185,LESUEUR (EUSTACHE). Saint Laurent. Dessin au crayon noir avec rehauts de blanc.,2560,73.5,False,title_direct,LESUEUR,,,,
+BO0624_83667,84980,188,186,"LESUEUR (EUSTACHE). Figure drapee, vue de dos. Dessin au crayon noir, avec rehauts de blanc.",2566,67.2,False,title_direct,LESUEUR,,,,
+BO0624_83667,84981,189,187,"MARECHAL (LAURENT-CHARLES). Vue de la maison de Mansard et Lebrun, a Montmorency. Dessin a la sepia. Signe et date 1787.",2605,61.9,False,title_direct,MARECHAL,,,,Sec. XVIII
+BO0624_83667,84982,190,188,MEULEN (A.-F.VANDER). Un Camp de cavalerie. Dessin a la sanguine.,2623,50.6,False,title_direct,MEULEN,,,,
+BO0624_83667,84983,191,189,MEUNIER (PHILIPPE). Les Grandes Eaux a Saint-Cloud. Tres jolie aquarelle,2632,60.8,False,title_direct,MEUNIER,,,,
+BO0624_83667,84984,192,190,"MEUNIER (PHILIPPE). Vue du chateau de Saint-Cloud, prise au-dessus de la Grande Cascade. Signee et datee 1783. Tres jolie aquarelle.",2650,58.9,False,title_direct,MEUNIER,,,,Sec. XVIII
+BO0624_83667,84985,193,191,MEUNIER (PHILIPPE). Vue de la cascade duparc de Sceaux. Tres jolie aquarelle.,2665,63.6,False,title_direct,MEUNIER,,,,
+BO0624_83667,84986,194,192,MEUNIER (PHILIPPE). Vue du chateau de Sceaux. Aquarelle signee a gauche.,2681,54.3,False,title_direct,MEUNIER,,,,
+BO0624_83667,84987,195,193,MEUNIER (PHILIPPE). Vue de l'eglise Sainte-Genevieve. Aquarelle de la plus fine execution. Signee et datee 1788.,2694,69.1,False,title_direct,MEUNIER,,,,Sec. XVIII
+BO0624_83667,84988,196,194,MEUNIER (PHILIPPE). Vue de la cour du Louvre prise sous le vestibule de la colonnade.,2702,79.1,False,title_direct,MEUNIER,,,,
+BO0624_83667,84989,197,195,MILLET (FRANCISQUE). Interieur de foret. Dessin au bistre lave d'encre de Chine sur papier teinte.,2723,75.2,False,title_direct,MILLET,,ARREDAMENTI,,
+BO0624_83667,84990,198,196,MOREAU (LOUIS). Vue de leglise de Montmorency. Aquarelle gouachee.,2731,63.8,False,title_direct,MOREAU,,,,
+BO0624_83667,84991,199,197,MOREAU (LOUIS). Vue d’une porte a Montmorency. Aquarelle gouachee.,2745,63.8,False,title_direct,MOREAU,,,,
+BO0624_83667,84992,200,198,MORIN (JEAN). Portrait du cardinal de Richelieu. Dessin a la sanguine.,2758,66.7,False,title_direct,MORIN,,,,
+BO0624_83667,84993,201,199,NANTEUIL (ROBERT). Portrait de Michel Le Tellier. Dessin a la mine de plomb. Signe a gauche et date 1658.,2774,62.0,False,title_direct,NANTEUIL,,,,Sec. XVII
+BO0624_83667,84994,202,200,OUDRY (JEAN-BAPTISTE). Paysage traverse par un pont. Dessin au crayon noir rehausse de blanc sur papier bleu. Signe et date 1727.,2786,75.1,False,title_direct,OUDRY,,,,Sec. XVIII
+BO0624_83667,84995,203,201,PERCIER (CHARLES). Vases grecs et objets de style antique. Dessin a la sepia sur fond gris.,2793,60.9,False,title_direct,PERCIER,,OGGETTI VARI,,
+BO0624_83667,84996,204,202,PERELLE (NICOLAS). Vue de la rue Saint-Antoine. Dessin ala plume.,2807,61.5,False,title_direct,PERELLE,,,,
+BO0624_83667,84997,205,203,POUSSIN (NICOLAS). Le Mariage. Tres beau dessin vigoureusement lave au bistre.,2823,77.3,False,title_direct,POUSSIN,,,,
+BO0624_83667,84998,206,204,POUSSIN (NICOLAS). Naissance de Bacchus. Dessin a la plume lave de bistre. Collection Cuningham.,2840,54.4,False,title_direct,POUSSIN,,,,
+BO0624_83667,84999,207,205,POUSSIN (NICOLAS). Apollon au Parnasse. Dessin a la plume lave de bistre.,2856,64.0,False,title_direct,POUSSIN,,,,
+BO0624_83667,85000,208,206,QUESNEL. Portrait d'homme agé. Dessin au crayon noir legerement rehausse de sanguine.,2868,78.5,False,title_direct,QUESNEL,,,,
+BO0624_83667,85001,209,207,RAMBERG (JEAN-HENRI).  Figures de l'Exposition de l'Academie Royale a Londres en 1787. Deux dessins a l'encre de Chine colories a l'aquarelle. Signes et dates 1787.,2877,56.2,False,title_direct,RAMBERG,,,,Sec. XVIII
+BO0624_83667,85002,210,208,"RIGAUD (HYACINTHE). Portrait d’un marechal. Dessin au crayon noir, avec legers rehauts de blanc, sur papier gris.",2891,76.7,False,none,RIGAUD HYACINTHE,,,,
+BO0624_83667,85003,211,209,ROBERT(?) (HUBERT). L'Entree d’un palais a Rome. Dessin a la plume lave de sepia.,2903,59.6,False,title_direct,ROBERT,,,,
+BO0624_83667,85004,212,210,"SEVIN (PIERRE-PAUL). Monument funeraire de Gaston de Foix, duc de Nemours. Tres interessante aquarelle gouachee sur velin (?). Signee en toutes lettres et datee 1670.",2920,70.8,False,title_direct,SEVIN,,,,Sec. XVII
+BO0624_83667,85005,213,211,"VAN LOO. Portrait de L. M.Van Loo, pere de l'artiste. Dessin a la mine de plomb.",2930,68.9,False,title_direct,VAN LOO,,,,
+BO0624_83667,85006,214,212,VAUZELLE (JEAN-LUBIN). Premiere vue de la Salle d'introduction du Musee des Monuments francais (couvent des Petits-Augustins).,2943,90.3,False,title_direct,VAUZELLE,,,,
+BO0624_83667,85007,215,213,VERNET (JOSEPH). Batelier au bord de la mer. Dessins au crayon laves d'encre de Chine.,2970,48.6,False,title_direct,VERNET,,,,
+BO0624_83667,85008,216,214,VERNET (JOSEPH). Pecheur au bord dune riviere. Dessins au crayon laves d'encre de Chine.,2978,65.0,False,title_direct,VERNET,,,,
+BO0624_83667,85009,217,215,VERNET (CARLE). Muletiers dans un defile. Importante aquarelle. Signee et datee Carle Vernet Romae.,2994,53.5,False,title_direct,VERNET,,,,
+BO0624_83667,85010,218,216,"WATTEAU (ANTOINE). Portrait d’Angelo Constantini dit le Mezzetin. Superbe dessin a la sanguine et au crayon noir, de la plus puissante execution.",3011,71.3,False,title_direct,WATTEAU,,,,
+BO0624_83667,85011,219,217,WATTEAU (ANTOINE). Tete de femme a cheveux releves. Dessin a la sanguine et au crayon noir,3021,52.9,False,title_direct,WATTEAU,,,,
+BO0624_83667,85012,220,218,WATTEAU (ANTOINE). Tete de femme a cheveux courts. Dessin a la sanguine.,3035,61.9,False,title_direct,WATTEAU,,,,
+BO0624_83667,85013,221,219,WATTEAU (ANTOINE). Trois Etudes de femmes. Dessin a la sanguine,3046,54.1,False,title_direct,WATTEAU,,,,
+BO0624_83667,85014,222,220,WATTEAU (ANTOINE). Etude de jeune garcon a cheveux longs. Dessin a la sanguine et au crayon noir.,3062,58.5,False,title_direct,WATTEAU,,,,
+BO0624_83667,85015,223,221,ECOLE FRANCAISE (COMMENCEMENT DU XVII·SIECLE). Portrait de jeune femme. Dessin aux crayons de couleurs.,3068,43.2,False,title_direct,,ECOLE FRANCAISE,,,
+BO0624_83667,85016,224,222,ECOLE FRANCAISE (COMMENCEMENT DU XVII·SIECLE). Tete de jeune femme. Dessin aux crayons de couleurs.,3074,48.4,False,title_direct,,ECOLE FRANCAISE,,,
+BO0624_83667,85017,225,223,ECOLE FRANCAISE (COMMENCEMENT DU XVII·SIECLE). Portrait de jeune homme. Dessin aux crayons de couleurs.,3085,46.9,False,title_direct,,ECOLE FRANCAISE,,,
+BO0624_83667,85018,226,224,ECOLE FRANCAISE (COMMENCEMENT DU XVII·SIECLE). Buste de jeune femme. Dessin aux crayons de couleurs.,3097,48.0,False,title_direct,,ECOLE FRANCAISE,,,
+BO0624_83667,85019,227,225,"ECOLE FRANCAISE (XVII·SIECLE). Costumes du XVIIe siecle. Precieux recueil de dessins peints a la gouache, sur velin...",3107,41.5,False,title_direct,,ECOLE FRANCAISE,,,Sec. XVII
+BO0624_83667,85020,228,226,ECOLE FRANCAISE (XVII SIECLE). Portrait d’un jeune homme. Aux crayons de couleurs.,3109,54.2,False,title_direct,,ECOLE FRANCAISE,,,
+BO0624_83667,85021,229,227,"ECOLE ITALIENNE. CORTONE (PIERRE BERRETTINI, dit DE). Un Cartouche. Dessin a la plume et au lavis sur papier de couleur.",3153,62.2,False,title_direct,CORTONE,ECOLE ITALIENNE,,,
+BO0624_83667,85022,230,228,"BARBIERI, DIT LE GUERCHIN (JEAN-FRANCOIS). La Nativite. Dessin a la plume et au bistre.",3165,54.1,False,title_direct,"BARBIERI, DIT LE GUERCHIN",,,,
+BO0624_83667,85023,231,229,"BARBIERI, DIT LE GUERCHIN (JEAN-FRANCOIS). Saint Jean prechant. Dessin au bistre.",3170,48.5,False,title_direct,"BARBIERI, DIT LE GUERCHIN",,,,
+BO0624_83667,85024,232,230,"BARBIERI, DIT LE GUERCHIN (JEAN-FRANCOIS). Etude de paysage. Dessin a la plume et au bistre. Collection Mariette.",3176,45.8,False,title_direct,"BARBIERI, DIT LE GUERCHIN",,,,
+BO0624_83667,85025,233,231,BAROCHE (FREDERIC). Tete de saint Francois. Pierre d'Italie et pastel. Du cabinet Denon.,3206,46.7,False,title_direct,BAROCHE,,,,
+BO0624_83667,85026,234,232,BANDINELLI (BACCIO). Les Saintes Femmes aux pieds du Christ. Dessin a la plume et au bistre.,3215,60.5,False,title_direct,BANDINELLI,,,,
+BO0624_83667,85027,235,233,"GUIDE (GUIDO RENI, dit LE). Sainte Famille. Dessin a la plume et au bistre. Collection du comte de Bizemont.",3239,47.0,False,none,GUIDO RENI,,,,
+BO0624_83667,85028,236,234,"LEONI (OCTAVE). Portrait d’une dame florentine. Dessin au crayon noir, rehausse de blanc, sur papier bleu. Collections Mariette et Brunet-Denon.",3249,57.6,False,none,,Scuola Fiorentina,,,
+BO0624_83667,85029,237,235,MOLA (PIERRE-FRANCOIS). La Madeleine dans le desert. Dessin a la plume. Collection Roger.,3254,39.1,False,title_direct,MOLA,,,,
+BO0624_83667,85030,238,236,"PALMA (JACQUES, LE JEUNE). Le Sejour des Bienheureux. A la plume, lave de bistre. Cabinet du marquis de la Goy.",3258,51.7,False,title_direct,PALMA,,,,
+BO0624_83667,85031,239,237,PANNINI (J.-P.). Ruines romaines. Collection Mariette et Brunen-Denon.,3262,68.7,False,title_direct,PANNINI,Scuola Romana,,,
+BO0624_83667,85032,240,238,PERINO DEL VAGA (PIERRE BUONACORSI dit). Quatre etudes sur une feuille. Dessin au bistre. Collection Mariette.,3305,43.8,False,title_direct,PERINO DEL VAGA,,,,
+BO0624_83667,85033,241,239,PIRANESI. Monuments anciens. Dessin au lavis de bistre.,3325,64.9,False,title_direct,PIRANESI,,,,
+BO0624_83667,85034,242,240,"PRIMATICE (FRANCOIS LE). Etude de cariatide. Dessin a la sanguine, rehausse de blanc sur papier teinte. Collection Mariette.",3339,64.7,False,title_direct,PRIMATICE,,,,
+BO0624_83667,85035,243,241,"PRIMATICE (FRANCOIS LE). Feuille d'etude. Dessin a la sanguine, rehausse de blanc sur papier teinte.
+Collection Mariette.",3348,65.9,False,title_direct,PRIMATICE,,,,
+BO0624_83667,85036,244,242,"ROMAIN (JULES PIPPI, dit). Etude de deux eveques. Dessin au bistre.",3358,51.2,False,title_direct,ROMAIN,,,,
+BO0624_83667,85037,245,243,ROSA (SALVATOR). Etude d’arbre. A la sanguine.,3364,48.3,False,none,ROSA SALVATOR,,,,
+BO0624_83667,85038,246,244,"ROSSO (LE). Panneau grotesque. Dessin a la plume, lave de bistre.",3391,70.3,False,title_direct,ROSSO,,PANNELLI,,
+BO0624_83667,85039,247,245,"SARTE (ANDREA DEL). La Vierge, l'Enfant Jesus et saint Jean. Dessin a la sanguine.",3401,65.0,False,title_direct,SARTE,,,,
+BO0624_83667,85040,248,246,"SCHIAVONE (ANDRE MEDULA, dit LE). Encadrement d’un portrait de Philippe II. Au bistre. Cabinet W.Y. Ottley.",3415,57.3,False,title_direct,SCHIAVONE,,,,
+BO0624_83667,85041,249,247,"TIEPOLO (JEAN-BAPTISTE). Tete de vieillard. Dessin a la sanguine, sur papier bleu.",3436,64.3,False,title_direct,TIEPOLO,,,,
+BO0624_83667,85042,250,248,"TIEPOLO (JEAN-BAPTISTE). Saint Francois en adoration. A la plume, lave de bistre",3444,52.8,False,title_direct,TIEPOLO,,,,
+BO0624_83667,85043,251,249,"TIEPOLO (DOMENICO). Projet de plafond. A la plume, lave de bistre. A figure en 1879 a l'Exposition de I'Ecole des Beaux-Arts, sous len°224.",3468,68.7,False,title_direct,TIEPOLO,Scuola di Tiepolo,,,Sec. XIX
+BO0624_83667,85044,252,250,"VERONESE (PAUL CALIARI, dit). La Benediction de Jacob. Dessin a la plume et au bistre sur papier bleu. Collection du roi Charles Ier.",3479,53.5,False,title_direct,VERONESE,,,,
+BO0624_83667,85045,253,251,"VINCI (LEONARD DE). Etude de draperie. Pour une figure, agenouillee, vue de profil, a droite. A figure en 1879 a l'Exposition de l'Ecole des Beaux-Arts, sous le n°61.",3497,61.1,False,title_direct,VINCI,,,,Sec. XIX
+BO0624_83667,85046,254,252,"VINCI (LEONARD DE). Etude de draperie. Pour une figure, assise, vue de face. Haut., 31 cent.;larg.,21 cent.",3501,52.7,False,title_direct,VINCI,,,,
+BO0624_83667,85047,255,253,"VINCI (LEONARD DE). Etude de draperie. Pour une figure, assise, les jambes croisees, et decouvrant les doigts d'un pied. Haut., 240 mill.,; larg., 194 mill.",3507,71.0,False,title_direct,VINCI,,,,
+BO0624_83667,85048,256,254,"VINCI (LEONARD DE). Etude de draperie. Pour une figure, debout, tournee de profil, a droite, le torse legerement indique. Haut.,28o mill.;larg 182 mill.",3512,71.0,False,title_direct,VINCI,,,,
+BO0624_83667,85049,257,255,"VINCI (LEONARD DE). Etude de draperie. Pour une figure, debout,tournee de profl,a gauche, les bras plies a la hauteur de la ceinture. Haut., 29 cent.; larg., 18 cent.",3518,74.9,False,title_direct,VINCI,,,,
+BO0624_83667,85050,258,256,"ZAMPIERI, DIT LE DOMINIQUIN (DOMINIQUE) —Le Buisson ardent. Dessin au lavis de bistre rehausse de blanc sur papier de couleur. Collection du baron Busche.",3544,61.3,False,title_direct,"ZAMPIERI,DIT LE DOMINIQUIN",,,,
+BO0624_83667,85051,259,257,ZUCCHARELLI. Paysage avec figures. A lencre et au bistre rehausse de blanc.,3557,70.3,False,title_direct,ZUCCHARELLI,,,,
+BO0624_83667,85052,260,258,ZUCCHARELLI. Paysage montagneux. Lave a l'encre et au bistre rehausse de blanc.,3567,74.4,False,title_direct,ZUCCHARELLI,,,,
+BO0624_83667,85053,261,259,"ZUCCHARO (FREDERIC). Portrait de Michel-Ange. Crayon noir et sanguine. A figure en 1879 a l'Exposition de I'Ecole des Beaux-Arts, sous le n°138.",3589,65.4,False,title_direct,ZUCCHARO,Scuola di Michelangelo,,,Sec. XIX
+BO0624_83667,85054,262,260,ZUCCHARO. Etudes de chiens. Dessin a la pierre noire et a la sanguine.,3594,48.1,False,title_direct,ZUCCHARO,,,,
+BO0624_83667,85055,263,261,ECOLE ITALIENNE (XV·SIECLE). Les Trois Morts et les Trois Vifs. (Derniere scene de la Danse des morts.). Precieux dessin a la plume sur velin.,3604,68.6,False,title_direct,,ECOLE ITALIENNE,,,
+BO0624_83667,85056,264,262,ECOLE ITALIENNE. Quatre Vues de la Villa Madame decoree des fresques de Raphael. mportantes compositions animees de figures. Aquarelles sur trait grave.,3614,58.9,False,title_direct,SANZIO RAFFAELLO,ECOLE ITALIENNE,,,
+BO0624_83667,85057,265,263,"MINIATURES. CHARLIER Le Satyre amoureux. Medaillon.Diametre, 6 cent.",3633,56.2,False,title_direct,CHARLIER,,MINIATURES,,
+BO0624_83667,85058,266,264,"CHATILLON (LOUIS DE) Portrait de Charles Il, roi d'Angleterre. Medaillon ovale",3641,67.2,False,title_direct,CHATILLON,,,,
+BO0624_83667,85059,267,265,"ISABEY (JEAN-BAPTISTE). Portrait du Prince Eugene. Haut.,2o mill.,larg.,19 mill.",3660,51.5,False,title_direct,ISABEY,,,,

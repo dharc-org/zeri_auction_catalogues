@@ -1,90 +1,412 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_81883,52061,1,1,°-La vendita sara fatta al maggiore offerente.,8,97.7,False,none,,,,,
-BO0624_81883,52062,2,2,La maggioranza del prezzo d'uscita e le maggiorazioni successive non potranno essere inferiori al 10 %.,9,99.0,False,none,,,,,
-BO0624_81883,52063,3,3,- Il pagamento dei lotti assegnati dovra essere fatto non oltre le 24 ore successive allaggiudicazione. E cio se non si sono previamente precisati,10,99.3,False,none,,,,,
-BO0624_81883,52064,4,4,"°-I lotti,che per eventualita,non fossero ritirati dopo le 24 ore successive allaggiudicazione,saranno rimessi in vendita qualora il Direttore del PAsta lo ritenesse opportuno. Egli si riserva pero il diritto di ritenere valida laggiudicazione e di fare esecutiva la vendita.In tale caso tutti i danni derivanti saranno a carico del cliente inadempiente.",12,99.7,False,none,,,,,
-BO0624_81883,52065,5,5,°-Il trasporto delle opere e a carico del compratore.,13,98.0,False,none,,,,,
-BO0624_81883,52066,6,6,"°Nella compilazione del catalogo,e stato fatto il possibile per descrivere esaurientemente ogni opera.Pero i Sigg. Compratori sono pregati di osservarle attentamente durante la Mostra,e di chiedere schiarimenti al personale incaricato della vendita sul posto. E cio per evitare conte-",14,99.6,False,none,,,,,
-BO0624_81883,52067,7,7,Le attribuzioni dei dipinti ai vari autori sono quelle d’uso e non impe-,16,98.6,False,none,,,,,
-BO0624_81883,52068,8,8,"Dirigere commissioni ed offerte, come chiedere schiarimenti,alla Galleria",18,98.6,False,none,,,,,
-BO0624_81883,52069,9,9,"°-Sui lotti acquistati sara pagato dal cliente il 10 % quale diritto dasta. NAUGURAZIONE:4 Maggio 1929,ore16",20,80.0,False,none,,,,,Sec. XX
-BO0624_81883,52070,10,10,MAGGI01929Ore21,33,93.8,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52071,11,4,"BRocATELLo di Brussa,verde e oro vecchio.",39,97.6,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52072,12,6,"BRocATELLo di Brussa, oro verde bleu (consumato).",41,97.8,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52073,13,7,ScoDELLA in bronzo persiano del XVII sec.,42,97.6,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
-BO0624_81883,52074,14,1500,"(altezza cm.19,5). TAv.LI.",88,90.9,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52075,15,1,(potiche) decorati a cinque colori a figure di donne e bambini stile dei Ming (molto,104,98.8,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52076,16,1500,(altezza cm.20).,127,83.9,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52077,17,73,ZuRBARAN (maniera): S.Francesco in estasi (dipin,138,96.7,False,positional,DE ZURBARAN FRANCISCO,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52078,18,1600,(altezza cm.13).,142,83.9,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52079,19,11,MAGGI01929，Ore21,156,91.4,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52080,20,2,"85.BRocATELLo di Brussa, oro verde bleu.",159,97.4,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52081,21,3,"86.BRocATELLo di Brussa, oro verde bleu.",160,97.4,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52082,22,4,87.DuE STRIscIE ricamate raso giallo (cm.118X53).,161,97.9,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52083,23,5,"N.115. RoccHETTo riccamente decorato con foglie e fiori,in giallo verde e azzurro; sotto la scritta su fondo giallo,uno stemma; sotto la base la sigla C.M. Fabbrica:Pesaro,1700 (altezza cm.20).",162,99.5,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
-BO0624_81883,52084,24,6,88.PoRBus:Ritratto di giovanetta (cm.40X50).,163,97.6,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52085,25,7,TAv.XXVII.,164,90.0,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52086,26,8,"》 89.K1oNAcA:Fumatrice doppio,xilografia a colori.",165,97.9,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52087,27,9,"90.To1o KuNI: Ioschivara, xilografia a colori.",166,97.7,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52088,28,10,"91.Toro KuN1: La lettera damore,xilografia a colori.",167,97.1,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52089,29,11,"92.Toio KuN1: Dama con paggio, xilografia a colori.",168,97.0,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52090,30,12,"93.KioNAcA:Dama sotto un albero di pesco,xilo-",169,96.8,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52091,31,13,grafia a colori.,170,90.9,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52092,32,14,"94.HIROSCIGHE: Tre dame in conversazione,xilografia a colori.",171,97.5,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52093,33,15,"95.HokusA1:Geisha,xilografia a colori.",172,96.1,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52094,34,16,"96.HokusAl:Pettinatrice,xilografia a colori.",173,96.6,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52095,35,17,"97.HokusA1:Mangiatore di riso,xilografa a colori.",174,97.0,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52096,36,18,"）98.UTAMARo:Dama col figlio,xilografia a colori.",175,96.8,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52097,37,19,"）99.UTAMARo:Tre Geishe e un ragazzo,xilogr.a colori.",176,97.1,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52098,38,20,"）100.Toio KuN1 Hl:Fumatore d’oppio con cortigiana,",177,97.0,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52099,39,21,xilografia a colori.,178,92.7,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52100,40,22,"）101.EissEN:Dama giapponese con due bimbi,xilo-",179,96.8,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52101,41,23,grafa a colori.,180,90.3,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52102,42,24,"）102.EissEN:Dama col bambino,xilografia a colori.",181,96.9,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52103,43,25,"）103.TovAGLIA da tavola,ricami orientali (em.222X162).",182,97.1,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52104,44,26,"）104. CAMPANA IN BRoNzo di stile Ciu,fusione dellepoca",183,97.2,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52105,45,27,Ming con supporto in palissandro. Tav.XxxVIII.,184,96.7,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52106,46,28,"）105. STATUA IN LEGNo: Quann-Jnn seduta,residui di",185,96.9,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52107,47,29,"doratura,rara (altezza cm. 72). TAv. XLVII.",186,96.1,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52108,48,30,"）106.GRANDE PIATTO in porcellana (celadon）,epoca",187,96.8,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52109,49,31,Ming XV secolo.,188,90.3,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XV
-BO0624_81883,52110,50,32,"）107.BroccHETTo grigio-azzurro,con ornato dello stesso colore,un popiu carico,il beceuccio allae ciato alla bocca con un'cordoncino attorcigliato; giallo e grigio-azzurro lo stemma,sotto la seritta.Fabbrica:Faenza,1500 (qui e la lo smalto e stato ritoccato,e lorlo e un po'scheggiato)",189,99.5,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
-BO0624_81883,52111,51,33,(altezza cm.24).,190,89.7,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52112,52,34,）103. IcNoTo INGLESE XVII sEc.:Paesaggio (dipinto su,191,97.0,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52113,53,35,"tela,cm.63X64).",192,89.7,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52114,54,36,"）109.MIEREvELT (maniera）:Ritratto d'uomo (dipinto su tavola,cm.57X44）.TAv.V.",193,97.9,False,positional,MIEREVELT MICHEL JANSON,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52115,55,37,"）110.FRAcoNARD (maniera):Ritratto di donna (dipinto su tela,cm.96X77).TAv.VIII.",194,98.0,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52116,56,38,）1ll.RoNDANI:Madonna col bambino (dipinto su,195,96.6,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52117,57,39,"tela,cm.66X54).TAv.XXIV.",196,93.6,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52118,58,40,"）112.VAso RITUALE a quattro piedi （Ting); bronzo, decorazione di stile Ciu, Epoca Sung X-xIlI secolo. Piedestallo e coperchio in legno duro (al. tezza cm.20).TAv.XLII.",197,99.0,False,positional,,,VASI,,
-BO0624_81883,52119,59,41,）113. PIATTo A cINQUE coLoR1 (famiglia verde) decora-,198,97.0,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52120,60,42,"）114. CioroLA, fondo (bleu fouette） con disegni in oro.",199,97.0,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52121,61,43,to a figure di guerrieri e ornati. Epoca Jung-Cin 1723-1736(raro).,200,97.7,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
-BO0624_81883,52122,62,44,"Epoca Hang-shi 1662-1722 (diam. cent.20),(raro).",201,96.6,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
-BO0624_81883,52123,63,45,"）116.VAs0ovaler di foglioline e fiorellini bleu son distribuiti,con rientrante alla base; una quantita molto garbo,formandone una decorazione ari stocratica;davanti per la seritta una larga fascia, che finisce con due grandi risvolti bleu, tra i quali fa bella mostra di se uno dei grandi bol. lettoni caratteristici della Casa Pirota.Fabbrica: Faenza,1500 （una lieve incrinatura nel collo)",202,99.6,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
-BO0624_81883,52124,64,46,(altezza cm.29).TAv.LIV.,203,93.3,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52125,65,47,"）117.BRoccHETTo con ricca decorazione in verde malachite, su fondo grigio-lilla contornata di gial. lo;posteriormente il fregio arriva sino alla ra dice del manico;anteriormente, sotto la fascia gialla della seritta tracce d'un medaglione, sotto di questa, tracce del nome della santa ritrattata. Fabbrica: Faenza? 1590 (mancano il beccuccio eil manico,e lo smalto é alquanto sciupato) (altezza cm.21）.",204,99.6,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
-BO0624_81883,52126,66,48,"）118.ALBARELLo diviso in tre campi: quello del collo, con sei cerchi azzurri paralleli;quello di mezzo bianco, riservato alla scritta; quello inferiore, piu ampio,decoralo con un vigoroso motivo bleu, tra cui primeggia un cuore trafitto da due freccie inerociate. Fabbrica:Faenza,1500? (al.",205,99.5,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
-BO0624_81883,52127,67,49,tezza cm. 20).TAv.LII.,206,92.7,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52128,68,50,"）119.VAso A EoTTIGLIA, fondo nero lucido con sopra decoro in oro a ornati ed emblemi.Epoca Kienlung 1736.TAv.XLVI.",207,98.7,False,positional,,,VASI,,Sec. XVIII
-BO0624_81883,52129,69,51,）120.CopPA a smalto rosso con decorazioni in oro. Interno smalto turchese. Marca di cachet TaoKuang 1821 (diam.cm.20).,208,98.7,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XIX
-BO0624_81883,52130,70,52,"）121. STATUA vIRILE.Kuan-ti, divinita Tavista,dio della",209,97.2,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52131,71,53,guerra in attitudine di riposo. Basamento in legno duro.Epoca Ming XV sec.(alt.cm.40).TAv.XLIV.,210,98.4,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52132,72,54,"）122.BuDpA su fiore di loto in attitudine della testimonianza,bronzo. Bello stile. Epoca Juan XIHI secolo (altezza cm.32). TAv.XLIII.",211,98.8,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52133,73,55,"）123.RoccHETTo fittamente decorato in bleu per la scritta,una fascia filettata in giallo, dai risvolti verdi; sopra la seritta, un unico manico verde. Fabbrica toscana,1600 (altezza cm.14).",212,99.2,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
-BO0624_81883,52134,74,56,"）124.ALBARELLo di forma pressoche cilindrica, con ornato bleu carico,su fondo bianco, sopra la seritta una testa di cherubino; alla base un ue cello (fagiano?),al collo sei cerchi azzurri parailleli.Fabbrica:Maiorca? 1600? vaso cosidetto",213,99.3,False,positional,,,VASI,,Sec. XVII
-BO0624_81883,52135,75,57,spagnolo (altezza cm.29). TAv.LII.,214,95.2,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52136,76,58,"）)125.BroccHETTo bianco con fascia gialla e azzurra, per la seritta (O.Lombricato） sormontata da un santo, che regge con una mano un libro, con Paltra un giglio. Fabbrica: Faenza, 1500 (senza manico)(altezza cm.20).",215,99.3,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
-BO0624_81883,52137,77,59,"）126.BELLoTTo BERNARDo:La Salute (dipinto su tela, cm.50X35）.TAv.XXII.",216,97.7,False,positional,BELOTTO BERNARDO,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52138,78,1600,",forma non comune (alt.cm.26). Tav. LIII.",231,93.3,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52139,79,35,X28).TAv.I.,234,90.0,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52140,80,144,"BARATroLo da farmacia,semisferico,con lorlo filettato di giallo e gialla la fascia per la scritta; su questa,un cherubino in azzurro,chiuso in un ornato dello stesso colore. Fabbrica: Faenza?, 1600 (altezza cm.10).",244,99.0,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
-BO0624_81883,52141,81,13,MAGGI01929Ore21,271,93.8,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52142,82,201,RoccHETro bianco con due leggeri ramoscelli di,322,95.8,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52143,83,45,"X47,5).TAV.XXVI.",339,93.3,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52144,84,31,X24).TAv.XIII.,350,92.3,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52145,85,14,MAGGI01929Ore21,388,93.8,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52146,86,247,PIccoLA TEIERA decorata edelweiss.,398,94.3,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52147,87,279,"SpeccH1o con cornice scolpita e dorata,Louis XV (cm.163X148).",514,96.7,False,positional,,Periodo di Luigi XV,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52148,88,15,MAGGI01929Ore21,568,93.8,False,positional,,,DIRETTOREDELLAVENDITA,,
-BO0624_81883,52149,89,110,X80X50).TAv.XXXIV.,610,91.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52061,1,1,"DUE BROCATELLI di Brussa, oro verde bleu.",35.0,91.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52062,2,2,PIATTO di Montelupo.,37.0,95.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52063,3,3,"DUE BROCATELLI di Brussa, oro verde bleu.",38.0,96.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52064,4,4,"BROCATELLO di Brussa, verde e oro vecchio.",39.0,97.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52065,5,5,"BROCATELLO di Brussa, verde e oro vecchio.",40.0,97.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52066,6,6,"BROCATELLO di Brussa, oro verde bleu (consumato).",41.0,97.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52067,7,7,SCODELLA in bronzo persiano del XVII sec.,42.0,97.6,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52068,8,8,"BROCATELLO di Brussa, oro verde bleu.",43.0,97.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52069,9,9,CERAMICA italo-greca. Vaso ad anfora (scavo).,44.0,97.6,False,positional,,,VASI,,
+BO0624_81883,52070,10,10,"SCUOLA OLANDESE: Paesaggio (dipinto su tavola, cm.60×53).",45.0,97.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52071,11,11,"SCUOLA ITALIANA DEL XVII SEC.: Figura d'uomo con libro (tela olio,cm.0,50×0,63).",46.0,98.0,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52072,12,12,"SCUOLA ITALIANA DEL XVII SEC.: Pomona (tela, cm.74X60).",47.0,97.0,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52073,13,13,"CARPIONI (attribuito): Ratto di Proserpina (dipinto su tela,cm.82X68）.",48.0,96.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52074,14,14,"SCUOLA OLANDESE DEL 600: Ritratto d’uomo (dipinto su tela,cm.38X30).",49.0,75.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52075,15,15,STOFFA persiana del 500 in forma di tappetino.,51.0,92.5,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52076,16,16,"IGNOTO ITALIANO DEL XVI SEC.: Madonna del Rosario (tela,cm.1,65×1,10).",52.0,96.2,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,52077,17,17,"THEOTOCOPULIS (El Greco) (attribuito): Testa di senatore veneziano (tela su tavola,cm.36X25).",53.0,94.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52078,18,18,"PALMA IL GIOVANE(maniera): La Deposizione (dipinto su tela,cm.120X100).",54.0,97.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52079,19,19,"ALBARELLO di forma pressoche cilindrica con ornato bleu carico, su fondo bianco; Fabbrica Romagnola? 1600? Vaso cosidetto spagnolo (altezza centimetri 23).",56.0,59.4,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,52080,20,20,"BROCCHETTO bianco, con seritta verde e alla base uno stemma tra le iniziali S.F. Fabbrica romagnola? 1700? （altezza cm.19,5).",57.0,97.9,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,52081,21,21,"ROCCHETTo con ornato a tre zone, in bleu carico senza scritta. Fabbrica Caffagiolo? 1500 （altezza cm.12).",58.0,98.5,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,52082,22,22,VASETTO decorato a figure. Epoca Tao-Kuang. Marcato. (Incrinatura),59.0,78.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52083,23,23,STATUETTA a smalto policromo. Epoca Kien-lung (altezza cm.25).,60.0,97.5,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52084,24,24,STATUETTA a smalto policromo. Epoca Kien-lung 1736 (altezza cm. 23).,62.0,97.7,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,52085,25,25,"PITTONI: Rebecca al pozzo (dipinto su tela, cm. 110X95).",63.0,82.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52086,26,26,"SALVIATI (attribuito): Sacra Famiglia (dipinto su tela,cm.78X83).",64.0,95.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52087,27,27,"BARATTOLO da farmacia, con ornato bleu e bianco a gessetto, su fondo azzurro. Alla base uno stemmino giallo. Fabbrica: Faenza, 1600 (altezza cm.13,5).",65.0,78.6,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52088,28,28,"ALBERELLO con decorazione azzurra a fiori, frutta e uccelli, chiusa da una ghirlanda, legata da quattro nastrini gialli; sotto la scritta uno stemma in giallo e verde. Fabbrica: Faenza? 1600",67.0,71.7,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52089,29,29,"BROCCHETTO bianco, con smalto fine e ricchissima decorazione a grandi fiori azzurri, che ricopre anche il beccuccio e il manico. Sul beccuccio un elegante stemma giallo e su una fascia, pure gialla, la scritta. Fabbrica: Urbino? 1600?",69.0,82.4,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52090,30,30,PAPAGALLO smalto giallo e verde. Epoca Kien-lung 1736.,70.0,97.2,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,52091,31,31,VASCHETTA sostenuta da due figurine a smalto policromo Kien-lung.,71.0,79.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52092,32,32,PITTONI : La moltiplicazione del pane e del pesce,73.0,88.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52093,33,33,RICCI SEBASTIANO: Mose fa scaturire le acque dal Monte Sinai,75.0,86.2,False,positional,SEBASTIANO RICCI,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52094,34,34,"BROCCONE bianco, con ricco stemma in giallo, verde e azzurro, e manico a doppia coda di serpente. Fabbrica: Urbino? 1600",78.0,59.4,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52095,35,35,"BARATTOLO da farmacia con ornato bleu e bianco a gessetto su fondo azzurro; sotto l'orlo della bocca uno stemmino giallo, e, alla base, uno scudetto con le iniziali P.C. sormontate da una croce. Fabbrica: Faenza,1600 (altezza cm.12,5).",80.0,88.1,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52096,36,36,"BROCCHETTO con decorazioni a scaglie in rilievo, contornate di verde malachite; nel centro e ai fianchi, tre grossi fiori gialli, verdi e azzurri, in tre cerchi concentrici a graffito; dove il manico, a doppia coda di serpente si biforea, un masche roncino giallo in rilievo. Fabbrica: La Fratta, 1500.",81.0,98.3,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,52097,37,37,"ALBARELLO bianco, con uno stemma azzurro, che occupa un terzo della superficie del vaso. Fabbrica: Maiorca? 1600? （vaso cosidetto spagnolo)",83.0,98.1,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,52098,38,38,"ALBARELLO decorato con un ricco stemma giallo e azzurro, che va dalla base alla bocca e che occupa due terzi della superficie del vaso. Fabbrica: Citta di Castello, 1600?",85.0,91.3,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,52099,39,39,"ROCCHETTO con decorazione a ornato grigio-azzurro, sovrastante alla scritta una sirena con due code gialle. Fabbrica: Faenza,1500 (Casa Pirota)",87.0,98.9,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,52100,40,40,"LOCATELLI ANDREA: Il ballo campestre (dipinto su tela,cm.43X32).",89.0,84.4,False,positional,LOCATELLI ANDREA,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52101,41,41,"LOCATELLI ANDREA: La vendemmia (dipinto su tela,cm.43X32)",91.0,89.3,False,positional,LOCATELLI ANDREA,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52102,42,42,"SCUOLA DEL FRANCIA: Madonna con Bambino e due santi (dipinto su tavola,cm.41X52).",92.0,93.3,False,positional,,Scuola del Francia,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52103,43,43,VASO QUADRANCOLARE decorato in colori famiglia rosa. Epoca Kien-lung 1736,93.0,76.0,False,positional,,,VASI,,Sec. XVIII
+BO0624_81883,52104,44,44,"FIASCA a graffito, decorata con quattro differenti ornati, colorata in ocra e in verde malachite. Fabbrica: Bologna?1400?",95.0,90.2,False,positional,,Scuola Bolognese,DIRETTOREDELLAVENDITA,,Sec. XV
+BO0624_81883,52105,45,45,"FIASCA decorata con ramoscelli di foglie azzurre e gialle; davanti la scritta gotica, sormontata da uno scudo; di dietro un uccello in piedi (Pavoncella?). Fabbrica: Mantova,1600",97.0,77.6,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52106,46,46,"ROCCHETTO azzurro pallido, a tre zone, finemente decorato, con foglie, bacche e uccelli, in quella di mezzo; un ornato di foglie nelle altre due, Fabbrica: Faenza, 1600 (altezza cm.19).",98.0,99.1,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52107,47,47,"ROCCHETTO giallo-bruno, screziato, con la seguente scritta flettata di verde malachite: Ceroto di rane col mercurio. Italia? 1600？",100.0,70.3,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52108,48,48,DUE PIATTI fondo azzurro con traccia di disegni in oro. Epoca Kang-shi 1662-1722 (diam. cm.23).,101.0,67.1,False,positional,,,PIATTI,,Sec. XVII
+BO0624_81883,52109,49,49,"STATUETTA rappresentante un Lohan in bianco di Cina. Epoca Kien-lung,1736-1795",103.0,92.2,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,52110,50,50,"DUE VASETTI (potiche) decorati a cinque colori a figure di donne e bambini stile dei Ming (molto rari, XVIII secolo)",104.0,84.5,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,52111,51,51,"VASO POTICHE decorato a foglie, fori e putti a tre colori (san-se). Epoca Ming XVI secolo.",106.0,68.3,False,positional,,,VASI,,Sec. XVI
+BO0624_81883,52112,52,52,COPPA in smalto cloisonne a fiori di crisantemo stilizzati su fondo turchese: smalto di Pechino XVIlI secolo,107.0,58.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52113,53,53,"SCUOLA VENEZIANA DEL XVIII SEC.: Sacra conversazione (dipinto su tela, cm.87X105).",108.0,96.8,False,positional,,Scuola Veneziana,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,52114,54,54,"PITTONI: Giuditta (dipinto su tela,cm.110X95）.",110.0,92.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52115,55,55,"BROCCHETTO decorato con due rami di foglie verdi e fiori ocra, che partono dalla base, per riunirsi sotto il cordone attorcigliato, che allaccia il beccuccio alla bocca; sotto il beccuccio, in una fascia azzurra e gialla incorniciata di verde, le iniziali M. N. e la scritta: Osi Zucar; alla parte opposta sotto il manico la data 1628. Fabbrica: Faenza? 1628",111.0,43.7,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52116,56,56,"ALBARELLO a tre zone: la superiore e la inferiore, con ornato ocra e giallo, filettato di bruno; quella di mezzo con tre medaglioni, uniti tra loro da fregi foreali e contenenti: uno,la figura di un santo, in verde, che prega, contornato da un fregio bruno; gli altri due un ornato in verde, giallo e ocra. Fabbrica Abruzzese,1600",112.0,44.1,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52117,57,57,"BROCCHETTO decorato con ghirlanda di foglie verdi e fiori e frutta gialli; il beccuccio e allacciato alla bocca del vaso con un cordone verde attorcigliato; la scritta filettata d'azzurro e di giallo, e sormontata da un leone alato, con davanti il libro aperto. Fabbrica: Venezia? 1500?",113.0,90.3,False,positional,,,VASI,,Sec. XVI
+BO0624_81883,52118,58,58,VASO A PALLA (vaso da the). Decorazione a paesaggio in azzurro e in bianco. Epoca Ming XVII secolo.,115.0,94.6,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,52119,59,59,"COPPA. Decorazione a disegni foreali, paesaggi, animali, in azzurro e in bianco. Epoca Ming-Wanli (marcato) 1573-1619.",118.0,74.3,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52120,60,60,"STATUETTA terracotta smaltata giallo e verde, rappresentante Guardiano di tomba (supellettile funeraria). Epoca Tang VII-VIII sec",119.0,95.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52121,61,61,STATUETTA. Terracotta smaltata giallo e verde rappresentante Guardiano di tombe (supellettile funeraria). Epoca Tang VII-VIII sec.,120.0,95.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52122,62,62,VASO di forma caratteristica in porcellana celadon. Epoca Sung.,121.0,91.0,False,positional,,,VASI,,
+BO0624_81883,52123,63,63,GRANDE BACINO in porcellana celadon con decorazione foreale sotto smalto. Epoca Sung.,122.0,91.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52124,64,64,"Vaso bianco, pressoche cilindrico, con coperchio; la grande fascia, per la scritta gotica, e sormontata da un grazioso stemma, incorniciato da un ramoscello di foglie azzurre ed ocra; ai suoi lati due serpenti verdi, le cui code spuntano sotto la fascia della scritta. Fabbrica: Pesaro,1600?",123.0,98.6,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,52125,65,65,"BROCCHETTO decorato con quattro fasce di ornato orizzontali; davanti, sotto il beccuccio la scritta; di dietro il manico a coda. Fabbrica: Faenza, 1500",125.0,97.2,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,52126,66,66,GRANDE VASO a due anse fondo giallo inciso decorato a fiori ed emblemi. Magnifico oggetto. Marcato Kien-lung 1736,126.0,89.9,False,positional,,,VASI,,Sec. XVIII
+BO0624_81883,52127,67,67,VASO RITUALE a due anse (Y). Decorazione di bronzo a stile Ciu. Epoca Ming XV sec.,128.0,66.7,False,positional,,,VASI,,Sec. XV
+BO0624_81883,52128,68,68,"DUE GRANDI VASI esagonali a fondo azzurro scuro. Decorati a disegni e leggende in oro. Epoca Kang-shi,1662-1722",129.0,92.6,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,52129,69,69,"SCUOLA ITALIANA DEL XVII SEC.: Cleopatra (tela, cm.70×60).",131.0,87.8,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52130,70,70,"SCUOLA VENETA DEL XVI sec.: La Sacra Famiglia (dipinto su tela,cm.120x100).",133.0,97.9,False,positional,,Scuola Veneta,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,52131,71,71,"SCUOLA INGLESE DEL XIX sec.:Ritratto di ragazzo (dipinto su tela,cm.70X54).",135.0,97.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52132,72,72,"SCUOLA OLANDESE DEL '600: Ritratto d'uomo (dipinto su tela, cm 38x30)",136.0,51.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52133,73,73,"ZURBARAN (maniera): S.Francesco in estasi (dipinto su tela, cm. 38x30)",138.0,80.0,False,positional,DE ZURBARAN FRANCISCO,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52134,74,74,"VASO sepolcrale, con un'unica ansa sull'imboccatura; una figura da un lato, un'altra dall'altro. Fabbrica: Capua, II sec. d. Cristo",139.0,92.5,False,positional,,,VASI,,Sec. II
+BO0624_81883,52135,75,76,"ALBARELLO bianco, con grande stemma bleu. Fabbrica: Maiorca,1600 (vaso cosi detto spagnolo)",141.0,85.9,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,52136,76,76,"BARATTOLO da farmacia con una vivace decorazione gialla e verde, intorno alla fascia, per la scritta sormontata da uno stemmino che oltre al giallo contiene l'ocra e il bruno. Fabbrica: Urbino 1600
+- ）77. TesTA triangolare pietra scolpita: Copta (cm.29,5).",143.0,73.1,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,52137,77,77,TESTA triangolare pietra scolpita: Copta,144.0,87.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52138,78,78,ISCRIZIONE incisa sulla pietra: Copta,146.0,82.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52139,79,79,TESTA circolare di pietra incisa: Copta,148.0,87.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,52140,80,80,FRAMMENTO d'iscrizione scolpita nella pietra: Copta.,149.0,97.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751878,81,81,FRAMMENTO d’iscrizione scolpita nella pietra: Copta.,151.0,97.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751879,82,82,"TESTA triangolare di pietra scolpita, con inscrizione incisa: Copta",153.0,78.5,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751924,83,83,"TESTA triangolare di pietra scolpita, con inscrizione incisa: Copta",154.0,37.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751925,84,84,"BROCATELLO di Brussa, oro verde bleu.",158.0,93.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751926,85,85,"BROCATELLO di Brussa, oro verde bleu.",159.0,93.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751927,86,86,"BROCATELLO di Brussa, oro verde bleu.",160.0,93.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751928,87,87,DUE STRISCIE ricamate raso giallo.,161.0,81.5,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751929,88,88,PORBUS: Ritratto di giovanetta (cm.40X50).,163.0,93.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751930,89,89,"KIONAGA: Fumatrice d'oppio, xilografia a colori.",165.0,89.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751931,90,90,"TOIO KUNI: Ioschivara, xilografia a colori.",166.0,91.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751932,91,91,"TOIO KUNI: La lettera d'amore, xilografia a colori.",167.0,89.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751933,92,92,"TOIO KUNI: Dama con paggio, xilografia a colori.",168.0,91.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751934,93,93,"KIONAGA: Dama sotto un albero di pesco, xilografia a colori.",169.0,78.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751935,94,94,"HIROSCIGHE: Tre dame in conversazione, xilografia a colori.",171.0,94.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751936,95,95,"HOKUSAI: Geisha, xilografia a colori.",172.0,89.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751937,96,96,"HOKUSAI: Pettinatrice, xilografia a colori.",173.0,90.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751938,97,97,"HOKUSAI: Mangiatore di riso, xilografa a colori.",174.0,91.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751939,98,98,"UTAMARO: Dama col figlio, xilografia a colori.",175.0,93.5,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751940,99,99,"UTAMARO: Tre Geishe e un ragazzo, xilografia a colori.",176.0,90.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751941,100,100,"TOIO KUNI II: Fumatore d’oppio con cortigiana, xilografia a colori.",177.0,71.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751942,101,101,"EISSE: Dama giapponese con due bimbi, xilografia a colori.",179.0,77.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751943,102,102,"EISSEN: Dama col bambino, xilografia a colori.",181.0,92.5,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751944,103,103,"TOVAGLIA da tavola, ricami orientali",182.0,79.5,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751945,104,104,"CAMPANA IN BRONZO di stile Ciu, fusione dell'epoca Ming con supporto in palissandro.",183.0,70.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751946,105,105,"STATUA IN LEGNO: Quann-Jnn seduta, residui di doratura, rara",185.0,80.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751947,106,106,"GRANDE PIATTO in porcellana celadon, epoca Ming XV secolo.",187.0,78.8,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XV
+BO0624_81883,751948,107,107,"BROCCHETTO grigio-azzurro,con ornato dello stesso colore, un po piu carico, il beceuccio allacciato alla bocca con un cordoncino attorcigliato; giallo e grigio-azzurro lo stemma, sotto la scritta. Fabbrica: Faenza,1500",189.0,84.4,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,751949,108,108,"IGNOTO INGLESE XVII SEC.: Paesaggio (dipinto su tela,cm.63X64).",191.0,78.9,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,751950,109,109,"MIEREVELT (maniera): Ritratto d'uomo (dipinto su tavola,cm.57X44).",193.0,90.2,False,positional,MIEREVELT MICHEL JANSON,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751951,110,110,"FRAGONARD (maniera):Ritratto di donna (dipinto su tela,cm.96X77).",194.0,86.8,False,positional,FRAGONARD JEAN-HONORE,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751952,111,111,"RONDANI: Madonna col bambino (dipinto su tela,cm.66X54)",195.0,78.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751953,112,112,"VASO RITUALE a quattro piedi (Ting); bronzo, decorazione di stile Ciu, Epoca Sung X- XIlI secolo",197.0,72.3,False,positional,,,VASI,,
+BO0624_81883,751954,113,113,PIATTO A CINQUE COLORI (famiglia verde) decorato a figure di guerrieri e ornati. Epoca Jung-Cin 1723-1736 (raro).,198.0,54.4,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,751955,114,114,"CIOTOLA, fondo (bleu fouette) con disegni in oro. Epoca Hang-shi 1662-1722",199.0,72.1,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,751956,115,115,"ROCCHETTO riccamente decorato con foglie e fiori, in giallo verde e azzurro; sotto la scritta su fondo giallo, uno stemma; sotto la base la sigla C.M. Fabbrica: Pesaro,1700",200.0,31.0,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,751957,116,116,"VASO ovale rientrante alla base; una quantità di foglioline e fiorellini bleu son distribuiti, con molto garbo, formandone una decorazione aristocratica; davanti per la scritta una larga fascia, che finisce con due grandi risvolti bleu, tra i quali fa bella mostra di se uno dei grandi bollettoni caratteristici della Casa Pirota. Fabbrica: Faenza,1500",202.0,84.5,False,positional,,Scuola Faentina,VASI,,Sec. XVI
+BO0624_81883,751958,117,117,"BROCCHETTO con ricca decorazione in verde malachite, su fondo grigio-lilla contornata di giallo; posteriormente il fregio arriva sino alla radice del manico; anteriormente, sotto la fascia gialla della scritta tracce d'un medaglione, sotto di questa, tracce del nome della santa ritrattata. Fabbrica: Faenza? 1590",204.0,87.2,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,751959,118,118,"ALBARELLO diviso in tre campi: quello del collo, con sei cerchi azzurri paralleli; quello di mezzo bianco, riservato alla scritta; quello inferiore, piu ampio, decorato con un vigoroso motivo bleu, tra cui primeggia un cuore trafitto da due freccie incrociate. Fabbrica:Faenza,1500?",205.0,97.5,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,751960,119,119,"VASO A BOTTIGLIA, fondo nero lucido con sopra decoro in oro a ornati ed emblemi. Epoca Kienlung 1736.",207.0,91.5,False,positional,,,VASI,,Sec. XVIII
+BO0624_81883,751961,120,120,COPPA  a smalto rosso con decorazioni in oro. Interno smalto turchese. Marca di cachet Tao-Kuang 1821,208.0,91.1,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XIX
+BO0624_81883,751962,121,121,"STATUA VIRILE. Kuan-ti, divinita Tavista, dio della guerra in attitudine di riposo. Basamento in legno duro. Epoca Ming XV sec.",210.0,67.9,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XV
+BO0624_81883,751963,122,122,"BUDDA su fiore di loto in attitudine della testimonianza, bronzo. Bello stile. Epoca Juan XIII secolo",211.0,84.6,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XIII
+BO0624_81883,751964,123,123,"ROCCHETTO fittamente decorato in bleu per la scritta, una fascia filettata in giallo, dai risvolti verdi; sopra la scritta, un unico manico verde. Fabbrica toscana,1600",212.0,93.4,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,751965,124,124,"ALBARELLO di forma pressoche cilindrica, con ornato bleu carico, su fondo bianco, sopra la scritta una testa di cherubino; alla base un uccello (fagiano?), al collo sei cerchi azzurri parailleli. Fabbrica: Maiorca? 1600?",213.0,93.8,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,751966,125,125,"BROCCHETTO bianco con fascia gialla e azzurra, per la scritta O.Lombricato sormontata da un santo, che regge con una mano un libro, con l'altra un giglio. Fabbrica: Faenza, 1500",215.0,89.6,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,751967,126,126,"BELLOTTO BERNARDO: La Salute (dipinto su tela, cm.50X35)",216.0,86.7,False,positional,BELOTTO BERNARDO,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751968,127,127,"PONTORNO: Madonna con Angeli (dipinto su tavola,cm.118X94).",217.0,80.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751969,128,128,"MORONI FRANCESCO (maniera): Madonna con Bambino (dipinto su tela,cm.70X45).",219.0,92.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751970,129,129,"SOFONISBA ANGUISSOLA (maniera): Ritratto donna (dipinto su tela,cm.41X31).",220.0,93.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751971,130,130,"GRANDE INCENSIERE di forma quadrangolare a quattro piedi, bronzo. Decorazione floreale in rilievo e a traforo. Draghi a tutto rilievo. Anse in forma di draghi. Epoca Ming XVI sec.",222.0,87.8,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,751972,131,131,"DUE VASI POTICHE fondo azzurro cupo, traccia di decorazione in oro. Epoca Kang-shi 1662-1722.",223.0,65.7,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,751973,132,132,"ROCCHETTO azzurro, con ornato bleu e scritta nera; in alto sotto l'orlo, una Madonnina con laureola e il fondo gialli. Fabbrica:Faenza,1700",225.0,89.3,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,751974,133,133,"ROCCHETTO bleu, con ornato d'un tono piu carico e scritta nera. Fabbrica:Faenza,1600",226.0,90.1,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,751975,134,134,"VASO ovale con festevole decorazione in azzurro e giallo; il beccuccio e i due manici verdi in forma di code di serpenti; sotto i manici la sigla G.; sotto il beccuccio, in tre cerchi azzurri concentrici, la data 1653. Fabbrica toscana,1600",229.0,88.5,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,751976,135,135,"FIASCA con becco verticale, sostenuto da un mascherone giallo, in rilievo; sotto la fascia per la dicitura, contornata di giallo e di verde, uno stemma incorniciato di giallo. Fabbrica toscana, 1600, forma non comune",230.0,93.5,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,751977,136,136,"VASO MING a cinque colori; sono dipinte figure, Mandarino intorno a un tavolo e un cavaliere che combatte col drago",232.0,89.6,False,positional,,,VASI,,
+BO0624_81883,751978,137,137,"DIRCK BOOT: Madonna（dipinto su tavola,cm. 35X28)",233.0,86.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,751979,138,138,"RiGAUD (maniera): Ritratto （dipinto su tela, cm.44X34).",235.0,85.7,False,positional,RIGAUD HYACINTHE,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752026,139,139,"CHARDIN (maniera): Scena di famiglia (dipinto su tela,cm.29X23)",237.0,91.3,False,positional,CHARDIN J.B.S.,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752027,140,140,"STATUA VIRILE in bronzo con laccatura e doratura, rappresentante guerriero (guardiano di tomba)",238.0,62.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752028,141,141,"VASO A BOTTIGLIA, fondo giallo decorato a tre colori a cani di Fo e nubi. Epoca Jung-Ceng 1723-1736",239.0,87.3,False,positional,,,VASI,,Sec. XVIII
+BO0624_81883,752029,142,142,"BROCCHETTO con ornato di foglie azzurre e dalla larga fascia gialla, con risvolti verdi, per la dicitura; sopra la fascia uno stemmino incorniciato di giallo; sopra di esso il beccuccio allacciato alla bocca del vaso; sotto il manico verde la sigla D.B. Fabbrica toscana,1600",241.0,29.4,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,752030,143,143,"ROCCHETTO bianco, dallo smalto finissimo, con lo stemma dei Della Rovere, in giallo, ocra e verde. Fabbrica: Urbino,1600",242.0,91.1,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752031,144,144,"BARATTOLO da farmacia, semisferico, con l'orlo filettato di giallo e gialla la fascia per la scritta; su questa, un cherubino in azzurro, chiuso in un ornato dello stesso colore. Fabbrica: Faenza?, 1600",244.0,94.8,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752032,145,145,"BARATTOLO da farmacia, azzurro pallido, con manici attorcigliati; da un lato la scritta illeggibile, dall'altra la data 1625. Fabbrica: Faenza, 1625",245.0,94.0,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752033,146,146,"ROCCHETTO a tre zone; la superiore e la inferiore sono decorate con un ornato azzurro, diviso a spicchi, con dei fiori ocra nel centro; quella di mezzo riservata alla scritta e contornata da un fregio con un motivo che si rincorre; sotto la base come sigla un pesce. Fabbrica: Savona, 1700",246.0,25.5,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,752034,147,147,DUE TAZZINE fondo giallo decorate a farfalle ed emblemi della doppia felicita (dono di matrimonio). Epoca Tung-sci.,247.0,94.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752035,148,148,STATUETTA in bianco di Cina. Quann-Jnn seduta. Epoca Kang-shi,249.0,82.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752036,149,149,"ROCCHETTO pressoche cilindrico, grigio-azzurro, dallo smalto delicato e con decorazione di foglie a gessetto. Fabbrica: Faenza,1700",250.0,79.7,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,752037,150,150,"ROCCHETTO verde malachite con decorazione a spine di pesce, in rilievo, a cerchi, a sgraffito. Fabbrica medicea,1400, molto raro",252.0,85.0,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XV
+BO0624_81883,752038,151,151,"BUDISAVA seduto a mani giunte in attitudine di meditazione, bronzo. Copricapo formato da tre uccelli; traccia di policromia (raro). Basamento in legno duro",254.0,92.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752039,152,152,"Vaso (potiche) decorato a figure femminili e bambini, piante e paesaggio a 5 colori (u-se). Epoca Ming XVI sec.",255.0,62.2,False,positional,,,VASI,,Sec. XVI
+BO0624_81883,752040,153,153,ROCCHETTO bianco con aristocratica decorazione di foglioline verdognole; in mezzo una grande scirta azzurra con risvolti dello stesso colore. Fabbrica: Siena? 1600,256.0,52.4,False,positional,,Scuola Senese,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752041,154,154,"ROCCHETTO bianco con la fascia per la scritta, filettata in giallo, e tra la scritta e la bocca, uno stemma in giallo, azzurro e verde.Fabbrica: Firenze? 1600",257.0,54.5,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752042,155,155,"GRANDE STATUA rappresentante il Budda nell'attitudine della testimonianza seduto su un fiore di loto, bronzo. Epoca Sung X-XIlI secolo",258.0,90.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752043,156,156,"STATUA VIRILE. Personaggio （giudice) seduto, bronzo. Epoca Ming XV secolo (raro)",259.0,37.3,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XV
+BO0624_81883,752044,157,157,"OTTO FIGURINE in legno, intagliate e policromate.",260.0,36.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752045,158,158,"ROCCHETTO bianco dal finissimo smalto, con leggiadre decorazioni in bleu; la fascia per la dicitura in caratteri gotici termina in due risvolti gialli. Fabbrica: Faenza (Casa Pirota), 1500",261.0,92.1,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,752046,159,159,"ROCCHETTO pressoche cilindrico, decorato in grigio azzurro, con un ornato di rami e di foglie, e con punti qua e la disseminati; il collo ha un fregio a se; la scritta è gotica. Fabbrica: Siena, 1400?",263.0,92.9,False,positional,,Scuola Senese,DIRETTOREDELLAVENDITA,,Sec. XV
+BO0624_81883,752047,160,160,"BROCCHETTO bianco, decorato dalla parte del manico, con due fregi a ramoscelli bleu e gialli; sulla parte inferiore del manico, decorato in azzurro, il busto di un santo alato, dal manto giallo. Fabbrica: Pesaro, 1600",264.0,30.4,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752048,161,161,ROCCHETTO bianco con fine e fittissima decorazione azzurra; scritta gotica su fascia dai ricchi risvolti. Fabbrica: Caffagiolo? 1600,266.0,75.1,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752049,162,162,"ANFORA sepolcrale, dalla bocca ampia e con anse verticali; da un lato una lotta delle amazzoni coi griffi, dall'altro tre figure ammantate. Fabbrica: Nola? III secolo d. C.",267.0,66.1,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. III
+BO0624_81883,752050,163,163,"SOPRAPORTA di pietra: ai lati due rosettoni (patere) in mezzo un bucranio con due bende; italiana,1800？",268.0,87.1,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XIX
+BO0624_81883,752051,164,164,"BROCATELLO di Brussa, oro,verde bleu.",273.0,92.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752052,165,165,"BORDURA ricamata, raso giallo con frangia (cm. 490X51).",274.0,96.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752053,166,166,"STRISCIA ricamata,raso giallo",275.0,80.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752054,167,167,"FODERA di cuscino, ricamo orientale",277.0,82.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752055,168,168,SCIARPA TURCA.,278.0,86.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752056,169,169,"BLUsINA orientale, bianca",279.0,92.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752057,170,170,"CIMIERO di pietra per porta o finestra con ornato a foglie e a fiori. Fabbrica italiana,1500?",280.0,94.7,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,752058,171,171,"CIMIERO di pietra, con nel centro uno stemma e, sopra, un'alzata ornamentale. Fabbrica italiana,1600?",282.0,86.8,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752059,172,172,"PAIO CANDELABRI argento, epoca Impero.",283.0,92.1,False,positional,,,CANDELABRI,,
+BO0624_81883,752060,173,173,STATUETTA. Quann-Jnn seduta con bambino. Epoca Ming; raro; in bronzo.,284.0,90.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752061,174,174,STATUETTA VIRILE in bronzo. Personaggio seduto (imperatore deificato),285.0,87.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752062,175,175,"FUSTO d'orologio in pietra, per caminetto, con ornato di foglie (senza orologio). Fabbrica italiana,1700",286.0,87.9,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,752063,176,176,"BROCCHETTO bruno chiaro, con decorazione a strisce verticali, alternate le gialle con le verdi; nella fascia azzurra una scritta bruno oscura; la meta anteriore dell'orlo della bocca, dell'orlo della base, e filettata di verde; sul manico un fregio verde e giallo. Fabbrica (?) 1500?",287.0,96.4,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,752064,177,177,ALBARELLO bianco con grande stemma azzurro (vaso cosidetto spagnolo). Fabbrica: Maiorca? 1600?,289.0,87.1,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,752065,178,178,"ROCCHETTO bianco, con grande stemma giallo e azzurro, sopra una scritta senza fascia. Fabbrica: Urbino? 1600?",291.0,67.0,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752066,179,179,"DUE CANI DI FO, in terra dura e smalto giallo e verde. Epoca Ming XVI secolo",292.0,86.7,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,752067,180,180,SOFONISBA ANGUISSOLA  (maniera): Ritratto d'uomo,293.0,92.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752068,181,181,"DUE VASI a tromba, decorati a fiori e medaglioni coi colori della famiglia rosa.",295.0,71.3,False,positional,,,VASI,,
+BO0624_81883,752069,182,182,GRANDE VASO decorato a fiori e a farfalle coi colori della famiglia rosa. Epoca Kien-lung 1736-1795.,297.0,93.3,False,positional,,,VASI,,Sec. XVIII
+BO0624_81883,752070,183,183,STATUETTA in bianco di Cina. Quann-Jnn in piedi tenente un rotolo nella mano destra. Epoca Kien-lung 1736-1795.,298.0,63.4,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,752071,184,184,"STATUETTA in bianco di Cina, qualita purissima. Quann-Jnn seduta. Epoca Kien-lung 1736-1795",299.0,67.6,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,752072,185,185,"ROCCHETTO con smagliante decorazione gialla e verde; in alto, nel mezzo, lo stemma dei Colonna, e alla bocca e alla base, un gruppo i bacche gialle e brune; ai lati inferiori della colonna le iniziali I. R. Fabbrica: Urbino? 1600?",300.0,74.7,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752073,186,186,"VASO a piede, con due anse a testina di cammello,decorato con ori gialli e azzurri e foglie verdi; sulla parte anteriore tra un cane e un gatto, un mascherone giallo in rilievo per applicarvi lo spinello; sulla parte posteriore una figura d'uomo seduta. Fabbrica: Milano, 1700",301.0,94.7,False,positional,,,OGGETTI IN ORO,,Sec. XVIII
+BO0624_81883,752074,187,187,"ROCCHETTO bianco, dal finissimo smalto, con leggiadra decorazione in bleu; la fascia per la dicitura in caratteri gotici, termina in due risvolti gialli. Fabbrica: Faenza (Casa Pirota) 1500",302.0,15.0,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,752075,188,188,"ROCCHETTO con ricca decorazione in giallo e verde, alla base e alla bocca un gruppo di bacche gialle e brune; anche i risvolti gialli della fascia sono decorati. Fabbrica:Urbania,1600",303.0,96.2,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752076,189,189,SCUOLA FRANCESE DEL XVIII SEC.: Architettura con figure,305.0,87.4,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,752077,190,190,SCUOLA FRANCESE DEL XVIII SEC.:Architettura con figure,307.0,71.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752078,191,191,SCUOLA FRANCESE DEL XVIII SEC.:Architettura con figure,308.0,73.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752079,192,192,SCUOLA FRANCESE DEL XVIII SEC.: Architettura con figure,309.0,88.2,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,752080,193,193,EUSEBIO DA S.GIORGIO: Madonna con Bambino e angioli,311.0,69.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752081,194,194,"COPPA a smalto rosso con decorazioni in oro. Interno smalto turchese. Marca di cachet Tao-Kuang,1821.",312.0,97.5,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XIX
+BO0624_81883,752082,195,195,"DUE VASI fondo rosa inciso. Decorati a due pannelli con fiori, piante e uccelli su fondo bianco. Marca di cachet Kien-lung; molto rari.",313.0,94.9,False,positional,,,PANNELLI,,
+BO0624_81883,752083,196,196,"BROCCHETTO decorato con dei fini ramoscelli ben disposti intorno alla fascia per la scritta dai risvolti gialli; alla base e alla bocca due fasce bleu parallele; decorati anche il manico e il beccuccio. Fabbrica: Faenza (Casa Pirota),1500",314.0,97.7,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,752084,197,197,"ROCCHETTO azzurro, con decorazione di animali e fiori in bleu e giallo; la fascia per la scritta ha due bei risvolti, bleu e gialli essi pure, con nel mezzo un fiore di sopra e un altro di sotto. Fabbrica: Faenza,1600",316.0,95.5,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752085,198,198,"BROCCHETTO con decorazione in grigio-azzurro di cipressi, di fiori e d'uccelli; sotto il largo manico, su cui son pure dipinti due cipressi, la scritta gotica; sotto la base, quale sigla, due lineette incrociate. Fabbrica: Faenza,1400?",317.0,90.7,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XV
+BO0624_81883,752086,199,199,"ROCCHETTO azzurro, dallo smalto finissimo, decorato con ornati di foglie e di fiori bleu; alla base la sigla S. P. M. Fabbrica: Faenza, 1600",319.0,97.1,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752087,200,200,"DUE PANNELLI in maiolica smaltata di Savona, a disegno policromo; rovine e figure grottesche; opera di Valente intorno al 1700. Marcato V.",321.0,89.6,False,positional,,,PANNELLI,,Sec. XVIII
+BO0624_81883,752088,201,201,"ROCCHETTO bianco con due leggeri ramoscelli di foglioline gialle ed ocra, i quali incontrandosi sotto la bocca del vaso, racchiudono la figura della Madonna seduta col Bambino sulle ginocchia, in azzurro e giallo; sotto la dicitura azzurra, nella fascia flettata di giallo. Fabbrica: Pesaro,1600",323.0,88.1,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,752089,202,202,CRANACH LUCAS(maniera): Testa d’uomo,324.0,87.2,False,positional,CRANACH LUCAS,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752090,203,203,VERONESE PAOLO (maniera): Testa di donna,326.0,91.4,False,positional,PAOLO VERONESE,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752091,204,204,"ROCCHETTO con ornato azzurro, intorno alla fascia per la seritta, inghirlandato da un altro ornato, che si ripete girando intorno alla bocca del vaso. Fabbrica: Faenza (Casa Pirota) 1500?",328.0,93.7,False,positional,,Scuola Faentina,VASI,,Sec. XVI
+BO0624_81883,752092,205,205,"Vaso ovale, rientrante alla base, decorato completamente con foglie azzurre e bleu; i due manici sono verdi, come son verdi i risvolti della fascia per la scritta bruna contornata di giallo. Fabbrica toscana,1600",330.0,95.2,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,752093,206,206,"ALBARELLO bianco,con grande stemma bleu (vaso cosidetto spagnolo). Fabbrica: Maiorca? 1600?",331.0,35.0,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,752094,207,207,"ROCCHETTO decorato con una fine distribuzione di foglioline e forellini azzurri; la fascia per la scritta ha i risvolti gialli; due cerchi azzurri paralleli alla parte superiore del vaso, e due alla inferiore attraversano la decorazione. Fabbrica: Faenza (Casa Pirota),1500",332.0,44.2,False,positional,,Scuola Faentina,VASI,,Sec. XVI
+BO0624_81883,752095,208,208,"Vaso cilindrico completamente decorato con foglie, fiori e frutta in verde, giallo ed ocra, che contornano un grande medaglione, con una testa di donna su fondo giallo. Fabbrica: Caltagirone, 1600",333.0,43.4,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,752096,209,209,"BROCCHETTO con ricca decorazione di foglie, fiori e frutta, in verde, giallo, ocra, bleu e ricchissima fascia per la scritta gotica (mancano il beccuccio e il manico). Fabbrica: Faenza,1500",334.0,41.4,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,752097,210,210,DIERCK HALS: Scena di famiglia,335.0,59.8,False,positional,HALS DIRK,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752098,211,211,JACOPS (firmato): Diana,337.0,61.5,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752099,212,212,"Vaso quadrangolare (varieta di Tsun), bronzo. Decorazione a rilievo di motivi arcaici stile Ciu (cicala, uccelli stilizzati). Epoca Sung X-XIlI secolo",338.0,77.4,False,positional,,,VASI,,
+BO0624_81883,752104,213,213,"Vaso quadrangolare di forma allungata (varieta di Tsun), bronzo. Decorazione stile Ciu: due anse con anelli. Epoca Sung X-XIII sec.",340.0,54.5,False,positional,,,VASI,,
+BO0624_81883,752105,214,214,"FIASCA azzurra, decorata in bleu carico, con ornati a foglie e altri fregi; sopra la scritta il busto della Madonna, orante, con laureola e il manto gialli. Fabbr.: Faenza,1600",341.0,42.9,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752106,215,215,"Vaso, di forma cilindrica, con nel mezzo in giro, una larga zona decorata in bleu. Fabbrica: Firenze? 1400?",343.0,45.8,False,positional,,,VASI,,Sec. XV
+BO0624_81883,752107,216,216,"BROCCHETTO con ornato di foglie bleu; sotto il beccuccio allacciato alla bocca, da un cordone giallo, uno stemma pure incorniciato di giallo; sotto lo stemma la scritta, filettata dello stesso colore, con risvolti verdi; sotto il manico pure verde la sigla S. Fabbrica toscana,1600",344.0,95.3,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752108,217,217,"STATUETTA in porcellana e bianco di Cina, qualita superiore: Quann-Jnn seduta con bambino. Kang-shi 1662-1722",346.0,89.8,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752109,218,218,DUE GRANDI VASI in porcellana celadon decorati a rilievo a linee geometriche e foglie. Epoca Kang-shi 1662-1722,348.0,90.5,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,752110,219,219,MIEREVELT(maniera): Ritratto d'uomo,349.0,29.1,False,positional,MIEREVELT MICHEL JANSON,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752111,220,220,NATTIER: Ritratto di donna,351.0,68.5,False,positional,NATTIER J.M.,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752112,221,221,"ROCCHETTO riccamente decorato con foglie e fiori in giallo, verde e azzurro; sotto la scritta, su fondo bianco uno stemma. Fabbrica: Pesaro,1700",352.0,93.0,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,752113,222,222,"ROCCHETTO sbrigliatamente decorato, con rami di foglie e fiori, in mezzo un breve paesaggio, con appena segnati gli uccelli che lo sorvolano; sotto al paesaggio uno stemma; sopra di esso uno scudo con le iniziali A. G sormontate da una croce; Fabbrica:Savona,1700",353.0,71.4,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,752114,223,223,"BARATTOLO da farmacia con una decorazione azzurra, gialla e verde di foglie e di bacche intorno alla scritta, sotto la quale ce una croce che sormonta uno scudetto, contenente le iniziali I. C.  Fabbrica:Faenza,1600",357.0,91.6,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752115,224,224,"VASO in forma di zucca; decorazione azzurra su bianco a paesaggi, personaggi e ornati; porcellana finissima. Epoca Yung-cing 1723-1736.",358.0,98.5,False,positional,,,VASI,,Sec. XVIII
+BO0624_81883,752116,225,225,"DUE PIATTI, fondi decorati a fiori e a uccelli coi colori della famiglia rosa. Epoca Kien-lung 1736-1795.",359.0,66.7,False,positional,,,PIATTI,,Sec. XVIII
+BO0624_81883,752117,226,226,"BROCCHETTO decorato con una ghirlanda di foglie, fiori, frutta e fregi ocra ai lati del beccuccio, sotto la scritta uno stemma giallo e verde. Fabbrica: Firenze,1500?",361.0,89.9,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,752118,227,227,"VASO cilindrico decorato con ornato di foglie azzurre; la scritta, sormontata da uno stemma giallo e bleu, e contornata da una fascia, filettata di giallo con risvolti verdi; ai lati dello stemma le iniziali C. B., sopra di esso l'iniziale L. Fabbrica toscana,1600",363.0,93.7,False,positional,,,VASI,,Sec. XVII
+BO0624_81883,752119,228,228,"Vaso in terra dura, smalto fondo verde con decorazioni ad alto rilievo in giallo di draghi e nubi; raro. Epoca Ming XVI secolo.",364.0,74.9,False,positional,,,VASI,,Sec. XVI
+BO0624_81883,752120,229,229,"VASO, fondo verde azzurro; disegni sotto smalto. Drago fra le nubi; raro. Epoca Kien-lung.",366.0,67.7,False,positional,,,VASI,,
+BO0624_81883,752121,230,230,"COPPA decorata a piante, fiori e uccelli a cinque colori (famiglia verde);raro. Epoca Hang-hsi 1662-1722",367.0,61.8,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752122,231,231,"ROCCHETTO a cinque zone, di differenti ornati bleu, quella di mezzo tra le foglioline simmetricamente disposte ha cinque bollettoni, caratteristici della Casa Pirota. Fabbrica: Faenza,1500",368.0,92.7,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,752123,232,232,"ROCCHETTO bianco con la data 1615, sormontata da una Madonnina azzurra in piedi, che porta un ostensorio giallo, come l'aureola. Fabbrica: Pesaro? 1615",370.0,93.8,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752124,233,233,"BROCCHETTO bianco, con decorazione tutta verde malachite, alla base la scritta, tra due cerchi paralleli verdi; davanti, sotto il beccuccio verde, un grande stemma; e di dietro un manico a doppia coda di serpente. Fabbrica: Faenza, 1600",372.0,93.9,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752125,234,234,"BUSIDATTA montato su di uno struzzo, bronzo. (Soggetto raro). Epoca Ming XV secolo",373.0,50.7,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XV
+BO0624_81883,752126,235,235,"VASO a tromba (Tsun), bronzo. Decorazione di stile arcaico Ciu. Epoca Ming XV secolo",375.0,85.4,False,positional,,,VASI,,Sec. XV
+BO0624_81883,752127,236,236,"ROCCHETTO bianco,dallo smalto fine, con la fascia, per la scritta, filettata d'azzurro e, sopra, uno stemma giallo, verde e azzurro. Fabbrica: Pesaro, 1700",376.0,68.3,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVIII
+BO0624_81883,752128,237,237,"ALBARELLO azzurro decorato con sei fascie verticali di ornati bleu, illuminati da bianchi a gessetto; tre geometriche e tre floreali; il collo ha un ornato a se. Fabbrica: Faenza,1500?",377.0,44.5,False,positional,,Scuola Faentina,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,752129,238,238,"BROCCONE bianco, con beccuccio a bocca di rana e sotto uno stemma in giallo e azzurro. Fabbrica: Pesaro,1600?",378.0,43.2,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752130,239,239,"QUADERNO, disegni giapponesi, 26 facciate, antico",379.0,95.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752131,240,240,"QUADERNO disegni giapponesi, 61 facciate, antico.",380.0,87.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752132,241,241,"VASETTO, smalto su metallo.",382.0,92.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752133,242,242,"PICCOLO SERVIZIO DA TE da bambola, in porcellana.",384.0,95.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752134,243,243,DUE PORTACENERE.,385.0,48.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752135,244,244,PORTACARTE indiano.,386.0,51.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752136,245,245,PORTACARTE indiano,390.0,85.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752137,246,246,VASO porcellana giapponese cilindrico,394.0,73.3,False,positional,,,VASI,,
+BO0624_81883,752138,247,247,PICCOLA TEIERA decorata edelweiss.,398.0,94.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752139,248,248,TESSUTI ORIENTALI in lana ricamati a mano.,402.0,95.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752140,249,249,TESSUTI ORIENTALI in lana ricamati a mano.,404.0,95.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752141,250,250,TESSUTI ORIENTALI in lana ricamati a mano.,408.0,95.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752142,251,251,TESSUTI ORIENTALI in lana ricamati a mano.,410.0,95.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752143,252,252,STAFFE ORIENTALI.,414.0,88.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752144,253,253,STRISCIA broccato,416.0,70.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752145,254,254,STRISCIA broccato,420.0,70.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752146,255,255,STRISCIA broccato,424.0,70.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752147,256,256,STRISCIA broccato,426.0,70.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752148,257,257,BERRETTO turco.,430.0,87.5,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752149,258,258,PISTOLA orientale a pietra focaia.,434.0,94.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752150,259,259,PISTOLA orientale a pietra focaia.,438.0,91.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752151,260,260,PISTOLA orientale a pietra focaia.,440.0,94.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752152,261,261,BROCCA cristallo di Boemia,444.0,78.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752153,262,262,VASETTO in vetro di Murano,446.0,77.6,False,positional,,Scuola di Murano,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752154,263,263,"VASO in vetro di Murano, con delfino.",448.0,31.2,False,positional,,Scuola di Murano,VASI,,
+BO0624_81883,752155,264,264,PIATTINO giapponese,450.0,29.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752156,265,265,COPPA giapponese,452.0,23.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752157,266,266,VASETTO giapponese smalto su argento.,454.0,56.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752158,267,267,VASO orientale lavorato,456.0,45.5,False,positional,,,VASI,,
+BO0624_81883,752159,268,268,VASO giapponese,458.0,51.1,False,positional,,,VASI,,
+BO0624_81883,752160,269,269,"CERAMICA italiana, stile toscano del XVI secolo; in cornice dorata.",460.0,42.3,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,752161,270,270,"ARMATURA orientale. Maghe, elmo, scudo （acciaio, incisione oro), avambraccio con guantone.",,0.0,True,none,,,,,
+BO0624_81883,752162,271,271,FUCILE orientale. Riporti argento.,462.0,44.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752163,272,272,PUGNALE con impugnatura avorio e guaina.,464.0,43.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752164,273,273,PAIO CANDELABRI argento. Epoca Impero.,466.0,42.9,False,positional,,,CANDELABRI,,
+BO0624_81883,752165,274,274,PAIO CANDELABRI argento. Epoca Impero.,468.0,38.2,False,positional,,,CANDELABRI,,
+BO0624_81883,752166,275,275,DUE BATTENTI di porta moresca antica.,470.0,36.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752167,276,276,ANTICO TAPPETO Karamannin.,472.0,33.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752168,277,277,"BUFFET antico, due corpi, portelle scolpite, base con quattro putti （francese 1500)",474.0,38.5,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVI
+BO0624_81883,752169,278,278,TAVOLINO noce Louis XV,476.0,32.7,False,positional,,Periodo di Luigi XV,ARREDAMENTI,,
+BO0624_81883,752170,279,279,"SPECCHIO con cornice scolpita e dorata, Louis XV",478.0,41.9,False,positional,,Periodo di Luigi XV,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752171,280,280,DIVANO guarnito con stoffe e ricami orientali.,,0.0,True,none,,,,,
+BO0624_81883,752172,281,281,"COFANETTO ebano a due portelle e tiretti interni, con supporto a colonne ritorte.",480.0,40.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752173,282,282,OROLOGIO Boul Martinot con pendolo a chiave (firmato).,,0.0,True,none,,,,,
+BO0624_81883,752174,283,283,"MOBILINO ebano intarsiato avorio, XVII secolo",,0.0,True,none,,,,,Sec. XVII
+BO0624_81883,752175,284,284,VASO ceramica e smaltato. Marca Gallo.,482.0,44.1,False,positional,,,VASI,,
+BO0624_81883,752176,285,285,"COSTUME orientale panno rosso ricamato oro, in sei pezzi.",484.0,37.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752177,286,286,TAVOLINO ottagonale orientale antico,486.0,45.0,False,positional,,,ARREDAMENTI,,
+BO0624_81883,752178,287,287,GRANDE VASO ceramica Damasco sec. XVIII,488.0,35.4,False,positional,,,VASI,,Sec. XVIII
+BO0624_81883,752179,288,288,"COFANETTI, intarsi avorio.",490.0,44.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752180,289,289,CREDENZA a tre pannelli (1600). Riccamente sagomata e scolpita.,,0.0,True,none,,,PANNELLI,,Sec. XVII
+BO0624_81883,752181,290,290,CAVE A LIQUEURS con 4 bottigliette e 16 bicchierini.,,0.0,True,none,,,,,
+BO0624_81883,752182,291,291,MENSOLA moresca.,,0.0,True,none,,,,,
+BO0624_81883,752183,292,292,"KIMONO lana, rosso vivo e fiorellini oro.",,0.0,True,none,,,,,
+BO0624_81883,752184,293,293,"FIGATO panno viola cardinale, ricami oro.",492.0,43.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752185,294,294,FIGARO panno viola con guernizione soutache color rame.,494.0,37.5,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752186,295,295,SCIARPA orientale.,,0.0,True,none,,,,,
+BO0624_81883,752187,296,296,"TUNICA orientale, gallone oro.",,0.0,True,none,,,,,
+BO0624_81883,752188,297,297,"FUCILE persino, intarsi argento.",496.0,42.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752189,298,298,SCIMITARRA fodero cuoio.,,0.0,True,none,,,,,
+BO0624_81883,752190,299,299,SELLA e fornitura in cuoio lavorato.,,0.0,True,none,,,,,
+BO0624_81883,752191,300,300,DUE GIVERNE metallo lavorato.,498.0,39.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752192,301,301,"BROCATELLO di Brussa, oro vecchio, decorato bleu e verde.",500.0,94.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752193,302,302,"BROCATELLO di Brussa, oro vecchio, decorato bleu e verde.",502.0,26.5,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752194,303,303,"BROCATELLO di Brussa, oro vecchio, decorato bleu e verde.",504.0,94.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752195,304,304,"BROCATELLO di Brussa, oro vecchio, decorato bleu e verde.",506.0,34.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752196,305,305,"BROCATELLO di Brussa, oro vecchio, decorato bleu e verde.",508.0,94.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752197,306,306,"BROCATELLO di Brussa, oro vecchio, decorato bleu e verde.",510.0,30.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752198,307,307,"BROCATELLO di Brussa, fondo giallo.",512.0,93.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752199,308,308,COPPA in bronzo cesellato.,516.0,82.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752200,309,309,PICCOLA TEIERA giapponese; fiori sul fondo bianco.,518.0,96.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752201,310,310,PICCOLA TEIERA giapponese; uccelli su fondo nero.,519.0,94.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752202,311,311,ZUCCHERIERA giapponese.,523.0,91.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752203,312,312,ZUCCHERIERA giapponese con due manici.,527.0,94.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752204,313,313,SCODELLA giapponese.,531.0,79.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752205,314,314,"SCIMITARRA, impugnatura avorio, oro e pietre dure, con guaina.",533.0,38.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752206,315,315,"SCIMITARRA, impugnatura avorio, oro e pietre dure, con guaina.",535.0,96.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752207,316,316,"FLACON bianco e bleu, porcellana giapponese.",,0.0,True,none,,,,,
+BO0624_81883,752208,317,317,STRISCIA ricamata orientale.,,0.0,True,none,,,,,
+BO0624_81883,752209,318,318,PIASTRELLA smalto orientale.,537.0,77.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752210,319,319,PIASTRELLA smalto orientale.,539.0,36.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752211,320,320,PIASTRELLA smalto orientale.,541.0,77.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752212,321,321,"PIASTRELLA smalto orientale, cornice legno, esagonale",543.0,43.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752213,322,322,PIASTRELLA smalto orientale (frammento),545.0,69.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752214,323,323,PIASTRELLA smalto orientale.,547.0,52.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752215,324,324,PIASTRELLA smalto orientale.,549.0,75.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752216,325,325,PIASTRELLA smalto orientale.,551.0,83.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752217,326,326,PIASTRELLA smalto orientale.,553.0,80.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752218,327,327,PIASTRELLA smalto orientale.,555.0,83.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752219,328,328,PIASTRELLA smalto orientale.,557.0,36.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752220,329,329,PIASTRELLA smalto orientale.,559.0,75.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752221,330,330,PIASTRELLA smalto orientale.,561.0,53.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752222,331,331,DUE SALIERE ceramica di Vienna.,,0.0,True,none,,,,,
+BO0624_81883,752223,332,332,DIECI SCODELLINE giapponesi.,563.0,93.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752224,333,333,DIECI PIATTINI giapponesi.,565.0,92.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752225,334,334,"PISTOLA orientale a pietra focaia, impugnatura lavorata.",570.0,86.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752226,335,335,"PISTOLA orientale a pietra focaia, impugnatura lavorata.",572.0,90.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752227,336,336,"PISTOLA orientale a pietra focaia, impugnatura lavorata.",573.0,90.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752228,337,337,PORTACARTE indiano.,574.0,90.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752229,338,338,VASETTO porcellana giapponese con coperchio.,575.0,95.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752230,339,339,FLACCON porcellana giapponese.,576.0,93.5,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752231,340,340,"FLACCON rosso e bleu, quadrato giapponese.",577.0,95.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752232,341,341,CANNOCCHIALE di grande portata per campagna con treppiede.,578.0,83.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752233,342,342,ASTUCCIO giapponese.,579.0,85.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752234,343,343,"TESSUTI orientali in lana, ricamati a mano.",580.0,95.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752235,344,344,"TESSUTI orientali in lana, ricamati a mano.",581.0,93.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752236,345,345,"TESSUTI orientali in lana, ricamati a mano (colori diversi).",582.0,96.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752237,346,346,"TESSUTI orientali in lana, ricamati a mano (colori diversi).",583.0,96.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752238,347,347,PANNELLO seta azzurra ricamato a colori.,584.0,95.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752239,348,348,PANNELLO seta azzurra ricamato a colori.,585.0,95.1,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752240,349,349,FODERA di cuscino con ricamo giapponese.,586.0,64.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752241,350,350,VECCHIA STRISCIA ricamo giapponese.,587.0,42.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752242,351,351,STRISCIA orientale ricamata.,588.0,42.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752243,352,352,STRISCIA broccato.,589.0,70.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752244,353,353,SCIARPA turca.,590.0,86.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752245,354,354,COPPA di Murano.,591.0,66.7,False,positional,,Scuola di Murano,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752246,355,355,"VASO di Murano, forma anfora, giallo e oro.",592.0,80.8,False,positional,,Scuola di Murano,VASI,,
+BO0624_81883,752247,356,356,VASO in vetro di Murano bleu e oro.,593.0,81.9,False,positional,,Scuola di Murano,VASI,,
+BO0624_81883,752248,357,357,COPPETTA E PIATTINO giapponese.,,0.0,True,none,,,,,
+BO0624_81883,752249,358,358,COPPA bronzo cesellato.,594.0,78.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752250,359,359,GRANDE VASO giapponese con piede e orlo bronzo.,595.0,40.0,False,positional,,,VASI,,
+BO0624_81883,752251,360,360,GRANDE VASO giapponese con piede e orlo di bronzo.,596.0,83.6,False,positional,,,VASI,,
+BO0624_81883,752252,361,361,SEGGIOLONE Louis XV,597.0,59.3,False,positional,,Periodo di Luigi XV,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752253,362,362,FUCILE orientale antico. Riporto agento.,599.0,93.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752254,363,363,"PUGNALE curvo, impugnatura acciaio e fodero.",600.0,74.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752255,364,364,PUGNALE con impugnatura acciaio e guaina.,601.0,76.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752256,365,365,"PANNELLO di Brussa, montato su cornice in legno.",602.0,78.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752257,366,366,"ASTUCCIO in legno con ventaglio, decorazione indiana.",603.0,34.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752258,367,367,GRANDE COFANO intarsiato.,604.0,35.4,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752259,368,368,"CREDENZA del XVII secolo, 2 copri, portelle scolpite.",605.0,76.6,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752260,369,369,SPECCHIO Louis XV autentico.,606.0,32.4,False,positional,,Periodo di Luigi XV,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752261,370,370,ARMADIETTO antico a un battente.,607.0,31.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752262,371,371,CONSOLLE Louis XV scolpita e dorata.,608.0,82.4,False,positional,,Periodo di Luigi XV,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752263,372,372,COFANO antico scolpito (1695),610.0,17.4,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752264,373,373,"SEGGIOLONE Louis XV (iscrizione ricordante l'uso fattone da Pio VII nel coro di S. Maria di Parma, 2 maggio 1805)",612.0,88.1,False,positional,,Periodo di Luigi XV,DIRETTOREDELLAVENDITA,,Sec. XIX
+BO0624_81883,752265,374,374,PARAVENTO a quattro telai (broccatelli di Brussa),613.0,37.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752266,375,375,"VASO di Sevres. (Gran Premio al pittore Pasini, Esposizione di Parigi)",614.0,34.4,False,positional,,,VASI,,
+BO0624_81883,752267,376,376,TAPPETO orientale.,615.0,89.5,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752268,377,377,SPECCHIO Louis XV con cornice scolpita e dorata.,616.0,76.0,False,positional,,Periodo di Luigi XV,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752269,378,378,SPECCHIO Louis XV antico. Cornice scolpita e dorata.,617.0,75.0,False,positional,,Periodo di Luigi XV,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752270,379,379,"LUNGA STRISCIA broccato, frangia oro.",618.0,83.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752271,380,380,"ALZATA, decorazione sacra",619.0,32.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752272,381,381,LAMPADARIO olandese in bronzo a 12 becchi.,620.0,34.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752273,382,382,"COSTUME orientale panno verde, ricamo in oro, in tre pezzi.",621.0,96.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752274,383,383,BLUSINA orientale bianca.,,0.0,True,none,,,,,
+BO0624_81883,752275,384,384,KIMONO azzurro e lame oro.,622.0,92.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752276,385,385,"FIGARO rosso scuro, ricamato oro e soutache nero.",623.0,34.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752277,386,386,FIGATO PANNO nero e oro.,625.0,43.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752278,387,387,CAMICE orientale.,627.0,88.9,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752279,388,388,"ARCOLAIO in legno tornito, italiano del XVII sec.",629.0,93.9,False,positional,,,DIRETTOREDELLAVENDITA,,Sec. XVII
+BO0624_81883,752280,389,389,"UNA PICCA, impugnatura acciaio lavorato.",630.0,51.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752281,390,390,"SCIMITARRA, impugnatura ferro, guaina legno scolpito.",631.0,50.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752282,391,391,ASCIA in acciaio lavorato.,632.0,92.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752283,392,392,"BROCCATELLO di Brussa, argento e bleu.",634.0,93.3,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752284,393,393,"BROCCATELLO di Brussa, argento e bleu.",636.0,94.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752285,394,394,"BROCCATELLO di Brussa, argento e bleu.",637.0,94.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752286,395,395,"BROCCATELLO di Brussa, argento e bleu.",638.0,94.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752287,396,396,"BOMBONIERA giapponese, fondo bianco.",639.0,78.2,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752288,397,397,"BOMBONIERA giapponese, fondo verde.",640.0,77.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752289,398,398,VASO terracotta orientale.,641.0,83.3,False,positional,,,VASI,,
+BO0624_81883,752290,399,399,"SCIMITARRA, impugnatura e guaina argento.",642.0,71.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752291,400,400,"SCIMITARRA, impugnatura corno e guaina ottone e pelle.",643.0,71.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752292,401,401,"PLACCA antica, bronzo, soggetto religioso.",645.0,93.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752293,402,402,FIGARETTO panno bleu.,,0.0,True,none,,,,,
+BO0624_81883,752294,403,403,UN PAIO di speroni.,646.0,80.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752295,404,404,ASTUCCIO giapponese.,647.0,85.7,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752296,405,405,SALSIERA a fiori in porcellana.,648.0,93.8,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752297,406,406,COPPETTA con piattino bianco e oro in porcellana.,649.0,95.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752298,407,407,VASETTO porcellana giapponese con coperchio.,650.0,86.0,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752299,408,408,CASSETTA noce per pittore,651.0,74.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752300,409,409,CASSETTA noce per pittore,652.0,74.6,False,positional,,,DIRETTOREDELLAVENDITA,,
+BO0624_81883,752301,410,410,CASSETTA noce per pittore,653.0,74.6,False,positional,,,DIRETTOREDELLAVENDITA,,

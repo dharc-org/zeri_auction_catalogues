@@ -1,208 +1,242 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_84076,696998,1,2,Portrait d'Homme.,28,94.1,False,positional,BRUYN,,,,
-BO0624_84076,696999,2,3,Allegorie.,39,90.0,False,positional,CRANACH,,,,
-BO0624_84076,697000,3,I,"ls sont representes au pied de l'arbre, Adam recevant la pomme.",56,99.2,False,positional,CRANACH,,,,
-BO0624_84076,697001,4,5,Le baiser de Judas.,67,94.7,False,positional,,ECOLE ALLEMANDE,,,
-BO0624_84076,697002,5,8,L'Institution du Rosaire.,99,96.0,False,positional,,ECOLE ALLEMANDE,,,
-BO0624_84076,697003,6,I2,—La Cene.,155,82.4,False,positional,,ECOLE ALLEMANDE,,,
-BO0624_84076,697004,7,13,La Sainte Famille.,167,91.9,False,positional,,ECOLE ALLEMANDE,,,
-BO0624_84076,697005,8,14,La Visitation.,180,89.7,False,positional,,ECOLE DE COLOGNE,,,
-BO0624_84076,697006,9,15,"La Vierge,l'Enfant Jesus, Sainte Cathe-",193,96.1,False,positional,,ECOLE DE COLOGNE,,,
-BO0624_84076,697007,10,16,-Le Christ descendu de la Croix.,208,95.2,False,positional,,ECOLE DE COLOGNE,,,
-BO0624_84076,697008,11,17,—Le Christ en Croix.,220,92.3,False,positional,KOFFERMANS,,,,
-BO0624_84076,697009,12,18,"—La Vierge,l'Enfant Jesus et Saint Bernard. ## ECOLE ESPAGNOLE",231,81.2,False,title_direct,,ECOLE ESPAGNOLE,,,
-BO0624_84076,697010,13,19,Le Calvaire.,252,88.0,False,positional,,ECOLE ESPAGNOLE,,,
-BO0624_84076,697011,14,1,"'un perce de sa lance le coeur du Christ. A droite, deux hommes se battent.",256,98.6,False,none,,,,,
-BO0624_84076,697012,15,21,## ECOLE ESPAGNOLE,275,100.0,False,title_direct,,ECOLE ESPAGNOLE,,,
-BO0624_84076,697013,16,22,一 Saint Jean.,299,88.9,False,positional,,ECOLE ESPAGNOLE,,,
-BO0624_84076,697014,17,23,一 Saint Pierre. ## GRECO,307,75.7,False,title_direct,GRECO,,,,
-BO0624_84076,697015,18,24,Saint Francois. l est en priere devant un crucifix appuye sur une pierre.,324,89.1,False,positional,GRECO,,,,
-BO0624_84076,697016,19,25,—Consecration d'un Eveque.,332,94.1,False,positional,JOANES,,,,
-BO0624_84076,697017,20,26,—Ecce Homo.,344,85.7,False,positional,MORALES,,,,
-BO0624_84076,697018,21,27,—Portrait de Catherine de Medicis.,355,95.5,False,positional,CLOUET,,,,
-BO0624_84076,697019,22,28,-Le Christ descendu de la croix.,365,95.2,False,positional,,ECOLE D'AVIGNON,,,
-BO0624_84076,697020,23,29,## ECOLE FRANCAISE,376,100.0,False,title_direct,,ECOLE FRANCAISE,,,
-BO0624_84076,697021,24,3,o Portrait de Louis Xl.,395,97.8,False,positional,,ECOLE FRANCAISE,,,
-BO0624_84076,697022,25,31,Portrait de Charles Vlll.,405,94.1,False,positional,,ECOLE FRANCAISE,,,
-BO0624_84076,697023,26,32,-Portrait de Charles Vlll.,420,94.1,False,positional,,ECOLE FRANCAISE,,,
-BO0624_84076,697024,27,33,-La Flagellation.,430,90.9,False,positional,,ECOLE FRANCAISE,,,
-BO0624_84076,697025,28,34,—Donateurs et donatrices.,439,93.9,False,positional,,ECOLE FRANCAISE,,,
-BO0624_84076,697026,29,35,Coffrede,469,84.2,False,positional,,ECOLE FRANCAISE,,,
-BO0624_84076,697027,30,36,—Portrait de jeune fille.,481,93.9,False,positional,,ECOLE FRANCAISE,,,
-BO0624_84076,697028,31,37,La Vierge entouree de quatre anges.,490,95.8,False,positional,,ECOLE DE NAVARRE,,,
-BO0624_84076,697029,32,38,— Le Christ a Ia colonne.,508,93.6,False,positional,ANTONELLO DE MESSINE,,,,
-BO0624_84076,697030,33,39,Jesus au Jardin des Oliviers.,518,94.9,False,positional,BASAITI,,,,
-BO0624_84076,697031,34,40,Buste de jeune homme.,527,93.0,False,positional,BELLIN,,,,
-BO0624_84076,697032,35,41,一,541,40.0,False,positional,BELLIN,,,,
-BO0624_84076,697033,36,42,"——La Vierge, I'Enfant Jesus et deux saints. ## BOTTICELLI",554,84.8,False,title_direct,BOTTICELLI,,,,
-BO0624_84076,697034,37,43,"3-La Vierge, I'Enfant Jesus et saint Jean.",569,96.4,False,positional,BOTTICELLI,,,,
-BO0624_84076,697035,38,44,- La Vierge et l'Enfant Jesus endormi.,583,95.9,False,positional,CIMA DA CONEGLIANO,,,,
-BO0624_84076,697036,39,46,-,585,0.0,False,none,,,,,
-BO0624_84076,697037,40,48,## —La Mort de la Vierge.,637,100.0,False,positional,,ECOLE FLORENTINE,,,
-BO0624_84076,697038,41,49,Jesus devant Pilate.,653,92.7,False,positional,,ECOLE FLORENTINE,,,
-BO0624_84076,697039,42,50,"- Saint Sebastien. l est debout dans un paysage, drape d’un manteau rouge, tenant de la main droite des feches et de l'autre main une palme sous une couronne d'or.",672,95.0,False,positional,,ECOLE FLORENTINE,,,
-BO0624_84076,697040,43,51,Saint Roch.,676,87.0,False,none,,,,,
-BO0624_84076,697041,44,52,"— La Vierge, I'Enfant Jesus et deux anges.",686,96.2,False,positional,,ECOLE FLORENTINE,,,
-BO0624_84076,697042,45,53,La Vierge et l'Enfant Jesus entoures d'anges.,697,96.7,False,positional,,ECOLE FLORENTINE,,,
-BO0624_84076,697043,46,54,—La Vierge et I'Enfant Jesus.,711,94.7,False,positional,,ECOLE FLORENTINE,,,
-BO0624_84076,697044,47,55,- Scenes de la Passion.,728,93.0,False,positional,,ECOLE FLORENTINE,,,
-BO0624_84076,697045,48,56,—Un Evangeliste.,752,90.3,False,positional,,ECOLE FLORENTINE,,,
-BO0624_84076,697046,49,58,— La Vierge consolatrice.,777,93.6,False,positional,,ECOLE FLORENTINE,,,
-BO0624_84076,697047,50,59,-Une Sainte.,789,87.0,False,positional,,ECOLE FLORENTINE,,,
-BO0624_84076,697048,51,60,—— Le Calvaire.,799,88.0,False,positional,,ECOLE ITALIENNE,,,
-BO0624_84076,697049,52,61,Un Retable. l est compose de trois compartiments.,812,85.7,False,positional,,ECOLE ITALIENNE,PALE D'ALTARE,,
-BO0624_84076,697050,53,62,"La Vierge, I'Enfant Jesus et des anges musiciens. ## ECOLE ITALIENNE —La Vierge, I'Enfant Jesus et des anges.",828,62.3,False,title_direct,,ECOLE ITALIENNE,,,
-BO0624_84076,697051,54,65,— Saints personnages:,863,92.3,False,positional,,ECOLE ITALIENNE,,,
-BO0624_84076,697052,55,66,"—La Vierge, I'Enfant Jesus et des saints.",872,96.2,False,positional,,ECOLE DU NORD DE L'ITALIE,,,
-BO0624_84076,697053,56,68,--La Messe de Saint Gregoire.,894,94.5,False,positional,,ECOLE DU NORD DE L'ITALIE,,,
-BO0624_84076,697054,57,69,一 Sainte Catherine d'Alexandrie.,905,95.4,False,positional,,ECOLE LOMBARDE,,,
-BO0624_84076,697055,58,70,一,919,40.0,False,positional,,ECOLE MILANAISE,,,
-BO0624_84076,697056,59,72,La Vierge et l'Enfant Jesus.,938,94.7,False,positional,,ECOLE MILANAISE,,,
-BO0624_84076,697057,60,73,—Jesus chez Marthe et Marie.,952,94.5,False,positional,,ECOLE OMBRIENNE,,,
-BO0624_84076,697058,61,74,Sujet biblique.,964,90.3,False,positional,,ECOLE OMBRIENNE,,,
-BO0624_84076,697059,62,76,—La Vierge de douleur.,985,93.0,False,positional,,ECOLE SIENNOISE,,,
-BO0624_84076,697060,63,77,— Le Couronnement de la Vierge. ## 79— - Sainte Marie l'Egyptienne.,1001,63.6,False,positional,,ECOLE SIENNOISE,LAMPADE,,
-BO0624_84076,697061,64,8,o -Le Christ a la colonne.,1036,98.0,False,positional,,ECOLE SIENNOISE,,,
-BO0624_84076,697062,65,81,## ECOLE TOSCANE,1047,100.0,False,title_direct,,ECOLE TOSCANE,,,
-BO0624_84076,697063,66,82,## ECOLE TOSCANE,1070,100.0,False,title_direct,,ECOLE TOSCANE,,,
-BO0624_84076,697064,67,83,- Sainte Therese benissant un devot.,1097,95.7,False,positional,,ECOLE TOSCANE,,,
-BO0624_84076,697065,68,84,- Le Christ en croix.,1111,92.3,False,positional,,ECOLE TOSCANE,,,
-BO0624_84076,697066,69,85,"- Portrait presume du Perugin. l est vetu de noir,les cheveux sur le front, bouclés et pendant sur les oreilles et sur la nuque, represente en buste, de face, les yeux fixes sur le spectateur.",1124,92.1,False,positional,"VANUCCI PIETRO, PERUGINO",ECOLE VENITIENNE,,,
-BO0624_84076,697067,70,86,- Un Cardinal.,1131,88.0,False,positional,,ECOLE VENITIENNE,,,
-BO0624_84076,697068,71,87,—La Vierge et l'Enfant Jesus.,1141,94.7,False,positional,,ECOLE VENITIENNE,,,
-BO0624_84076,697069,72,88,S,1155,40.0,False,title_direct,ANTONELLO DE MESSINE,ECOLE DE BRUGES,MINIATURE,,
-BO0624_84076,697070,73,89,一F,1164,57.1,False,positional,,ECOLE VENITIENNE,,,
-BO0624_84076,697071,74,90,## 92,1173,100.0,False,none,,,,,
-BO0624_84076,697072,75,1,Le Calvaire. 91,1191,93.3,False,positional,GADDI,,,,
-BO0624_84076,697073,76,8,## GIOTTO,1214,100.0,False,title_direct,GIOTTO,Scuola di Giotto,,,
-BO0624_84076,697074,77,93,-Le Christ en croix,1218,92.3,False,none,,,,,
-BO0624_84076,697075,78,94,-La Vierge portant I'Enfant Jesus.,1231,95.5,False,positional,GOZZOLI,,,,
-BO0624_84076,697076,79,97,— Saint Jacques et Saint Philippe.,1256,95.4,False,positional,LIPPI,,,,
-BO0624_84076,697077,80,99,- La Vierge et I'Enfant Jesus.,1279,94.7,False,positional,LUINI,,,,
-BO0624_84076,697078,81,1,oo -La Vierge et I'Enfant Jesus.,1290,98.4,False,positional,LUINI,,,,
-BO0624_84076,697079,82,I0,I,1299,50.0,False,title_direct,ANTONELLO DE MESSINE,ECOLE D'AVIGNON,TABLEAUX ANCIENS,,
-BO0624_84076,697080,83,I,"l est represente a mi-corps, tourne de profl a gauche, les cheveux courts boucles sur la nuque, les mains jointes sur un livre qu'il tient appuye sur une table couverte d'un tapis rouge. Il porte sur sa cuirasse d'acier bruni un ample manteau a large col d'hermine.",1307,99.8,False,positional,MANTEGNA,,,,
-BO0624_84076,697081,84,102,2一 Christ en croix.,1316,90.0,False,positional,MANTEGNA,,,,
-BO0624_84076,697082,85,103,-Portrait d'un seigneur venitien.,1326,93.9,False,positional,MORONI,,,,
-BO0624_84076,697083,86,I,"l est debout,presque de face, appuye contreun pilastre.",1328,99.1,False,none,,,,,
-BO0624_84076,697084,87,I04,-La mise au tombeau.,1342,90.0,False,positional,ORTOLANO,,,,
-BO0624_84076,697085,88,1,o5-Portrait d'un gentilhomme.,1353,98.2,False,positional,PONTORMO,,,,
-BO0624_84076,697086,89,1,o6 -La Vierge et I'Enfant Jesus.,1365,98.4,False,positional,PONTORMO,,,,
-BO0624_84076,697087,90,I,'Enfant Jesus appuye sur ses genoux.,1371,97.1,False,none,,,,,
-BO0624_84076,697088,91,107,Venus et des Amours.,1379,90.5,False,positional,PRIMATICE,,,,
-BO0624_84076,697089,92,1,o8 - Portrait presume de Jules Il.,1388,98.4,False,positional,RAPHAEL,,,,
-BO0624_84076,697090,93,1,og -Le Christ mort soutenu par Joseph d'Arimathie.,1398,99.0,False,positional,SARTO,,,,
-BO0624_84076,697091,94,III,-La Vierge et l'Enfant Jesus.,1419,93.1,False,positional,TARUISIO,,,,
-BO0624_84076,697092,95,II2,Portrait d'homme.,1433,88.9,False,positional,UCCELLO,,,,
-BO0624_84076,697093,96,113,-La mise au tombeau.,1448,90.0,False,positional,UGGIONE,,,,
-BO0624_84076,697094,97,114,"La Vierge,I'Enfant Jesus et sainte Anne.",1458,95.1,False,positional,VINCI,,,,
-BO0624_84076,697095,98,115,5-La Tentation de saint Antoine.,1475,93.9,False,positional,BOSCH,,,,
-BO0624_84076,697096,99,116,L'Enfer.,1489,77.8,False,positional,BOSCH,,,,
-BO0624_84076,697097,100,117,-La Vierge et l'Enfant Jesus.,1498,93.1,False,positional,BOUTS,,,,
-BO0624_84076,697098,101,118,La Moisson.,1510,83.3,False,positional,BREUGHEL,,,,
-BO0624_84076,697099,102,119,—Le Christ aux outrages.,1521,91.7,False,positional,,ECOLE DE BRUGES,,,
-BO0624_84076,697100,103,121,1,1540,33.3,False,positional,TENIERS DAVID IL GIOVANE,ECOLE FLAMANDE,,,
-BO0624_84076,697101,104,123,Triptyque.,1570,81.8,False,positional,,ECOLE FLAMANDE,,,
-BO0624_84076,697102,105,124,—L'Adoration des Mages.,1572,100.0,False,none,,,,,
-BO0624_84076,697103,106,125,"-La sainte Famille, sainte Elisabeth et",1599,94.9,False,positional,,ECOLE FLAMANDE,,,
-BO0624_84076,697104,107,126,-Portrait de femme.,1611,89.5,False,positional,,ECOLE FLAMANDE,,,
-BO0624_84076,697105,108,127,"Le corps du Sauveur, pose a terre sur un linceul blanc, est soutenu par Joseph d'Arimathie. Derriere la Vierge assise au centre, saint Jean est enveloppe d'un manteau rouge. A droite, Marie-Madeleine ouvre un vase d'orfevrerie; d'autres personnages en vetements brodes d'or sont debout ou agenouilles. Vers le fond, sous une grotte, une autre scene represente l'ensevelissement du Christ. Au sommet d'un rocher, le Calvaire. A gauche, une ville aux constructions gothiques s'etend a l'horizon.",1624,100.0,False,positional,,ECOLE NEERLANDAISE,VASI,,
-BO0624_84076,697106,109,128,-Le Christ portant la croix.,1633,92.9,False,positional,,ECOLE NEERLANDAISE,,,
-BO0624_84076,697107,110,129,## -Le Christ descendu de la croix.,1639,100.0,False,none,,,,,
-BO0624_84076,697108,111,130,—Ecce Homo.,1652,81.8,False,positional,GOLTZIUS,,,,
-BO0624_84076,697109,112,131,- Saint Jerome.,1661,85.7,False,positional,HEMESSEN,,,,
-BO0624_84076,697110,113,132,一 -La Vierge allaitant l'Enfant Jesus.,1673,94.7,False,positional,LUCAS DE LEYDE,,,,
-BO0624_84076,697111,114,133,-Portrait d'un magistrat.,1683,92.0,False,positional,LUCIDEL,,,,
-BO0624_84076,697112,115,134,-La Vierge et l'enfant aux cerises.,1698,94.3,False,positional,MABUSE,,,,
-BO0624_84076,697113,116,135,-Le Philosophe en meditation.,1709,93.1,False,positional,MARINUS,,,,
-BO0624_84076,697114,117,136,Les Donateurs.,1719,86.7,False,positional,POURBUS,,,,
-BO0624_84076,697115,118,137,Portrait d'une jeune princesse.,1733,93.8,False,positional,POURBUS,,,,
-BO0624_84076,697116,119,138,-Portrait d'une princesse.,1742,92.3,False,positional,POURBUS,,,,
-BO0624_84076,697117,120,139,-La Vierge et l'Enfant Jesus a la pomme.,1752,95.0,False,positional,SCHOREL,,,,
-BO0624_84076,697118,121,140,Le Naufrage.,1781,84.6,False,positional,BACKHUYSEN,,,,
-BO0624_84076,697119,122,142,2-Vue d'Italie.,1808,87.5,False,positional,BOTH,,,,
-BO0624_84076,697120,123,143,3—Portrait de Louis Xlll.,1820,92.3,False,positional,CHAMPAGNE,,,,
-BO0624_84076,697121,124,4,Portrait d'un comedien. 144,1831,96.3,False,positional,COYPEL,,,,
-BO0624_84076,697122,125,145,-La clemence de Cambyse.,1841,91.7,False,positional,CUYP,,,,
-BO0624_84076,697123,126,146,Portrait presume de Therese Cabarrus,1850,94.7,False,positional,DANLOUX,,,,
-BO0624_84076,697124,127,147,"—Portrait de M Bourgoin, de la ComedieFrancaise, dans le role d'Iphigenie.",1862,97.2,False,positional,DAVID,,,,
-BO0624_84076,697125,128,148,Portrait du peintre.,1871,90.5,False,positional,DAVID,,,,
-BO0624_84076,697126,129,149,—La Cour d'un palais.,1885,90.5,False,positional,DELEN (VAN) ET PALAMEDES,,,,
-BO0624_84076,697127,130,15,o-Le Charlatan.,1896,93.3,False,positional,DROLLING,,,,
-BO0624_84076,697128,131,151,La Mendiante.,1907,85.7,False,positional,DROLLING,,,,
-BO0624_84076,697129,132,152,-Jeune Femme au medaillon.,1917,92.3,False,positional,DROUAIS,,,,
-BO0624_84076,697130,133,153,-Portrait de jeune femme.,1926,92.0,False,positional,DROUAIS,,,,
-BO0624_84076,697131,134,154,A qui lapomme?,1936,86.7,False,positional,,ECOLE ESPAGNOLE,,,
-BO0624_84076,697132,135,155,Portrait d'homme.,1945,88.9,False,positional,,ECOLE FRANCAISE,,,
-BO0624_84076,697133,136,I,"l est debout, le bras legerement appuye contre un balcon de pierre; sa tete, vue de trois quarts, est tournee vers la gauche. Son riche costume en brocart d'or est rehausse de broderies de couleurs; le col entrouvert, laisse apercevoir la chemise garnie de denteiles; un large manteau en velours rouge est jete sur son épaule.",1947,99.8,False,none,,,,,
-BO0624_84076,697134,137,I,l est a remarquer dans la physionomie de ce personnage une ressemblance avec le Gilles et avec differents pierrots qui sont ians les compositions de Watteau.,1953,99.7,False,none,WATTEAU FRANCOIS,,,,
-BO0624_84076,697135,138,156,La Poursuite.,1960,85.7,False,positional,,ECOLE FRANCAISE,,,
-BO0624_84076,697136,139,157,-Le Moulin.,1970,81.8,False,positional,,ECOLE HOLLANDAISE,,,
-BO0624_84076,697137,140,158,-La jeune Musicienne.,1987,90.5,False,positional,,ECOLE HOLLANDAISE,,,
-BO0624_84076,697138,141,159,Portrait d'homme.,1999,88.9,False,positional,ELIAS,,,,
-BO0624_84076,697139,142,160,Le Reve.,2008,82.4,False,positional,FRAGONARD,,,,
-BO0624_84076,697140,143,161,"La Halte,",2026,80.0,False,positional,FRAGONARD,,,,
-BO0624_84076,697141,144,162,-La jeune fille blonde.,2037,91.3,False,positional,GREUZE,,,,
-BO0624_84076,697142,145,163,-Le premier Consul.,2048,89.5,False,positional,GROS,,,,
-BO0624_84076,697143,146,164,-Une table d'office.,2062,90.0,False,positional,HEDA,,,,
-BO0624_84076,697144,147,165,"Le Moulin. l s'eleve au milieu d'un bouquet d'arbres au bord d'un cours d'eau. Au premier plan, un pecheur tourne la tete vers une jeune femme debout portant un enfant sur le dos.",2079,97.4,False,positional,HUET,,,,
-BO0624_84076,697145,148,166,-Portrait d'un magistrat.,2094,92.0,False,positional,JOUVENET,,,,
-BO0624_84076,697146,149,167,—Jupiter et Antiope.,2103,90.0,False,positional,LAGRENEE,,,,
-BO0624_84076,697147,150,168,- Portrait de femme en corsage rouge.,2113,94.4,False,positional,LARGILLIERE,,,,
-BO0624_84076,697148,151,16,g -Portrait de la reine Marie-Antoinette.,2124,97.5,False,positional,LEBRUN,,,,
-BO0624_84076,697149,152,17,o -Portrait de Me Le Meau.,2135,96.0,False,positional,LENAIN,,,,
-BO0624_84076,697150,153,172,## LEPRINCE -La jeune femme au masque.,2152,82.0,False,title_direct,LEPRINCE,,,,
-BO0624_84076,697151,154,173,Choc de cavaliers.,2179,89.5,False,positional,MEULEN,,,,
-BO0624_84076,697152,155,174,-L'Homme a la poule.,2191,90.0,False,positional,MOLENAER,,,,
-BO0624_84076,697153,156,175,-Portrait de jeune femme.,2201,92.0,False,positional,NATTIER,,,,
-BO0624_84076,697154,157,176,-Le Colisee.,2214,83.3,False,positional,PANNINI,,,,
-BO0624_84076,697155,158,177,-Portrait d'un ecrivain.,2228,91.7,False,positional,PIERRE,,,,
-BO0624_84076,697156,159,178,—Mater dolorosa.,2239,87.5,False,positional,PRUDHON,,,,
-BO0624_84076,697157,160,179,- Portrait de femme.,2251,89.5,False,positional,RAOUX,,,,
-BO0624_84076,697158,161,18,o -L'Homme a la tabatiere.,2261,96.0,False,positional,RIGAUD,,,,
-BO0624_84076,697159,162,181,- Berger au repos sous une grotte.,2272,93.9,False,positional,ROBERT,,,,
-BO0624_84076,697160,163,182,La Grotte.,2286,81.8,False,positional,ROBERT,,,,
-BO0624_84076,697161,164,183,Le Bain.,2296,77.8,False,positional,ROBERT,,,,
-BO0624_84076,697162,165,184,—La Fontaine.,2305,84.6,False,positional,ROBERT,,,,
-BO0624_84076,697163,166,185,-Interieur de cuisine. ## ROSLIN,2319,78.4,False,title_direct,ROSLIN,,ARREDAMENTI,,
-BO0624_84076,697164,167,186,-Jeune femme en travesti.,2332,92.0,False,positional,ROSLIN,,,,
-BO0624_84076,697165,168,187,-Portrait d'un gentilhomme.,2341,92.6,False,positional,ROSLIN,,,,
-BO0624_84076,697166,169,188,-Buste de jeune femme.,2357,90.9,False,positional,SANTERRE,,,,
-BO0624_84076,697167,170,18,g -Portrait de la femme de l'artiste.,2371,97.2,False,positional,STEEN,,,,
-BO0624_84076,697168,171,190,"é sur une balustrade,la main gauche posee sur la poitrine, en costume noir,les cheveux",2386,100.0,False,positional,TEMPEL,,,,
-BO0624_84076,697169,172,191,-Portrait d'homme.,2398,88.9,False,positional,TERBURG,,,,
-BO0624_84076,697170,173,192,一 Le repos en Egypte.,2408,90.9,False,positional,TIEPOLO,,,,
-BO0624_84076,697171,174,193,## 195,2415,100.0,False,none,,,,,
-BO0624_84076,697172,175,194,- Moise sauve des eaux.,2431,90.9,False,positional,TIEPOLO,,,,
-BO0624_84076,697173,176,196,-Portrait presume de Francois deVillette.,2452,95.1,False,positional,TOURNIERES,,,,
-BO0624_84076,697174,177,197,- Portrait du sculpteur Jean Thierry.,2462,94.4,False,positional,TOURNIERES,,,,
-BO0624_84076,697175,178,198,—Portrait d'homme.,2476,88.9,False,positional,TROY,,,,
-BO0624_84076,697176,179,199,## 9—Portrait presume de Laetitia Bonaparte.,2487,100.0,False,positional,VALLAIN,,,,
-BO0624_84076,697177,180,200,marquise d'Hautefort.,2503,90.9,False,positional,VAN LOO,,,,
-BO0624_84076,697178,181,201,La Sortie du port. entourent le navire.,2518,69.0,False,positional,VELDE,,,,
-BO0624_84076,697179,182,202,-L'arbre mort.,2539,85.7,False,positional,VERNET,,,,
-BO0624_84076,697180,183,203,-Portrait de femme.,2553,89.5,False,positional,VINCENT,,,,
-BO0624_84076,697181,184,204,Portrait d'homme.,2566,88.9,False,positional,VOS,,,,
-BO0624_84076,697182,185,2,o5 -Le Joueur de cornemuse.,2576,98.0,False,positional,WATTEAU,,,,
-BO0624_84076,697183,186,206,-Le Pont de pierre.,2593,89.5,False,positional,BERTIN,,,,
-BO0624_84076,697184,187,207,-L'Etang.,2600,77.8,False,none,,,,,
-BO0624_84076,697185,188,208,- Dans la rosee.,2614,86.7,False,positional,CAROLUS DURAN,,,,
-BO0624_84076,697186,189,209,1 Le Reve d'amour.,2631,89.5,False,positional,CHAPLIN,,,,
-BO0624_84076,697187,190,21,o -Ruines d'un Chateau fort.,2646,96.3,False,positional,DELACROIX,,,,
-BO0624_84076,697188,191,211,一 Effet de neige.,2660,88.9,False,positional,DELACROIX,,,,
-BO0624_84076,697189,192,213,-Etude d'armes orientales.,2685,92.3,False,positional,DELACROIX,,,,
-BO0624_84076,697190,193,214,## DEVERIA,2696,100.0,False,title_direct,DEVERIA,,,,
-BO0624_84076,697191,194,215,-Portrait de femme.,2710,89.5,False,none,,,,,
-BO0624_84076,697192,195,I,NGRES,2717,90.9,False,title_direct,INGRES,,,,
-BO0624_84076,697193,196,I,NGRES,2731,90.9,False,title_direct,INGRES,,,,
-BO0624_84076,697194,197,218,"Portrait de Pierre-Francois Bernier, ## LELEUX",2735,86.4,False,title_direct,LELEUX,,,,
-BO0624_84076,697195,198,219,Pecheurs a l'etang (Bourgogne).,2752,93.3,False,positional,LELEUX,,,,
-BO0624_84076,697196,199,I,nterieur de harem.,2766,97.1,False,positional,REGNAULT,,,,
-BO0624_84076,697197,200,221,一 Portrait d'enfant.,2779,90.5,False,positional,RIBOT,,,,
-BO0624_84076,697198,201,222,一 Pour le diner.,2793,88.2,False,positional,RIBOT,,,,
-BO0624_84076,697199,202,223,1 Le Retour de peche. L'Allee. Gentilhommei sur un pont.,2828,61.7,False,positional,ROYBET,,,,
-BO0624_84076,697200,203,226,"Bords de la Seine,a Paris",2845,92.6,False,positional,THAULOW,,,,
-BO0624_84076,697201,204,227,Bergerie.,2861,80.0,False,positional,VERBOECKHOVEN,,,,
-BO0624_84076,697202,205,228,1 L'Atelier de I'artiste.,2878,92.3,False,positional,VERNET,,,,
-BO0624_84076,697203,206,229,## ZIEM,2891,100.0,False,title_direct,ZIEM,,,,
-BO0624_84076,697204,207,230,StambouI:,2904,80.0,False,none,,,,,
+BO0624_84076,696998,1,1,"TABLEAUX ANCIENS. Ecoles primitives et de la Renaissance. Ecole Allemande. BRUYN (BATHELEMY DE). L'homme a l'oeillet. Bois.Haut.,41 cent.;larg., 29 cent.",7,42.5,False,title_direct,BRUYN,,OGGETTI IN LEGNO,,
+BO0624_84076,696999,2,2,"BRUYN (BATHELEMY DE). Portrait d'Homme. En buste, barbe blonde, la tete presque de face, la chemise entrouverte sur la poitrine, il porte une coiffure et un habit noirs. Bois.Haut.,27 cent.;larg., 20 cent.",30,78.7,False,title_direct,BRUYN,,OGGETTI IN LEGNO,,
+BO0624_84076,697000,3,3,"CRANACH (LUCAS-SUNDER). Allegorie. A gauche, contre un mur. un perdreau est pendu pres d'une inscription ancienne: Herculeis Manibus Dant Lyde Pensa Puelle Imperium Domine Fert Deus Ille Sua Sic capit Ingentes Animos Damnosa Voluptas Fortiaque Enervat Pectora Mollis Amor. et plus bas le monogramme. Bois. Haut., 7I cent.; larg., 1 m. 07.",45,65.5,False,title_direct,CRANACH,,OGGETTI IN LEGNO,,
+BO0624_84076,697001,4,4,"CRANACH (LUCAS-SUNDER). Adam et Eve. Signe du monogramme au centre sur le tronc de larbre et date 1528. Bois.Haut.,58 cent.;larg.,i6 cent",60,67.0,False,title_direct,CRANACH,,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_84076,697002,5,5,"ECOLE ALLEMANDE Fin du xve siecle. Le baiser de Judas. Bois. Haut., 1 m. 26; larg., 66 cent,",75,52.3,False,title_direct,,ECOLE ALLEMANDE,OGGETTI IN LEGNO,,Sec. XIV
+BO0624_84076,697003,6,6,"ECOLE ALLEMANDE. Fin du xve siecle. L'Adoration de I'Enfant Jesus. Trois anges sont agenouilles devant l'Enfant Jesus, couche sur un pli du manteau de la Vierge. Bois.Haut., 49 cent.;larg,37 cent.",82,65.9,False,title_direct,,ECOLE ALLEMANDE,OGGETTI IN LEGNO,,
+BO0624_84076,697004,7,7,"ECOLE ALLEMANDE Fin du xve siecle. La Messe de Saint Martin. Au premier plan, des donateurs agenouilles. Bois. Haut., I m.14;larg., 72 cent.",92,48.0,False,title_direct,,ECOLE ALLEMANDE,OGGETTI IN LEGNO,,
+BO0624_84076,697005,8,8,"ECOLE ALLEMANDE xvie siecle. L'Institution du Rosaire. Bois. Haut., 88 cent.; larg., 7 cent.",107,52.3,False,title_direct,,ECOLE ALLEMANDE,OGGETTI IN LEGNO,,
+BO0624_84076,697006,9,9,"ECOLE ALLEMANDE XVIe siecle. Portrait presume de Charles-Quint. Fond gris clair portant l'inscription suivante: Carolus V,Roma Imp. Semp. Augustus, Aetatis, sua 1567. Peinture sur parchemin maroufe sur bois. Haut., 46 cent.; larg., 36 cent.",134,42.9,False,title_direct,,ECOLE ALLEMANDE,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_84076,697007,10,10,"ECOLE ALLEMANDE XVIe siecle. DEUX PENDANTS. La Presentation au Temple. Bois. Haut., S1 cent.; larg, 75 cent.",140,46.9,False,title_direct,,ECOLE ALLEMANDE,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_84076,697008,11,11,"ECOLE ALLEMANDE XVIe siecle. La Nativite. Bois. Haut., 81 cent.; larg,75 cent.",150,60.0,False,title_direct,,ECOLE ALLEMANDE,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_84076,697009,12,12,"ECOLE ALLEMANDE XVI siecle.—La Cene. Bois. Haut., 60 cent.; larg, m. 63.",159,42.9,False,title_direct,,ECOLE ALLEMANDE,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_84076,697010,13,13,"ECOLE ALLEMANDE. XVI siecle. La Sainte Famille. Bois,Haut.,1 m.o7;larg.,28 cent.",173,56.3,False,title_direct,,ECOLE ALLEMANDE,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_84076,697011,14,14,"ECOLE DE COLOGNE. Fin du xve siecle. La Visitation. Bois. Haut., 1 m. 48; larg, 85 cent.",188,54.2,False,title_direct,,ECOLE DE COLOGNE,OGGETTI IN LEGNO,,
+BO0624_84076,697012,15,15,"ECOLE DE COLOGNE. Fin du xve siecle. La Vierge, l'Enfant Jesus, Sainte Catherine et Sainte Marie-Madeleine. Bois.Haut.,43 cent.;larg.,33 cent.",193,43.9,False,title_direct,,ECOLE DE COLOGNE,OGGETTI IN LEGNO,,
+BO0624_84076,697013,16,16,"ECOLE DE COLOGNE xvie siecle. Le Christ descendu de la Croix. Bois. Haut., 58 cent.; larg., 38 cent.",208,50.4,False,title_direct,,ECOLE DE COLOGNE,OGGETTI IN LEGNO,,Sec. XIV
+BO0624_84076,697014,17,17,"KOFFERMANS (MARCELLUS). Ecole allemande, XVII siecle.—Le Christ en Croix. Bois, Haut.,24 cent.;larg., 17 cent.",224,46.9,False,title_direct,KOFFERMANS,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_84076,697015,18,18,"MAREST (PIERRE). Ecole allemande, XVI siecle.—La Vierge, l'Enfant Jesus et Saint Bernard. Bois. Haut., 63 cent.; larg., 52 cent.",231,53.5,False,title_direct,MAREST,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_84076,697016,19,19,"ECOLE ESPAGNOLE xve siecle. Le Calvaire. Au pied de la croix du bon larron, a gauche, le groupe des saintes femmes. Au second plan,les cavaliers dont l'un perce de sa lance le coeur du Christ. A droite, deux hommes se battent. Fond d'or decore en reliei. Bois. Haut.,1 m.46;larg, 96 cent.",254,55.3,False,title_direct,,ECOLE ESPAGNOLE,OGGETTI IN LEGNO,,Sec. XIV
+BO0624_84076,697017,20,20,"ECOLE ESPAGNOLE xve siecle. Saint Michel terrassant le demon. Fond d'or decore en relief. Bois. Haut.,I m.72;larg., 8o cent.",266,43.2,False,title_direct,,ECOLE ESPAGNOLE,OGGETTI IN LEGNO,,
+BO0624_84076,697018,21,21,"ECOLE ESPAGNOLE XV siecle. Episodes de la Vie du Christ. Retable a cinq compartiments, representant de gauche a droite: Le Christ portant la croix; La descente de croix; Le Christ mort,entoure de saintes femmes; L'Ascension; Le Jugement dernier. Bois. Haut,88 cent.; larg.,2 m.50.",268,45.3,False,title_direct,,ECOLE ESPAGNOLE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697019,22,22,"ECOLE ESPAGNOLE XV siecle. Saint Jean. Debout, tenant un livre et une plume. Fond d'or gaufre a ornements. Bois Haut.,1 m.65;larg, 67 cent.",301,42.2,False,title_direct,,ECOLE ESPAGNOLE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697020,23,23,"Saint Pierre. En pied, tenant une clef. Bois. Haut.,1 m. 65; larg., 67 cent. Ces deux tableaux,qui se font pendant, sont entoures d'un encadrement gothique posterieur et formient des portes.",313,76.8,False,none,,,OGGETTI IN LEGNO,,
+BO0624_84076,697021,24,24,"GRECO (THEOTOCOPULI, dit EL). Saint Francois. Il est en priere devant un crucifix appuye sur une pierre. Toile.Haut.,1 m.o8;larg., 88 cent.",324,61.3,False,title_direct,GRECO,,,,
+BO0624_84076,697022,25,25,"JOANES (Attribue a JUAN DE). Consecration d'un Eveque. Bois.Haut.,1 m.46;larg.,95 cent.",336,53.2,False,title_direct,JOANES,,OGGETTI IN LEGNO,,
+BO0624_84076,697023,26,26,"MORALES (LOUIS, dit ELDIVINO). Ecce Homo. Bois. Haut., 70 cent; larg, 53 cent.",348,61.9,False,title_direct,MORALES,,OGGETTI IN LEGNO,,
+BO0624_84076,697024,27,27,"ECOLE FRANCAISE. CLOUET (Ecole de). Portrait de Catherine de Medicis. Bois. Haut., 31 cent.; larg., 24 cent,",355,50.8,False,title_direct,CLOUET,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_84076,697025,28,28,"ECOLE D'AVIGNON. Le Christ descendu de la croix. Fond or. Bois cintre dans la partie superieure. Haut.,1 m.62;larg.,1 metre.",371,48.1,False,title_direct,,ECOLE D'AVIGNON,OGGETTI IN LEGNO,,
+BO0624_84076,697026,29,29,"ECOLE FRANCAISE Vers 1470. Philippe le Bon, Duc de Bourgogne. Fond vert avec inscription: Philippus + S. Dux. Exposition des Primitifs Francais en 1904. Bois.Haut.,41 cent.;larg.,31 cent.",382,38.4,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697027,30,30,"ECOLE FRANCAISE xve siecle. Portrait de Louis Xl. En buste de profl a gauche, coiffe d’une toque noire, il porte sur son manteau a large col de fourrure, le collier de Saint-Michel. Bois. Haut., 3 cent.; larg., 25 cent.",397,76.5,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_84076,697028,31,31,"ECOLE FRANCAISE XV siecle. Portrait de Charles VIII. On lit en haut, sur le fond, l'inscription suivante :
+Charles VIlle, Auguste et Liberal fils de Louis XI. Bois.Haut.,5 cent.;larg.,4o cent.",407,43.9,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697029,32,32,"ECOLE FRANCAISE XV siecle. Portrait de Charles VIII. Coiffe d'une toque noire, enrichie d'une medaille, en buste, un manteau de fourrure ouvert sur sa veste de brocart d'or,le collier de Saint-Michel pendant sur la poitrine. Bois cintre du haut.Haut., 4o cent.; larg., 28 cent.",422,77.5,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697030,33,33,"ECOLE FRANCAISE XVII siecle.-La Flagellation. Bois cintre du haut. Haut., 28 cent.;larg., 19 cent.",434,67.2,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_84076,697031,34,34,"ECOLE FRANCAISE Fin du XVe siecle. Donateurs et donatrices. Ces deux volets d'un triptyque etaient attribues a un peintre inconnu de Ile de France, vers 1510, a l'Exposition des Primitifs Francais de 1904. Mesures de chaque volet. Bois. Haut., 1 m. o2; larg., 33 cent.",441,71.1,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697032,35,35,"ECOLE FRANCAISE. Coffre de mariage a cingcompartiments. Au centre, saint Antoine. De chaque cote, deux episodes de la vie d'un saint martyr.",475,58.9,False,title_direct,,ECOLE FRANCAISE,BAULI,,
+BO0624_84076,697033,36,36,"COLE FRANCAISE XVI siecle.—Portrait de jeune fille. Bois.Haut.,34 cent.;larg,26 cent.",485,54.5,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_84076,697034,37,37,"ECOLE DE NAVARRE Vers 1480. La Vierge entouree de quatre anges. Ce tableau a figure a l'Exposition des Primitifs Francais en 19O4, ou il a été catalogue comme il suit, sous le n 90.. (Tous ces tableaux proviennent du Midi de la France. ) Peinture a l'oeuf. Bois.Haut.,76 cent.; larg., 9o cent.",492,58.5,False,title_direct,,ECOLE DE NAVARRE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697035,38,38,"ANTONELLO DE MESSINE (Attribue a). Le Christ a Ia colonne. Vu a mi-corps, une corde au cou, les mains croisees sur la poitrine decouverte, les yeux tournes vers le ciel. Peinture rehaussee d'or. Bois. Haut., 81 cent.; larg., 53 cent.",510,75.1,False,title_direct,ANTONELLO DE MESSINE,,OGGETTI IN LEGNO,,
+BO0624_84076,697036,39,39,"BASAITI (Attribué a MARCO). Jesus au Jardin des Oliviers. Bois. Haut., 1 m. 63; larg., 1 m. 22.",518,51.3,False,title_direct,BASAITI,,OGGETTI IN LEGNO,,
+BO0624_84076,697037,40,40,"BELLIN (Ecole de JEAN). Buste de jeune homme. Bois. Haut.,41 cent.;larg., 53 cent. Cadre en bois sculpte.",533,48.4,False,title_direct,BELLIN,,OGGETTI IN LEGNO,,
+BO0624_84076,697038,41,41,"BELLIN (Ecole de JEAN). La Vierge adorant I'Enfant Jesus. En manteau bleu double de rouge et brode d'or, coiffée d'un voile blanc, la Vierge a couche l'Enfant Jesus endormi sur une draperie jaune, la tete appuyee sur des coussins; derriere elle,un rideau vert, tendu sur un fond de paysage montagneux. 
+Bois. Haut., 81 cent.; larg., 6o cent.",545,84.8,False,title_direct,BELLIN,,BIANCHERIA,,
+BO0624_84076,697039,42,42,"BISSOLO (PIERRE-FRANCOIS). Venise, XVI siecle.——La Vierge, I'Enfant Jesus et deux saints. Bois.Haut., 59 cent.; larg.,go cent. Collection du Plessis-Belliere",554,43.2,False,title_direct,BISSOLO,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_84076,697040,43,43,"BOTTICELLI (Ecole de SANDRO). La Vierge, I'Enfant Jesus et saint Jean. Bois de forme ronde. Diametre, 89 cent.",569,55.2,False,title_direct,BOTTICELLI,,OGGETTI IN LEGNO,,
+BO0624_84076,697041,44,44,"CIMA DA CONEGLIANO (Attribué a J.-B.). La Vierge et l'Enfant Jesus endormi. Bois.Haut.,55 cent.;larg.,47 cent.",583,52.2,False,title_direct,CIMA DA CONEGLIANO,,OGGETTI IN LEGNO,,
+BO0624_84076,697042,45,45,"CREDI (Ecole de LORENZO DI). La Vierge et l'Enfant Jesus. Bois. Forme ronde. Diametre, 38 cent.",601,55.0,False,title_direct,CREDI,Scuola di Lorenzo di Credi,OGGETTI IN LEGNO,,
+BO0624_84076,697043,46,46,"ECOLE FLORENTINE XVe siecle. Sainte Anne, la Vierge et I'Enfant Jesus. Peinture rehaussee d'or. Bois.Haut,1 m.75;larg.,1 m.27.",608,49.1,False,title_direct,,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697044,47,47,"ECOLE FLORENTINE XV siecle. La Vierge et l'Enfant Jesus. La Vierge, debout au centre, un voile brun pose sur sa tete, porte lEnfant Jesus qui suce un doigt de sa main gauche. A droite et a gauche, des saints personnages. Les figures sont vues a mi-corps; les tetes nimbees se detachent sur un fond de feuillage. Bois. Haut., 63 cent.; larg, 47 cent.",624,50.8,False,title_direct,,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697045,48,48,"ECOLE FLORENTINE XV siecle. La Mort de la Vierge. Bois. Haut.,1 m.28;larg,1 m. 24",647,53.8,False,title_direct,,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697046,49,49,"ECOLE FLORENTINE XVe siecle. Jesus devant Pilate. Le fond d'or est grave d'ornements stylises. Bois. Haut., 40 cent.; larg., 33 cent. Vente Cernuschi, 25-26 mai 1900, n° 25.",659,42.8,False,title_direct,,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697047,50,50,"ECOLE FLORENTINE XVe siecle. DEUX PENDANTS. Saint Sebastien. Il est debout dans un paysage, drape d’un manteau rouge, tenant de la main droite des feches et de l'autre main une palme sous une couronne d'or. Bois. Haut., 50 cent.; larg, 29 cent.",672,76.1,False,title_direct,,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697048,51,51,"Saint Roch. Couvert d’un manteau gris, son chapeau pendant sur le dos, il est debout dans un paysage, decouvrant sa blessure. Bois. Haut., 80 cent.; larg.,29 cent.",678,83.8,False,none,,,OGGETTI IN LEGNO,,
+BO0624_84076,697049,52,52,"ECOLE FLORENTINE XVe siecle. La Vierge, I'Enfant Jesus et deux anges. La Vierge, I'Enfant Jesus et deux anges. L'Enfant Jesus, assis sur un coussin, appuie la tete sur les mains de sa mere. Fond or. Bois. Haut., 6o cent.; larg.,43 cent.",688,50.8,False,title_direct,,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697050,53,53,"ECOLE FLORENTINE XVe siecle. La Vierge et l'Enfant Jesus entoures d'anges. Bois. Haut.,77 cent.; larg.,56 cent.",697,60.0,False,title_direct,,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697051,54,54,"ECOLE FLORENTINE XVe siecle. La Vierge et I'Enfant Jesus. Bois de forme cintree dans la partie superieure. Haut., 55 cent.; larg,32 cent. Vente Cernuschi, 25-26 mai 1900, n 38.",699,44.8,False,title_direct,,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697052,55,55,"ECOLE FLORENTINE XVe siecle. Scenes de la Passion. Au premier plan, a genoux, la Vierge en pleurs; a droite, saint Jean designant le Christ couronne d'épines. Sur le fond bleu, de nombreux episodes de la Passion: Jésus au jardin des Oliviers; Le baiser de Judas; Judas recevant les quarante deniers; La fagellation; Pilate se lavant les mains. Bois. Haut., 1 m.11; larg., 1 m.39.",730,44.3,False,title_direct,DU JARDIN KAREL,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697053,56,56,"ECOLE FLORENTINE XVe siecle. DEUX PENDANTS. Un Evangeliste. Fond or. Bois. Haut. 1 m 24;larg., 53 cent.",754,39.1,False,title_direct,,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697054,57,57,"Saint Etienne. En chlamyde rouge a ornements d’or, il tient un livre et une plume. Fond or. Dans la partie superieure du tableau, un ange. Fond or. Bois. Haut. 1 m 24;larg., 53 cent.",762,55.3,False,none,,,OGGETTI IN LEGNO,,
+BO0624_84076,697055,58,58,"ECOLE FLORENTINE XVe siecle. La Vierge consolatrice. Elle est debout, vetue de rose, etendant les bras pour abriter sous son manteau bleu les fideles qui isont venus s'y refugier. Fond or. Bois.Haut.,24 cent.;larg., 47 cent.",779,73.2,False,title_direct,,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697056,59,59,"ECOLE FLORENTINE XVe siecle. Une Sainte. En pied, tenant un livre et une croix. Fond or. Bois. Haut., I m. 60; larg., 56 cent.",791,56.1,False,title_direct,,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697057,60,60,"ECOLE ITALIENNE XVe siecle. Le Calvaire. Bois. Haut., I m,12; larg., 90 cent.",805,57.7,False,title_direct,,ECOLE ITALIENNE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697058,61,61,"ECOLE ITALIENNE XVe siecle. Un Retable. Il est compose de trois compartiments. Dans le panneau central, la Vierge, l'Enfant Jesus et saint Joseph entoures d'anges musiciens. A gauche, l'Annonciation et la Nativite. A droite, l'Adoration des Mages et la Presentation au temple. Encadrement de bois sculpte et dore. Bois. Haut., 1 m. 36;larg., 1 m.92.",814,42.8,False,title_direct,,ECOLE ITALIENNE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697059,62,62,"ECOLE ITALIENNE XVe siecle. La Vierge, I'Enfant Jesus et des anges musiciens. Partie superieure d’un retable. Peinture rehaussee d'or a encadrement architectural. Bois. Haut., 1 m. 27; larg, I m. 10. 64",830,60.5,False,title_direct,,ECOLE ITALIENNE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697060,63,63,"ECOLE ITALIENNE XVe siecle. La Vierge, I'Enfant Jesus et des anges. La Vierge est assise sur un trone dore, tenant sur ses genoux l'Enfant Jesus. A droite et a gauche, les anges chantent ou jouent de divers instruments. Fond de ciel. Peinture rehaussee d'or. Bois. Haut., I m.62; larg.,I m.19.",841,73.1,False,title_direct,,ECOLE ITALIENNE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697061,64,64,"ECOLE ITALIENNE xve siecle. Saint Michel terrassant le demon. Debout, en armure sombre, tenant un bouclier rouge et transpercant de sa lance le demon etendu sous ses pieds. Fond or. Bois. Haut., 82 cent.; larg.,39 cent.",853,68.4,False,title_direct,,ECOLE ITALIENNE,OGGETTI IN LEGNO,,
+BO0624_84076,697062,65,65,"ECOLE ITALIENNE Fin du XVe siecle.— Saints personnages: Suite de quatre panneaux a double face, representant des saints et des saintes. Peinture rehaussee d'or. Bois. Mesure de chaque panneau: haut., 24 cent.; larg., 12 cent.",865,65.0,False,title_direct,,ECOLE ITALIENNE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697063,66,66,"ECOLE DU NORD DE L'ITALIE XV siecle.—La Vierge, I'Enfant Jesus et des saints. La Vierge en manteau bleu, allaite lEnfant Jesus assis sur ses genoux. A droite et a gauche, saint Pierre et sainte Marie-Madeleine, saint Jean et sainte Catherine. Au centre, un vase de fleurs. Fond or decore de feuillages. Bois cintré du haut,Haut., 96 cent.;larg, 55 cent",876,60.7,False,title_direct,,ECOLE DU NORD DE L'ITALIE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697064,67,67,"COLE DU NORD DE L'ITALIE XVe siecle. L'Adoration des Mages. Triptyque. Au centre, l'Adoration.Sur le volet de droite, saint Benoit. Sur le volet de gauche, saint Jerome. Bois. Haut., 50 cent.;larg., 1 m.30.",886,65.5,False,title_direct,,ECOLE DU NORD DE L'ITALIE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697065,68,68,"ECOLE DU NORD DE L'ITALIE xv siecle.--La Messe de Saint Gregoire. Au-dessus de l'autel, le Christ apparait nimbe d'or ct entoure d'anges. A droite et a gauche de l'officiant, des donateurs agenouilles. Bois.Haut., 1 m.33;larg., 84 cent.",896,47.1,False,title_direct,,ECOLE DU NORD DE L'ITALIE,OGGETTI IN LEGNO,,
+BO0624_84076,697066,69,69,"ECOLE LOMBARDE XVI siecle.一 Sainte Catherine d'Alexandrie. Bois. Haut., 75 cent.;larg., 59 cent.",905,52.5,False,title_direct,,ECOLE LOMBARDE,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_84076,697067,70,70,"ECOLE MILANAISE xve siecle. DEUX PENDANTS. Saint Francois d'Assise. Au verso du panneau, des figures en grisaille. Bois. Haut., 1 m.55;larg,43 cent.",923,48.1,False,title_direct,,ECOLE MILANAISE,OGGETTI IN LEGNO,,
+BO0624_84076,697068,71,71,"ECOLE MILANAISE xve siecle. DEUX PENDANTS. Saint Jean-Baptiste. Drape d'un manteau rouge et tenant un livre sur lequel fond, la mer. Au verso du panneau, des figures en grisaille. Bois.Haut., 1 m. 55;larg., 43 cent.",929,49.3,False,title_direct,,ECOLE MILANAISE,OGGETTI IN LEGNO,,
+BO0624_84076,697069,72,72,"ECOLE MILANAISE XVe siecle.La Vierge et l'Enfant Jesus. Bois de forme ronde. Diametre:96 centimetres. Vente Cernuschi, 25-26 mai 1900,n° 87.",940,47.7,False,title_direct,,ECOLE MILANAISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697070,73,73,"ECOLE OMBRIENNE XVe siecle.—Jesus chez Marthe et Marie. Bois. Haut., 32 cent.;larg., 41 cent.",956,52.6,False,title_direct,,ECOLE OMBRIENNE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697071,74,74,"ECOLE OMBRIENNE XVI siecle. Sujet biblique. Bois. Haut., 17 cent.; larg.,20 cent.",966,58.8,False,title_direct,,ECOLE OMBRIENNE,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_84076,697072,75,75,"ECOLE SIENNOISE XV siecle. La Vierge et I'Enfant Jesus. L'Enfant serre dans la main droite un oiseau, et tient de lautre main, lindex gauche de sa mere. Fond or. Dans la partie superieure de l'encadrement, un medaillon representant le Christ a mi-corps. Bois. Haut., 1 m.44; larg., 62 cent.",973,50.5,False,title_direct,,ECOLE SIENNOISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697073,76,76,"ECOLE SIENNOISE XV siecle. La Vierge de douleur. Elle est assise sur un trone, entouree d’anges. Fond or. Signe : Simon Memmi, de Sienne, eleve de Giotto. Bois. Haut., 92 cent.; larg., 75 cent. Vente Cernuschi, 25-26 mai 1900,n°104.",1003,42.8,False,title_direct,,ECOLE SIENNOISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697074,77,77,"ECOLE SIENNOISE XV siecle. Le Couronnement de la Vierge. Bois. Haut., I m. 36; larg., 66 cent.",1005,51.3,False,title_direct,,ECOLE SIENNOISE,LAMPADE,,Sec. XV
+BO0624_84076,697075,78,78,"ECOLE SIENNOISE XV siecle. DEUX PENDANTS. Sainte Marie l'Egyptienne. Deux volets de triptyque. Bois. Haut., 55 cent.; larg,23 cent.",1018,39.2,False,title_direct,,ECOLE SIENNOISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697076,79,79,"ECOLE SIENNOISE XV siecle. Sainte Catherine. Debout, la tete ceinte d'une couronne, tenant une palme et un livre, en robe bleue et manteau rouge; derriere elle, une roue. Fond or. Deux volets de triptyque. Bois. Haut., 55 cent.; larg,23 cent.",1024,69.0,False,title_direct,,ECOLE SIENNOISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697077,80,80,"ECOLE SIENNOISE XV siecle. Le Christ a la colonne. Bois.Haut., 85 cent.;larg.,61 cent.",1044,55.0,False,title_direct,,ECOLE SIENNOISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697078,81,81,"ECOLE TOSCANE Milieu du xve siecle. Histoire de Lucrece. L'histoire de Lucrece est representee sur ce panneau en quatre scenes bien distinctes... Bois. Haut.,32 cent.; larg., 1 m. 05. Collection Gavet, 9 juin 1897, n° 736.",1053,62.8,False,title_direct,,ECOLE TOSCANE,OGGETTI IN LEGNO,,Sec. XIX
+BO0624_84076,697079,82,82,"ECOLE TOSCANE Milieu du XVe siecle. Mort de Lucrece. A gauche, dans une salle d'architecture antique, est couchee Lucrece demi-nue. Le fils de Tarquin, casque et cuirasse, accompagne d'un esclave noir, se precipite sur Lucrece, le poignard a la main. Bois. Haut., 35 cent.; larg., 1 m. 06. Collection Gavet, 9 juin 1897, n°735.",1076,68.5,False,title_direct,,ECOLE TOSCANE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697080,83,83,"ECOLE TOSCANE XV siecle.- Sainte Therese benissant un devot. Bois. Haut., 1 m.07; larg., 57 cent. Vente Cernuschi, des 25-26 mai 1900, n° 84.",1105,45.8,False,title_direct,,ECOLE TOSCANE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697081,84,84,"ECOLE TOSCANE XV siecle. Le Christ en croix. Bois. Haut.,1 m. 52;larg., 62 cent. Vente Molinari,5 et 6 mai 1890, n° 59.",1117,46.2,False,title_direct,,ECOLE TOSCANE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697082,85,85,"- Portrait presume du Perugin. l est vetu de noir,les cheveux sur le front, bouclés et pendant sur les oreilles et sur la nuque, represente en buste, de face, les yeux fixes sur le spectateur.",1124,92.1,False,positional,"VANUCCI PIETRO, PERUGINO",ECOLE VENITIENNE,,,
+BO0624_84076,697083,86,86,"ECOLE VENITIENNE XV siecle. Un Cardinal. Bois.Haut.,48 cent.;larg.,54 cent.",1135,60.6,False,title_direct,,ECOLE VENITIENNE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697084,87,87,"ECOLE VENITIENNE XV siecle. La Vierge et l'Enfant Jesus. Fond et rehauts d'or. Bois cintre du haut. Haut., 54 cent.; larg., 35 cent.",1147,54.2,False,title_direct,,ECOLE VENITIENNE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697085,88,88,"ECOLE VENITIENNE XV siecle. Saint Michel terrassant le demon. En pied, percant de sa lance le demon; les ornements en relief dores ainsi que le fond. Bois. Haut., 17 cent.; larg., 90 cent.",1157,64.9,False,title_direct,,ECOLE VENITIENNE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697086,89,89,"ECOLE VENITIENNE XVI siecle. Portrait d'homme. En buste, devant un.balcon de pierre, la main sur la poitrine, en manteau noir entrouvert sur la chemise blanche; la tete tournee de trois quarts et encadree de cheveux gris. Bois.Haut.,66 cent.;larg.,51.cent,",1168,81.6,False,title_direct,,ECOLE VENITIENNE,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_84076,697087,90,90,"FRANCESCA (Attribue a Pierre DELLA). La Madone aux olives. Assise sur un banc de pierre, la Vierge tient l'Enfant Jesus sur ses genoux, et des olives dans la main gauche. Un ridcau rose est tendu sur le fond. A gauche, une fenetre ouverte sur un paysage montagneux. Bois. Haut., 5g cent.; larg., 51 cent.",1181,67.3,False,title_direct,FRANCESCA,,OGGETTI IN LEGNO,,
+BO0624_84076,697088,91,91,"GADDI (Ecole de TADDEO). Le Calvaire. Fond et rehauts d'or. Bois cintre. Haut., 79 cent.; larg., 49 cent.",1197,57.4,False,title_direct,GADDI,,OGGETTI IN LEGNO,,
+BO0624_84076,697089,92,92,"GHIRLANDAJO (Ecole de DOMENICO). La Vierge et l'Enfant Jesus. Bois. Haut., 41 cent; larg., 31 cent.",1203,47.0,False,title_direct,GHIRLANDAJO,Scuola del Ghirlandaio,OGGETTI IN LEGNO,,
+BO0624_84076,697090,93,93,"GIOTTO (Ecole de). Le Christ en croix. Bois cintre du haut, Haut., 66 cent.; larg., 42 cent.",1211,47.3,False,title_direct,GIOTTO,Scuola di Giotto,OGGETTI IN LEGNO,,
+BO0624_84076,697091,94,93,-Le Christ en croix,1218,92.3,False,positional,GIOTTO,,,,
+BO0624_84076,697092,95,94,GOZZOLI (Attribue a BENOZZO). La Vierge portant I'Enfant Jesus.,1231,70.2,False,title_direct,GOZZOLI,,,,
+BO0624_84076,697093,96,95,"Le Donateur. Vetu de rouge, sa toque a la main, il est accompagne de saint Antoine et de saint Jean-Baptiste. Bois. Haut., 1 m. 70; larg., 6o cent.",1237,81.6,False,none,,,OGGETTI IN LEGNO,,
+BO0624_84076,697094,97,96,"La Donatrice. Agenouillee, les mains jointes, accompagnee de sainte Marguerite et de sainte Catherine. Suite de trois tableaux avec fond de buissons de roses et parterre seme de fraisiers. Rehauts d'or. Bois. Haut., 1 m. 70; larg., 60 cent.",1245,54.7,False,none,,,OGGETTI IN LEGNO,,
+BO0624_84076,697095,98,97,"LIPPI (Ecole de FILIPPO). Saint Jacques et Saint Philippe. Cadre decore de medaillons peints de scenes religieuses et d'ornements dores. Bois. Haut., 1 m. 29; larg., 1 m. 25.",1260,64.4,False,title_direct,LIPPI,,OGGETTI IN LEGNO,,
+BO0624_84076,697096,99,98,"LIPPI (Ecole de FILIPPO). La Vierge et l'Enfant Jesus a l'hirondelle. L'Enfant Jesus jouant avec une hirondelle, appuie son visage contre celui de sa mere. Bois cintre du haut. Haut., 65 cent.; larg,38 cent.",1272,59.7,False,title_direct,LIPPI,,OGGETTI IN LEGNO,,
+BO0624_84076,697097,100,99,LUINI (Attribue a BERNARDINO). La Vierge et I'Enfant Jesus.,1290,67.4,False,title_direct,LUINI,,,,
+BO0624_84076,697098,101,100,"LUINI (Attribue a BERNARDINO). La Vierge et I'Enfant Jesus. Bois. Haut.,72 cent.; larg., 54 cent. La meme composition se trouve au musee Wallace, a Londres. Collection Cheramy.",1296,51.4,False,title_direct,LUINI,,OGGETTI IN LEGNO,COLLEZIONE P. A. CHERAMY,
+BO0624_84076,697099,102,101,"MANTEGNA (Attribue a ANDREA). Portrait du duc d'Urbin. On remarque sur l'un des fermoirs du livre un monogramme. Toile.Haut.,1 m.15;larg.,1 m.02.",1309,58.0,False,title_direct,MANTEGNA,,,,
+BO0624_84076,697100,103,102,"MANTEGNA (Ecole d'ANDREA). Christ en croix. Bois.Haut., 86 cent.; larg, 45 cent.",1320,60.0,False,title_direct,MANTEGNA,,OGGETTI IN LEGNO,,
+BO0624_84076,697101,104,103,"MORONI (Attribuea JEAN-BAPTISTE). Portrait d'un seigneur venitien. Collection Desbrousse,4 avril 1900, n°57. Toile. Haut.,1 m.3o.;larg.,99 cent.",1332,41.9,False,title_direct,MORONI,,,,Sec. XX
+BO0624_84076,697102,105,104,"ORTOLANO (BENVENUTI, dit L') La mise au tombeau. Bois cintre du haut.Haut., 60 cent.; larg.,66 cent.",1346,65.7,False,title_direct,ORTOLANO,,OGGETTI IN LEGNO,,
+BO0624_84076,697103,106,105,"PONTORMO (JACOPO CARUCCI, dit LE) -Portrait d'un gentilhomme. Bois. Haut., 54 cent.; larg, 45 cen",1359,50.4,False,title_direct,PONTORMO,,OGGETTI IN LEGNO,,
+BO0624_84076,697104,107,106,"PONTORMO (JACOPO CARUCCI, dit LE)  -La Vierge et I'Enfant Jesus. Bois. Haut., I m.38; larg, 1 metre.
+
+## PRIMATICE
+
+(Ecole du)",1369,43.0,False,title_direct,PONTORMO,,OGGETTI IN LEGNO,,
+BO0624_84076,697105,108,107,"PRIMATICE (Ecole du). Venus et des Amours. Bois.Haut., 31 cent.;larg.,22 cent.",1383,60.6,False,title_direct,PRIMATICE,,OGGETTI IN LEGNO,,
+BO0624_84076,697106,109,108,"RAPHAEL (Ecole de) - Portrait presume de Jules Il. Bois ovale. Haut., 64 cent.; larg.,47 cent.",1392,61.0,False,title_direct,RAPHAEL,Scuola di Raffaello Sanzio,OGGETTI IN LEGNO,,
+BO0624_84076,697107,110,109,"SARTO (Ecole d'ANDREA DEL) -Le Christ mort soutenu par Joseph d'Arimathie. Bois. Haut,77 cent.; larg., 59 cent.",1398,62.7,False,title_direct,SARTO,,OGGETTI IN LEGNO,,
+BO0624_84076,697108,111,110,"SOLARIO (Attribue a ANDREA) Portrait de Charles d'Amboise. Toile. Haut.,73 cent.; larg., 5g cent.",1412,52.5,False,title_direct,SOLARIO,,,,
+BO0624_84076,697109,112,111,"TARUISIO (HIERONYMUS). a Vierge et l'Enfant Jesus. La Vierge et l'Enfant Jesus. Signe en toutes lettres, en bas et au centre. Bois. Haut.,m 49;larg., 62 cent",1421,49.2,False,title_direct,TARUISIO,,OGGETTI IN LEGNO,,
+BO0624_84076,697110,113,112,"UCCELLO (PAOLO DI DONO,dit). Portrait d'homme. Bois. Haut., 46 cent.; larg., 36 cent.",1441,58.3,False,title_direct,UCCELLO,,OGGETTI IN LEGNO,,
+BO0624_84076,697111,114,113,"UGGIONE (MARC D'). La mise au tombeau. Bois.Haut.,1 m.88.;larg.,2m.38.",1452,61.4,False,title_direct,UGGIONE,,OGGETTI IN LEGNO,,
+BO0624_84076,697112,115,114,"VINCI (Ecole de LEONARD DE). La Vierge,I'Enfant Jesus et sainte Anne. Collection Debrousse, 4-6 avril 1900, n° 92. Toile maroufee sur bois. Haut., 1 m. 6o; larg., 1 m. 13.",1468,46.8,False,title_direct,VINCI,,OGGETTI IN LEGNO,,Sec. XX
+BO0624_84076,697113,116,115,"ECOLES DES PAYS-BAS. BOSCH (Ecole de JEROME). La Tentation de saint Antoine. Bois. Haut., 63 cent.;larg.,93 cent.",1483,45.5,False,title_direct,BOSCH,,OGGETTI IN LEGNO,,
+BO0624_84076,697114,117,116,"BOSCH (Ecole de JEROME). L'Enfer. Bois. Haut., 57 cent.;larg.,54 cent.",1493,66.7,False,title_direct,BOSCH,,OGGETTI IN LEGNO,,
+BO0624_84076,697115,118,117,"BOUTS (Ecole de THIERRY). La Vierge et l'Enfant Jesus. Bois. Haut., 33 cent. larg.,27 cent.",1504,54.1,False,title_direct,BOUTS,,OGGETTI IN LEGNO,,
+BO0624_84076,697116,119,118,"BREUGHEL (Attribue a PIERRE). La Moisson. Bois. Haut., 72 cent.; larg., I metre.",1514,61.2,False,title_direct,BREUGHEL,,OGGETTI IN LEGNO,,
+BO0624_84076,697117,120,119,"ECOLE DE BRUGES Fin du XVe siecle. Le Christ aux outrages. Bois. Haut., 99 cent.; larg, 76 cent.",1527,51.3,False,title_direct,,ECOLE DE BRUGES,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697118,121,120,"ECOLE FLAMANDE XVe siecle. L'Adoration des Mages. Bois. Haut., 47 cent.; larg., 37 cent.",1539,55.6,False,title_direct,,ECOLE FLAMANDE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697119,122,121,"ECOLE FLAMANDE xve siecle. L'Adoration des Mages. Bois. Haut., 47 cent.; larg., 37 cent.",1550,50.0,False,title_direct,,ECOLE FLAMANDE,OGGETTI IN LEGNO,,
+BO0624_84076,697120,123,122,"ECOLE FLAMANDE XVe siecle. La Nativite. Triptyque. Bois. Haut.,22 cent.;larg.,27 cent.",1564,55.6,False,title_direct,,ECOLE FLAMANDE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697121,124,123,"ECOLE FLAMANDE Fin du XVe siecle. Triptyque. L'Adoration des Mages. L'Assomption. La Fuite en Egypte. Trois panneaux reunis dans le meme encadrement, le dernier peint au verso d’une peinture en grisaille. Collection de Juigne. Bois. Mesure de chaque panneau: Haut., 65 cent.; larg., 47 cent.",1578,53.5,False,title_direct,,ECOLE FLAMANDE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697122,125,124,"ECOLE FLAMANDE XVI siecle. L'Adoration des Mages. Bois. Haut., 1 m.40; larg, 1 m. 30.",1593,53.8,False,title_direct,,ECOLE FLAMANDE,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_84076,697123,126,125,"ECOLE FLAMANDE XVI siecle.-La sainte Famille, sainte Elisabeth et saint Jean. Bois. Haut., 3o cent.; larg, 20 cent.",1599,52.1,False,title_direct,,ECOLE FLAMANDE,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_84076,697124,127,126,"ECOLE FLAMANDE XVI siecle.-Portrait de femme. Bois. Haut., 48 cent.; larg., 36 cent.",1615,57.7,False,title_direct,,ECOLE FLAMANDE,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_84076,697125,128,127,"ECOLE NEERLANDAISE XVe siecle. La mise au tombeau. Bois.Haut.,I .22;larg.,I m.11.",1626,51.5,False,title_direct,,ECOLE NEERLANDAISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697126,129,128,"ECOLE NEERLANDAISE XVe siecle. DEUX PENDANTS. Le Christ portant la croix. Au verso des panneaux, deux figures en grisaille. Volets de triptyque. Bois.Haut., 1 m.o6; larg., 37 cent.",1635,44.3,False,title_direct,,ECOLE NEERLANDAISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697127,130,129,"ECOLE NEERLANDAISE XVe siecle. DEUX PENDANTS. Le Christ descendu de la croix.. Au verso des panneaux, deux figures en grisaille. Volets de triptyque. Bois.Haut., 1 m.o6; larg., 37 cent.",1643,56.1,False,title_direct,,ECOLE NEERLANDAISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_84076,697128,131,130,"GOLTZIUS (HUBERT). Ecce Homo. Bois.Haut.,I m.32;larg., 1 m.75.",1656,68.3,False,title_direct,GOLTZIUS,,OGGETTI IN LEGNO,,
+BO0624_84076,697129,132,131,"HEMESSEN (JEAN SANDERS, dit VAN) - Saint Jerome. Bois. Haut., 65 cent.;larg., 53 cent.",1665,58.3,False,title_direct,HEMESSEN,,OGGETTI IN LEGNO,,
+BO0624_84076,697130,133,132,"LUCAS DE LEYDE (Attribue a JACOB). La Vierge allaitant l'Enfant Jesus. Bois. Haut., 25 cent.,; larg, 19 cent.",1673,52.6,False,title_direct,LUCAS DE LEYDE,,OGGETTI IN LEGNO,,
+BO0624_84076,697131,134,133,"LUCIDEL (Attribue a NICOLAS). Portrait d'un magistrat. Sur le fond, on lit une inscription et la date 1562. 
+Toile.Haut., 83 cent.;larg., 66 cent.",1687,54.6,False,title_direct,LUCIDEL,,,,Sec. XVI
+BO0624_84076,697132,135,134,"MABUSE (JEAN GOSSAERT, dit). La Vierge et l'enfant aux cerises. Bois. Haut., 44 cent.; larg., 29 cent.",1698,54.0,False,title_direct,MABUSE,,OGGETTI IN LEGNO,,
+BO0624_84076,697133,136,135,"MARINUS. Le Philosophe en meditation. Bois. Haut., 72 cent.; larg, 1 m. 13.",1713,61.7,False,title_direct,MARINUS,,OGGETTI IN LEGNO,,
+BO0624_84076,697134,137,136,"POURBUS (Ecole de). Les Donateurs. Bois.Haut., 85 cent.;larg.,34 cent, Volet de triptyque.",1725,54.5,False,title_direct,POURBUS,Scuola di Pourbus,OGGETTI IN LEGNO,,
+BO0624_84076,697135,138,137,"POURBUS (Ecole de). Portrait d'une jeune princesse. Bois.Haut.,59 cent.;larg,45 cent.",1733,55.4,False,title_direct,POURBUS,Scuola di Pourbus,OGGETTI IN LEGNO,,
+BO0624_84076,697136,139,138,"POURBUS (Ecole de). Portrait d'une princesse. Cuivre.Haut.,20 cent.;larg., 15 cent.",1746,60.4,False,title_direct,POURBUS,Scuola di Pourbus,,,
+BO0624_84076,697137,140,139,"SCHOREL (Attribue a JEAN). La Vierge et l'Enfant Jesus a la pomme. Bois.Haut.,74 cent.; larg,panneau milieu,51 cent.; chaque volet,21 cent",1768,67.7,False,title_direct,SCHOREL,,OGGETTI IN LEGNO,,
+BO0624_84076,697138,141,140,"ECOLES Flamande, Francaise, Hollandaise et Italienne DES XVII ET XVIII SIECLES. BACKHUYSEN (LUDOLF) Le Naufrage. Signe du monogramme en bas a gauche. Collection Delafield.—Collection Laperiere. Collection Nieuwenhuys,1881. Gollection Rikoff.",1787,54.3,False,title_direct,BACKHUYSEN,Scuola Fiamminga,,,Sec. XVIII
+BO0624_84076,697139,142,141,"BEAUBRUN (CHARLES). Portrait presume de Marie-Therese. Toile. Haut., 63 cent.; larg., 63 cent.",1794,58.8,False,title_direct,BEAUBRUN,,,,
+BO0624_84076,697140,143,142,"BOTH (ANDRE). Vue d'Italie. Toile. Haut, 57 cent.;larg, 94 cent. Signe a droite.",1812,61.4,False,title_direct,BOTH,,,,
+BO0624_84076,697141,144,143,"CHAMPAGNE (Ecole de PHILIPPE DE). Portrait de Louis Xlll. Toile.Haut., 1 m.93; larg.,I m.14",1826,51.8,False,title_direct,CHAMPAGNE,,,,
+BO0624_84076,697142,145,144,"COYPEL (CHARLES-ANTOINE). Portrait d'un comedien. Toile. Haut., 61 cent.; larg., 5o cent,",1835,57.4,False,title_direct,COYPEL,,,,
+BO0624_84076,697143,146,145,"CUYP (BENJAMIN). La clemence de Cambyse. Bois. Haut., 46 cent.; larg.,66 cent.",1845,61.9,False,title_direct,CUYP,,OGGETTI IN LEGNO,,
+BO0624_84076,697144,147,146,"DANLOUX. Portrait presume de Therese Cabarrus. Toile ovale.Haut., 56 cent.;larg., 46 cent.",1856,62.2,False,title_direct,DANLOUX,,,,
+BO0624_84076,697145,148,147,"DAVID (Ecole de). Portrait de M Bourgoin, de la ComedieFrancaise, dans le role d'Iphigenie. Toile. Haut., 6o cent.; larg., 5o cent.",1862,74.3,False,title_direct,DAVID,,,,
+BO0624_84076,697146,149,148,"DAVID (Ecole de). Portrait du peintre. Toile. Haut., 81 cent.; larg., 65 cent.",1879,63.9,False,title_direct,DAVID,,,,
+BO0624_84076,697147,150,149,"DELEN (VAN) ET PALAMEDES. La Cour d'un palais. Bois. Haut., 47 cent.; larg., 64 cent.",1889,58.3,False,title_direct,DELEN (VAN) ET PALAMEDES,,OGGETTI IN LEGNO,,
+BO0624_84076,697148,151,150,"DROLLING (MARTIN). Le Charlatan. Toile.Haut., 62 cent.; larg, 88 cent.",1902,68.1,False,title_direct,DROLLING,,,,
+BO0624_84076,697149,152,151,"DROLLING (MARTIN). La Mendiante. Bois. Haut.,16 cent; larg, 21 cent.",1911,67.4,False,title_direct,DROLLING,,OGGETTI IN LEGNO,,
+BO0624_84076,697150,153,152,"DROUAIS (Ecole de). Jeune Femme au medaillon. Toile maroufee sur bois. Haut., 58 cent.; larg, 49 cent.",1921,70.0,False,title_direct,DROUAIS,,OGGETTI IN LEGNO,,
+BO0624_84076,697151,154,153,"DROUAIS (Ecole de). Portrait de jeune femme. Toile. Haut., 86 cent.; larg., 69 cent.",1930,58.3,False,title_direct,DROUAIS,,,,
+BO0624_84076,697152,155,154,"ECOLE ESPAGNOLE XVIII siecle. A qui la pomme? Toile. Haut., 65 cent.; larg, 98 cent.",1940,58.5,False,title_direct,,ECOLE ESPAGNOLE,,,Sec. XVIII
+BO0624_84076,697153,156,155,"ECOLE FRANCAISE XVIII siecle. Portrait d'homme. On a pense que ce tableau devait etre attribue a Watteau et que ce portrait pourrait bien representer le maitre de ballets Pecour. Toile.Haut., 8o cent.; larg., 64 cent.",1949,55.7,False,title_direct,WATTEAU FRANCOIS,ECOLE FRANCAISE,,,Sec. XVIII
+BO0624_84076,697154,157,156,"ECOLE FRANCAISE XVIII siecle. La Poursuite. Toile. Haut., 4o cent.; larg., 28 cent.",1955,53.8,False,title_direct,,ECOLE FRANCAISE,,,Sec. XVIII
+BO0624_84076,697155,158,156,La Poursuite.,1960,85.7,False,positional,,ECOLE FRANCAISE,,,
+BO0624_84076,697156,159,157,"ECOLE HOLLANDAISE XVIII siecle.-Le Moulin. Toile.Haut.,92 cent.;larg.,1 m.1o.",1980,59.4,False,title_direct,,ECOLE HOLLANDAISE,,,Sec. XVIII
+BO0624_84076,697157,160,158,"ECOLE HOLLANDAISE XVII siecle.-La jeune Musicienne. Toile. Haut., 93 cent.; larg, 76 cent.",1991,55.4,False,title_direct,,ECOLE HOLLANDAISE,,,Sec. XVII
+BO0624_84076,697158,161,159,"ELIAS (NICOLAS) Portrait d'homme. Bois. Haut., 67 cent.; larg., 58 cent.",2003,65.9,False,title_direct,ELIAS,,OGGETTI IN LEGNO,,
+BO0624_84076,697159,162,160,"FRAGONARD (Attribue a HONORE). Le Reve. Bois.Haut.,39 cent.;larg.,32 cent.",2020,60.4,False,title_direct,FRAGONARD,,OGGETTI IN LEGNO,,
+BO0624_84076,697160,163,161,"FRAGONARD (Attribue a H.). La Halte, Toile.Haut.,32 cent.; larg., 38 cent.",2030,66.0,False,title_direct,FRAGONARD,,,,
+BO0624_84076,697161,164,162,"GREUZE (JEAN-BAPTISTE). La jeune fille blonde. Toile.Haut.,55 cent.;larg.,45 cent,",2043,59.0,False,title_direct,GREUZE,,,,
+BO0624_84076,697162,165,163,"GROS (LEBARON). Le premier Consul. Bois. Haut., 45 cent; larg., 32 cent.",2054,65.9,False,title_direct,GROS,,OGGETTI IN LEGNO,,
+BO0624_84076,697163,166,164,"HEDA (NICOLAS). Une table d'office. Toile.Haut.,1 m.12;larg., 1 m.8o.",2070,64.4,False,title_direct,HEDA,,,,
+BO0624_84076,697164,167,165,"HUET (JEAN-BAPTISTE). Le Moulin. Peinture en camaieu bleu. Toile. Haut., 98 cent.; larg., I m. 6o.",2087,52.6,False,title_direct,HUET,,,,
+BO0624_84076,697165,168,166,"JOUVENET (JEAN). Portrait d'un magistrat. Toile.Haut.,I metre;larg.,8o cent.",2098,62.0,False,title_direct,JOUVENET,,,,
+BO0624_84076,697166,169,167,"LAGRENEE. Jupiter et Antiope. Toile. Haut., I m.16; larg, I m. 20.",2107,67.4,False,title_direct,LAGRENEE,,,,
+BO0624_84076,697167,170,168,"LARGILLIERE (Attribue a NICOLAS DE). Portrait de femme en corsage rouge. Toile de forme ovale. Haut., 61 cent.; larg., 54 cent.",2119,57.1,False,title_direct,LARGILLIERE,,,,
+BO0624_84076,697168,171,169,"LEBRUN (Mme LOUISE-ELISABETH VIGEE) Portrait de la reine Marie-Antoinette. Collection Tripier-Lefranc. Toile. Haut., 1 metre; larg, 85 cent.",2124,45.6,False,title_direct,LEBRUN,,,,
+BO0624_84076,697169,172,170,"LENAIN (Les Freres). Portrait de Me Le Meau. On lit en haut, sur le fond :  Mlle Le Meau, 1625 . Exposition de Bagatelle,1911. Toile.Haut.,5g cent.;larg.,48 cent.",2139,46.3,False,title_direct,LENAIN,,,,Sec. XVII
+BO0624_84076,697170,173,171,"LEPRINCE (JEAN-BAPTISTE). La jeune femme au masque. Collection Haro pere. Toile ovale.Haut.,57 cent.;larg.,49 cent.",2158,51.7,False,title_direct,LEPRINCE,,,,
+BO0624_84076,697171,174,172,"LUSSE (DE), Portrait de jeune femme. Signe a gauche et date. Toile ovale.Haut.,65 cent.;larg.,54 cent.",2172,56.9,False,title_direct,LUSSE,,,,
+BO0624_84076,697172,175,173,"MEULEN (A.-F.VAN DEN). Choc de cavaliers. Toile. Haut., 61 cent.; larg., 93 cent.",2183,62.6,False,title_direct,MEULEN,,,,
+BO0624_84076,697173,176,174,"MOLENAER (JEAN). L'Homme a la poule. Toile ovale maroufee sur bois. Haut. 55 cent.; larg, 43 cent.",2195,76.9,False,title_direct,MOLENAER,,OGGETTI IN LEGNO,,
+BO0624_84076,697174,177,175,"NATTIER (Attribue a JEAN-MARC). Portrait de jeune femme. Toile. Haut., 74 cent.; larg, 59 cent.",2207,52.2,False,title_direct,NATTIER,,,,
+BO0624_84076,697175,178,176,"PANNINI (JEAN-PAUL). Le Colisee. Toile.Haut., 1 m.12;larg.,I m.o8.",2220,66.7,False,title_direct,PANNINI,,,,
+BO0624_84076,697176,179,177,"PIERRE (J.-B.DE LA). Portrait d'un ecrivain. Signe a droite et date. Toile. Haut.,72 cent.; larg., 5g cent.",2234,49.6,False,title_direct,PIERRE,,,,
+BO0624_84076,697177,180,178,"PRUDHON (PIERRE-PAUL). Mater dolorosa. Collection Haro pere. Toile. Haut., 55 cent.; larg., 46 cent.",2245,52.5,False,title_direct,PIERRE,,,,
+BO0624_84076,697178,181,179,"RAOUX (Attribue a JEAN). Portrait de femme. Toile. Haut., 81 cent.; larg., 65 cent.",2255,60.8,False,title_direct,RAOUX,,,,
+BO0624_84076,697179,182,180,"RIGAUD (HYACINTHE). L'Homme a la tabatiere. Toile. Haut., 98 cent.; larg., 8o cent.",2265,60.8,False,title_direct,RIGAUD,,,,
+BO0624_84076,697180,183,181,"ROBERT (HUBERT). Berger au repos sous une grotte. Toile.Haut., 3o cent;larg.,2I cent.",2280,57.4,False,title_direct,ROBERT,,,,
+BO0624_84076,697181,184,182,"ROBERT (HUBERT). La Grotte. Assiette peinte.Diam.,o m.155.",2290,70.0,False,title_direct,ROBERT,,,,
+BO0624_84076,697182,185,183,"ROBERT (HUBERT). Le Bain. Assiette peinte. Diam., o m.18.",2300,71.1,False,title_direct,ROBERT,,,,
+BO0624_84076,697183,186,184,"ROBERT (HUBERT). La Fontaine. Au fond, la mer et un voilier; effet de soleil couchant. Signe sur la fontaine et date 1790. Toile.Haut.,31 cent.;larg.,3g cent.",2309,75.2,False,title_direct,ROBERT,,,,Sec. XVIII
+BO0624_84076,697184,187,185,"ROKES (Dit ZORG). Interieur de cuisine. Bois. Haut., 50 cent.; larg., 68 cent. 4",2325,61.2,False,title_direct,ROKES,,ARREDAMENTI,,
+BO0624_84076,697185,188,186,"ROSLIN (ALEXANDRE). Jeune femme en travesti. Toile ovale.Haut., 68 cent.;larg.,57 cent.",2336,64.3,False,title_direct,ROSLIN,,,,
+BO0624_84076,697186,189,187,"ROSLIN (ALEXANDRE). Portrait d'un gentilhomme. Signe a droite et date 1766. Toile. Haut., 65 cent.; larg.53 cent.",2349,46.6,False,title_direct,ROSLIN,,,,Sec. XVIII
+BO0624_84076,697187,190,188,"SANTERRE (JEAN-BAPTISTE). Buste de jeune femme. Toile, Haut., 46 cent.; larg., 56 cent.",2361,58.5,False,title_direct,SANTERRE,,,,
+BO0624_84076,697188,191,189,"STEEN (JEAN). Portrait de la femme de l'artiste. Toile. Haut., 24 cent,; larg., 20 cent.",2371,60.2,False,title_direct,STEEN,,,,
+BO0624_84076,697189,192,190,"TEMPEL (ABRAHAM VAN DEN) Portrait d'homme. Toile.Haut., 8o cent.;larg., 67 cent.",2390,60.8,False,title_direct,TEMPEL,,,,
+BO0624_84076,697190,193,191,"TERBURG (GERARD). Portrait d'homme. Toile.Haut., 67 cent.; larg., 5o cent.",2402,66.0,False,title_direct,TERBURG,,,,
+BO0624_84076,697191,194,192,"TIEPOLO (Attribué a J.-B.). Le repos en Egypte. Toile. Haut., 49 cent.; larg., 36 cent.",2412,59.6,False,title_direct,TIEPOLO,,,,
+BO0624_84076,697192,195,193,"TIEPOLO (Attribues a J.-B.). DEUX PENDANTS. Eliezer et Rebecca. Toile. Haut., 69 cent., larg, 97 cent.",2429,50.4,False,title_direct,TIEPOLO,,,,
+BO0624_84076,697193,196,194,"TIEPOLO (Attribues a J.-B.). DEUX PENDANTS. Moise sauve des eaux.. Toile. Haut., 69 cent., larg, 97 cent.",2437,49.6,False,title_direct,TIEPOLO,,,,
+BO0624_84076,697194,197,195,"TITIEN (Ecole du). Portrait d'un capitaine. Toile. Haut., 1 m. 43; larg, 99 cent. Toile. Haut., 1 m. 43; larg, 99 cent.",2447,45.8,False,title_direct,TITIEN,Scuola di Tiziano,,,
+BO0624_84076,697195,198,196,"TOURNIERES (ROBERT) -Portrait presume de Francois de Villette. ois.Haut., 53 cent.;larg.,39 cent",2452,61.1,False,title_direct,ROBERT,,,,
+BO0624_84076,697196,199,197,"TOURNIERES (ROBERT). Portrait du sculpteur Jean Thierry. Dans le fond,une statue de pierre. Toile. Haut.,24 cent.; larg., 21 cent.",2462,44.9,False,title_direct,ROBERT,,,,
+BO0624_84076,697197,200,198,"TROY (FRANCOIS DE). Portrait d'homme. Toile.Haut., 65 cent.;larg.54 cent.",2480,64.6,False,title_direct,TROY,,,,
+BO0624_84076,697198,201,199,"VALLAIN (M.lle NANINE, eleve de DAVID) Portrait presume de Laetitia Bonaparte. Signe en bas et a droite. Toile. Haut., go cent.; larg., 7o cent.",2487,45.6,False,title_direct,DAVID,,,,
+BO0624_84076,697199,202,200,"VAN LOO (Attribue a CARLE). Portrait de Claire-Francoise d'Harcourt, marquise d'Hautefort. Toile. Haut., 8! cent.; larg., 65 cent.",2501,50.3,False,title_direct,VAN LOO,,,,
+BO0624_84076,697200,203,201,"VELDE (GUILLAUME VAN DEN). La Sortie du port. entourent le navire. Collection comte R.de Cornelissen,Bruxelles 1857. Collection de M. de Potemkin. Collection de M.Valentin Roussel, de Roubaix, Bruxelles 1899. Toile.Haut.,I m.15;larg.,1 m.48",2505,45.9,False,title_direct,VELDE,,,COLLEZIONE DI MADAM DICKEY,Sec. XIX
+BO0624_84076,697201,204,202,"VERNET (JOSEPH). L'arbre mort. Toile. Haut., 65 cent.;larg., 54 cent.",2543,69.7,False,title_direct,VERNET,,,,
+BO0624_84076,697202,205,203,"VINCENT (FRANCOIS-ANDRE). Portrait de femme. Toile. Haut., 98 cent.;larg, 80 cent.",2559,58.3,False,title_direct,VINCENT,,,,
+BO0624_84076,697203,206,204,"VOS (CORNELIS DE). Portrait d'homme. Toile. Haut., 42 cent.; larg., 35 cent.",2570,65.3,False,title_direct,VOS,,,,
+BO0624_84076,697204,207,205,"WATTEAU (Ecole d'ANTOINE). Le Joueur de cornemuse. Toile. Haut., 66 cent.; larg, 98 cent.",2584,56.9,False,title_direct,WATTEAU,Scuola Di J. A. Watteau,,,
+BO0624_84076,746425,208,206,"TABLEAUX MODERNES. BERTIN (JEAN-VICTOR). Le Pont de pierre. Signe en bas sur une pierre et date 1810. Toile. Haut., 63 cent.; larg., 85 cent.",2597,46.7,False,title_direct,BERTIN,,TABLEAUX MODERNES,,Sec. XIX
+BO0624_84076,746426,209,207,"CABAT (LOUIS). L'Etang. Signe a gauche et date 1858. Toile.Haut., 67 cent.;larg, 92 cent,",2610,56.4,False,title_direct,CABAT,,,,Sec. XIX
+BO0624_84076,746427,210,208,"CAROLUS DURAN Dans la rosee. Signe a droite et date Fontainebleau,1873. Salon de 1874. Collection de M. Haro pere. Toile. Haut., 2 m.; larg., I m. o1.",2618,46.3,False,title_direct,CAROLUS DURAN,,OGGETTI VARI,COLLEZIONE DI MADAM DICKEY,Sec. XIX
+BO0624_84076,746428,211,209,"CHAPLIN (CHARLES) Le Reve d'amour. Signe a gauche. Toile.Haut., I m. 94;larg,2 m.19.",2639,55.2,False,title_direct,CHAPLIN,,,,
+BO0624_84076,746429,212,210,"DELACROIX (EUGENE) Ruines d'un Chateau fort. Au dos, sur le chassis, le cachet de la vente Delacroix. Toile. Haut.,73 cent.; larg., 92 cent",2652,58.9,False,title_direct,DELACROIX,,,,
+BO0624_84076,746430,213,211,"DELACROIX (EUGENE) Effet de neige. Vente Chocquet, 1 juillet 1899 (n 51). Bois. Haut., 21 cent.; larg., 33 c. 1/2.",2666,48.1,False,title_direct,DELACROIX,,OGGETTI IN LEGNO,,Sec. XIX
+BO0624_84076,746431,214,212,"DELACROIX (EUGENE). Etude de cheval. Vente Chocquet, 1e juillet 1899 (n 59). Toile. Haut., 28 cent., larg., 36 cent.",2678,51.9,False,title_direct,DELACROIX,,,,Sec. XIX
+BO0624_84076,746432,215,213,"DELACROIX (EUGENE) Etude d'armes orientales. Collection Lemonnier. Catalogue Rolant, n 1917. Toile. Haut., 51 cent; larg.,33 cent.",2693,41.6,False,title_direct,DELACROIX,,,,Sec. XX
+BO0624_84076,746433,216,214,"DEVERIA (EUGENE). DEUX PENDANTS. Portrait d'homme. Signe en haut et date 1827. Toile. Haut., 60 cent.; larg.,50 cent.",2708,43.0,False,title_direct,DEVERIA,,,,Sec. XIX
+BO0624_84076,746434,217,215,"DEVERIA (EUGENE). DEUX PENDANTS. Portrait de femme. Signe en haut a droite. Toile. Haut., 60 cent.; larg.,50 cent.",2716,43.9,False,title_direct,DEVERIA,,,,
+BO0624_84076,746435,218,216,"INGRES (J.-A.-D.). Portrait du sculpteur Paul Lemoyne. Signe :Ingres. Exposition Ingres en 1911, n. 24. Toile. Haut., 47 cent.; larg, 37 cent.",2721,46.6,False,title_direct,INGRES,,,,Sec. XX
+BO0624_84076,746436,219,217,"INGRES (J.-A.-D.). Portrait de Pierre-Francois Bernier. Exposition Ingres en 1911, n. 2. Toile. Haut., 46 cent.; larg, 38 cent.",2735,48.3,False,title_direct,INGRES,,,,Sec. XX
+BO0624_84076,746437,220,218,"INGRES (J.-A.-D.). Portrait de Pierre-Francois Bernier, Exposition Ingres,1911, n 2. Toile. Haut.,46 cent.; larg.,38 cent.",2741,54.0,False,title_direct,INGRES,,,,Sec. XX
+BO0624_84076,746438,221,219,"LELEUX (ADOLPHE). Pecheurs a l'etang (Bourgogne). Signe en bas a droite et date 1857: Salon de 1857. Toile. Haut., 41 cent; larg., 73 cent.",2754,48.9,False,title_direct,LELEUX,,OGGETTI VARI,,Sec. XIX
+BO0624_84076,746439,222,220,"REGNAULT (HENRI) Interieur de harem. Vente Henri Regnault. Toile. Haut.,1 m.79;larg., I m.49.",2772,51.3,False,title_direct,REGNAULT,,ARREDAMENTI,,
+BO0624_84076,746440,223,221,"RIBOT (THEODULE). Portrait d'enfant. Signe en bas, a gauche. Bois.Haut.,26 cent.; larg.,22 cent, Collection Debrousse, 4-6 avril 1900.",2781,43.6,False,title_direct,RIBOT,,OGGETTI IN LEGNO,,Sec. XX
+BO0624_84076,746441,224,222,"RIBOT (THEODULE). Pour le diner. Signe en bas et a gauche.
+Collection Debrousse, 4-6 avril 1900, n° 179. Toile. Haut., 58 cent.; larg, 71 cent.",2799,44.0,False,title_direct,RIBOT,,,,Sec. XX
+BO0624_84076,746442,225,223,"RIBOT (THEODULE). Le Retour de peche. L'Allee. Gentilhommei sur un pont. Signe en bas et a gauche. Collection Debrousse, 4-6 avril 1900, n° 180. Toile. Haut., 58 cent.; larg., 73 cent.",2809,40.3,False,title_direct,RIBOT,,,,Sec. XX
+BO0624_84076,746445,226,224,"ROYBET (FERDINAND). Gentilhommei sur un pont. Signe a gauche : F. Roybet. Bois.Haut.,27 cent.;larg.,16 cent.",2818,42.8,False,title_direct,ROYBET,,OGGETTI IN LEGNO,,
+BO0624_84076,746448,227,225,"SISLEY (ALFRED) L'Allee. Signe et date 1847. Toile. Haut., 95 cent., larg., 1 m. 22.",2822,59.4,False,title_direct,SISLEY,,,,Sec. XIX
+BO0624_84076,746496,228,226,"THAULOW (FRITZ). Bords de la Seine, a Paris. Toile. Haut., 64 cent.; larg., 1 m.",2853,57.4,False,title_direct,THAULOW,,,,
+BO0624_84076,746497,229,227,"VERBOECKHOVEN (EUGENE) Bergerie. Signe a droite en toutes lettres et date 1843. 
+Collection du Duc de Narbonne. Bois. Haut., 64 cent.; larg., 81 cent.",2867,49.7,False,title_direct,VERBOECKHOVEN,,OGGETTI IN LEGNO,,Sec. XIX
+BO0624_84076,746498,230,228,"VERNET (HORACE). L'Atelier de I'artiste. Signe a gauche. Collection Donatis. Toile.Haut.,55cent.;larg.,66 cent。",2888,45.8,False,title_direct,VERNET,,,,
+BO0624_84076,746499,231,229,"ZIEM (FELIX) L'Abreuvoir. Signe a gauche. Toile.Haut.,46 cent.,larg.,66 cent.",2903,62.0,False,title_direct,ZIEM,,,,
+BO0624_84076,746500,232,230,"ZIEM (FELIX) StambouI: Bois.Haut.,35 cent.;larg.,25 cent.",2916,75.0,False,title_direct,ZIEM,,OGGETTI IN LEGNO,,

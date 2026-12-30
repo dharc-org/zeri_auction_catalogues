@@ -1,25 +1,163 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_81924,644007,1,2,"PA1o VASI GIAPPoNESI fondo azzurro, dipinti policromi a figure e paesaggi. Altezza circa cm.59.",9,98.9,False,none,,,VASI,,
-BO0624_81924,644008,2,3,"PAIO VASI CIAPPONESI FONDO BLEU,fgurazione policroma. Altezza cm.31.",10,98.5,False,none,,,VASI,,
-BO0624_81924,644009,3,4,CoDioN C.:Satiro danzante. Bronzo originale. Altezza cm.45.,11,98.2,False,none,,,,,
-BO0624_81924,644010,4,5,BroNzo:Matrona romana. (Riduzione bronzo scavo).Altezza circa cm.40.,12,98.5,False,none,,,,,
-BO0624_81924,644011,5,6,PA10 BRoNZI:Lottatori.,13,95.5,False,none,,,,,
-BO0624_81924,644012,6,7,"DUE PROFUMIERE CERAMICA DI CINA,montate con bronzi cesellati e dorati.Stile Luigi XV.",15,98.8,False,none,,Periodo di Luigi XV,,,
-BO0624_81924,644013,7,8,"PAIO VASI CINA SU FONDO AZZURRO, mOntati con bronzi cesellati e dorati.Stile",19,98.7,False,none,,,VASI,,
-BO0624_81924,644014,8,9,VENERE E AMoRE:Statuetta in aworio.,21,97.1,False,none,,,,,
-BO0624_81924,644015,9,2,83- PAIo CRANDI VASI SEVREs. Fondo bleu con dorature.Montati su ricchi bronzi cesellati e dorati.Stile francese XVIlI secolo.,147,99.2,False,none,,,VASI,,
-BO0624_81924,644016,10,84,PRoFUMIERA CINESE.Stile Ming.Fondo rosa. Bronzi cesellati XVIll sec. francese.,151,98.0,False,none,,,,,
-BO0624_81924,644017,11,85,PAIo VASI DI CINA. Fondo verde. Stile Ming.,155,96.4,False,none,,,VASI,,
-BO0624_81924,644018,12,86,-PA1o vAsI CINA. Stile Ming. Fondo policromo a ramage. Altezza circa cm.42.,159,97.9,False,none,,,VASI,,
-BO0624_81924,644019,13,87,PAIo VASI CINA.Fondo rosa.Montati con bronzi cesellati e dorati.Stile KanShi.,160,98.1,False,none,,,VASI,,
-BO0624_81924,644020,14,88,-VAso SEvREs.Fondo bleu unito. Bronzi cesellati e dorati.Stile XVIll secolo,164,98.0,False,none,,,VASI,,
-BO0624_81924,644021,15,89,-BRoNzo:Cicerone.,166,90.9,False,none,,,,,
-BO0624_81924,644022,16,90,SEvREs.Grande vaso decorativo fondo rosa. Stile XVIll sec. francese. Altezza circa cm.100.,168,98.3,False,none,,,VASI,,
-BO0624_81924,644023,17,91,PA1o BRoNZI: Amorini.,169,92.7,False,none,,,,,
-BO0624_81924,644024,18,93,PENDOLINA BOUL.,171,90.3,False,none,,,,,
-BO0624_81924,644025,19,94,BroNzo: Statua di MarcAurelio con,173,95.5,False,none,,,,,
-BO0624_81924,644026,20,95,- CoFANETro in bois de rose. Bronzi dorati e miniatura di Sevres.Stile Luigi XVI.,178,98.1,False,none,,,MINIATURE,,
-BO0624_81924,644027,21,96,"-CoFANETTo stile Luigi XVI. Mogano. bronzi dorati,miniature Sevres.",182,97.7,False,none,,,MINIATURE,,
-BO0624_81924,644028,22,97,PaRURE: Pendola e due candelabri. (Martinot.Paris).,183,96.8,False,none,,,CANDELABRI,,
-BO0624_81924,644029,23,98,"ScRIVANIA A RIBALTA.Stile francese fine XVIll secolo,in mogano. Bronzi cesellati e dorati. Piatti di marmo.",187,98.6,False,none,,,PIATTI,,
-BO0624_81924,644030,24,99,BroNzo:Torcera monumentale. Stile del'500 italiano.,191,97.0,False,none,,,,,
+BO0624_81924,644007,1,1,PAIO VASI DECORATIVI in marmo rosso e bronzi. Barocco,5,96.3,False,none,,,VASI,,
+BO0624_81924,644008,2,2,"PAIO VASI GIAPPONESI fondo azzurro, dipinti policromi a figure e paesaggi.",9,85.5,False,none,,,VASI,,
+BO0624_81924,644009,3,3,"PAIO VASI GIAPPONESI FONDO BLEU, figurazione policroma.",10,84.3,False,none,,,VASI,,
+BO0624_81924,644010,4,4,CODION C.: Satiro danzante. Bronzo originale.,11,83.7,False,none,,,,,
+BO0624_81924,644011,5,5,Bronzo: Matrona romana. (Riduzione bronzo scavo).,12,80.0,False,none,,,,,
+BO0624_81924,644012,6,6,PAI0 BRONZI: Lottatori. (Riduzioni bronzo scavo).,13,59.7,False,none,,,,,
+BO0624_81924,644013,7,7,"DUE PROFUMIERE CERAMICA DI CINA, montate con bronzi cesellati e dorati. Stile Luigi XV.",15,98.8,False,none,,Periodo di Luigi XV,,,
+BO0624_81924,644014,8,8,"PAIO VASI CINA SU FONDO AZZURRO, montati con bronzi cesellati e dorati. Stile Kan-Shi. Altezza cm.46.",19,86.2,False,none,,,VASI,,
+BO0624_81924,644015,9,9,VENERE E AMORE: Statuetta in avorio.,21,94.3,False,none,,,,,
+BO0624_81924,644016,10,10,PAIO PROFUMIERE in marmo e bronzo.,23,71.1,False,none,,,,,
+BO0624_81924,644017,11,11,SCRIGNETTO in acciaio cesellato incastonato d'argento. Esecuzione XIX secolo.,24,85.2,False,none,,,,,Sec. XIX
+BO0624_81924,644018,12,12,PENDOLA IN BRONZO. Stile Luigi XIV.,25,95.7,False,none,,Periodo di Luigi XIV,,,
+BO0624_81924,644019,13,13,BRONZO: Satiro piangente.,27,90.2,False,none,,,,,
+BO0624_81924,644020,14,14,BRONZO: Battacchio cesellato. Maniera del Riccio.,29,78.0,False,none,ANDREA BRIOSCO DETTO IL RICCIO,,,,
+BO0624_81924,644021,15,15,LEGATURA DI MESSALE in avorio.,30,95.1,False,none,,,,,
+BO0624_81924,644022,16,16,LEGATURA DI MESSALE in avorio.,31,95.1,False,none,,,,,
+BO0624_81924,644023,17,17,LIBRERIA A TRE ANTE con cristalli. Stile Boul del XIX secolo.,32,67.4,False,none,,,,,Sec. XIX
+BO0624_81924,644024,18,18,BAROMETRO IN FORMA DI PENDOLA. Stile Luigi Filippo.,33,80.5,False,none,,,,,
+BO0624_81924,644025,19,19,PENDOLA FRANCESE LUIGI FILIPPO: Ricco bronzo dorato raffigurante un leone che sostiene il quadrante.,35,88.3,False,none,,,,,
+BO0624_81924,644026,20,20,IGNOTO MAESTRO OLANDESE: Ritratto di Alessandro Farnese.,36,76.1,False,none,,,,,
+BO0624_81924,644027,21,21,MADONNARO VENETO-BIZANTINO SEC. XIV: Gesù che parla alle turbe.,38,95.9,False,none,,,,,Sec. XIV
+BO0624_81924,644028,22,22,GIO. BATT. SALVI (detto il Sassoferrato): Betsabea al bagno (originale del Sassoferrato da un'opera tedesca della prima metà del cinquecento).,40,89.1,False,none,"SASSOFERRATO, GIOV. BATTISTA SALVI",,,,
+BO0624_81924,644029,23,23,SCRIVANIA A RIBALTA in mogano filettato in bronzo.,41,96.0,False,none,,,,,
+BO0624_81924,644030,24,24,"TAVOLINO STILE FRANCESE SEC. XVIII: Piatto di cipollino, bronzi cesellati e dorati.",42,93.5,False,none,,,ARREDAMENTI,,Sec. XVIII
+BO0624_81924,750056,25,25,"SCRIVANIA IMPERO A RIBALTA. Legno noce, bronzi cesellati e dorati.",46,96.2,False,none,,,,,
+BO0624_81924,750060,26,26,"GIO. BATT. SALVI (detto il Sassoferrato): Sant'Antonio genuflesso davanti al Bambino Gesù, mentre in alto appare la Madonna circondata da Angeli.",47,89.5,False,none,"SASSOFERRATO, GIOV. BATTISTA SALVI",,,,
+BO0624_81924,750061,27,27,SCUOLA FIORENTINA DELLA SECONDA METÀ DEL SEC.XVI: La Samaritana al pozzo.,48,81.9,False,none,,Scuola Fiorentina,,,
+BO0624_81924,750062,28,28,MAESTRO OLANDESE DEL SEC. XVII CON LA SIGLA N. S.: Natura morta.,49,82.5,False,none,,,,,Sec. XVII
+BO0624_81924,750063,29,29,SCUOLA GIOTTESCA DEL SECOLO XIV: San Lorenzo. Tavola a cuspide fondo oro,50,85.9,False,none,,Scuola di Giotto,,,Sec. XIV
+BO0624_81924,750064,30,30,TAVOLINO DA LAVORO IN MOGANO. Intarsi metallo a colonna.,51,97.3,False,none,,,ARREDAMENTI,,
+BO0624_81924,750065,31,31,"PENDOLA FRANCESE. (Le Roy, Parigi). Ricca modellatura cesellata, bronzi dorati e marmo.",52,98.2,False,none,,,,,
+BO0624_81924,750066,32,32,COFANETTO IN ACCIAIO riccamente cesellato e incastonato d'argento. Esecuzione XIX sec.,53,97.6,False,none,,,,,Sec. XIX
+BO0624_81924,750079,33,33,MADONNA IN TRONO CON BIMBO SULLE BRACCIA: Marmo. Antica ripetizione esemplare gotico italiano.,54,98.4,False,none,,,,,
+BO0624_81924,750087,34,34,QUATTRO STATUETTE in bronzo dorato stile XVIll sec. francese.,55,83.7,False,none,,,,,
+BO0624_81924,750088,35,35,DUE STATUETTE DI SAXE Dama e cavaliere danzanti. Marcate Meisen.,56,84.4,False,none,,,,,
+BO0624_81924,750089,36,36,SCUOLA FRANCESE DEL XVIII SECOLO: Ritratto d'uomo.,57,93.9,False,none,,,,,Sec. XVIII
+BO0624_81924,750090,37,37,SCUOLA DI JACOB JORDAENS: Gesù compare agli Apostoli.,61,75.2,False,none,JORDAENS JACQUES,Scuola di Jacob Jordaens,,,
+BO0624_81924,750091,38,38,SCUOLA TEDESCA CIRCA IL 1500: Quattro pannelli rappresentanti: I. Ingresso a Gerusalemme; II. Gesù scaccia i mercanti dal tempio; III. Gesù viene mostrato al popolo; IV. L'incoronazione di spine.,62,97.1,False,none,,,PANNELLI,,Sec. XVI
+BO0624_81924,750092,39,39,MAESTRO FIAMMINGO DELLA SCUOLA MILANESE DI LEONARDO (circa il 1510): Madonna e Bimbo lattante.,66,85.6,False,none,DA VINCI LEONARDO,Scuola Milanese,,,Sec. XVI
+BO0624_81924,750093,40,40,ANTONIAZZO ROMANO: Madonna con Bimbo lattante.,67,71.0,False,none,,,,,
+BO0624_81924,750096,41,41,PAOLO PAGANI: Allegoria dell'Olimpo (bozzetto di soffitto).,68,80.0,False,none,,,,,
+BO0624_81924,750097,42,42,SEGUACE DI ANDREA MANTEGNA: Pietà.,69,68.1,False,none,MANTEGNA ANDREA,,,,
+BO0624_81924,750115,43,43,SCUOLA OLANDESE DEL XVII SECOLO: Paesaggio.,70,73.9,False,none,,,,,Sec. XVII
+BO0624_81924,750116,44,44,"SCUOLA TOSCANA DEL PRINCIPIO DEL SECOLO XV: Madonna in trono col Bambino, San Pietro e tre Evangelisti.",71,83.7,False,none,,Scuola Toscana,,,Sec. XV
+BO0624_81924,750117,45,45,SCUOLA FIAMMINGA DEL SEC. XVII: Madonna col Bambino. (Seno esposto).,72,80.0,False,none,,Scuola Fiamminga,,,Sec. XVII
+BO0624_81924,750118,46,46,"SCUOLA MILANESE DEL PRINCIPIO DEL SECOLO XVI: Madonna col Bimbo. (La tavola porta la firma contemporanea ma apocrifa, di Bernardino Luini).",73,91.1,False,none,BERNARDINO LUINI,Scuola di Bernardino Luini,,,Sec. XVI
+BO0624_81924,750119,47,47,COSIMO ROSSELLI: San Gregorio e Santa Agnese e un devoto confratello in basso. (Expertise di Longhi).,75,63.6,False,none,,,,,
+BO0624_81924,750120,48,48,SCUOLA SENESE DEL SECOLO XIV: Madonna col Bimbo.,76,81.9,False,none,,Scuola Senese,,,Sec. XIV
+BO0624_81924,750121,49,49,INNOCENZO BELLAVITE (1741): Paesaggio con altana a pergolato d'uve.,78,81.8,False,none,,,,,Sec. XVIII
+BO0624_81924,750122,50,50,SCUOLA SPAGNOLA DEL XVII SEC.: Ritratto di gentiluomo in cappa e spada.,79,83.4,False,none,,,,,Sec. XVII
+BO0624_81924,750123,51,51,LORENZO DI NICOLÒ GERINI: Vergine col Putto che tiene nella sinistra un uccellino. (Expertise di Suida).,80,86.8,False,none,,,,,
+BO0624_81924,750139,52,52,ANDREA VANNI: Madonna addolorata. (Expertise di Longhi),84,78.5,False,none,,,,,
+BO0624_81924,750140,53,53,SCUOLA FIAMMINGA DEL SEC. XVII: Ritratto di gentiluomo con sfondo di paesaggio.,85,97.4,False,none,,Scuola Fiamminga,,,Sec. XVII
+BO0624_81924,750141,54,54,JACOPO AMIGONI: Ritratto di gentildonna.,89,76.8,False,none,,,,,
+BO0624_81924,750142,55,55,BRONZINO (maniera del): Ritratto di Cosimo dei Medici.,90,79.4,False,none,"BRONZINO, AGNOLO DI COSIMO",,,,
+BO0624_81924,750143,56,56,CARLO CARLONI: Due dipinti rappresentanti uno l'allegoria del Tempo e l'altro Diana che scopre il fallo di Callisto.,91,89.2,False,none,,,,,
+BO0624_81924,750144,57,57,"SCUOLA TOSCANA DEL XIV SECOLO: San Francesco, San Pietro, San Benedetto.",92,72.7,False,none,,Scuola Toscana,,,Sec. XIV
+BO0624_81924,750145,58,58,SCUOLA PIEMONTESE DEL XVI SEC.: Santo Vescovo.,93,96.6,False,none,,Scuola Piemontese,,,Sec. XVI
+BO0624_81924,750146,59,59,LORENZO COSTA: Battaglia. (Expertise di Venturi).,97,73.9,False,none,,,,,
+BO0624_81924,750147,60,60,JEAN GRIMOU (1716): Ritratto d'uomo in parrucca.,98,76.1,False,none,,,,,Sec. XVIII
+BO0624_81924,750148,61,61,BRONZO: Centauro col leone (riproduzione da un noto bronzo del '500).,99,82.1,False,none,,,,,
+BO0624_81924,750149,62,62,BRONZO: Nettuno coi cavalli marini. Battacchio (da un bronzo del '500).,100,83.3,False,none,,,,,
+BO0624_81924,750150,63,63,GRANDE PENDOLA STILE FRANCESE XVIII SECOLO. Legno e bronzi cesellati e dorati.,101,85.2,False,none,,,,,Sec. XVIII
+BO0624_81924,750151,64,64,"PAIO VASI CINA. Fondo bleu, figure policrome rappresentanti paesaggi e figure. Stile Kan-Shi.",102,96.7,False,none,,,VASI,,
+BO0624_81924,750156,65,65,PAIO VASI CINA. Fondo bleu. Pitture policrome rappresentanti draghi e fiori.,106,85.7,False,none,,,VASI,,
+BO0624_81924,750157,66,66,VASO OROLOGIO SÈVRES fondo verde. Ricchi bronzi cesellati e dorati. Stile XVIlI secolo francese.,107,96.3,False,none,,,VASI,,
+BO0624_81924,750158,67,67,TRE STATUETTE CINA. Ceramica policroma. Stile Kan-Shi.,111,85.7,False,none,,,,,
+BO0624_81924,750159,68,68,"POLTRONA LUIGI FILIPPO. In legno noce, braccioli e gambe curve, tappezzata in velluto di lana a forami, originale.",112,98.6,False,none,,,POLTRONE,,
+BO0624_81924,750160,69,69,"GUÉRIDON STILE IMPERO. Tre piedi legno noce, bronzi dorati.",113,95.7,False,none,,,,,
+BO0624_81924,750161,70,70,"GUÉRIDON CON GAMBE RICURVE. Legno noce, bronzi, piatto di marmo.",114,95.9,False,none,,,,,
+BO0624_81924,750162,71,71,VIS À VIS STILE FRANCESE XVIII SECOLO. Legno laccato. Canneté.,115,77.8,False,none,,,,,Sec. XVIII
+BO0624_81924,750163,72,72,TAVOLINO OVALE A VETRINA.,116,94.1,False,none,,,ARREDAMENTI,,
+BO0624_81924,750164,73,73,TAVOLINO IN MOGANO E BRONZI DORATI.,117,95.8,False,none,,,ARREDAMENTI,,
+BO0624_81924,750165,74,74,"Tavolino a tre tiretti in mogano, specchi di mogano.",118,97.1,False,none,,,SPECCHI,,
+BO0624_81924,750166,75,75,"PAIO VASI FLAMBÈ CINA, guarniti in bronzi francesi del XVIII sec. cesellati e dorati.",121,92.3,False,none,,,VASI,,Sec. XVIII
+BO0624_81924,750167,76,76,"PARURE formata da una grande pendola francese stile Luigi Filippo e da due vasi dello stesso carattere, con bronzi dorati e cesellati. Placche Sèvres miniate.",125,98.4,False,none,,,VASI,,
+BO0624_81924,750168,77,77,"PAIO VASI SÈVRES. Fondo bianco a fiorellini, decorati in bleu e oro. Ricchi bronzi cesellati e dorati. Stile XVIll sec. francese.",129,97.2,False,none,,,VASI,,
+BO0624_81924,750169,78,78,"PAIO VASI SÈVRES. Fondo celeste, decorazione floreale. Ricchi bronzi cesellati e dorati. Stile XVIlI sec. francese.",133,88.1,False,none,,,VASI,,
+BO0624_81924,750170,79,79,"TRE PANNELLI in seta, ricamati a punto fiamma.",134,96.7,False,none,,,PANNELLI,,
+BO0624_81924,750171,80,80,BRONZO: Statua equestre di Francesco I.,138,76.3,False,none,,,,,
+BO0624_81924,750172,81,81,MARMO STILE DEL '500: Madonna in trono col bambino.,139,97.0,False,none,,,,,
+BO0624_81924,750173,82,82,"PAIO VASI GIAPPONESI. Fondo nero, rappresentanti scene eroiche.",146,48.5,False,none,,,VASI,,
+BO0624_81924,750174,83,83,PAIO GRANDI VASI SÈVRES. Fondo bleu con dorature. Montati su ricchi bronzi cesellati e dorati. Stile francese XVIlI secolo.,147,96.3,False,none,,,VASI,,
+BO0624_81924,750175,84,84,PROFUMIERA CINESE. Stile Ming. Fondo rosa. Bronzi cesellati XVIll sec. francese.,151,98.0,False,none,,,,,
+BO0624_81924,750176,85,85,PAIO VASI DI CINA. Fondo verde. Stile Ming.,155,96.4,False,none,,,VASI,,
+BO0624_81924,750177,86,86,PAIO VASI CINA. Stile Ming. Fondo policromo a ramage.,159,79.7,False,none,,,VASI,,
+BO0624_81924,750178,87,87,PAIO VASI CINA. Fondo rosa. Montati con bronzi cesellati e dorati. Stile Kan-Shi.,160,97.4,False,none,,,VASI,,
+BO0624_81924,750179,88,88,VASO SÈVRES. Fondo bleu unito. Bronzi cesellati e dorati. Stile XVIll secolo,164,96.6,False,none,,,VASI,,
+BO0624_81924,750180,89,89,BRONZO: Cicerone. Base marmo rosso.,166,60.0,False,none,,,,,
+BO0624_81924,750181,90,90,SÈVRES. Grande vaso decorativo fondo rosa. Stile XVIll sec. francese.,168,83.1,False,none,,,VASI,,
+BO0624_81924,750182,91,91,PAIO BRONZI: Amorini.,169,87.8,False,none,,,,,
+BO0624_81924,750183,92,92,"ARPA INGLESE ORIGINALE. Principio secolo XIX, laccata e dorata. (Firmata Sebastiano Erhardt.)",170,22.6,False,none,,,,,Sec. XIX
+BO0624_81924,750184,93,93,PENDOLINA BOUL.,171,90.3,False,none,,,,,
+BO0624_81924,750185,94,94,BRONZO: Statua di Marc'Aurelio con base.,173,87.7,False,none,,,,,
+BO0624_81924,750186,95,95,COFANETTO in bois de rose. Bronzi dorati e miniatura di Sèvres. Stile Luigi XVI.,178,95.5,False,none,,,MINIATURE,,
+BO0624_81924,750187,96,96,"COFANETTO stile Luigi XVI. Mogano, bronzi dorati, miniature Sèvres.",182,96.1,False,none,,,MINIATURE,,
+BO0624_81924,750188,97,97,PARURE: Pendola e due candelabri. (Martinot. Paris).,183,96.8,False,none,,,CANDELABRI,,
+BO0624_81924,750189,98,98,"SCRIVANIA A RIBALTA. Stile francese fine XVIll secolo, in mogano. Bronzi cesellati e dorati. Piatti di marmo.",187,98.6,False,none,,,PIATTI,,
+BO0624_81924,750231,99,99,BRONZO: Torcera monumentale. Stile del '500 italiano.,191,97.0,False,none,,,,,
+BO0624_81924,750240,100,100,GRANDE COFANO IN AVORIO,195,75.4,False,none,,,,,
+BO0624_81924,750241,101,101,COFANETTO IN AVORIO. Scene bacchiche di putti.,197,84.3,False,none,,,,,
+BO0624_81924,750242,102,102,"CHIFFONNIÈRE XVIII SECOLO PIEMONTESE con pendola. Ricchissimo mobile a molti tiretti. Maniglie e piedi di bronzo riccamente scolpiti, cesellati e dorati.",201,85.8,False,none,,,,,Sec. XVIII
+BO0624_81924,750243,103,103,SERVIZIO TAZZE DA CIOCCOLATO IN SASSONIA per sei persone. Siglato Meiser. Policromo dorato. Astuccio in pelle bulinata. Armi ducali.,205,98.4,False,none,,,,,
+BO0624_81924,750261,104,104,"TAVOLA VETRINA in mogano, bronzi dorati. Stile Impero.",206,96.2,False,none,,,,,
+BO0624_81924,750262,105,105,SCUOLA ITALIA SETTENTRIONALE FINE DEL SEC. XV: Crocefissione.,207,85.3,False,none,,,,,Sec. XV
+BO0624_81924,750263,106,106,MADONNARO VENETO DEL XVII SECOLO: Madonna col Bambino e San Giuseppe.,208,85.9,False,none,,,,,Sec. XVII
+BO0624_81924,750264,107,107,MADONNARO VENETO DEL XVII SECOLO: Madonna col Bambino e San Rocco.,209,86.5,False,none,,,,,Sec. XVII
+BO0624_81924,750265,108,108,GUÉRIDON A PIATTO RIALZABILE. Piatto di marmo. Stile Impero.,210,80.0,False,none,,,,,
+BO0624_81924,750266,109,109,"TAVOLINETTO DA GIOCO in legno noce, gambe curve, bronzi cesellati e dorati. Stile XVIlI sec. francese.",211,98.0,False,none,,,ARREDAMENTI,,
+BO0624_81924,750267,110,110,"TAVOLINO in legno dipinto, bronzi cesellati e dorati. Stile XVIll sec. francese.",212,97.4,False,none,,,ARREDAMENTI,,
+BO0624_81924,750268,111,111,JAN ANTHONISZ RAVESTEYN: Ritratto di gentiluomo con collare bianco e guanti.,216,97.4,False,none,,,,,
+BO0624_81924,750269,112,112,SCUOLA FERRARESE DELLA FINE DEL '400: Battaglia e paesaggio.,220,96.6,False,none,,Scuola Ferrarese,,,
+BO0624_81924,750270,113,113,SCUOLA OLANDESE DEL SEC. XVII: Due nature morte.,224,76.3,False,none,,,,,Sec. XVII
+BO0624_81924,750271,114,114,SCUOLA TOSCANA DEL SEC. XIV: Vescovo.,225,64.2,False,none,,Scuola Toscana,,,Sec. XIV
+BO0624_81924,750272,115,115,PENDOLA in bronzo dorato riccamente cesellato. Epoca Impero. (Courvoisier e Company).,226,90.9,False,none,,,,,
+BO0624_81924,750273,116,116,BRONZO: Satiro seduto. Battacchio stile del '500.,228,95.7,False,none,,,,,
+BO0624_81924,750274,117,117,GRANDE COFANO IN AVORIO. Imitazione antica di un esemplare del XIV sec.,229,97.2,False,none,,,,,Sec. XIV
+BO0624_81924,750275,118,118,"PAIO DI CASSETTONI RICURVI in mogano. Intarsiati, bronzi cesellati e dorati, piatto marmo.",230,97.7,False,none,,,,,
+BO0624_81924,750276,119,119,BRONZO: Satiro danzante (riduzione di un bronzo di scavo).,231,81.8,False,none,,,,,
+BO0624_81924,750277,120,120,MADONNA COL BAMBINO in legno policromo. Originale del XVIl sec.,232,83.6,False,none,,,,,
+BO0624_81924,750278,121,121,PAIO VASI CINA: Fondo bianco. Nature morte. Policromo. Stile Ming.,233,85.7,False,none,,,VASI,,
+BO0624_81924,750279,122,122,SCUOLA TEDESCA CIRCA IL 1540-50: L'ultima Cena.,234,83.3,False,none,,,,,Sec. XVI
+BO0624_81924,750280,123,123,GEROLAMO FORABOSCO: Diana cacciatrice.,236,94.7,False,none,,,,,
+BO0624_81924,750281,124,124,BENEDETTO CASTIGLIONE detto il Grechetto: Gregge.,240,95.9,False,none,,,,,
+BO0624_81924,750282,125,125,HUBERT ROBERT (firmato e datato 1769): Scena mitologica con architettura e rovine.,245,69.7,False,none,ROBERT HUBERT,,,,Sec. XVIII
+BO0624_81924,750283,126,126,CORNELIS ENGALBRECHTSEN: La Madonna col Bambino e Sant'Anna. Sfondo di paesaggio.,247,80.0,False,none,,,,,
+BO0624_81924,750284,127,127,SCOLARO MILANESE DI LEONARDO del primo decennio del Cinquecento: Madonna col Bambino. Tabernacolo in ciliegio.,248,97.3,False,none,DA VINCI LEONARDO,Scuola Milanese,,,
+BO0624_81924,750285,128,128,MACRINO D'ALBA: Madonna col Bambino e quattro Angeli.,252,77.9,False,none,,,,,
+BO0624_81924,750286,129,129,SCUOLA FERRARESE DEL PRINCIPI0 DEL SEC. XVI: Madonna col Bambino e San Giovanni. Sfondo di paesaggio.,253,98.0,False,none,,Scuola Ferrarese,,,Sec. XVI
+BO0624_81924,750287,130,130,BERNARDO DADDI: La Crocefissione.,257,60.2,False,none,,,,,
+BO0624_81924,750288,131,131,"BERNARDINO LANINO (?): Madonna col Bambino, San Giovanni e due Angeli.",258,96.9,False,none,,,,,
+BO0624_81924,750289,132,132,ANTONIO VIVARINI: Madonna col Bambino e due Angeli coll'olivo. (Expertise di Longhi),260,83.3,False,none,,,,,
+BO0624_81924,750290,133,133,PIETRO LORENZETTI (maniera di): Madonna in trono circondata da Santi. Nel timpano superiore l'Angelo annunziante. (Epoca circa 1350).,264,97.6,False,none,,,,,Sec. XIV
+BO0624_81924,750291,134,134,GAUDENZIO FERRARI: Trittico.,268,35.9,False,none,,,,,
+BO0624_81924,750292,135,135,SCUOLA OLANDESE DEL SEC. XVII: Ritratto di dama.,269,95.7,False,none,,,,,Sec. XVII
+BO0624_81924,750293,136,136,ROGER VAN DER WEYDEN: Madonna con in braccio il Bambino. (Expertise di Porcella).,273,80.6,False,none,,,OGGETTI VARI,,
+BO0624_81924,750294,137,137,NERI DI BICCI: Martirio di Sant'Apollonia. Predellina.,277,93.3,False,none,,,,,
+BO0624_81924,750295,138,138,MARGARITONE D'AREZZO: Madonna col Bambino. (Expertise di Porcella).,281,74.1,False,none,,,,,
+BO0624_81924,750296,139,139,FRANCESCO ZAGANELLI DETTO IL COTIGNOLA: Cristo portante la Croce. (Expertise di Suida e di Venturi).,289,79.0,False,none,,,,,
+BO0624_81924,750297,140,140,ROSSO FIORENTINO: Madonna col Bimbo e San Giovannino.,290,81.0,False,none,,,,,
+BO0624_81924,750298,141,141,SCUOLA DI JEAN CLOUET: Ritratto di gentildonna.,294,93.6,False,none,CLOUET FRANCOIS,,,,
+BO0624_81924,750299,142,142,SCUOLA FRANCESE DEL SECOLO XVIII: Ritratto di dama in sontuoso costume di corte.,298,97.5,False,none,,,,,Sec. XVIII
+BO0624_81924,750300,143,143,BRONZO. Grande candelabro. Maniera dei Lombardo.,302,95.7,False,none,,,,,
+BO0624_81924,750301,144,144,"TOILETTE in mogano, intarsi metallo con cinque tiretti. Stile francese del XIX secolo.",306,97.6,False,none,,,OGGETTI VARI,,Sec. XIX
+BO0624_81924,750302,145,145,"TAPPETO FABBRICAZIONE OUCHARCH, su disegno e dimensioni speciali adatti ad un interno francese della fine del secolo XVIII.",307,96.3,False,none,,,,,Sec. XVIII
+BO0624_81924,750303,146,146,PENDOLA con due candelabri in marmo e bronzo cesellato e dorato. Fine XVIll secolo.,308,96.3,False,none,,,CANDELABRI,,
+BO0624_81924,750304,147,147,PAIO VASI SÈVRES. Fondo bleu. Ricchi bronzi cesellati e dorati. Stile XVIII secolo francese.,312,92.2,False,none,,,VASI,,Sec. XVIII
+BO0624_81924,750305,148,148,PAIO VASI marmo verde chiaro. Bronzi cesellati e dorati. Stile XVIll secolo francese.,316,96.4,False,none,,,VASI,,
+BO0624_81924,750306,149,149,"TAVOLO A QUATTRO GAMBE. Riccamente intarsiato, bronzi dorati incastonati con placche di Sèvres. Stile francese fine XVIll sec.",319,96.8,False,none,,,,,
+BO0624_81924,750319,150,150,SALOTTO composto da un divano e quattro poltrone tappezzato in arazzo. Stile francese XVIll sec.,323,97.9,False,none,,,POLTRONE,,
+BO0624_81924,750320,151,151,"POLTRONA stile francese XVIll secolo. Legno scolpito e laccato in bianco, tappezzata in velluto verde.",324,98.0,False,none,,,POLTRONE,,
+BO0624_81924,750321,152,152,POLTRONCINA a pozzetto in legno e cannette. Veneziano fine XVIll sec.,325,97.1,False,none,,,,,
+BO0624_81924,750322,153,153,VETRINA ITALIANA DEL XVIII SEC.: Mogano e bronzi dorati.,326,93.6,False,none,,,,,Sec. XVIII
+BO0624_81924,750323,154,154,"ETAGÈRE a due piani, quattro gambe. Stile Luigi Filippo; noce intarsiato, bronzi dorati.",330,96.5,False,none,,,,,
+BO0624_81924,750324,155,155,CASSONE a formelle gotiche.,331,92.9,False,none,,,,,
+BO0624_81924,750325,156,156,"MOBILETTO a tre tiretti legno noce intarsiato, bronzi dorati.",332,95.2,False,none,,,,,
+BO0624_81924,750326,157,157,HOTAI. Ceramica giapponese XVIlI secolo. Policroma.,333,94.0,False,none,,,,,
+BO0624_81924,750327,158,158,"PAIO VASI CINA. Fondo bleu, sezione quadrata, dipinto policromo a disegni floreali.",337,93.3,False,none,,,VASI,,
+BO0624_81924,750328,159,159,VASO CINA. Fondo nero. Sezione quadra.,341,74.5,False,none,,,VASI,,
+BO0624_81924,750329,160,160,BRONZO: San Giovannino colla corona (dal Donatello).,342,79.1,False,none,,,,,
+BO0624_81924,750330,161,161,BRONZO: Paio di putti. Stile barocco.,344,73.9,False,none,,,,,
+BO0624_81924,750331,162,162,BRONZO: Ercole e il leone.,345,66.7,False,none,,,,,

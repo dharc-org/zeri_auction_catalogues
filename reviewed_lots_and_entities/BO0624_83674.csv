@@ -1,2 +1,11 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_83674,34938,1,I,"l est vu de trois quarts a gauche, jusqu'a mi-corps. Il est assis. Il est vetu d'une robe noire,dont le col ouvert forme deux revers doubles d'etoffe marron.Il est coiffe d'un chapel noir sur le beguin qui epouse la tete. Ses cheveux sont chatain clair. Il a les levres sensuelles, le menton et le nez volontaires, les yeux bleus, le front puissant; la figure se dessine sur un fond rouge.",84,99.9,False,positional,DURER,,,,
+BO0624_83674,34938,1,1,"BOUCHER (F). La Nymphe Surprise. Signe a droite, en bas: 1764",53,64.2,False,title_direct,BOUCHER,,,,Sec. XVIII
+BO0624_83674,751527,2,2,BOUCHER (F). Le Viaduc (Environs de Beauvais). Toile,62,78.9,False,title_direct,BOUCHER,,,,
+BO0624_83674,751528,3,3,"BOUCHER (F). Le Muline (Environs de Beauvais). Signe a droite, en bas: 1743. Toile",71,56.3,False,title_direct,BOUCHER,,,,Sec. XVIII
+BO0624_83674,751529,4,4,"DURER (ALBERT). Portrait d'homme. Signe a droite, en haut, du monogramme et date : 1509.",86,75.0,False,title_direct,DURER,,,,Sec. XVI
+BO0624_83674,751530,5,5,FRAGONARD. Le Sacrifice a la Rose. Panneau,91,71.0,False,title_direct,FRAGONARD,,PANNELLI,,
+BO0624_83674,751531,6,6,"LE MOYNE (F.). Galathee. Signe a droite, en bas. Date: 1729. Toile",110,70.5,False,title_direct,LE MOYNE,,,,Sec. XVIII
+BO0624_83674,751532,7,7,MURILLO. Le petit Pasteur. Toile. Collection Guizot. Collection Henri Greffulhe (1874).,127,76.0,False,title_direct,MURILLO,,,,Sec. XIX
+BO0624_83674,751533,8,8,PATER. Concert dans un parc. Toile,132,76.9,False,title_direct,PATER,,,,
+BO0624_83674,751534,9,9,PATER. La jolie Bouquetiere. Grave par Villaele. Toile,141,56.3,False,title_direct,PATER,,,,
+BO0624_83674,751535,10,10,"TOURNIERES (ROBERT). Germain et sa famille au Louvre. Signe en bas, dans la cimaise du coffre. Panneau",160,56.7,False,title_direct,TOURNIERES,,BAULI,,

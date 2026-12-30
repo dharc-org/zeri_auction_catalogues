@@ -1,103 +1,125 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_65733,679487,1,5,## DIRCK BLEKER,46,100.0,False,title_direct,DIRCK BLEKER,,,,
-BO0624_65733,679488,2,3,PORTRAIT D'UNE FILLE,50,95.2,False,none,,,,,
-BO0624_65733,679489,3,4,INTERIEUR RUSTIQUE,62,94.7,False,positional,PIETER VAN DEN BOS,,ARREDAMENTI,,
-BO0624_65733,679490,4,I,NTERIEUR HOLLANDAIS,76,97.4,False,positional,ESAIAS BOURSSE,,,,
-BO0624_65733,679491,5,6,FETE GALANTE DANS UN PARC,97,96.2,False,positional,RICHARD BRAKENBURGH,,,,
-BO0624_65733,679492,6,9,"suivants et pretres, se detachent contre la muraille d'un gris-verdatre, ouverte sur le fond de la un homme a barbe, precede de deux autres hommes, dont l'un portant une torche; derriere eux d'autres figures encore. Tout le panneau est empreint d'une grande chaleur de tons, propre a Bramer.",116,100.0,False,positional,LEONARD BRAMER,,PANNELLI,,
-BO0624_65733,679493,7,8,LES MANGEURS DE MOULES,130,95.7,False,positional,QUIRINGH GERRITSZ. BREKELENKAM,,,,
-BO0624_65733,679494,8,II,## Q.BREKELENKAM (suite),147,100.0,False,title_direct,Q.BREKELENKAM,,,,
-BO0624_65733,679495,9,10,LA LECON D'ECRITURE,159,92.7,False,none,,,,,
-BO0624_65733,679496,10,I2,"rouges et un bonnet blanc. La grappe de groseilles rouges qu'elle tient de la main droite, la branche aux feuilles vertes et aux fruits éclatants qu'elle tient de la gauche, tout contribue a donner a cette figure une impression charmante,pleine de fraicheur enfantine.",180,100.0,False,none,,,,,
-BO0624_65733,679497,11,I3,L'ATTAQUE D'UN VILLAGE,204,93.6,False,positional,KAREL BREYDEL,,,,
-BO0624_65733,679498,12,I4,## ADRIAEN BROUWER,215,100.0,False,title_direct,ADRIAEN BROUWER,Scuola di A. Brouwer,,,
-BO0624_65733,679499,13,15,LES PATINEURS,243,89.7,False,positional,PIETER BRUEGHEL,,,,
-BO0624_65733,679500,14,91,## CORNELIS JANSSEN VAN CEULEN,254,100.0,False,title_direct,CORNELIS JANSSEN VAN CEULEN,,,,
-BO0624_65733,679501,15,I7,PORTRAIT D'UNE FEMME AGEE,270,94.3,False,none,,,,,
-BO0624_65733,679502,16,18,VUE DE LA HAYE,286,90.3,False,positional,ANTHONY JANSZ. VAN DER CROOS,,,,
-BO0624_65733,679503,17,19,PAYSAGED'AUTOMNE,299,91.4,False,positional,ANTHONY JANSZ. VAN DER CROOS,,,,
-BO0624_65733,679504,18,20,"L'ORAGE A River Scene, with figures in a storm. Signed, and dated 1651.",338,93.0,False,positional,REMBRANDT,,,,Sec. XVII
-BO0624_65733,679505,19,21,"PORTRAIT D'HOMME ## AELBERT CUYP,(attribue a) PORTRAITD'UNEFILLETTE",361,54.1,False,title_direct,AELBERT CUYP,,,,
-BO0624_65733,679506,20,24,BIVACDE SOLDATS ## LEONARD DE FRANCE INTERIEUR D'UNE PRISON SOUS LA REVOLUTION,400,70.6,False,title_direct,LEONARD DE FRANCE,,ARREDAMENTI,,
-BO0624_65733,679507,21,27,## JOOST CORNELISZ DROOCHSLOOT (maniere de),425,100.0,False,title_direct,JOOST CORNELISZ DROOCHSLOOT,,,,
-BO0624_65733,679508,22,28,"LEFUMEUR l est assis a droite de la toile, mais tourne vers la gauche pres d'une table,recouverte en partie d'un tapis gris.bleu, et chargee d'un globe terrestre, d'un violon et de divers autres objets. L'homme vu de trois-quarts,a gauche, fume beatement sa pipe, la tete aux longues boucles, s'echappe legerement penchee en arriere. ll semble plonge dans la contemplation de la fumee qui ede ses levres entrouvertes: ses bras reposent l'un sur la table, l'autre sur le genou, son epee a poignee d'argent et longue bandouliere grise est posee a cote de lui, la poignee par terre. Les pantalons et les bas gris-jaune, la blancheur de la chemise a longues manches se detachent sur un mur gris d'argent, la douce lumiere penetrant par la fenetre ouverte, tout est harmonieux, tout respire le calme et la meditation.",443,99.4,False,positional,JACOB A.DUCK,,OGGETTI VARI,,
-BO0624_65733,679509,23,29,L'APOTRE SAINT JEAN ## 32,457,86.4,False,positional,ANTHONIE VAN DIJCK,,,,
-BO0624_65733,679510,24,30,TETED'APOTRE,490,88.9,False,positional,ANTHONIE VAN DIJCK,,,,
-BO0624_65733,679511,25,35,## ECOLE FLAMANDE DU XVIIIme SIECLE,511,100.0,False,title_direct,,ECOLE FLAMANDE DU XVIIIme SIECLE,,,Sec. XVIII
-BO0624_65733,679512,26,33,INTERIEUR DE CUISINE,513,93.0,False,none,,,ARREDAMENTI,,
-BO0624_65733,679513,27,34,RONDE D'ANGES,523,89.7,False,positional,,ECOLE HOLLANDAISE ENVIRON 1635,,,
-BO0624_65733,679514,28,36,## JACOB E.ESSELENS,556,100.0,False,title_direct,JACOB E.ESSELENS,,,,
-BO0624_65733,679515,29,37,## 38,602,100.0,False,positional,BARENT GAEL,,,,
-BO0624_65733,679516,30,39,## BARENT GAEL (suite),605,100.0,False,title_direct,BARENT GAEL,,,,
-BO0624_65733,679517,31,40,PLAGE DE SCHEVENINGUE,623,93.3,False,positional,JAN VAN GOYEN,,,,
-BO0624_65733,679518,32,4,I,644,66.7,False,title_direct,ABEL GRIMMER,ECOLE FLAMANDE DU XVIIIme SIECLE,,,
-BO0624_65733,679519,33,42,LA VIEILLE TOUR,654,90.9,False,none,LA TOUR MAURICE-QUENTIN DE,,,,
-BO0624_65733,679520,34,43,PETIT PAYSAGE,662,89.7,False,none,,,,,
-BO0624_65733,679521,35,44,LE CHATEAU AU BORD DE L'EAU,681,94.7,False,positional,JAN VAN GOYEN,,,,
-BO0624_65733,679522,36,45,LA BISE SURLA MERWEDE,693,93.3,False,none,,,,,
-BO0624_65733,679523,37,46,SURLAGLACEEN HOLLANDE ## ABEL GRIMMER PAYSAGE D'HIVER AVEC SCENES BIBLIQUES,732,67.9,False,title_direct,ABEL GRIMMER,,,,
-BO0624_65733,679524,38,49,LE MANGEUR DE BOUILLIE,769,93.6,False,positional,HARMEN HALS,,,,
-BO0624_65733,679525,39,50,LA TABAGIE,785,87.0,False,positional,MATTHEUSVAN HELMONT,,,,
-BO0624_65733,679526,40,51,L'ECOLE,802,82.4,False,none,,Scuola Bolognese,,,
-BO0624_65733,679527,41,52,PAYSAGE MONTAGNEUX,816,92.3,False,positional,CORNELIS HUYSMANS DE MALINES,,,,
-BO0624_65733,679528,42,53,## JACQUES JORDAENS,833,100.0,False,title_direct,JACQUES JORDAENS,Scuola di Jacob Jordaens,,,
-BO0624_65733,679529,43,54,"SAINTYVES,PATRONDESAVOCATS",855,94.5,False,none,,,,,
-BO0624_65733,679530,44,55,## FEMME EXAMINANT UNE PIECEDE MONNAIE,866,100.0,False,none,,,,,
-BO0624_65733,679531,45,56,LA SIESTE,878,85.7,False,positional,WILLEM KALF,,,,
-BO0624_65733,679532,46,57,NATUREMORTEDANSUNPAYSAGE,892,94.1,False,positional,JAN VAN KESSEL,,,,
-BO0624_65733,679533,47,58,## THOMAS DE KEYSER Provient de la collection Hauptmann a Paris.,913,83.5,False,title_direct,THOMAS DE KEYSER,,,,
-BO0624_65733,679534,48,59,PORTRAITD'UNEJEUNEFILLE SAAC JANSZ.KOEDIJCK,923,66.7,False,title_direct,ISAAC JANSZ.KOEDIJCK,,,,
-BO0624_65733,679535,49,60,SCENE D'INTERIEUR,935,91.9,False,positional,ISAAC JANSZ.KOEDIJCK,,ARREDAMENTI,,
-BO0624_65733,679536,50,61,L'ERMITE,958,84.2,False,positional,PIETERLASTMAN,,,,
-BO0624_65733,679537,51,62,## NICOLAES MAES,969,100.0,False,title_direct,NICOLAES MAES,,,,
-BO0624_65733,679538,52,63,PORTRAIT D'HOMME,987,91.4,False,none,,,,,
-BO0624_65733,679539,53,64,PORTRAIT DU PEINTRELUIMEME,1005,94.5,False,none,,,,,
-BO0624_65733,679540,54,65,VIEILLEFEMME ECRIVANT,1016,93.3,False,none,,,,,
-BO0624_65733,679541,55,66,PORTRAIT D'UNEJEUNE DAME,1032,94.1,False,positional,,MAITRE FLAMAND DU XVIIESIECLE,,,
-BO0624_65733,679542,56,68,## 69,1062,100.0,False,positional,,"ECOLE HOLLANDAISE,VERS 1660",,,
-BO0624_65733,679543,57,70,"## MAiTRE INCONNU (ECOLE HOLLANDAISE,VERS 1650)",1067,100.0,False,title_direct,,"ECOLE HOLLANDAISE,VERS 1650",,,Sec. XVII
-BO0624_65733,679544,58,71,VIEILLE FEMME ENPRIERE,1095,93.6,False,positional,,MAITRE HOLLANDAIS INCONNU,,,
-BO0624_65733,679545,59,72,/73 PORTRAIT D'UNHOMME AGEET DE SA FEMME,1111,96.3,False,positional,PIETER MEERT,,,,
-BO0624_65733,679546,60,74,## JAN MIENSE MOLENAER,1118,100.0,False,title_direct,JAN MIENSE MOLENAER,,,,
-BO0624_65733,679547,61,75,"Que de mouvements,de couleur, de scenes diverses dans ce petit tableau,representant au premier plan un marche aux poissons a l'embouchure d'un feuve que lon voit couler paisiblement vers une mer bleue au centre du tableau, en passant pres de ruines roses et jaunes, dans une atmosphere bleuatre. Sur la rive gauche, de vieux murs. couverts dune fraiche verdure; des troupeaux de vaches, de brebis avec leurs bergers; un pelerin assis, recoit l'aumone; un beau cheval blanc entoure de paniers a poissons, et la note eclatante d'un vetement rouge. au centre du premier plan. Partout sur l'eau ce sont des barques remplies de gens affaires, aux vives couleurs. Ciel bleu traverse de nuages gris.",1144,100.0,False,positional,THEOBALD MICHAU,,BIANCHERIA,,
-BO0624_65733,679548,62,76,## 77,1153,100.0,False,none,,,,,
-BO0624_65733,679549,63,78,LE VIEUX CHATEAU,1185,91.4,False,positional,JOOS DE MOMPER,,,,
-BO0624_65733,679550,64,79,PAYSAGE MONTAGNEUX,1202,92.3,False,positional,FRANS DEMOMPER,,,,
-BO0624_65733,679551,65,80,LEVER DELUNE SURL'EAU,1216,93.3,False,positional,AERT VAN DER NEER,,,,
-BO0624_65733,679552,66,81,## 8ia,1231,100.0,False,none,,,,,
-BO0624_65733,679553,67,82,VERTUMNEETPOMONE,1257,91.4,False,positional,JASPER JACOB VAN OPSTAL,,,,
-BO0624_65733,679554,68,83,## 85,1274,100.0,False,none,,,,,
-BO0624_65733,679555,69,84,LEJOYEUX TRIO,1296,89.7,False,positional,ADRIAEN VAN OSTADE,,,,
-BO0624_65733,679556,70,I,l ajoute aussi que le dernier chiffre de la date n'est pas bien lisible. Cependant nous voyons,1325,99.5,False,positional,ADRIAEN VAN OSTADE,,,,
-BO0624_65733,679557,71,86,LES FUMEURS SAACK VAN OSTADE,1339,71.1,False,title_direct,ISAACK VAN OSTADE,,,,
-BO0624_65733,679558,72,87,INTERIEUR DE FERME LE FUMEUR,1343,73.5,False,none,,,ARREDAMENTI,,
-BO0624_65733,679559,73,88,PORTRAIT D'UNEJEUNEFEMME,1368,94.1,False,positional,ANTHONIE PALAMEDES,,,,
-BO0624_65733,679560,74,89,LE PILLAGE D'UNE FERME,1376,93.6,False,none,,,,,
-BO0624_65733,679561,75,91,PAYSAGED'HIVER,1411,90.3,False,positional,EGBERT VAN DER POEL,,,,
-BO0624_65733,679562,76,92,L'ADORATIONDESBERGERS ## HENDRICK POT,1423,72.4,False,title_direct,HENDRICK POT,,,,
-BO0624_65733,679563,77,93,LA RICHE HERITIERE,1436,92.3,False,positional,HENDRICK POT,,,,
-BO0624_65733,679564,78,96,## SIR JOSHUA REYNOLDS PORTRAITDEL'ARTISTE,1481,65.6,False,title_direct,SIR JOSHUA REYNOLDS,,,,
-BO0624_65733,679565,79,97,LETOURNOI,1512,85.7,False,positional,PETRUS PAULUS RUBENS,,,,
-BO0624_65733,679566,80,99,PORTRAITD'UNSEIGNEUR,1548,93.0,False,positional,PETRUS PAULUS RUBENS,,,,
-BO0624_65733,679567,81,I,"l est vu de mi-corps, tourne de trois quarts a droite, dans un manteau de velours noir, aux riches dentelles, encadrant la tete intelligente du personnage dont l'aristocratie semble encore rehaussee par les ombres d'une transparence et d'une finesse hors ligne qui se jouent autour de la bouche energique; les yeux gris et brillants regardent en face. Le front est haut sous",1550,99.9,False,none,,,,,
-BO0624_65733,679568,82,98,"l'epaisse chevelure brune; le nez droit, legerement creuse au milieu; la moustache soignee, la barbiche en pointe, rousses toutes les deux; le teint frais est d'un homme plein de force et de sante. La main gauche, puissante et pleine de volonte, est ornee d'une ebague et repose sur la large echarpe de soie noire qui entoure la taille pour remonter sur l'epaule du personnage. Tout a droite une forte ombre d'un brun grisatre.",1553,100.0,False,none,LE BRUN CHARLES,,,,
-BO0624_65733,679569,83,100,LA CLAIRIERE,1563,85.7,False,none,,,,,
-BO0624_65733,679570,84,I0,I L'APPROCHE DE L'ORAGE,1579,95.8,False,none,,,,,
-BO0624_65733,679571,85,103,## 104,1600,100.0,False,positional,JACOB RUYSDAEL,,,,
-BO0624_65733,679572,86,102,TROUPEAUAUBORDD'UNERIVIERE,1606,92.9,False,positional,JACOB SALOMONSZ. RUYSDAEL,,,,
-BO0624_65733,679573,87,105,VUESUR ARNHEM LEBAC ## SALOMON RUYSDAEL (sute),1677,67.7,False,title_direct,SALOMON RUYSDAEL,,,,
-BO0624_65733,679574,88,108,SURLA GLACE,1682,84.6,False,none,,,,,
-BO0624_65733,679575,89,601,BARQUE SUR UNE RIVIERE,1694,91.7,False,none,,,,,
-BO0624_65733,679576,90,110,"Dans une chambre un homme age, tout chauve, ceint dun rude tablier de cuir, fait la cour a une jeune femme, assise a cote de lui, un verre dans la main droite. Devant eux, sur une petite table couverte d'une serviette,une cruche de vin et un beau jambon. Dans le,coin droit de la piece, derriere une petite barriere, un homme vu de dos. Juste au-dessus du couple,a travers une petite lucarne, on voit une vieille epiant la scene. Son doigt, qui les designe, ses yeux ecarquilles en disent long, sur les sentiments qui l'animent.",1712,100.0,False,positional,"DAVID RIJCKAERT,III",,,,
-BO0624_65733,679577,91,II2,## HERCULES SEGHERS (maniere de),1725,100.0,False,title_direct,HERCULES SEGHERS,,,,
-BO0624_65733,679578,92,III,PAYSAGEITALIEN,1727,87.5,False,none,,,,,
-BO0624_65733,679579,93,113,L'ARRACHEURDEDENTS,1756,90.0,False,positional,JAN STEEN,,,,
-BO0624_65733,679580,94,114,AU DEVANT DELA FIANCEE,1768,91.7,False,none,,,,,
-BO0624_65733,679581,95,115,L'INTENDANT,1787,84.6,False,none,,,,,
-BO0624_65733,679582,96,116,PETITPORTDE MER,1799,88.2,False,none,,,,,
-BO0624_65733,679583,97,117,"## DAVID TENIERS,LE JEUNE",1829,100.0,False,title_direct,"DAVID TENIERS,LE JEUNE",,,,
-BO0624_65733,679584,98,118,LECONCERT,1834,81.8,False,none,,,,,
-BO0624_65733,679585,99,I20,LADANSEDESPAYSANS,1846,89.5,False,positional,ADRIAENVANDE VENNE,,,,
-BO0624_65733,679586,100,121,TYPEDEFEMME,1856,84.6,False,positional,LE PSEUDO VAN DE VENNE,,,,
-BO0624_65733,679587,101,123,## PIETER VERELST PORTRAITD'UNEVIEILLEFEMME,1873,78.3,False,title_direct,PIETER VERELST,,,,
-BO0624_65733,679588,102,124,PORTRAITD'UNSEIGNEUR,1899,90.9,False,positional,WILLEM VAN DER VLIET,,,,
+BO0624_65733,679487,1,1,"CORNELIS BEELT. JEUNE COUPLE SE PROMENANT AU BORD DE LA MERE. Vente collection feue Mm. Vve. H. S. (de Bruxelles) a Amsterdam chez F. Muller and Cie., le 19 et 20 juin 1913, n. 117 du catalogue.",21,55.7,False,title_direct,CORNELIS BEELT,,,,Sec. XX
+BO0624_65733,679488,2,2,"CORNELIS PIETERSZ BEGA. SCENE DE CABARET. Provenient de M.F. Kleinberger, a Paris.",39,62.5,False,title_direct,CORNELIS PIETERSZ.BEGA,,,,
+BO0624_65733,679489,3,3,"DIRCK BLEKER. PORTRAIT D'UNE FILLE. Tournee de trois quarts a droite, elle regarde le spectateur. Un large chapeau de paille a hauts bords est pose sur ses longs cheveux retombant sur les epaules. La robe jaune tres simple ornee d'une chaine de petites feurs est d'une touche large et sure.",52,93.6,False,title_direct,DIRCK BLEKER,,,,
+BO0624_65733,679490,4,4,"PIETER VAN DEN BOS (attribue a). INTERIEUR RUSTIQUE. Les murs denudes d'une cuisine servent de cadre a toute une variete d'unstensiles de cuisine eparpilles au premier plan, sur le sol et sur une espece de table, a droite, contre la muraille: chaudrons de cuivre,assiettes d'tain,une lanterne,un seau,quelques pots de terre,etc.Derriere, une femme debout, bonnet et fichu blancs, tient son tablier releve et regarde vers la droite.",64,93.8,False,title_direct,PIETER VAN DEN BOS,,ARREDAMENTI,,
+BO0624_65733,679491,5,5,"ESAIAS BOURSSE. INTERIEUR HOLLANDAIS. Une femme assise et une fllette debout animent une piece spacieuse a trois fenetres, aux poutres brunes, au plancher de bois brun et de dalles rouges dans le fond, jonche dustensiles de menage: chaufferette, panier renverse, seau de bois, avec une sorte de table-chaise.",78,62.1,False,title_direct,ESAIAS BOURSSE,,ARREDAMENTI,,
+BO0624_65733,679492,6,6,RICHARD BRAKENBURGH. FETE GALANTE DANS UN PARC. Signe a droite en bas: R. BRAKENBURGH 1677.,103,54.4,False,title_direct,RICHARD BRAKENBURGH,,,,Sec. XVII
+BO0624_65733,679493,7,7,"LEONARD BRAMER. SCENE BIBLIQUE. Selon la communication bienveillante du Dr H. Wichmann,biographe de Bramer, ce tableau representerait: Herode interrogeant les scribes sur la naissance du Christ.",111,91.3,False,title_direct,LEONARD BRAMER,,,,
+BO0624_65733,679494,8,8,"QUIRINGH GERRITSZ. BREKELENKAM. LES MANGEURS DE MOULES. Provient de M. F. Kleinberger, a Paris.",138,56.9,False,title_direct,QUIRINGH GERRITSZ. BREKELENKAM,,,,
+BO0624_65733,679495,9,9,"QUIRINGH GERRITSZ. BREKELENKAM. LE MAITRE D'ECOLE AMBULANT. Le soleil penetrant en plein par la porte ouverte,a gauche, eclaire quatre personnages dans noir, chapeau gris a larges bords sur des cheveux blancs,il tient un livre ouvert et apprend a lire a une illette blonde debout devant luiieds nus,casaque grisbrunjupe vermillon,tablier gris-clair.",144,64.1,False,title_direct,QUIRINGH GERRITSZ. BREKELENKAM,,,,
+BO0624_65733,679496,10,10,Q. BREKELENKAM. LA LECON D'ECRITURE. Signe en bas a droite sur la chaufferette: Q.B.,151,72.6,False,title_direct,Q.BREKELENKAM,,,,
+BO0624_65733,679497,11,11,"Q. BREKELENKAM. LA MARCHANDE DE POISSONS. Devant un batiment haut et sombre, l'éventaire de la poissonniere, surmonte d’une toile brun-fonce a laquelle pend une balance, est charge de merlans, de plies, de tranches de saumon;",180,47.1,False,title_direct,Q.BREKELENKAM,,,,
+BO0624_65733,679498,12,12,KAREL BREYDEL. LA DEFENSE D'UN CONVOI. Signe en bas a droite: Q. B. 1663. A l'envers un cachet. Provient de la collection Philips (Maastricht).,184,65.7,False,title_direct,KAREL BREYDEL,,,,Sec. XVII
+BO0624_65733,679499,13,13,"KAREL BREYDEL. L'ATTAQUE D'UN VILLAGE. Sous un vaste ciel bleu a legers nuages blancs, un violent choc de cavalerie, s'etendant depuis les collines du premier plan jusqu'a celles qui ondulent a l'horizon, borde d'arbres avec un moulin a vent; elles abritent tout au loin un petit village, objet de l'attaque. Provient de la collection San Giorgi a Rome.",206,61.8,False,title_direct,KAREL BREYDEL,,,,
+BO0624_65733,679500,14,14,"ADRIAEN BROUWER. L'ENFILEUR D'AIGUILLES. En buste, de trois quarts a droite: tete brunie et grossiere sous le large feutre brun fonce qui ne decouvre qu'un ceil noir et pergant dont toute l'attention est concentree sur une aiguille, qu'a la lumiere d'une chandelle placee a droite sur une pierre, il essaye d'enfler a laide de ses mains energiquement enlevees.",221,69.5,False,title_direct,ADRIAEN BROUWER,,,,
+BO0624_65733,679501,15,15,PIETER BRUEGHEL (le jeune). LES PATINEURS. Signe en bas a gauche: P. BREUGHEL. Provient de la collection du peintre Den Duyts.,249,79.2,False,title_direct,PIETER BRUEGHEL,,,,
+BO0624_65733,679502,16,16,"CORNELIS JANSSEN VAN CEULEN. PORTRAIT D'UN HOMME AGE. Signe a droite: Aeta 54, A° D° 1652 COR: JAN FECIT. Pendant du numero suivant.",262,53.6,False,title_direct,CORNELIS JANSSEN VAN CEULEN,,,,Sec. XVII
+BO0624_65733,679503,17,17,"CORNELIS JANSSEN VAN CEULEN. PORTRAIT D'UNE FEMME AGEE. Signe a gauche en lettres bleues: Aete 56, A° 1652. Pendant du numero precedent.",274,53.4,False,title_direct,CORNELIS JANSSEN VAN CEULEN,,,,Sec. XVII
+BO0624_65733,679504,18,18,ANTHONY JANSZ. VAN DER CROOS. VUE DE LA HAYE. Signe en bas a gauche: A v D Croos F 1649. Provient de la coliection J. Stevens.,292,50.3,False,title_direct,ANTHONY JANSZ. VAN DER CROOS,,,,Sec. XVII
+BO0624_65733,679505,19,19,ANTHONY JANSZ. VAN DER CROOS. PAYSAGE D'AUTOMNE. Signe sur une planche au milieu en bas: N. Croos 1659. Provient de la collection Deemes.,309,56.4,False,title_direct,ANTHONY JANSZ. VAN DER CROOS,,,,Sec. XVII
+BO0624_65733,679506,20,20,"REMBRANDT. A River Scene, with figures in a storm. Signed, and dated 1651. Notre tableau y est cite sous l'oeuvre de Rembrandt d'apres le catalogue de la vente J. W. Marschall, London. 1881.",342,76.1,False,title_direct,REMBRANDT,,,,Sec. XVII
+BO0624_65733,679507,21,21,"AELBERT CUYP. PORTRAIT D'HOMME. Signe a droite a la hauteur de 1'epaule: AETATIS. 75, 1652. A. Cuyp. Collection Schwarzburg-Rudolstadt.",352,66.0,False,title_direct,AELBERT CUYP,,,,Sec. XVII
+BO0624_65733,679508,22,22,AELBERT CUYP (attribue a). PORTRAIT D'UNE FILLETTE. Acquis de M.F. Kleinberger a Paris.,369,57.9,False,title_direct,AELBERT CUYP,,,,
+BO0624_65733,679509,23,23,"BENJAMIN CUYP. CORPS DE GARDE. Dans un interieur en desordre une douzaine de soldats, plus ou moins debrailles.",375,37.8,False,title_direct,BENJAMIN CUYP,,ARREDAMENTI,,
+BO0624_65733,679510,24,24,BENJAMIN CUYP. BIVAC DE SOLDATS. Signe en bas a gauche: Cuyp.,387,62.7,False,title_direct,BENJAMIN CUYP,,,,
+BO0624_65733,679511,25,25,"LEONARD DE FRANCE. INTERIEUR D'UNE PRISON SOUS LA REVOLUTION. Sur la pierre d'evier a droite, la signature: L. DE FRANCE DE LIEGE. Pendant du numero suivant.",404,45.9,False,title_direct,LEONARD DE FRANCE,,ARREDAMENTI,,
+BO0624_65733,679512,26,26,LEONARD DE FRANCE.LES PRISON ERS AU TEMPLE. Sur la derniere marche de l'escalier la signature: L. DEFRANCE DE LIEGE. Pendant du precedent.,408,55.1,False,title_direct,LEONARD DE FRANCE,,,,
+BO0624_65733,679513,27,27,"JOOST CORNELISZ DROOCHSLOOT (maniere de). LE MENDIANT. Au premier plan, occupant presque toute la hauteur du tableau,un mendiant debout,retenant de sa main droite un pan de son manteau d'un violet brun;",431,57.9,False,title_direct,JOOST CORNELISZ DROOCHSLOOT,,,,
+BO0624_65733,679514,28,28,JACOB A. DUCKLE. FUMEUR. Provient de la collection du Professeur Schall a Baden-Baden.,449,84.5,False,title_direct,JACOB A.DUCK,,,,
+BO0624_65733,679515,29,29,ANTHONIE VAN DIJCK. L'APOTRE SAINT JEAN. Euvre de la jeunesse du maitre. Attribution de feu M. Max Roose,451,47.4,False,title_direct,ANTHONIE VAN DIJCK,,,,
+BO0624_65733,679516,30,30,ANTHONIE VAN DIJCK. TETE D'APOTRE. Provient de la collection Porges a Paris.,453,39.6,False,title_direct,ANTHONIE VAN DIJCK,,,,
+BO0624_65733,679517,31,31,"ANTHONIE VAN DIJCK. PORTRAIT D'HOMME. Une grande distinction, melee de melancolie, emane de ce personnage, vu jusqu'aux genoux, assis: presque de face, dans un fauteuil en bois brun.",461,44.4,False,title_direct,ANTHONIE VAN DIJCK,,OGGETTI IN LEGNO,,
+BO0624_65733,679518,32,32,ANTHONIE VAN DIJCK. LE CRUCIFIEMENT DE SAINT PIERRE.,470,73.4,False,title_direct,ANTHONIE VAN DIJCK,,,,
+BO0624_65733,679519,33,33,ECOLE FLAMANDE DU XVIIIme SIECLE. INTERIEUR DE CUISINE,511,75.3,False,title_direct,,ECOLE FLAMANDE DU XVIIIme SIECLE,ARREDAMENTI,,Sec. XVIII
+BO0624_65733,679520,34,33,INTERIEUR DE CUISINE. Collection J. J. Chapuis.,517,67.7,False,none,,,ARREDAMENTI,COLLEZIONE WALTER RICHMOND; COLLEZIONE PATRICK KIRK,
+BO0624_65733,679521,35,34,"ECOLE HOLLANDAISE ENVIRON 1635. RONDE D'ANGES. Un ciel menacant, ravage de nuages sombres, des rochers arides, le squelette d'un arbre a droite, forment le cadre d'un charmant groupe de six petits cherubins dansant dans un rayon de lumiere qui caresse leur chair rose et potelee, leur chevelure blonde et soyeuse.",525,92.0,False,title_direct,,ECOLE HOLLANDAISE ENVIRON 1635,,,Sec. XVII
+BO0624_65733,679522,36,35,"ECOLE FRANCAISE ENVIRON 1635. LE CONCERT. Assises autour d'une table ronde, au centre de la composition, cinq personnages elegants aux forts beaux costumes, font de la musique dans une vaste piece a haute cheminee sculptee et voit deux tableaux; celui a droite represente le sacrifice d'Abraham, celui a gauche un buste de femme.",539,93.4,False,title_direct,,ECOLE FRANCAISE ENVIRON 1635,,,Sec. XVII
+BO0624_65733,679523,37,36,"JACOB E. ESSELENS. SUR LA PLAGE HOLLANDAISE. Signe en bas a droite sur un morceau de bois: J. E. ESSELENS. Provient de la Galerie San Giorgi, Rome.",572,58.5,False,title_direct,JACOB E.ESSELENS,,OGGETTI IN LEGNO,,
+BO0624_65733,679524,38,37,"PEETER FRANCHOIS. PORTRAIT D'HOMME. Un personage, represente en buste, de trois-quarts a droite, regarde le spectateur de ses yeux gris fonce, son abondante chevelure chatain se detache a peine sur le fond brun uni et retombe sur un grand col de toile blanche empesee comme la manchette.",584,56.2,False,title_direct,PEETER FRANCHOIS,,,,
+BO0624_65733,679525,39,38,BARENT GAEL. LE MARCHE AUX VOLAILLES. Signe sur le mur de la maison a droite: B. GAEL,609,71.4,False,title_direct,BARENT GAEL,,,,
+BO0624_65733,679526,40,39,BARENT GAEL. LEMARCHE AUX PORCS. Signe en bas a droite: B. GAEL. Pendant du precedent.,615,76.0,False,title_direct,BARENT GAEL,,,,
+BO0624_65733,679527,41,40,"JAN VAN GOYEN. PLAGE DE SCHEVENINGUE. Signe en bas a gauche, au-dessous des hommes assis: V. GOVEN 1642. Provient du Midi de la France: acquis de M. Clarembaux.",633,59.4,False,title_direct,JAN VAN GOYEN,,,,Sec. XVII
+BO0624_65733,679528,42,41,JAN VAN GOYEN. PAYSAGE. Signe: V G 1637.,650,56.0,False,title_direct,JAN VAN GOYEN,,,,Sec. XVII
+BO0624_65733,679529,43,42,JAN VAN GOYEN. LA VIEILLE TOUR. Signe a gauche sur le bateau: V G 1640.,658,71.2,False,title_direct,JAN VAN GOYEN,,,,Sec. XVII
+BO0624_65733,679530,44,43,JAN VAN GOYEN. PETIT PAYSAGE. Signe au milieu du premier plan: V. G. 1642.,668,74.1,False,title_direct,JAN VAN GOYEN,,,,Sec. XVII
+BO0624_65733,679531,45,44,"JAN VAN GOYEN. LE CHATEAU AU BORD DE L'EAU. Signe en bas a gauche: V. G. 1651. Provient de MM. Le Roy freres, a Bruxelles.",687,52.3,False,title_direct,JAN VAN GOYEN,,,,Sec. XVII
+BO0624_65733,679532,46,45,JAN VAN GOYEN. LA BISE SURLA MERWEDE. Signe sur la barque: V. G. 1647.,699,60.9,False,title_direct,JAN VAN GOYEN,,,,Sec. XVII
+BO0624_65733,679533,47,46,"JAN VAN GOYEN. SUR LA GLACE EN HOLLANDE. Pas signe, mais tableau caracteristique du maitre, peint vers 1635 a 1640.",717,78.5,False,title_direct,JAN VAN GOYEN,,,,Sec. XVII
+BO0624_65733,679534,48,47,"ABEL GRIMMER. PAYSAGE D'HIVER AVEC SCENES BIBLIQUES. Signe en bas a droite: ABEL GRIMMER FECIT, 1604.",738,63.8,False,title_direct,ABEL GRIMMER,,,,Sec. XVII
+BO0624_65733,679535,49,48,"FRANS HALS. FEMME ASSISE. Provient de MM. Le Roy freres, a Bruxelles. Bode l'a certifie etre un tableau caracteristique de Frans Hals.",762,59.4,False,title_direct,FRANS HALS,,,,
+BO0624_65733,679536,50,49,HARMEN HALS (attribuea). LE MANGEUR DE BOUILLIE. Provient de la Collection van Beeresteyn.,775,64.0,False,title_direct,HARMEN HALS,,,,
+BO0624_65733,679537,51,50,MATTHEUS VAN HELMONT. LA TABAGIE. Signe sur le bloc de bois: M. VAN HELMONT. A l'envers du tableau on lit: Duc de Valentinois 1726.,793,59.1,False,title_direct,MATTHEUSVAN HELMONT,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_65733,679538,52,51,PIETER JACOB HOREMANS. L'ECOLE. Signe en bas a droite: P. HOREMANS 1757.,806,71.2,False,title_direct,PIETER JACOB HOREMANS,,,,Sec. XVIII
+BO0624_65733,679539,53,52,"CORNELIS HUYSMANS DE MALINES. PAYSAGE MONTAGNEUX. Provient de la collection de Cannart d'Hamale, de Malines.",824,70.0,False,title_direct,CORNELIS HUYSMANS DE MALINES,,,,
+BO0624_65733,679540,54,53,"JACQUES JORDAENS. LES ATYRE ET LE PAYSAN. Provient de MM. Le Roy freres, a Bruxelles. Exposition J. Jordaens, Anvers, 1905, n°56.",841,78.8,False,title_direct,JACQUES JORDAENS,,,,Sec. XX
+BO0624_65733,679541,55,54,"JACQUES JORDAENS. SAINT'YVES, PATRON DES AVOCATS. Saint-Yves se tient debout au centre de la composition, vu de troisquarts a gauche, enveloppe femme en bleu clair,enfants, venant de la gauche, suppliant a genoux, mains jointes.",857,63.4,False,title_direct,JACQUES JORDAENS,,,,
+BO0624_65733,679542,56,55,JACQUES JORDAENS (attribue a). FEMME EXAMINANT UNE PIECEDE MONNAIE. Attribution du baron Janssen.,866,55.1,False,title_direct,JACQUES JORDAENS,,,,
+BO0624_65733,679543,57,56,WILLEM KALF (attribue a). LA SIESTE. Achete a M. F. Kleinberger a Paris.,882,66.0,False,title_direct,WILLEM KALF,,,,
+BO0624_65733,679544,58,57,JAN VAN KESSEL. NATURE MORTE DANS UN PAYSAGE. Signe a gauche en bas: J. V. KESSEL. Collection Ruelens.,896,69.9,False,title_direct,JAN VAN KESSEL,,,,
+BO0624_65733,679545,59,58,THOMAS DE KEYSER. PORTRAIT DE FEMME. Provient de la collection Hauptmann a Paris.,913,71.1,False,title_direct,THOMAS DE KEYSER,,,,
+BO0624_65733,679546,60,59,"THOMAS DE KEYSER (maniere de). PORTRAIT D'UNE JEUNE FILLE. Achete chez M. F. Kleinberger, a Paris.",927,56.0,False,title_direct,THOMAS DE KEYSER,,,,
+BO0624_65733,679547,61,60,ISAAC JANSZ.KOEDIJCK. SCENE D'INTERIEUR. Date sur la carte geographique: 1648.,942,64.2,False,title_direct,ISAAC JANSZ.KOEDIJCK,,ARREDAMENTI,,Sec. XVII
+BO0624_65733,679548,62,61,PIETER LASTMAN. L'ERMITE. Signe en bas a gauche sous le pied droit de l'ermite: P. L. 1611.,964,83.6,False,title_direct,PIETERLASTMAN,,,,Sec. XVII
+BO0624_65733,679549,63,62,NICOLAES MAES. PORTRAIT D'UNE DAME DE QUALITE. Provient de la collection Serraris.,981,60.2,False,title_direct,NICOLAES MAES,,,,
+BO0624_65733,679550,64,63,NICOLAES MAES. PORTRAIT D'HOMME. Signe en bas vers la droite: N. MAES. Achete chez M. F. Kleinberger a Paris.,995,51.5,False,title_direct,NICOLAES MAES,,,,
+BO0624_65733,679551,65,64,"NICOLAES MAES. PORTRAIT DU PEINTRE LUI MEME. Vente Cavens, Bruxelles.",1005,57.4,False,title_direct,NICOLAES MAES,,,,
+BO0624_65733,679552,66,65,NICOLAES MAES. VIEILLE FEMME ECRIVANT. Signe au milieu a droite sur une liasse de papiers: N Maes A 1650. Achete chez M. F. Kleinberger a Paris.,1026,83.5,False,title_direct,NICOLAES MAES,,,,Sec. XVII
+BO0624_65733,679553,67,66,MAITRE FLAMAND DU XVIIe SIECLE. PORTRAIT D'UNE JEUNE DAME. A l'envers du tableau on lit en lettres modernes: Henriette de Lorraine; v. d. Helst. Euvre flamande dans le genre de Gonzales Coques.,1036,81.8,False,title_direct,VAN DER HELST BARTHOLOMAEUS,MAITRE FLAMAND DU XVIIESIECLE,,,Sec. XVII
+BO0624_65733,679554,68,68,"MAITRE FRANCAIS, DU XVIe SIECLE. PORTRAIT DE JACOBUS SCHARON.",1040,68.2,False,title_direct,,"MAITRE FRANCAIS,DU XVIE SIECLE",,,Sec. XVI
+BO0624_65733,679555,69,69,"MAITRE INCONNU (ECOLE HOLLANDAISE,VERS 1660). SCENE DE FAMILLE. Par une large baie a gauche, la lumiere qui éclaire une cave aux hautes voutes de pierre, soutenues s ca et la par de fortes poutres, met des accents clairs sur le groupe au milieu du premier plan:",1058,59.4,False,title_direct,,"ECOLE HOLLANDAISE,VERS 1660",,,Sec. XVII
+BO0624_65733,679556,70,70,"MAITRE INCONNU (ECOLE HOLLANDAISE,VERS 1650). LA CHAUMIERE. Provient de la collection de feu M. Schlie, Directeur du Musee de Schwerin.",1081,72.0,False,title_direct,,"ECOLE HOLLANDAISE,VERS 1650",,,Sec. XVII
+BO0624_65733,679557,71,71,"MAITRE HOLLANDAIS INCONNU. VIEILLE FEMME ENPRIERE. Une vieille femme, en buste, vue de trois-quarts a gauche, le visage en profil, la tete recouverte d'un simple bonnet blanc, se detache en vive lumiere sur un fond uni brun fonce.",1097,56.9,False,title_direct,LE BRUN CHARLES,MAITRE HOLLANDAIS INCONNU,,,
+BO0624_65733,679558,72,72-73,"PIETER MEERT. PORTRAIT D'UN HOMME AGE ET DE SA FEMME. Ces tableaux de Pieter Meert ont éte legues par feu le baron Janssen, nous les citons puisqu'ils sont decrits dans le catalogue du docteur Martin, de 1923.",1115,85.4,False,title_direct,PIETER MEERT,,,,Sec. XX
+BO0624_65733,679559,73,74,JAN MIENSE MOLENAER. LA FAMILLE FRISONNE. Signe au haut de la carte: MOLENAER 1636. Collection prince de Schwarzburg-Rudolstadt.,1132,51.8,False,title_direct,JAN MIENSE MOLENAER,,,,Sec. XVII
+BO0624_65733,679560,74,75,"THEOBALD MICHAU. AL'EMBOUCHURE DU FLEUVE. Que de mouvements, de couleur, de scenes diverses dans ce petit tableau, representant au premier plan un marche aux poissons a l'embouchure d'un feuve que lon voit couler paisiblement vers une mer bleue au centre du tableau, en passant pres de ruines roses et jaunes, dans une atmosphere bleuatre.",1144,57.9,False,title_direct,THEOBALD MICHAU,,OGGETTI VARI,,
+BO0624_65733,679561,75,76,PIETER DE MOLIJN. PAYSAGE DE DUNES. Provient de M. Louvois.,1169,55.3,False,title_direct,PIETER DE MOLIJN,,,,
+BO0624_65733,679562,76,77,JOOS DE MOMPER. PAYSAGE D'ETE. Les fgures sont attribuees a Jan Brueghel. Provient de la collection de Villermont. Pendant du numero suivant.,1183,64.7,False,title_direct,JOOS DE MOMPER,,,,
+BO0624_65733,679563,77,78,JOOS DE MOMPER. LE VIEUX CHATEAU. Les figures sont attribuees a Jan Brueghel. Provient de la collection de Villermont. Pendant du numero precedent.,1194,87.3,False,title_direct,JOOS DE MOMPER,,,,
+BO0624_65733,679564,78,79,FRANS DE MOMPER. PAYSAGE MONTAGNEUX. Signe au milieu du premier plan: F. D. M.,1206,67.9,False,title_direct,FRANS DEMOMPER,,,,
+BO0624_65733,679565,79,80,AERT VAN DER NEER. LE VER DE LUNE SUR L'EAU. Signe en bas a droite: A.v. D. N. 1646. Achete chez M. F. Kleinberger a Paris.,1224,76.5,False,title_direct,AERT VAN DER NEER,,,,Sec. XVII
+BO0624_65733,679566,80,81,ADRIAEN VAN NIEULANDT. LE BLANCHIMENT DE LA TOILE PRES DE HAARLEM. Pres d’une faque d’eau des femmes sont occupees a laver de longues pieces de toile dans des cuves.,1239,45.7,False,title_direct,ADRIAEN VAN NIEULANDT,,,,
+BO0624_65733,679567,81,81-a,ADRIAEN VAN NIEULANDT. TOBIE ETL'ANGE. Signe: A.V. NIEULANDT F.,1247,53.2,False,title_direct,ADRIAEN VAN NIEULANDT,,,,
+BO0624_65733,679568,82,82,"JASPER JACOB VAN OPSTAL. VERTUMNE ET POMONE. Provient de M. Einstein, Munich.",1269,57.4,False,title_direct,JASPER JACOB VAN OPSTAL,,,,
+BO0624_65733,679569,83,83,ADRIAEN VAN OSTADE. DANS LA FERME. Signe en bas a gauche: A.V. OSTADE FECIT. Achete chez M. Ch. Sedelmeyer a Paris.,1284,52.4,False,title_direct,ADRIAEN VAN OSTADE,,,,
+BO0624_65733,679570,84,84,"ADRIAEN VAN OSTADE. LE JOYEUX TRIO. Signe au milieu a droite, sur une table: A.V. OSTADE, 16.. Provient de la collection Chauchard.",1304,83.8,False,title_direct,ADRIAEN VAN OSTADE,,,,
+BO0624_65733,679571,85,85,"ADRIAEN VAN OSTADE. LE FUMEUR. Signe au milieu a droite: A.v. OSTADE,1637. Provient de la collection du baron de Lansberg.",1317,85.7,False,title_direct,ADRIAEN VAN OSTADE,,,,Sec. XVII
+BO0624_65733,679572,86,86,"ADRIAEN VAN OSTADE. LES FUMEURS. Signe sur la cheminee: A.v. OSTADE, 1645. Provient de la collection Laurent Richard.",1335,54.3,False,title_direct,ADRIAEN VAN OSTADE,,,,Sec. XVII
+BO0624_65733,679573,87,87,"ISAACK VAN OSTADE. INTERIEUR DE FERME. Un chaud rayon de lumiere, penetrant par la porte ouverte,a gauche, eclaire linterieur d'une ferme, faisant ressortir les poutres de bois, les brins de paille, les divers ustensiles repandus sur le sol de terre battue;",1345,59.4,False,title_direct,ISAACK VAN OSTADE,,ARREDAMENTI,,
+BO0624_65733,679574,88,88,ANTHONIE PALAMEDES. PORTRAIT D'UNE JEUNE FEMME. Signe a gauche: A. PALAMEDES pinxit A° 1644. Provient de MM. Le Roy freres a Bruxelles.,1372,47.9,False,title_direct,ANTHONIE PALAMEDES,,,,Sec. XVII
+BO0624_65733,679575,89,89,ANTHONIE PALAMEDES. LE PILLAGE D'UNE FERME. Provient de la collection de Madame Louis Stern a Paris. Euvre caracteristique de la deuxieme periode du maitre (environ 1640-1645).,1384,78.6,False,title_direct,ANTHONIE PALAMEDES,,,,Sec. XVII
+BO0624_65733,679576,90,90,ABRAHAM DE PAPE. LE FUMEUR. Provient de la collection de Mercy-Argenteau.,1399,71.8,False,positional,ABRAHAMDEPAPE,,,,
+BO0624_65733,679577,91,91,EGBERT VAN DER POEL. PAYSAGE D'HIVER. Signe en bas a gauche: E VAN DER POEL,1415,66.7,False,title_direct,EGBERT VAN DER POEL,,,,
+BO0624_65733,679578,92,92,WILLEM DE POORTER. L'ADORATION DES BERGERS. Signe sur le tronc d'arbre: W D P. ## 94,1429,58.7,False,title_direct,WILLEM DE POORTER,,,,
+BO0624_65733,679579,93,93,"HENDRICK POT. LA RICHE HERITIERE. Vendu a Anvers en 1806 avec le cabinet de Mme Van Velsen, n°13 du catalogue, comme l'euvre de Jean le Duc.",1450,42.6,False,title_direct,HENDRICK POT,,,,Sec. XIX
+BO0624_65733,679580,94,94,REMBRANDT. TETE DE VIEILLARD (GRISAILLE). Collection anonyme a Paris en 1900.—Achete chez M F. Kleinberger a Paris.,1464,75.3,False,title_direct,REMBRANDT,,,,Sec. XX
+BO0624_65733,679581,95,95,"SIR JOSHUA REYNOLDS. PORTRAIT DE L'ARTISTE. En buste et de profil a droite, dans un cadre ovale. Il porte un large vetement rouge, ouvert sur la cravate et le jabot blancs et dont un pan est ramene sur son bras droit.",1483,58.8,False,title_direct,SIR JOSHUA REYNOLDS,,,,
+BO0624_65733,679582,96,96,PETRUS PAULUS RUBENS. PORTRAIT D'UNE FEMME AGEE. En haut a droite pres de la fraise l'inscription: Aete sve 64 van den 29 Decem. 1631.,1499,76.6,False,title_direct,PETRUS PAULUS RUBENS,Scuola di Rubens,,,Sec. XVII
+BO0624_65733,679583,97,97,"PETRUS PAULUS RUBENS. LE TOURNOI. Au milieu d'un paysage accidente, embrase par les reflets du soleil couchant, six cavaliers,au et les machicoulis sont domines par la haute silhouette d'une tour.",1514,90.5,False,title_direct,PETRUS PAULUS RUBENS,Scuola di Rubens,,,
+BO0624_65733,679584,98,98,"PETRUS PAULUS RUBENS. PORTRAIT D'HOMME. Derriere,une tres ancienne inscription ,von Rubens”. Provient de la collection du Prince de Schwarzburg-Rudolstadt.",1542,58.1,False,title_direct,PETRUS PAULUS RUBENS,Scuola di Rubens,,,
+BO0624_65733,679585,99,99,PETRUS PAULUS RUBENS (ecole de). PORTRAIT D'UN SEIGNEUR. Provient de la collection du comte de Mouturac a Amiens.,1559,43.8,False,title_direct,PETRUS PAULUS RUBENS,Scuola di Rubens,,,
+BO0624_65733,679586,100,100,JACOB RUYSDAEL. LA CLAIRIERE. Signe en bas a gauche: J. v. R. 1646.,1567,69.6,False,title_direct,JACOB RUYSDAEL,,,,Sec. XVII
+BO0624_65733,679587,101,101,JACOB RUYSDAEL. L'APPROCHE DE L'ORAGE. Signe en bas a droite des traces de la vraie signature du maitre. Provient de la collection Roussille.,1587,63.7,False,title_direct,JACOB RUYSDAEL,,,,
+BO0624_65733,679588,102,102,"JACOB SALOMONSZ. RUYSDAEL. TROUPEAU AU BORD D'UNE RIVIERE. Signe en bas a droite du monogramme et date 1665. Collection Lady O. Shaw Stewart. Vente a Paris, le 8 mai 1908. Collection M. P. M...., n 64 du catalogue.",1612,63.2,False,title_direct,JACOB SALOMONSZ. RUYSDAEL,,,COLLEZIONE M.A. KANN,Sec. XVII
+BO0624_65733,742587,103,103,SALOMON RUYSDAEL. LA RIVIERE. Signe du monogramme et portant la date de 1637.,1624,76.7,False,title_direct,SALOMON RUYSDAEL,,,,Sec. XVII
+BO0624_65733,742588,104,104,SALOMON RUYSDAEL. LES COLLINES. Signe en bas au milieu: S.V.R. Acquis de M. G. Horemans.,1638,51.4,False,title_direct,SALOMON RUYSDAEL,,,,
+BO0624_65733,742589,105,105,SALOMON RUYSDAEL. VUE SUR ARNHEM. Signe a gauche sur la berge et date 1643.,1653,71.4,False,title_direct,SALOMON RUYSDAEL,,,,Sec. XVII
+BO0624_65733,742590,106,106,SALOMON RUYSDAEL. LA FERME ET LES POURCEAUX. Signe au milieu du premier plan: S.v. Rvyesdael 1629,1665,69.9,False,title_direct,SALOMON RUYSDAEL,,,,Sec. XVII
+BO0624_65733,742591,107,107,"SALOMON RUYSDAEL. LE BAC. Un canal aux eaux tranquilles occupe tout le devant de la composition et se perd a droite a l'horizon, sur lequel se detachent delicatement les voiles des barques contre un ciel uniforme;",1671,43.2,False,title_direct,SALOMON RUYSDAEL,,,,
+BO0624_65733,742592,108,108,"SALOMON RUYSDAEL. SUR LA GLACE. Signe en bas a gauche, sur un morceau de bois:v. RuysDAEL 1627. Achete chez M. F. Kleinberger a Paris.",1690,86.5,False,title_direct,SALOMON RUYSDAEL,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_65733,742593,109,109,"SALOMON RUYSDAEL. BARQUE SUR UNE RIVIERE. Collection Rothan, vendue a Paris le 29-31 Mai 1890.",1702,70.0,False,title_direct,SALOMON RUYSDAEL,,,,Sec. XIX
+BO0624_65733,742594,110,110,"DAVID RIJCKAERT, III. LE VIEILLARD AMOUREUX. Dans une chambre un homme age, tout chauve, ceint dun rude tablier de cuir, fait la cour a une jeune femme, assise a cote de lui, un verre dans la main droite.",1712,43.3,False,title_direct,"DAVID RIJCKAERT,III",,,,
+BO0624_65733,742595,111,111,"HERCULES SEGHERS (maniere de). PAYSAGE ITALIEN. Beau paysage representant un feuve venant du deuxieme plan a droite,contournant vaguement des rives montagneuses, pour se perdre dans un horizon brumeux et grisatre, au dernier plan.",1714,44.6,False,title_direct,HERCULES SEGHERS,,,,
+BO0624_65733,742596,112,112,CORNELIS SIMONSZ.VAN DER SCHALCKEN. PAYSAGE. Signe en bas a droite et date1664.,1737,61.8,False,title_direct,CORNELIS SIMONSZ.VAN DER SCHALCKEN,,,,
+BO0624_65733,742597,113,113,JAN STEEN. L'ARRACHEUR DE DENTS. Signe en bas a gauche. Provient de la collection A. Schloss a Paris.,1762,61.9,False,title_direct,JAN STEEN,,,COLLEZIONE BUCCLEUCH,
+BO0624_65733,742598,114,114,"JAN STEEN. AU DEVANT DE LA FIANCEE. Une foule de femmes venant de droite,accompagne la fiancee du village quembrasse le fiance venant de gauche, avec un autre personnage qui souleve son chapeau pour saluer la fiancee, en descendant les marches d'une auberge.",1770,78.2,False,title_direct,JAN STEEN,,,,
+BO0624_65733,742599,115,115,"DAVID TENIERS, LE JEUNE. L'INTENDANT. Provient de la collection Rothan, vendue a Paris, les 29-31 mai 1890, n°110 du catalogue.",1795,66.1,False,title_direct,"DAVID TENIERS,LE JEUNE",,,,Sec. XIX
+BO0624_65733,742600,116,116,"DAVID TENIERS, LE JEUNE. PETIT POR TDE MER. Signe en bas a gauche: D. TENIERS F. Provient de la collection du comte de Villers.",1805,54.5,False,title_direct,"DAVID TENIERS,LE JEUNE",,,,
+BO0624_65733,742601,117,117,"DAVID TENIERS, LE JEUNE. LE JEU DE BOULES. Provenient de la collectione de Witte della Faille.",1819,68.6,False,title_direct,"DAVID TENIERS,LE JEUNE",,,,
+BO0624_65733,742603,118,118,"DAVID TENIERS, LE JEUNE (maniere de). LE CONCERT. Un vieillard a cheveux gris est assis devant une table recouverte d'un tapis rouge et chargee de cahiers de musique;",1836,42.0,False,title_direct,"DAVID TENIERS,LE JEUNE",,,,
+BO0624_65733,742605,119,119,PETER THIJS. PORTRAIT D'HOMME.,1840,56.4,False,title_direct,PETER THIJS,,,,
+BO0624_65733,742606,120,120,"ADRIAEN VAN DE VENNE. LADANSEDES PAYSANS. Grisaille d'un mouvement spirituel, representant les viliageois en fete, groupes autour dun mat de cocagne, feuri a son faite.",1844,40.9,False,title_direct,ADRIAENVANDE VENNE,,OGGETTI VARI,,
+BO0624_65733,742607,121,121,"LE PSEUDO VAN DE VENNE. TYPE DE FEMME. Sur un fond brun, avec des parties de vert et de gris, s'enleve la tete d'une vieille femme, second, tout blanc.",1862,47.3,False,title_direct,LE PSEUDO VAN DE VENNE,,,,
+BO0624_65733,742608,122,122,"PIETER VIELEST. PORTRAIT D'UNE VIEILLE FEMME. Exposition de portraits anciens, Bruxelles 1897. Achete chez M. F. Kleinberger, a Paris.",1879,53.5,False,title_direct,PIETER VERELST,,,,Sec. XIX
+BO0624_65733,742609,123,123,"SIMON DE VLIEGER. GROS TEMPS. Un profond ciel gris, couvert de gros nuages laissant entrevoir ci et la un coin de ciel bleu, s'étend sur les eaux a argentees d'une mer agitee, aux vagues courtes, se brisant en pointes blanches.",1889,55.5,False,title_direct,SIMON DE VLIEGER,,,,
+BO0624_65733,742610,124,124,"PIETER VERELST. PORTRAIT D'UN SEIGNEUR. Provient de la collection du comte Mniszech, vendue a Paris, le 9 avril 1902; n 182 du catalogue.",1911,81.2,False,title_direct,PIETER VERELST,,,,Sec. XX

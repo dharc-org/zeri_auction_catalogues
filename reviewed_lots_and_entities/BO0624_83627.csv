@@ -1,48 +1,73 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_83627,160474,1,8,## GUARDI,89,100.0,False,title_direct,GUARDI,Scuola di Francesco Guardi,,,
-BO0624_83627,160475,2,1712,1793.——Venise.,93,81.5,False,none,,,,,Sec. XVIII
-BO0624_83627,160476,3,1636,1695.-Utrecht.,107,82.8,False,positional,HONDEKOETER,,,,Sec. XVII
-BO0624_83627,160477,4,1682,1749.—Amsterdam.,118,84.8,False,positional,HUYSUM,,,,Sec. XVIII
-BO0624_83627,160478,5,10,## HUYSUM,133,100.0,False,title_direct,HUYSUM,,,,
-BO0624_83627,160479,6,12,## MYTENS,158,100.0,False,title_direct,MYTENS,,,,
-BO0624_83627,160480,7,1612,1671.-La Haye.,162,82.8,False,none,,,,,Sec. XVII
-BO0624_83627,160481,8,I3,## 3Paysage au soleil couchant.,177,100.0,False,positional,NEER,,,,
-BO0624_83627,160482,9,1540,"?-Forli,",188,66.7,False,positional,PALMEGIANO,,,,
-BO0624_83627,160483,10,14,La Vierge et l'Enfant.,190,93.3,False,none,,,,,
-BO0624_83627,160484,11,1446,1524.-Citta della Pieve.,201,89.8,False,positional,OPERUGIN-S,,,,Sec. XVI
-BO0624_83627,160485,12,91,## POURBUS,212,100.0,False,title_direct,POURBUS,Scuola d'Anversa,,,
-BO0624_83627,160486,13,1621,1673.-Delft.,232,80.0,False,positional,PYNACKER,,,,Sec. XVII
-BO0624_83627,160487,14,18,Portrait de jeune homme.,249,93.9,False,positional,RUBENS,,,,
-BO0624_83627,160488,15,1625,168a?.-Harlem.,268,81.5,False,positional,RUYSDAEL,,,,
-BO0624_83627,160489,16,20,Paysage.,270,82.4,False,none,,,,,
-BO0624_83627,160490,17,22,## SASSO-FERRATO,283,100.0,False,title_direct,SASSO-FERRATO,,,,
-BO0624_83627,160491,18,1579,1657.-Anvers.,299,81.5,False,positional,SNYDERS,,,,Sec. XVII
-BO0624_83627,160492,19,24,La Sortie du cabaret.,333,93.0,False,positional,STEEN,,,,
-BO0624_83627,160493,20,25,Les Danseurs.,344,88.9,False,positional,TENIERS,,,,
-BO0624_83627,160494,21,I,"l est cite dans le catalogue raisonne de Smith, vol. III, p. 403, n° 536, et dans lou- vrage du Dr Waagen.",352,99.5,False,none,,,,,
-BO0624_83627,160495,22,I,"l a éte expose a l'Institution britannique, en 1829.",354,99.0,False,none,,,,,Sec. XIX
-BO0624_83627,160496,23,26,Combat naval.,363,88.9,False,positional,VELDE,,,,
-BO0624_83627,160497,24,1586,1644.-Delft.,376,80.0,False,positional,VLIET,,,,Sec. XVII
-BO0624_83627,160498,25,I,"l est de grandeur naturelle, assis dans un fauteuil,vu jusquaux genoux,les mains posees sur les bras du fauteuil; coiffe d'un bonnet noir, moustaches, barbe blanche taillee en pointe, ve- tement noir double de fourrures.",380,99.8,False,none,,,SCOMPARTI,,
-BO0624_83627,160499,26,1620,1668.-Harlem.,391,81.5,False,positional,WOUWERMAN,,,,Sec. XVII
-BO0624_83627,160500,27,28,Chevaux a l'abreuvoir.,393,93.3,False,none,,,,,
-BO0624_83627,160501,28,I,l est decrit dans l'ouvrage du docteur Waagen.,407,98.9,False,none,,,,,
-BO0624_83627,160502,29,I,"la ete expose a l'Institution britannique, en 1853.",409,99.0,False,none,,,,,Sec. XIX
-BO0624_83627,160503,30,30,La Vierge et l'Enfant Jesus.,428,100.0,False,positional,CONSTANTIN,,,,
-BO0624_83627,160504,31,1862,1,448,28.6,False,positional,TENIERS DAVID IL GIOVANE,Scuola Bolognese,TABLEAUX MODERNES,,
-BO0624_83627,160505,32,33,Le Retour du marche.,455,92.7,False,positional,BRIAS,,,,
-BO0624_83627,160506,33,34,La Perruche.,463,88.0,False,positional,CELLIER,,,,
-BO0624_83627,160507,34,38,## DEVENTER,468,100.0,False,title_direct,DEVENTER,,,,
-BO0624_83627,160508,35,37,— Le Coup de canon.,480,91.4,False,positional,DEVENTER,,,,
-BO0624_83627,160509,36,I,nterieur d'ecurie.,488,97.1,False,positional,DREUX,,,,
-BO0624_83627,160510,37,44,Vue de Granville.,528,91.4,False,positional,HINTZ,,,,
-BO0624_83627,160511,38,45,Phare sur les cotes normandes.,533,95.1,False,positional,HOGUET,,,,
-BO0624_83627,160512,39,50,La Depeche.,570,87.0,False,positional,LINGEMAN,,,,
-BO0624_83627,160513,40,52,Le Partage du butin.,581,92.7,False,positional,LINGEMAN,,,,
-BO0624_83627,160514,41,54,Roses dans un vase pose sur une petite table.,592,96.7,False,positional,MAISIAT,,VASI,,
-BO0624_83627,160515,42,55,Chevaux sous bois.,600,91.9,False,positional,ORTMANS,,OGGETTI IN LEGNO,,
-BO0624_83627,160516,43,58,Plage.,611,76.9,False,none,,,,,
-BO0624_83627,160517,44,1843,## SPRINGER,617,100.0,False,title_direct,SPRINGER,,,,
-BO0624_83627,160518,45,60,"— Canal, a Amsterdam.",638,91.9,False,positional,SPRINGER,,,,
-BO0624_83627,160519,46,61,—Le Passage du Moerdyck.,644,93.6,False,positional,WALDORP,,,,
-BO0624_83627,160520,47,I,"n the collection of his grace the Duke of Devonshire, executed by Richard Earlom,in the manner and Taste of the originals.",661,99.6,False,positional,,,LIVRES,COLLEZIONE DEL DUCA DI DEVONSHIRE,
+BO0624_83627,160474,1,1,Backuysen (Ludolf) Mer houleuse.,10,58.5,False,positional,BACKUYSEN,,,,
+BO0624_83627,160475,2,2,Backuysen (Ludolf) Le naufrage.,23,56.4,False,positional,BACKUYSEN,,,,
+BO0624_83627,160476,3,3,Backuysen (Ludolf) Marine. Signé du monogramme. Collection Delafield,40,75.0,False,positional,BACKUYSEN,,,,
+BO0624_83627,160477,4,4,Backuysen (Ludolf) Le chantier d'Amsterdam,50,73.0,False,positional,BACKUYSEN,,,,
+BO0624_83627,160478,5,5,Bergen (Dirk Van) Animaux dans un paysage. Signé du monogramme,61,56.1,False,positional,BERGEN,,,,
+BO0624_83627,160479,6,6,Bordone (Paris) Portrait d'homme. Collection du Cardinal Fesch.,84,64.4,False,positional,BORDONE,,,COLLEZIONE FESCH,
+BO0624_83627,160480,7,7,"GUARDI (FRANCESCO) Monuments en ruine, au bord de la mer.",95,80.9,False,title_direct,GUARDI,,,,
+BO0624_83627,160481,8,8,HONDEKOETER (MELCHIOR) Des Canards.,103,51.2,False,title_direct,HONDEKOETER,,,,
+BO0624_83627,160482,9,9,HUYSUM (JAN VAN) Vase de fleurs. Signe en toutes lettres et date 1732. Collection Stevens.,126,59.5,False,title_direct,HUYSUM,,VASI,,Sec. XVIII
+BO0624_83627,160483,10,10,HUYSUM (JAN VAN) Vase de fleurs. Signe en toutes lettres. Collections Yates (1842) et Delessert.,141,81.9,False,title_direct,HUYSUM,,VASI,,Sec. XIX
+BO0624_83627,160484,11,11,"MUSSCHER (MICHEL VAN) (DEUX PENDANTS) Portrait de jeune femme. Assise, vue a mi-jambes. Portrait d'homme.Assis devant une table et tenant un livre.",153,58.9,False,title_direct,MUSSCHER,,,,
+BO0624_83627,160485,12,12,## MYTENS (JEAN) Portraits d'une famille hollandaise.,164,85.4,False,title_direct,MYTENS,,,,
+BO0624_83627,160486,13,13,NEER (AART VAN DER) Paysage au soleil couchant.,177,73.2,False,title_direct,NEER,,,,
+BO0624_83627,160487,14,14,"PALMEGIANO (MARCO) La Vierge et l'Enfant. Belle peinture du maitre, portant sur un cartouche la signature et la date 1515.",194,80.0,False,title_direct,PALMEGIANO,,,,Sec. XVI
+BO0624_83627,160488,15,15,"PERUGIN (PIETRO VANNUCCI, DIT LE) La Vierge et l'Enfant Jesus. Ce tableau provient de la collection Gherardi de Florence ou il fut acquis en 1836, par le prince Demidoff, et fit depuis cette epoque par- tie de la collection de San-Donato.",207,85.3,False,positional,OPERUGIN-S,,,COLLEZIONE DEMIDOFF,Sec. XIX
+BO0624_83627,160489,16,16,"POURBUS (FRANS,LE JEUNE) Portrait d'une dame hollandaise. Collection Pommersfelden. Date 1591.",218,51.7,False,title_direct,POURBUS,,,,Sec. XVI
+BO0624_83627,160490,17,17,PYNACKER (ADAM) Paysage.—Soleil couchant. Provenant de la collection Delessert.,240,65.5,False,title_direct,PYNACKER,,,,
+BO0624_83627,160491,18,18,RUBENS (PETER-PAUL) Portrait de jeune homme. Collection du duc de Morny.,249,51.1,False,title_direct,RUBENS,Scuola di Rubens,,COLLEZIONE M.A. KANN,
+BO0624_83627,160492,19,19,"RUBENS (ATTRIBUE A P.-P.) Vulcain remettant a Thetis des armes pour Achille. Esquisse pour une tapisserie, avec encadrement.",259,58.0,False,title_direct,RUBENS,Scuola di Rubens,,,
+BO0624_83627,160493,20,20,RUYSDAEL (JAKOB). Paysage. Signe du monogramme.,278,60.0,False,title_direct,RUYSDAEL,,,,
+BO0624_83627,160494,21,21,SASSO-FERRATO (GIOVANNI SALVI DA) Le Sommeil de I'Enfant Jesus.,289,61.5,False,title_direct,SASSO-FERRATO,,,,
+BO0624_83627,160495,22,22,SNYDERS (FRANCOIS) Les Lions.,301,51.4,False,title_direct,SNYDERS,,,,
+BO0624_83627,160496,23,23,"STEEN (JAN VAN) La Predication de saint Jean. Ce tableau, dans lequel Jan Hackaert a peint le paysage. Collections Rotham et du comte Robiano. Le Moise fut acquis plus tard par le prince Demidoff et se trouva compris dans la celebre vente des vingt-trois tableaux qui se fit en 1868. La predication de saint Jean ayant pris une autre direction, passa en 1840 dans la collection Malee, de Bruxelles, puis dans celle de M. Govelo, et enfin dans la collection de Thomas Emmerson.",322,57.9,False,title_direct,STEEN,,,,Sec. XIX
+BO0624_83627,160497,24,24,STEEN (JAN VAN) La Sortie du cabaret.,333,73.7,False,title_direct,STEEN,,,,
+BO0624_83627,160498,25,25,"TENIERS (DAVID, LE JEUNE) Les Danseurs. Signe en toutes lettres.
+Ce tableau provient des collections du R. Heatheote et Charles Bredel.",350,69.4,False,title_direct,TENIERS,,,COLLEZIONE AUGUSTO CACCIALUPI,
+BO0624_83627,160499,26,26,VELDE (WILLEM VAN DEN) Combat naval.,359,59.6,False,title_direct,VELDE,,,,
+BO0624_83627,160500,27,27,"VLIET (WILLEM VANDER) Portrait de Cornelius Peetersoon, bourgmestre et conseiller de la ville d'Amsterdam.",378,89.1,False,title_direct,VLIET,,,,
+BO0624_83627,160501,28,28,"WOUWERMAN (PHILIPS) Chevaux a l'abreuvoir. Signe du monogramme.
+Provenant des collections du comte Ashburnham et Charles Bredel.",405,67.4,False,title_direct,WOUWERMAN,,,,
+BO0624_83627,160502,29,29,"WOUWERMAN (PHILIPS) Halte de chasse.
+
+## CONSTANTIN
+
+(ABRAHAM) 1785.—Geneve.",424,45.8,False,title_direct,CONSTANTIN,,,,Sec. XVIII
+BO0624_83627,160503,30,30,CONSTANTIN (ABRAHAM) La Vierge et l'Enfant Jesus.,428,74.0,False,title_direct,CONSTANTIN,,,,
+BO0624_83627,160504,31,31,ECOLE FRANCAISE Portrait d''un officier superieur,438,77.1,False,title_direct,,ECOLE FRANCAISE,,,
+BO0624_83627,160505,32,32,"BELLY (LEON) Campement, aux environs du Caire.",450,81.6,False,positional,,,TABLEAUX MODERNES,,
+BO0624_83627,160506,33,33,BRIAS Le Retour du marche.,455,85.1,False,title_direct,BRIAS,,,,
+BO0624_83627,160507,34,34,CELLIER (PAUL) La Perruche.,463,63.2,False,title_direct,CELLIER,,,,
+BO0624_83627,160508,35,35,Comte (Pierre-Charles) Bohémiens faisant danser des petits cochons devant Louis XI malade (Salon 1869). Provient de la collection S. 1874.,465,28.4,False,none,,,OGGETTI VARI,COLLEZIONE M.D. SCHEVITCH,Sec. XIX
+BO0624_83627,160509,36,36,"DEVENTER (W.A.VAN) Vue du Ooster Dock, à Amsterdam.",472,75.3,False,title_direct,DEVENTER,,,,
+BO0624_83627,160510,37,37,DEVENTER (W.A.VAN) Le Coup de canon.,480,65.4,False,title_direct,DEVENTER,,,,
+BO0624_83627,160511,38,38,DREUX (ALFRED DE) Interieur d'ecurie. Vente de Lord Seymour.,490,54.5,False,title_direct,DREUX,,ARREDAMENTI,,
+BO0624_83627,160512,39,39,"DREUX-DORCI Jeune fille, en buste.",495,72.7,False,title_direct,DREUX,,,,
+BO0624_83627,160513,40,40,"DREUX-DORCI Jeune fille, en toilette de matin.",501,81.0,False,title_direct,DREUX,,OGGETTI VARI,,
+BO0624_83627,160514,41,41,GRUYTER (w.) Marine.,505,60.9,False,none,,,,,
+BO0624_83627,160515,42,42,GUDIN (THEODORE) Plage des Contrebandiers d'Ecosse.,516,78.6,False,title_direct,GUDIN,,,,
+BO0624_83627,746691,43,43,HINTZ Vue de l'ile de Wight.,522,82.4,False,title_direct,HINTZ,,,,
+BO0624_83627,746692,44,44,HINTZ Vue de Granville.,528,82.9,False,title_direct,HINTZ,,,,
+BO0624_83627,746693,45,45,HOGUET Phare sur les cotes normandes.,533,88.2,False,title_direct,HOGUET,,,,
+BO0624_83627,746694,46,46,JOHANNOT (ALFRED) L'Arrestation de Charles Ir.,541,77.1,False,title_direct,JOHANNOT,,,,
+BO0624_83627,746695,47,47,KLUYVER (P.-L.-F.) Paysage en Gueldre (Hollande).,549,76.1,False,title_direct,KLUYVER,,,,
+BO0624_83627,746696,48,48,KOEK-KOEK (H.) Mer houleuse.,556,66.7,False,title_direct,KOEK-KOEK,,,,
+BO0624_83627,746697,49,49,LAMBERT (EUGENE) La Chevriere.,564,57.1,False,title_direct,LAMBERT,,,,
+BO0624_83627,746698,50,50,LINGEMAN La Depeche.,570,68.8,False,title_direct,LINGEMAN,,,,
+BO0624_83627,746699,51,51,LINGEMAN La Partie de cartes.,575,80.9,False,title_direct,LINGEMAN,,,,
+BO0624_83627,746700,52,52,LINGEMAN Le Partage du butin.,581,80.0,False,title_direct,LINGEMAN,,,,
+BO0624_83627,746701,53,53,"MAISIAT Roses dans un vase en porcelaine du Japon; sur une table e en bois,une grappe de raisins et des peches.",587,96.2,False,title_direct,MAISIAT,,OGGETTI IN LEGNO,,
+BO0624_83627,746702,54,54,MAISIAT Roses dans un vase pose sur une petite table.,592,90.9,False,title_direct,MAISIAT,,VASI,,
+BO0624_83627,746703,55,55,ORTMANS (n.) Chevaux sous bois.,600,76.6,False,title_direct,ORTMANS,,OGGETTI IN LEGNO,,
+BO0624_83627,746704,56,56,OS (VAN) Fruits et fleurs.,608,82.1,False,none,,,,,
+BO0624_83627,746705,57,57,"Rossi Le Carnaval, à Venise.",610,42.1,False,none,,,,,
+BO0624_83627,746706,58,58,SCHELFOUT (A.) 1843 Plage.,611,46.7,False,title_direct,SCHELFOUT,,,,Sec. XIX
+BO0624_83627,746707,59,59,SPRINGER Vue de la ville de Keulenbourg.,619,83.3,False,title_direct,SPRINGER,,,,
+BO0624_83627,746708,60,60,"SPRINGER Canal, à Amsterdam.",638,73.9,False,title_direct,SPRINGER,,,,
+BO0624_83627,746710,61,61,WALDORP Le Passage du Moerdyck.,644,83.6,False,title_direct,WALDORP,,,,
+BO0624_83627,746711,62,62,"Galerie du Palais-Royal. Paris,1784. Trois volumes dores sur tranches, reliure en veau.",657,73.3,False,positional,,,LIVRES,,Sec. XVIII
+BO0624_83627,746712,63,63,"Liber veritatis; or a collection of prints, after she original desings of Claude le Lorrain. In the collection of his grace the Duke of Devonshire, executed by Richard Earlom,in the manner and Taste of the originals.",661,72.9,False,positional,"GELEE CLAUDE, LORRAIN",,LIVRES,COLLEZIONE DEL DUCA DI DEVONSHIRE,
+BO0624_83627,746713,64,64,"Recueil d'estampes gravees d'apres 64 les tableaux du cabinet de Monseigneur le duc de Choiseul. Par les soins du sieur Basan, 1771. I volume.",670,81.5,False,positional,,,STAMPE E INCISIONI,,Sec. XVIII
+BO0624_83627,746714,65,65,"Choix de gravures a l'eau-forte. D'apres les peintures originales et les marbres de la galerie de Lucien Bonaparte. 142 gravures. Londres,1812. I volume.",676,87.5,False,positional,,,STAMPE E INCISIONI,,Sec. XIX
+BO0624_83627,746715,66,66,"OEuvre de Moliere illustree par Francois Boucher. Nouvelle edition, Paris,1734, avec privilege du Roy. 6 volumes dores sur tranches, reliure en veau.",681,78.7,False,positional,BOUCHER FRANCOIS,,LIVRES,,Sec. XVIII

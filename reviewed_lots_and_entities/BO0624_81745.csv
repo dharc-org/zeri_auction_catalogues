@@ -1,255 +1,260 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_81745,167025,1,1460,1530.,12,61.5,False,positional,LUINI,Scuola Fiorentina,,,Sec. XVI
-BO0624_81745,167026,2,2,"EPISODES DE LA VIE DES SAINTS: SESIN, MARTIN ET ALEXANDRE.",21,98.2,False,none,,,,,
-BO0624_81745,167027,3,3,"LE DEPART DES TROIS SAINTS: SESIN, MARTIN ET ALEXANDRE.",33,98.1,False,none,,,,,
-BO0624_81745,167028,4,4,"LE MARTYRE DES TROIS SAINTS: SESIN, MARTIN ET ALEXANDRE.",39,98.1,False,none,,,,,
-BO0624_81745,167029,5,5,SAINTE CATHERINE MARTYRE.,46,96.0,False,none,,,,,
-BO0624_81745,167030,6,6,UNE SAINTE.,52,90.9,False,none,,,,,
-BO0624_81745,167031,7,7,SAINT ALEXANDRE.,62,93.8,False,none,,,,,
-BO0624_81745,167032,8,8,SAINT ETIENNE.,70,92.9,False,none,,,,,
-BO0624_81745,167033,9,I507,10.LE REDEMPTEUR,93,100.0,False,positional,MONTAGNA,,,,
-BO0624_81745,167034,10,11,PORTRAIT D'HOMME. 1623.,107,80.0,False,positional,MORONI,,,,Sec. XVII
-BO0624_81745,167035,11,12,LE CHRIST DEPOSE AU TOMBEAU.,120,94.7,False,positional,DAPONTE,,,,
-BO0624_81745,167036,12,13,DECAPITATION DE SAINT PAUL.,132,94.5,False,positional,,Ecole Lombarde,,,
-BO0624_81745,167037,13,14,LA VIERGE ET L'ENFANT.,138,93.3,False,none,,,,,
-BO0624_81745,167038,14,15,DEMI-FIGURE DE SAINT.,141,93.0,False,none,,,,,
-BO0624_81745,167039,15,16,SAINT JEROME ET SAINT MARTIN.,145,94.9,False,none,,,,,
-BO0624_81745,167040,16,17,LA VIERGE ET L'ENFANT.,149,93.3,False,none,,,,,
-BO0624_81745,167041,17,18,LA MADONE ET JESUS-CHRIST.,153,94.3,False,none,,,,,
-BO0624_81745,167042,18,19,PORTRAIT D'UN DUC DE MILAN.,157,94.5,False,none,,,,,
-BO0624_81745,167043,19,20,DIX DEMI-FIGURES DE SAINTS.,167,94.5,False,positional,DONATO,,,,
-BO0624_81745,167044,20,21,TETE D'uNE SaINTE peinte avec contour grave a la pointe.,177,97.3,False,positional,CIVERCHIO,,,,
-BO0624_81745,167045,21,22,UN ANGE,188,82.4,False,positional,,Ecole Florentine,,,
-BO0624_81745,167046,22,23,LA MADONE,192,85.7,False,none,,,,,
-BO0624_81745,167047,23,24,LA VIERGE ET L'ENFANT.,198,93.3,False,none,,,,,
-BO0624_81745,167048,24,25,LA MADONE,208,85.7,False,positional,,Ecole Italienne,,,
-BO0624_81745,167049,25,26,PoRTRAIT DE JEAN DI MASEO DoNATI.,214,95.5,False,none,,,,,
-BO0624_81745,167050,26,2,27.PROMETHEE,223,100.0,False,none,,,,,
-BO0624_81745,167051,27,28,LA MADELEINE.,235,88.9,False,positional,,Ecole Allemande,,,
-BO0624_81745,167052,28,29,TROIS FEMMES.,237,88.9,False,none,,,,,
-BO0624_81745,167053,29,30,PORTRAIT D'HOMME. 1641.,249,80.0,False,none,,,,,Sec. XVII
-BO0624_81745,167054,30,31,PORTRAIT.,262,84.2,False,positional,VAN-DYCK,,,,
-BO0624_81745,167055,31,32,LE PORT DE CESAREA.,274,92.3,False,positional,BREUGHEL,,,,
-BO0624_81745,167056,32,33,LE REPOS EN EGYPTE.,281,92.3,False,none,,,,,
-BO0624_81745,167057,33,34,UNE SAINTE.,287,87.0,False,none,,,,,
-BO0624_81745,167058,34,1666,- 35.LA CHASSE AU CERF.,299,100.0,False,positional,RUTHARD,,,,
-BO0624_81745,167059,35,36,LA CHASSE A LOURS.,303,91.9,False,none,,,,,
-BO0624_81745,167060,36,37,UNE BICHE,309,85.7,False,none,,,,,
-BO0624_81745,167061,37,38,PORTRAIT D'HOMME,321,91.4,False,positional,PORBUS,,,,
-BO0624_81745,167062,38,1678,40.UNE FOIRE.,338,100.0,False,positional,KAREL,,,,
-BO0624_81745,167063,39,1593,1663.,348,61.5,False,positional,SNAYERS,,,,Sec. XVII
-BO0624_81745,167064,40,41,UN COMBAT. 1642.,350,69.2,False,none,,,,,Sec. XVII
-BO0624_81745,167065,41,42,L'ADORATION DU VEAU D'OR. 1719.,361,85.7,False,positional,FRANCK,,,,Sec. XVIII
-BO0624_81745,167066,42,43,UNE HALTE DE CAVALIERS.,373,93.6,False,positional,BLOEMEN,,,,
-BO0624_81745,167067,43,44,SUJET CHAMPETRE.,383,90.9,False,positional,CUYP,,,,
-BO0624_81745,167068,44,47,PAYSAGE,388,82.4,False,none,,,,,
-BO0624_81745,167069,45,I599,- 45.PAYSAGE AVEC DES ANIMAUX.,398,100.0,False,positional,MEEL,,,,
-BO0624_81745,167070,46,1619,- 46.LE REPOS EN EGYPTE.,410,100.0,False,positional,AVONT,,,,
-BO0624_81745,167071,47,48,PAYSAGE.,419,82.4,False,positional,POLENBURG,,,,
-BO0624_81745,167072,48,49,PAYSAGE,429,82.4,False,positional,BRIL,,,,
-BO0624_81745,167073,49,1687,- SO. PAYSAGE,441,100.0,False,positional,BOUT,,,,
-BO0624_81745,167074,50,1556,1626.,453,61.5,False,positional,BRIL,,,,Sec. XVII
-BO0624_81745,167075,51,1,PAYSAGE.,454,87.5,False,none,,,,,
-BO0624_81745,167076,52,1548,1606.,474,61.5,False,positional,MANDER,,,,Sec. XVII
-BO0624_81745,167077,53,53,LE MASSACRE DES INNOCENTS. 1733.,476,86.2,False,none,,,,,Sec. XVIII
-BO0624_81745,167078,54,54,CHASSE AU FAUCON.,491,91.4,False,positional,QUERFURT,,,,
-BO0624_81745,167079,55,1661,- S7.INTERIEUR D'UNE CABANE.,519,100.0,False,positional,POEL,,ARREDAMENTI,,
-BO0624_81745,167080,56,60,L'AVARE ET LA MORT.,533,92.3,False,none,,,,,
-BO0624_81745,167081,57,61,"PoRTRAIT DE GASPARE MEYER, conseiller mort en lannee 1595.",541,97.4,False,positional,,Ecole Allemande,,,Sec. XVI
-BO0624_81745,167082,58,62,"PoRTRAIT DE JEAN WEGMAN,",545,93.9,False,none,,,,,
-BO0624_81745,167083,59,63,MARINE.,555,80.0,False,positional,,Ecole Flamande,,,
-BO0624_81745,167084,60,64,UN ARRACHEUR DE DENTS.,560,93.3,False,none,,,,,
-BO0624_81745,167085,61,65,PORTRAIT.,564,84.2,False,none,,,,,
-BO0624_81745,167086,62,66,TRYPTIQUE.,570,85.7,False,none,,,PALE D'ALTARE,,
-BO0624_81745,167087,63,67,PORTRAIr.,576,84.2,False,none,,,,,
-BO0624_81745,167088,64,68,PAYSAGE AVEC FIGURES.,582,93.0,False,none,,,,,
-BO0624_81745,167089,65,69,"LE SACRIFICE D'ABRAHAM,",586,93.6,False,none,,,,,
-BO0624_81745,167090,66,70,PORTRAIT.,594,84.2,False,none,,,,,
-BO0624_81745,167091,67,7,I.UNAVARE.,598,94.7,False,none,,,,,
-BO0624_81745,167092,68,72,PORTRAIT D'UNE VIEILLE FEMME. Pendant au precedent.,601,97.0,False,none,,,,,
-BO0624_81745,167093,69,73,SAINT JEROME DANS UNE GROTTE.,602,94.9,False,none,,,,,
-BO0624_81745,167094,70,74,L'ANNONCIATION.,608,90.3,False,none,,,,,
-BO0624_81745,167095,71,2,75.PORTRAIT,609,91.7,False,none,,,,,
-BO0624_81745,167096,72,76,PORTRAIT PORTRAIT,615,64.3,False,none,,,,,
-BO0624_81745,167097,73,77,LE MASSACRE DES INNOCENTS.,631,94.3,False,none,,,,,
-BO0624_81745,167098,74,1580,1657.,641,61.5,False,positional,RAVENSTEIN,,,,Sec. XVII
-BO0624_81745,167099,75,79,SAINT JEAN BAPTISTE puisant de l'eau.,648,96.0,False,positional,,Ecole Espagnole,,,
-BO0624_81745,167100,76,80,PORTRAIT,652,84.2,False,none,,,,,
-BO0624_81745,167101,77,81,INITIALE avec un Saint. Miniature sur parchemin. Cadre en bois noir.,664,89.4,False,positional,,,MINIATURES,,
-BO0624_81745,167102,78,82,"GRANDE INITIALE avec Saint Francois entoure d'anges jouant des instruments de musique, sur fond bleu. Au dessus de Pinitiale le Pere Eternel et des anges. Cadre en bois noir.",666,78.6,False,positional,,,MINIATURES,,
-BO0624_81745,167103,79,83,"CINQ MINIATuREs sur parchemin dans trois cadres en bois noir; la Nativite, PAdoration des Mages, le Couronnement de la Vierge, Saint Luc et Saint Mathieu.",668,99.0,False,positional,,,MINIATURES,,
-BO0624_81745,167104,80,84,Deux MINIATuREs sur parchemin representant deux enterrements. Cadres noirs.,669,98.0,False,positional,,,MINIATURES,,
-BO0624_81745,167105,81,7,"8.INITIALE en miniature sur parchemin, au milieu, on voit David",670,98.4,False,positional,,,MINIATURES,,
-BO0624_81745,167106,82,8,"qui joue du violon, et le Pere Eternel dans une gloire d'anges. Cadre noir.",671,98.6,False,positional,,,MINIATURES,,
-BO0624_81745,167107,83,86,INITIALE en miniature sur parchemin. Au milieu un Pape sur un trone au pied duquel sont assis cinq savants. Cadre noir.,673,66.7,False,positional,,,MINIATURES,,
-BO0624_81745,167108,84,87,"MINIATuRE sur parchemin representant la Madone avec Enfant sur ses genoux. A cote, saint Laurent et sainte Agnes. Dans le fond, paysage et architecture. Ouvrage italien tres-in du XVI siecle.",674,99.2,False,positional,,,MINIATURES,,Sec. XVI
-BO0624_81745,167109,85,88,"INITIALE en miniature sur parchemin. Au milieu, lAscension. Cadre noir.",675,97.8,False,positional,,,MINIATURES,,
-BO0624_81745,167110,86,89,MInIATuRE sur parchemin representant le massacre des innocents. Cadre noir avec des ornements en bronze.,676,98.6,False,positional,,,MINIATURES,,
-BO0624_81745,167111,87,4,"90.INITIALE en miniature sur parchemin: au milieu, la demifigure",677,98.4,False,positional,,,MINIATURES,,
-BO0624_81745,167112,88,5,d'un saint. Cadre noir.,678,95.5,False,positional,,,MINIATURES,,
-BO0624_81745,167113,89,91,"INIrIALE en miniature sur parchemin. Au milieu, saint Jean. Cadre noir.",679,97.8,False,positional,,,MINIATURES,,
-BO0624_81745,167114,90,92,"GRANDE INITIALE en miniature sur parchemin, au milieu est representee la Resurrection du Christ. Cadre noir et en partie dore.",680,96.7,False,positional,,,MINIATURES,,
-BO0624_81745,167115,91,93,"INITIALE en miniature sur parchemin. Au milieu, Saint Pierre et Saint Paul. Cadre noir.",682,80.6,False,positional,,,MINIATURES,,
-BO0624_81745,167116,92,94,INIrIALE en miniature sur parchemin avec le Pere Eternel. au milieu. Cadre noir.,684,82.4,False,positional,,,MINIATURES,,
-BO0624_81745,167117,93,95,GRANDE INITIALE en miniature sur parchemin. Au milieu Dieu le Pere entoure de Cherubins. Cadre noir.,686,98.5,False,positional,,,MINIATURES,,
-BO0624_81745,167118,94,96,GRANDE INITIALE en miniature sur parchemin: au milieu Saint Paul qui dicte Pepitre a un de ses disciples. Cadre noir.,687,98.7,False,positional,,,MINIATURES,,
-BO0624_81745,167119,95,97,"GRANDE INITIALE en miniature sur parchemin. Au milieu, la Madone qui adore lenfant Jesus et deux anges jouant des instruments de musique. Cadre noir, en partie dore.",688,99.1,False,positional,,,MINIATURES,,
-BO0624_81745,167120,96,98,"DEMI-FIGURE DE FEMME representant Elisabeth Bianchini Vi ziani de lannee 1s89, ainsi quon le voit ecrit au bas a gauche du marbre. Cet ouvrage, de Lazzaro Cassari, sculpteur Bolognais, porte sa signature. Il est d'une finesse et d'une verite extraordinaire et fut cite par Paul Mantz dans larticle: Exposition retrospective de Milan.Gazette des Beaux Arts annee 1872, deuxieme periode,Tom.6,pag.461.",698,99.6,False,positional,,,Sculptures en marbre,,Sec. XIX
-BO0624_81745,167121,97,99,BusTE D'ANTINous. Belle reproduction d’un marbre romain.,704,97.3,False,positional,,,Sculptures en marbre,,
-BO0624_81745,167122,98,100,"HAuT-RELIEr,representant la Piete. Tres-bel ouvrage, pro- bablement d'Augustin Busti dit le Bambaja.",707,70.1,False,positional,,,Sculptures en marbre,,
-BO0624_81745,167123,99,101,"STATUETTE d'un guerrier. Euvre d'Augustin Busti dit le Bambaja. Fragment du fameaux monument erige a Gaston de Foa. Ouvrage d'une grande finesse. Il manque de la main gauche, et des extremites des doigts de la main droite.",714,99.1,False,positional,,,OGGETTI VARI,,
-BO0624_81745,167124,100,102,BAs-RELIEF representant la Vierge qui adore lenfant Jesus.,718,96.6,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167125,101,103,STATUETTE representant Saint Jean Baptiste. Ouvrage de bonne execution attribue a Antoine Amedee de Pavie.,724,65.8,False,positional,,,Sculptures en marbre,,
-BO0624_81745,167126,102,104,"BAs-RELIEF de forme ronde, representant un sujet allegorique.",729,96.7,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167127,103,105,Bas-RELIEF de forme ronde representant un buste de femme.,735,96.6,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167128,104,106,TeTe d’un Roi; grandeur presque nature. Socle en marbre noir.,739,74.7,False,positional,,,Sculptures en marbre,,
-BO0624_81745,167129,105,107,STATUETTE representant Saint Andre. Ouvrage tres-important du commencement du XV Siecle.,744,77.6,False,positional,,,Sculptures en marbre,,Sec. XV
-BO0624_81745,167130,106,108,"CyMaise en trois pieces, avec des ornements a feuillages; au milieu de chaque piece, il y'a une figure en bas relief. Dans la piece, au centre: la Piete et lateralement, un ange agenouille.",748,98.9,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167131,107,2,Tres-bel ouvrage du celebre sculpteur Antoine Amedee de Pavie.,749,98.4,False,positional,,,Sculptures en marbre,,
-BO0624_81745,167132,108,1,O9. BAs-RELIEF representant la Madone avec Enfant sur ses,753,99.1,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167133,109,110,"HAUT-RELIEF representant la Madone sur le trone, tenant 1'Enfant sur ses genoux. On apercoit quelques traces de peinture sur le trone. Ouvrage Venitien.",758,98.7,False,positional,,,Sculptures en marbre,,
-BO0624_81745,167134,110,111,"HaUT RELIEF representant la deposition de la Croix, orne de",762,96.7,False,positional,,,Sculptures en marbre,,
-BO0624_81745,167135,111,112,"Bas-RELIEF representant dans la partie superieure: la Madone avec lEnfant et deux anges qui jouent des instruments de musique; dans la partie inferieure: armoiries entourees d'une couronne de chene, soutenue par deux petits enfants. Au dessus, une tete de cherubin. Ouvrage tres-important de lecole Lombarde.",767,99.3,False,title_direct,,Ecole Lombarde,BASSORILIEVI,,
-BO0624_81745,167136,112,113,"BAs-RELIEF, qui faisait partie d’un entablement, avec des ornements et des figures.",771,79.1,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167137,113,114,"BAs-RELIEF representant la Madone tenant lEnfant dans ses bras; a droite, un ange qui joue du luth. En bas, entablement avec des petits enfants et des guirlandes.",776,98.7,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167138,114,115,"Bas-RELIEF representant la Madone, l'Enfant et deux anges. L'Enfant manque de la tete.",779,78.3,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167139,115,116,"Bas-RELIEF representant la Piete au milieu de deux anges. On apercoit sur cet ouvrage des traces de peinture et dorure. Sur le tombeau on lit l'inscription suivante, qu'on croit pOSterieure: CHI.LIVERSI.DELA. PIETA. NOS.A.E. I5.PATER.E.I5. AVE MARIA. DEVOTAMENTE.DIRA.Q.6.1.ANI.DE.INDULXEZIA. AvERA. Tres-bel ouvrage provenant de la famille des marquis Rovelli de Como.",784,99.4,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167140,116,117,"GARDE POUR L'HUILE-SAINTE en forme de tabernacle, avec des ornements en bas-relief. Dans la lunette:la Piete, et a cote de la petite porte, six figures de devots, dont une manque de la tete. La petite porte en fer est moderne.",788,99.1,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167141,117,118,STATuETTE en albatre representant la Vierge avec Enfant dans les bras.,792,97.2,False,positional,,,Sculptures en marbre,,
-BO0624_81745,167142,118,119,"STATUETTE en albatre, sur une base en pierre, representant la Vierge tenant lEnfant dans ses bras.",796,97.9,False,positional,,,Sculptures en marbre,,
-BO0624_81745,167143,119,120,STATUETTE representant la Madone et lEnfant.,800,95.6,False,positional,,,Sculptures en marbre,,
-BO0624_81745,167144,120,121,"BAs-RELIEF en albatre, representant un eveque benissant de la croix qu'il tient dans sa main gauche. Quelques parties de ses vetements sont peints et dores.",806,98.7,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167145,121,122,"PeTITE NICHE en albatre representant l'Annonciation; dans la cymaise, le Pere Eternel. Cet ouvrage est enferme dans une boite en bois.",809,98.5,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81745,167146,122,123,"BAs-RELIEF representant Saint Martin, avec fond de paysage. XVI Siecle. Haut.18 cent., larg.12 cent.",813,73.5,False,positional,,,BASSORILIEVI,,Sec. XVI
-BO0624_81745,167147,123,124,"HAUT-RELIEF en pierre, representant Saint Jean. XVI Siecle.Haut.23 cent., larg.13 cent.",815,68.7,False,positional,,,Sculptures en marbre,,Sec. XVI
-BO0624_81745,167148,124,125,TETE DE MoINE sur une base en bois noir.,817,95.1,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81745,167149,125,126,BAs-RELIEF representant un religieux.,821,94.7,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167150,126,127,BUSTE D'UNE JEUNE FEMME.,825,92.0,False,positional,,,Sculptures en marbre,,
-BO0624_81745,167151,127,129,TETE D'uNE FEMME en marbre blanc sur une base en pierre et marbre colorie. Bel ouvrage romain provenant de la,835,98.2,False,positional,,,Sculptures en marbre,,
-BO0624_81745,167152,128,2,collection Curie.,836,94.1,False,positional,,,Sculptures en marbre,COLLEZIONE CURIE,
-BO0624_81745,167153,129,13,o. TETE DE FEMME sur une base en bois noir. Travail romain. Haut.23 cent.,840,98.6,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81745,167154,130,131,TETE D'HoMME sur une base en pierre. Travail romain.,841,96.2,False,positional,,,Sculptures en marbre,,
-BO0624_81745,167155,131,132,TETE DE FEMME sur une base en bois noir. Travail romain.,844,96.4,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81745,167156,132,133,"URNE CINERAIRE avec ornements sur les parties laterales et L.CONEIANIVs. JUSTUS. CONIUGI. DULCISSIME, aVec un joli encadrementen bas-relief de guirlandes de feurs, mascarons, sphinx, sur le devant linscription suivante:D. M. M. ANroNIE JULIE oiseaux, etc. Joli travail romain et de belle conservation.",845,74.9,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167157,133,134,L'AMoUR assis sur le globe. Joli travail du XVII Siecle.,852,96.4,False,positional,,,Sculptures en terre cuite,,Sec. XVII
-BO0624_81745,167158,134,135,DeUx ENFANTs qui luttent. Travail forentin du XVI Siecle. Haut.46cent.,856,97.1,False,positional,,,Sculptures en terre cuite,,Sec. XVI
-BO0624_81745,167159,135,136,"GROUPE D'UN PETIT ENFANT, et d’un satyre. Travail italien",857,96.5,False,positional,,,Sculptures en terre cuite,,
-BO0624_81745,167160,136,137,Bas-RELIEF de forme ovale representant la Piete avec deux,862,96.6,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167161,137,138,TETE DUNE VIEILLE FEMME. Beau travail du XVII Siecle.,867,96.2,False,positional,,,Sculptures en terre cuite,,Sec. XVII
-BO0624_81745,167162,138,139,BAs-RELIEF representant des dames et des cavaliers. Travail du XVIII Siecle.,871,97.4,False,positional,,,BASSORILIEVI,,Sec. XVIII
-BO0624_81745,167163,139,140,"BAs-RELIEF avec trois figures. Travail du XVI Siecle. Haut. s3 cent.,larg.50cent",875,97.4,False,positional,,,BASSORILIEVI,,Sec. XVI
-BO0624_81745,167164,140,141,"Bas-RELIEF tres-fin representant Saint Antoine abbe dans un paysage, le tout dans une guirlande de feurs et de fruits. Signe: ALEXANDER. BROLVs. INV.ET.F. Ce travail est enfermé dans un cadre en bois. Ouvrage du XVIHI Siecle.",877,84.0,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167165,141,142,HAUT-RELIEF de forme ovale representant Apollon nu. Tra- vail du XVIII Siecle.,881,81.2,False,positional,,,Sculptures en terre cuite,,Sec. XVIII
-BO0624_81745,167166,142,143,HaUT-RELIEF representant la Sainte Famille dans une niche. Travail du XVIII Siecle.,886,80.3,False,positional,,,Sculptures en terre cuite,,Sec. XVIII
-BO0624_81745,167167,143,144,"BAs-RELIEF en stuc, representant Saint Joseph et la Madone adorant P'enfant Jesus, entoures d'une gloire d'anges. Travail du XVI siecle.",892,72.1,False,positional,,,BASSORILIEVI,,Sec. XVI
-BO0624_81745,167168,144,145,"GROUPE DE PLUSIEURs FIGUREs dans des attitudes differentes, autour d'une chaire, les unes debout et d'autres assises; sur le devant, un enfant s'amusant avec un petit chien.",898,98.8,False,positional,,,Sculptures en bois,,
-BO0624_81745,167169,145,146,"LA DEposITroN. Travail famand, assez rare, du XV Siecle.",906,96.3,False,positional,,,Sculptures en bois,,Sec. XV
-BO0624_81745,167170,146,147,"LA MADoNE sUR LE TRONE avec lEnfant sur ses genoux et au dessus, deux anges qui soutiennent une couronne. Sculpture allemande du XVI Siecle.",909,98.6,False,positional,,,Sculptures en bois,,Sec. XVI
-BO0624_81745,167171,147,148,"BAs-RELIEF representant la Madone et l'Enfant, dans une niche de style gothique. Sculpture venitienne du XV Siecle. L'enfant manque du bras droit.",913,98.6,False,positional,,,Sculptures en bois,,Sec. XV
-BO0624_81745,167172,148,149,"Deux ANGEs agenouilles soutenant deux ecussons en partie peints et dores: un des anges manque des deux mains, et Pautre de la main droite. Travail italien du XV Siecle.",919,98.8,False,positional,,,Sculptures en bois,,Sec. XV
-BO0624_81745,167173,149,15,o. Deux sTATUETrEs sur piedestal noir representant la Vierge et Saint Jean. Dans la partie posterieure de la statuette representant la Vierge on voit le monogramme de Pauteur et la date: 16.D.E. 66.,923,99.5,False,positional,,,Sculptures en bois,,
-BO0624_81745,167174,150,151,"TrEs-BEAU CADRE, en bois sculpte et dore contenant un bas-relief en ivoire representant la tete de Plynius. Travail du XVIII Siecle.",927,98.5,False,positional,,,Sculptures en bois,,Sec. XVIII
-BO0624_81745,167175,151,I52,"CRossE D'uN FUsI, avec des ornements, figures de guerriers, chiens de chasse etc.",931,97.5,False,positional,,,Sculptures en bois,,
-BO0624_81745,167176,152,153,"MorTIER entoure de bas-reliefs; au milieu, une bacchanale de petits enfants, sur la partie superieure, des figures allegoriques et des petits amours; dans le bas on lit linscription sui vante: ANToNIvs. DE. ALTENIs. ME. Tres-joli modele, de travail italien.XV Siecle.",941,99.2,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167177,153,154,"STATUETTe. Figure allegorique d'une femme assise tenant un agneau sur ses genoux, un vase de la main droite et des fruits et feuilles dans la main gauche. Sa tete est couronnee d'un diademe et la pupille des yeux est en argent. Travail du XVI Siecle.",947,99.2,False,positional,,,VASI,,Sec. XVI
-BO0624_81745,167178,154,155,"ENcRIEr de forme triangulaire, soutenu par trois petits amours; aux angles, des mascarons ailes; sur le couvercle, statuette",951,98.3,False,positional,,,BRONZES,,
-BO0624_81745,167179,155,156,"MorTieR a deux anses; le bord superieur est orne d'un bas relief avec des amours et des guirlandes de feurs; au centre, quatre plaquettes rectangulaires, dont deux avec armoiries et les autres representant Diane Chasseresse et un chien avec deux cerfs.",957,99.2,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167180,156,157,"MorTIer a deux anses formees par deux dauphins; la partie exterieure est richement ornee de bas reliefs, chimeres,bucranes, crabes et ecussons armories.",963,98.7,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167181,157,158,"Vase, a amphore sur piedouche a base carree avec deux anses se terminant par des mascarons. Sur la panse deux medaillons avec bas-reliefs.",969,98.5,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167182,158,159,"STATUETTE de David debout, ayant sous ses pieds la tete de Goliath et dans la main droite une epee dont la pointe perce la tete du geant. Cette statuette est posee sur une base triangulaire a trois pieds formes par des tetes de belier.",975,84.9,False,positional,,,BRONZES,,
-BO0624_81745,167183,159,160,STATUETTE representant Saint Jean debout. Socle en bois noir XVII Siecle.,984,97.3,False,positional,,,OGGETTI IN LEGNO,,Sec. XVII
-BO0624_81745,167184,160,161,Groupe. Samson nu dechirant la gueule du lion. Bronze Venitien a cire perdue. XV Siecle.,988,66.7,False,positional,,,BRONZES,,Sec. XV
-BO0624_81745,167185,161,162,"BusTE DE FLoRA. Ce buste a la tete en bronze, le paludamentum en albatre et la base en marbre colorie. Travail italien du XVII Siecle.",992,85.0,False,positional,,,BRONZES,,Sec. XVII
-BO0624_81745,167186,162,163,STATUETTE de Saint Jean en bronze dore. Travail italien. XVII Siecle.,997,70.4,False,positional,,,BRONZES,,Sec. XVII
-BO0624_81745,167187,163,164,FIGURE de la Vierge et l'Enfant. Tres-beau travail italien du XVII Siecle.,1003,71.9,False,positional,,,BRONZES,,Sec. XVII
-BO0624_81745,167188,164,165,PerIT-sEAU a manche mobile orne de deux animaux. La partie exterieure est enrichie d'ornements graves et de deux ecussons armories.,1007,91.0,False,positional,,,OGGETTI VARI,,
-BO0624_81745,167189,165,166,CHIEN LEvRIER assis sur ses pattes de derriere.,1014,95.8,False,positional,,,BRONZES,,
-BO0624_81745,167190,166,167,CHANDELIER de jolie forme avec ornements graves. Travail Venitien. XVI Siecle.,1018,97.4,False,positional,,,CANDELABRI,,Sec. XVI
-BO0624_81745,167191,167,168,"CLocHETTE ornee de bas-reliefs, representant: Orphee, des tetes d'Empereurs romains, des animaux etc.: au centre, un ecusson autour duquel l'inscription suivante: opvs PETRI. (Manque le manche). Travail italien XVI Siecle.",1023,84.9,False,positional,,,BASSORILIEVI,,Sec. XVI
-BO0624_81745,167192,168,169,STATuETTE. Un Evangeliste assis lisant un livre qu'il tient ouvert sur ses genoux.,1027,97.6,False,positional,,,BRONZES,,
-BO0624_81745,167193,169,I,talien. XVI Siecle.,1031,97.1,False,positional,,,BRONZES,,Sec. XVI
-BO0624_81745,167194,170,17,o. PIED D'UN FLAMBEAU richement grave. Travail Venitien. XVI Siecle.,1032,98.5,False,positional,,,BRONZES,,Sec. XVI
-BO0624_81745,167195,171,171,AIGLE coURONNE faisant partie d’un ecusson.,1033,95.5,False,positional,,,BRONZES,,
-BO0624_81745,167196,172,172,DEMI-FIGURE de Saint. (Manque lavant bras droit).,1037,95.7,False,positional,,,BRONZES,,
-BO0624_81745,167197,173,173,BusTE DE FEMME faisant partie d'une anse de vase. Tres-belle patine. XIII Siecle.,1041,97.5,False,positional,,,VASI,,Sec. XIII
-BO0624_81745,167198,174,174,Groupe forme par un crapaud mordant la queue d'un lezard place sur son dos et qui a son tour tient dans sa bouche un scarabee.,1045,94.7,False,positional,LA TOUR MAURICE-QUENTIN DE,,BRONZES,,
-BO0624_81745,167199,175,175,FIGURINE D'APPLIQUE representant un Saint tenant dans sa main droite un encensoir. Bronze dore.,1050,73.2,False,positional,,,BRONZES,,
-BO0624_81745,167200,176,176,AuTRE FIGURINE D'APPLIQUE. Dieu le Pere assis. Fragment d'une croix.,1055,97.0,False,positional,,,OGGETTI VARI,,
-BO0624_81745,167201,177,177,LION ACCROUPI.,1061,86.7,False,positional,,,BRONZES,,
-BO0624_81745,167202,178,178,TETE DE FEMME.,1066,86.7,False,positional,,,BRONZES,,
-BO0624_81745,167203,179,179,EMPEREUR A CHEVAL. Socle en marbre.,1070,94.3,False,positional,,,BRONZES,,
-BO0624_81745,167204,180,2,Epoque romaine; bronze mutile.,1071,96.6,False,positional,,Scuola Romana,BRONZES,,
-BO0624_81745,167205,181,18,o. Vase orné d'un manche.,1074,95.8,False,positional,,,VASI,,
-BO0624_81745,167206,182,182,"BaisER DE PAix en bronze dore et argente de forme monumentale avec pilastres et arc superpose orne de dauphins; il est soutenu par deux griffes de lion au dessus desquelles on voit deux anges couches. Lateralement deux ornements a volute et a dessin de feuillages se detachant du bas et se terminant ou commence l'arc. Le bas-relief du milieu, represente la Deposition; on y voit la Vierge et sept autres figures; dans le fond, le Calvaire et vue d'une ville. Celui de la lunette: lange qui annonce aux trois Marie la Resurrection.",1080,99.6,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167207,183,183,BaisER DE PAix en bronze dore representant la Piete au centre d'un monument dont le fronton est soutenu par des pi-,1088,98.3,False,positional,,,BRONZES,,
-BO0624_81745,167208,184,184,BAisER DE PAIx sans encadrement. La Madone tenant l'enfant Jesus; dans le fond une niche a coquille. Ecole de Donatello. Tres-bel exemplaire parfaitement conserve.,1096,98.8,False,positional,,,BRONZES,,
-BO0624_81745,167209,185,185,"BAisER DE PAIx en bronze avec traces de dorure, en forme de monument avec arc et pilastres; le bas-relief represente la Sainte Trinite et au centre de l'arc superieur, une tete de",1100,98.9,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167210,186,187,"BAIsER DE PAIx dans en encadrement a forme de portique. L'arc superieur est soutenu par deux colonnes et surmonte de deux anges et ornements varies. Lateralement aux colonnes, deux figures de saints. Au milieu, la Vierge et l'Enfant dans une niche, au centre de l'arc, la Resurrection.",1109,99.3,False,positional,,,OGGETTI VARI,,
-BO0624_81745,167211,187,188,"BaisER DE PAix avec encadrement architectural. Le fronton, ayant au centre un'ecusson, est soutenu par deux pilastres ornes dans le bas; au milieu, la Vierge donnant le sein a enfant Jesus et lateralement, deux saints. Dans le haut: Dieu le Pere et un cherubin.",1115,94.4,False,positional,,,BRONZES,,
-BO0624_81745,167212,188,189,"BAisER DE PAix en bronze avec encadrement en forme d'architecture terminee dans le haut par un arc. Au centre, la Vierge assise sur le trone tenant lenfant Jesus debout sur ses genoux, lateralement au trone, deux saints et au pied de la Vierge, deux saintes agenouilles; dans le fond, six che",1122,99.3,False,positional,,,BRONZES,,
-BO0624_81745,167213,189,2,rubins.,1123,85.7,False,positional,,,BRONZES,,
-BO0624_81745,167214,190,19,o. BaisER DE PAIx en bronze; encadrement architectural de style,1131,98.4,False,positional,,,BRONZES,,
-BO0624_81745,167215,191,191,"PLAQUETTE en bronze de forme rectangulaire, representant",1135,96.5,False,positional,,,BRONZES,,
-BO0624_81745,167216,192,192,PLAQUETTE en bronze dore de forme rectangulaire representant la Flagellation.,1140,97.4,False,positional,,,BRONZES,,
-BO0624_81745,167217,193,193,"PLAQuETTE en bronze de forme rectangulaire avec la Vierge assise tenant l'Enfant sur ses genoux; a ses cotes, six anges; les deux d'en haut soutiennent des guirlandes.",1146,98.8,False,positional,,,BRONZES,,
-BO0624_81745,167218,194,194,PLAQUETTE en bronze de forme rectangulaire: La resurrection du Christ.,1152,97.1,False,positional,,,BRONZES,,
-BO0624_81745,167219,195,195,PETITE PLAQUETTE de forme rectangulaire avec buste de la Vierge de profil tenant dans ses.bras le Divin Enfant.,1156,65.9,False,positional,,,BRONZES,,
-BO0624_81745,167220,196,196,PETITE PLAQUETTE de forme carree representant un combat de guerriers a cheval.,1163,80.9,False,positional,,,BRONZES,,
-BO0624_81745,167221,197,197,"PLAQuETTE en bronze de forme rectangulaire,representant la deposition du Christ au tombeau; sur la partie superieure: le Calvaire avec nombre de guerriers soit a pied ou a cheval; on y voit les deux larrons en croix tandis que la croix du milieu est vide; dans la partie inferieure, deux anges volant soutiennent un ecusson armorie surmionte d''un chapeau de cardinal.",1167,99.4,False,positional,,,BRONZES,,
-BO0624_81745,167222,198,198,PLAQUETTE de forme carree avec la Sybille qui montre a Auguste la Sainte Vierge.,1173,78.8,False,positional,,,BRONZES,,
-BO0624_81745,167223,199,199,"PLAQUETTE en bronze, rectangulaire. Un sacrifice. Riche et belle composition avec nombre de figures et fond d'archi- tecture.",1180,94.9,False,positional,,,BRONZES,,
-BO0624_81745,167224,200,200,PLAQUETTE en bronze de forme ovale. La Madone assise sur des nuages tient sur ses genoux le Divin Enfant.,1190,66.7,False,positional,,,BRONZES,,
-BO0624_81745,167225,201,201,"PLAQUETTE en bronze, rectangulaire. Saint-Jerome agenouille devant une croix.",1194,97.4,False,positional,,,BRONZES,,
-BO0624_81745,167226,202,202,PLAQUETTE en bronze rectangulaire. La Circoncision.,1198,96.1,False,positional,,,BRONZES,,
-BO0624_81745,167227,203,2,Tres-jolie composition du XVI Siecle.,1199,97.3,False,positional,,,BRONZES,,Sec. XVI
-BO0624_81745,167228,204,204,PLAQUETTE en bronze rectangulaire. Le Christ mort soutenu,1208,96.6,False,positional,,,BRONZES,,
-BO0624_81745,167229,205,205,"PLAQuETTE en bronze rectangulaire, representant deux Saints. Style Byzantin. XIII Siecle. Tres-rare.",1214,97.9,False,positional,,,BRONZES,,Sec. XIII
-BO0624_81745,167230,206,206,PLAQUETTE en bronze cintree. L'adoration des Mages.,1218,96.1,False,positional,,,BRONZES,,
-BO0624_81745,167231,207,207,PLAQUETTE rectangulaire en bronze.Le triomphe de la Re-,1222,96.4,False,positional,,,BRONZES,,
-BO0624_81745,167232,208,208,PLAQuETTE en bronze de forme rectangulaire. L'adoration,1230,96.4,False,positional,,,BRONZES,,
-BO0624_81745,167233,209,209,PLAQUETTE ovale en bronze representant un sacrifice avec les initiales: L. C.I.,1236,97.4,False,positional,,,BRONZES,,
-BO0624_81745,167234,210,210,"GRANDE PLAQUE rectangulaire en bronze. La Deposition avec beaucoup de figures dont quelques-unes en tres-haut relief. Piece splendide, attribuee a Andrea Riccio de Padoue.",1244,98.8,False,positional,ANDREA BRIOSCO DETTO IL RICCIO,,BRONZES,,
-BO0624_81745,167235,211,211,"PLAQUETTE rectangulaire en bronze dore. Le Christ depose au tombeau et figures de la Vierge, la Madeleine et d'autres saints.",1248,98.4,False,positional,,,BRONZES,,
-BO0624_81745,167236,212,212,"PLAQuETTE en bronze de forme carree avec traces de dorure, representant la Vierge et l'Enfant entoures d'anges, dans un encadrement avec des ornements en relief.",1255,77.7,False,positional,,,OGGETTI VARI,,
-BO0624_81745,167237,213,213,PLAQuE en bronze rectangulaire. Le couronnement de la Vierge. Travail du XVIII Siecle.,1259,97.6,False,positional,,,LAMPADE,,Sec. XVIII
-BO0624_81745,167238,214,214,"PLAQUE en bronze de forme ovale avec traces de dorure, representant une Bacchante. Reproduction ancienne d'une des figures qui ornent la fameuse patere dite: di casa Martelli di Firenze actuellement a Londres.",1263,99.0,False,positional,,,BRONZES,,
-BO0624_81745,167239,215,215,"PLAQUETTE en bronze de forme rectangulaire representant en haut-relief la Lucrece romaine se poignardant. Fond de paysage et au pied d'un tronc d'arbre, un cartel avec les lettres: A.R. Reproduction ancienne d'une gravure de Marc Antonio Raimondi.",1269,99.2,False,positional,,Scuola Romana,STAMPE E INCISIONI,,
-BO0624_81745,167240,216,216,PLAQuE carree en bronze. La Piete avec la Vierge et Saint Jean. Tres-joli travail du XV Siecle.,1272,97.9,False,positional,,,BRONZES,,Sec. XV
-BO0624_81745,167241,217,217,PLAQUE en bronze rectangulaire. Le Crucifiement. Travail du XVII Siecle.,1278,97.2,False,positional,,,BRONZES,,Sec. XVII
-BO0624_81745,167242,218,218,PLAQuE en bronze de forme ovale. Le triomphe de Venus. Travail du XVIH Siecle.,1282,97.4,False,positional,,,BRONZES,,
-BO0624_81745,167243,219,219,"PLAQUETTE en bronze rectangulaire, a double face, d'un cote, Tres-beau travail de Valerio Belli; piece de superbe con- ladoration des Mages, de lautre, la presentation au temple. servation. XVI Siecle.",1286,73.4,False,positional,,,BRONZES,,Sec. XVI
-BO0624_81745,167244,220,220,"PLAQUETTE en bronze, rectangulaire avec traces de dorure. La Piete. Piece rare du XV Siecle.",1291,74.8,False,positional,,,BRONZES,,Sec. XV
-BO0624_81745,167245,221,221,PETITE PLAQUETTE rectangulaire en bronze. La Piete et trois figures.,1296,97.1,False,positional,,,BRONZES,,
-BO0624_81745,167246,222,222,PLAQUETTE rectangulaire en bronze. Saint Jerome debout au milieu d'anciennes ruines. Piece signee: VLocRINo.,1302,98.1,False,positional,,,BRONZES,,
-BO0624_81745,167247,223,223,"PLAQUETTE cintree, en bronze dore, representant en haut relief, la deposition de la Croix.",1306,74.1,False,positional,,,BRONZES,,
-BO0624_81745,167248,224,224,"PLAQuE en bronze de forme rectangulaire,representant le Christ mort, la Sainte Vierge et deux anges.",1310,70.1,False,positional,,,BRONZES,,
-BO0624_81745,167249,225,225,"PLAQUE rectangulaire en bronze, representant la deposition du Christ au tombeau, dans le fond, le Calvaire et sur le devant du tombeau des petites figures en bas-relief. Tres-belle composition du XVI Siecle.",1315,99.0,False,positional,,,BASSORILIEVI,,Sec. XVI
-BO0624_81745,167250,226,226,PLAQuETTE en bronze de forme ovale. Le Jugement de Paris. Signee: VALE. vIN. F. Travail de Valerio Belli Vicentino.,1319,98.2,False,positional,,,BRONZES,,
-BO0624_81745,167251,227,227,"DEUx PLAQUETTEs en bronze de forme ovale, dont l'une represente le triomphe d'Amour, lautre, le triomphe de la Renommee.",1325,98.3,False,positional,,,BRONZES,,
-BO0624_81745,167252,228,228,"PLAQUETTE en bronze, rectangulaire. La Piete. Tres-joli travail et tres-belle conservation.",1331,97.8,False,positional,,,BRONZES,,
-BO0624_81745,167253,229,229,"PLAQUETTE rectangulaire en bronze. La Resurrection. Belle composition avec quantite de figures. Style du Pe rugin. Sur un ecusson dans le bas a gauche, les initiales de lauteur: I. F. P.",1335,94.8,False,positional,,,BRONZES,,
-BO0624_81745,167254,230,230,"PLAQUETTE rectangulaire en bronze, representant:les soins",1340,96.6,False,positional,,,BRONZES,,
-BO0624_81745,167255,231,231,"PLAQuETTE en bronze de forme circulaire, representant: un boeuf assailli par un lion; dans le haut, un cartel avec l'in- scriptiOn:CONSTANTIA.",1344,90.2,False,positional,,,BRONZES,,
-BO0624_81745,167256,232,232,PLAQUETTE carree en bronze. La Vierge et I'Enfant et deux moines.,1349,96.9,False,positional,,,BRONZES,,
-BO0624_81745,167257,233,233,"PLAQUETTE rectangulaire en bronze. Combat d'Hercule avec le Centaure; a droite, on voit les ruines d'un amphitheatre, a gauche, la porte d'entree d'une maison sur laquelle est ecrit le nom de lauteur: MoDERNI.",1353,99.0,False,positional,,,BRONZES,,
-BO0624_81745,167258,234,234,"PLAQUETTE en bronze de forme rectangulaire. La Madone assise avec l'enfant Jesus sur ses genoux et dans le bas, deux anges; le tout dans une niche.",1357,87.4,False,positional,,,BRONZES,,
-BO0624_81745,167259,235,235,PETITE PLAQUETTE de forme rectangulaire en bronze. Apollon et Marsias.,1362,97.1,False,positional,,,BRONZES,,
-BO0624_81745,167260,236,236,PLAQUETTE cintree en bronze. La Deposition.,1368,95.3,False,positional,,,BRONZES,,
-BO0624_81745,167261,237,237,"PLAQUETTE carree en bronze representant un guerrier a cheval aux prises avec trois lions. Signee, sur le bord inferieur: IOANNIS.FRANCISI. PARMENSIS.",1372,98.6,False,positional,,,BRONZES,,
-BO0624_81745,167262,238,238,"PLAQuETTE en bronze, forme a trapeze. La trahison de Judas, avec quantite de figures.",1375,97.6,False,positional,,,BRONZES,,
-BO0624_81745,167263,239,239,"PLAQuETTE en bronze, forme a trapeze. Christ au limbes des saints peres. Tres-beau travail de Valerio Belli. Parfaite conservation.",1383,98.4,False,positional,,,BRONZES,,
-BO0624_81745,167264,240,240,"PLAQUETTE en bronze, forme a trapeze. La deposition du Christ au tombeau. Signee: VALERIvs. F.",1387,72.2,False,positional,,,BRONZES,,
-BO0624_81745,167265,241,241,"PLAQUETTE ovale en bronze. La Nativite. Fond d'architecture et au dessus d'une porte, la signature de lauteur: JacoBUS.VER.",1392,98.3,False,positional,,,BRONZES,,
-BO0624_81745,167266,242,242,PLAQuETTE en bronze de forme circulaire. Saint Jerome.,1398,96.3,False,positional,,,BRONZES,,
-BO0624_81745,167267,243,243,"PLAQUETTE rectangulaire en bronze, avec Saint Jerome en haut-relief.",1402,97.1,False,positional,,,BRONZES,,
-BO0624_81745,167268,244,244,PETITE PLAQUETTE ovale en bronze. Hercule etouffant le,1406,96.4,False,positional,,,BRONZES,,
-BO0624_81745,167269,245,245,PLAQUETTE ovale en bronze. Buste de Minerve.,1414,95.5,False,positional,,,BRONZES,,
-BO0624_81745,167270,246,246,"PETITE PLAQUETTE en bronze dore, de forme cintre, avec la figure a mi-corps de Dieu le Pere. Gracieux travail du XVI Siecle.",1417,98.4,False,positional,,,BRONZES,,Sec. XVI
-BO0624_81745,167271,247,247,PLAQUETTE ronde en bronze dore. Le triomphe de Bacchus. Tres-jolie composition. XVII Siecle.,1421,97.8,False,positional,,,BRONZES,,Sec. XVII
-BO0624_81745,167272,248,248,PLAQUETTE ovale en bronze. Un sacrifice. Tres-jolie composition. Probablement de Valerio Belli.,1425,97.8,False,positional,,,BRONZES,,
-BO0624_81745,167273,249,249,"PLAQuETTE en bronze a forme d’écusson, representant, Mu-",1429,96.4,False,positional,,,BRONZES,,
-BO0624_81745,167274,250,2,zius Scevola posant la main sur un braisier ardent. Dans le bas: les initiales de lauteur: 1o. F.F. (Giovanni Fiorentino detto delle corniole).,1430,99.3,False,positional,,,BRONZES,,
-BO0624_81745,167275,251,25,"o. PLAQUETTE, pendant a la precedente et du meme auteur, re-",1436,98.2,False,positional,,,BRONZES,,
+BO0624_81745,167025,1,1,"TABLEAX. ECOLE LOMBARDE. LUINI 1460-1530. LA NATIVITE. L'enfant Jesus se trouve entre la Vierge et Saint Joseph; a gauche, un berger debout tient dans ses bras un agneau; dans le fond, le boeuf et l'ane rechauffant le divin Enfant. En haut, une fenetre de laquelle on voit un paysage avec paturages et l'ange qui annonce aux bergers la nativite de N.S.
+Ce tableau provient de la famille Maestri de Milan.Il est remarquable par sa conservation et sa grandeur.",16,78.8,False,title_direct,LUINI,Scuola di Bernardino Luini,,,Sec. XV
+BO0624_81745,167026,2,2,"EPISODES DE LA VIE DES SAINTS: SESIN, MARTIN ET ALEXANDRE. Tableau en trois compartiments: au milieu, Saint Sesin revetu des habits de diacre est accoste de Saint Martin et Saint Alexandre en habit de clercs.",25,49.1,False,none,,,,,
+BO0624_81745,167027,3,3,"LE DEPART DES TROIS SAINTS: SESIN, MARTIN ET ALEXANDRE. Les trois saints habilles en pelerins, ayant chacun un baton, se donnent la main en signe de conge. Dans le paysage, a droite, on voit un chateau au pied duquel secoule un feuve. Dans un bateau on revoit les memes trois saints qui s'eloignent.",35,89.9,False,none,,,,,
+BO0624_81745,167028,4,4,"LE MARTYRE DES TROIS SAINTS: SESIN, MARTIN ET ALEXANDRE. Les trois saints lies aux pieds et attaches ensemble sont traines avec une corde par plusieurs hommes. Fond de paysage et a gauche une eglise, ou l'on voit une figure debout sur la porte grande ouverte et une autre assise sur les degres de l'escalier.",41,90.2,False,none,,,,,
+BO0624_81745,167029,5,5,SAINTE CATHERINE MARTYRE. La sainte tient dans sa main droite un livre et la palme du martyre et appuie sa gauche sur une roue.,48,88.9,False,none,,,,,
+BO0624_81745,167030,6,6,UNE SAINTE. Elle est debout et tient dans la main gauche un livre ferme.,54,91.5,False,none,,,,,
+BO0624_81745,167031,7,7,"SAINT ALEXANDRE. Le saint revetu de son armure et ayant un manteau ornee d'un petit drapeau blanc a la croix rouge;la main rouge sur les epaules, tient dans la main droite une lance gauche, appuyee sur la hanche, soutient le pan de son manteau et porte la palme du martyre.",64,96.9,False,none,,,,,
+BO0624_81745,167032,8,8,"SAINT ETIENNE. Ce saint, en habit de diacre, tient un livre ouvert dans sa main gauche, et la palme du martyre dans la droite. Cette serie de peintures formaient le contour d'un autel et furent executees par ordre de la noble famille Torriani de Mendrisio. NB. Les tableaux portant les N.2,3,4,5,6,7 et 8 proviennent du grand Hopital de Milan qui les herita du comte SANNAZZARO, deja possesseur d'une collection celebre ou se trouvait le fameux tableau de Raphael que l'on admire aujourd'hui dans la galerie de Brera.",76,66.8,False,none,SANZIO RAFFAELLO,,,,
+BO0624_81745,167033,9,9,"LA VIERGE ET L'ENFANT. Elle est assise et tient l'enfant Jéesus sur ses genoux, a sa droite, Saint Jean Baptiste et Saint Antoine; a sa gauche, une sainte couronnee d'epines. Ce tableau provient de la famille Del Pero de Gravedona.",81,68.2,False,none,,,,,
+BO0624_81745,167034,10,10,MONTAGNA (BARTHELEMY) 1507. LE REDEMPTEUR vu a mi-corps. L'inscription qu'on voit dans le bas se croit posterieure: CHRISTUS VIVIFICAT SUAM FIGURAM.MDVII. MONTAGNE CELEBRIS MANUS VENUSTAT. DIE.III.MARGII.,97,84.4,False,title_direct,MONTAGNA,,,,Sec. XVI
+BO0624_81745,167035,11,11,MORONI (JEAN BAPTISTE). Bergamo 1510-1578. PORTRAIT D'HOMME. 1623. Vetu de blanc et coiff d’un bonnet.,109,52.7,False,title_direct,MORONI,,,,Sec. XVI
+BO0624_81745,167036,12,12,DA PONTE (LEANDRO DIT LE BASSANO) 1558-1623. LE CHRIST DEPOSE AU TOMBEAU. Ce tableau est signe: LEANDER. A. PONTE. BASS. EQUES.F.,122,58.3,False,title_direct,DAPONTE,,,,Sec. XVI
+BO0624_81745,167037,13,13,Ecole Lombarde INCONNUS XVI Siecle. DECAPITATION DE SAINT PAUL. Dans l'aureole du Saint il y a linscription suivante: SAN. PAVLvs. APOsTVLvs. et dans le haut du tableau: DECOLATVS. SVB. NERONE.,134,79.2,False,title_direct,ANONIMO,Ecole Lombarde,,,Sec. XVI
+BO0624_81745,167038,14,14,"Ecole Lombarde. INCONNUS XV Siecle. LA VIERGE ET L'ENFANT. Bois, Haut.s6 cent., larg, 43 ccnt.",140,51.7,False,title_direct,ANONIMO,Ecole Lombarde,OGGETTI IN LEGNO,,Sec. XV
+BO0624_81745,167039,15,15,"Ecole Lombarde. INCONNUS XV Siecle. DEMI-FIGURE DE SAINT. Bois.Haut.36 cent.,larg.32 cent.",143,52.2,False,title_direct,ANONIMO,Ecole Lombarde,OGGETTI IN LEGNO,,Sec. XV
+BO0624_81745,167040,16,16,Ecole Lombarde. INCONNUS XV Siecle. SAINT JEROME ET SAINT MARTIN. Toile peinte a la detrempe.,145,48.3,False,title_direct,ANONIMO,Ecole Lombarde,,,Sec. XV
+BO0624_81745,167041,17,17,Ecole Lombarde. INCONNUS XV Siecle. LA VIERGE ET L'ENFANT. Toile peinte a la detrempe.,147,44.8,False,title_direct,ANONIMO,Ecole Lombarde,,,Sec. XV
+BO0624_81745,167042,18,18,Ecole Lombarde. INCONNUS XV Siecle. LA MADONE ET JESUS-CHRIST. Toile peinte a la detrempe.,153,45.6,False,title_direct,ANONIMO,Ecole Lombarde,,,Sec. XV
+BO0624_81745,167043,19,19,"Ecole Lombarde. INCONNUS XV Siecle. PORTRAIT D'UN DUC DE MILAN. Fresque. Haut.43 cent., larg.43 cent.",155,56.2,False,title_direct,ANONIMO,Ecole Lombarde,,,Sec. XV
+BO0624_81745,167044,20,20,"DONATO (ATTRIBUE A LOUIS). DIX DEMI-FIGURES DE SAINTS. Bois.Haut.14 cent.,larg.13.cent.",169,54.1,False,title_direct,DONATO,,OGGETTI IN LEGNO,,
+BO0624_81745,167045,21,21,"CIVERCHIO (ATTRIBUE A VINCENT) XV Siecle. TETE D'UNE SAINTE peinte avec contour grave a la pointe. Ce tableau provient de L'eglise de Saint Eustorgio de Milan. Fresque, Haut 22 cent., larg. 20 cent.",177,45.5,False,title_direct,CIVERCHIO,,,,Sec. XV
+BO0624_81745,167046,22,22,Ecole Florentine INCONNUS XIV-XV Siecle. UN ANGE jouant du violon.,179,43.9,False,title_direct,ANONIMO,Ecole Florentine,,,
+BO0624_81745,167047,23,23,Ecole Florentine INCONNUS XIV-XV Siecle. LA MADONE sur un trone tenant l'Enfant sur ses genoux.,194,62.2,False,title_direct,ANONIMO,Ecole Florentine,,,
+BO0624_81745,167048,24,24,"Ecole Florentine INCONNUS XIV-XV Siecle. LALA VIERGE ET L'ENFANT. Bois. Haut.32 cent., larg.2I cent.",200,48.4,False,title_direct,ANONIMO,Ecole Florentine,OGGETTI IN LEGNO,,
+BO0624_81745,167049,25,25,"Ecole Italienne INCONNUS XVI-XVII Siecle. LA MADONE tenant Enfant sur les genoux. Bois.Haut.36 cent., larg.28 cent,",212,42.9,False,title_direct,ANONIMO,Ecole Italienne,OGGETTI IN LEGNO,,
+BO0624_81745,167050,26,26,"Ecole Italienne INCONNUS XVI-XVII Siecle. PORTRAIT DE JEAN DI MASEO DONATI. Sur le revers du tableau la date 1538. Bois. Haut,67 cent.,larg. S1 cent.",216,41.3,False,title_direct,ANONIMO,Ecole Italienne,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_81745,167051,27,27,"Ecole Italienne INCONNUS XVI-XVII Siecle. PROMETHEE attache sur un rocher. Toile.Haut. so cent., larg.40 cent.",227,45.9,False,title_direct,ANONIMO,Ecole Italienne,,,
+BO0624_81745,167052,28,28,Ecole Allemande INCONNUS XVI Siecle. LA MADELEINE.,229,47.6,False,title_direct,ANONIMO,Ecole Allemande,,,Sec. XVI
+BO0624_81745,167053,29,29,Ecole Allemande INCONNUS XVI Siecle. TROIS FEMMES. Figures allegoriques. Signe dans le haut a droite. E. C.,239,68.0,False,title_direct,ANONIMO,Ecole Allemande,,,Sec. XVI
+BO0624_81745,167054,30,30,"Ecole de Bale INCONNU XVI Siecle. PORTRAIT D'HOMME. Bois.Haut.6s cent.,larg.so cent.",251,54.5,False,none,,,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_81745,167055,31,31,"VAN-DYCK (ATTRIBUE A ANTOINE) 1599-1641. PORTRAIT. Demi-figure de vieille femme. Ce portrait fut pour long- temps attribue a Van-Dyck; mais, plus probablement, c'est une des ceuvres les plus importantes de Ferdinand Bol, celebre eleve de Rembrandt. Conservation parfaite. Toile.Haut. 98 cent., larg.78 cent.",264,84.3,False,title_direct,VAN-DYCK,,,,Sec. XVII
+BO0624_81745,167056,32,32,"BREUGHEL (JEAN) 1568-1625. LE PORT DE CESAREA. Ce tableau de la plus grande finesse, est signe: Breughel 1596, et il provient de la collection Jodani.",278,81.0,False,title_direct,BREUGHEL,,,,Sec. XVI
+BO0624_81745,167057,33,33,"LE REPOS EN EGYPTE. La sainte Famille dans un paysage, et dans le haut, une gloire d'anges. Belle et fine composition.
+Cuivre.Haut.25 cent., larg.34 cent.",283,78.3,False,none,,,,,
+BO0624_81745,167058,34,34,"UNE SAINTE. Medaillon avec le portrait d'une Sainte martyre, entoure d'une couronne de feurs et d'insectes. ll provient de monseigneur Romano eveque de Como. Travail tres-soigne.
+Cuivre.Haut.40 cent., larg.30 cent.",289,88.0,False,none,,,,,
+BO0624_81745,167059,35,35,"RUTHARD (CHARLES) 1666. LA CHASSE AU CERF. Bois.Haut,32 cent.,larg.40 cent.",301,60.6,False,title_direct,RUTHARD,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_81745,167060,36,36,RUTHARD (CHARLES) 1666. LA CHASSE A L'OURS. Pendant au precedent.,305,50.0,False,title_direct,RUTHARD,,,,Sec. XVII
+BO0624_81745,167061,37,37,UNE BICHE surprise par sept chiens.,311,82.8,False,none,,,,,
+BO0624_81745,167062,38,38,"PORBUS (ATTRIBUE A FRANCOIS) XVII Siecle. PORTRAIT D'HOMME vu a mi-corps. Dans le champ, a gauche; armoiries. Il provient de la collection Brentano Monticilli.",323,77.2,False,title_direct,PORBUS,,,,Sec. XVII
+BO0624_81745,167063,39,39,"PORTRAIT DE FEMME. vue a mi-corps avec armoiries dans le champ a droite. Pendant du precedent. Tous deux remarquables par la finesse du travail, et par leur conservation. Bois.Haut.44 cent., larg.33 cent.",328,85.7,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81745,167064,40,40,"KAREL (DU JARDIN) UNE FOIRE. Un charlatan entoure d'une foule de curieux, Tableau d'une tres-riche composition, et un des meilleurs ouvrages de la maniere italienne de ce peintre. A gauche on voit le monogramme de lauteur.",340,93.6,False,title_direct,KAREL,,,,
+BO0624_81745,167065,41,41,"SNAYERS (PIERRE) 1593-1663. UN COMBAT. Des guerriers a pied et a cheval se battent sur une colline. Sur une pierre, a gauche, on lit: PETER. SNAYERS. 1637, et sur la jambe gauche de derriere d'un cheval blanc on y voit le monogramme du peintre.",352,91.8,False,title_direct,SNAYERS,,,,Sec. XVI
+BO0624_81745,167066,42,41,UN COMBAT. 1642.,359,43.5,False,positional,FRANCK,,,,Sec. XVII
+BO0624_81745,167067,43,42,"FRANCK (FRANCOIS LE JEUNE) 1581-1642. L'ADORATION DU VEAU D'OR. Dans un paysage, plusieurs figures dansent autour de lidole, d'autres sont assises a une table; a gauche,un grand dignitaire sur un trone recevant de riches presents.",363,84.4,False,title_direct,FRANCK,,,,Sec. XVII
+BO0624_81745,167068,44,43,"BLOEMEN (PIERRE VAN) 1657-1719. UNE HALTE DE CAVALIERS. Sur la couverture d'un des chevaux on y voit le monogramme du peintre. Toile.Haut.45 cent.,larg.57 cent,",375,62.2,False,title_direct,BLOEMEN,,,,Sec. XVII
+BO0624_81745,167069,45,44,"CUYP (ATTRIBUE A ALBERT). SUJET CHAMPETRE. Deux boeufs, un debout, lautre couche et une brebis gardes par un berger. A droite, des plantes et une cabane en paille. 
+Bois.Haut.27 cent., larg.3s cent.",385,76.7,False,title_direct,CUYP,,OGGETTI IN LEGNO,,
+BO0624_81745,167070,46,45,"MEEL (JEAN) 1599. PAYSAGE AVEC DES ANIMAUX. Au pied d'un rocher on voit des brebis et des boeufs au paturage gardes par un berger et une bergere, plus loin, un paysan chargeant un cheval: et dans le fond, deux autres hommes dont lun a pied, et lautre a cheval. Toile.Haut.48 cent.,larg.60 cent.",400,85.4,False,title_direct,MEEL,,,,Sec. XVI
+BO0624_81745,167071,47,46,"AVONT (PIERRE VAN). 1619. LE REPOS EN EGYPTE. La Vierge avec l'Enfant sur ses genoux est assise sur un degre au pied d''un tombeau. Deux anges sont en adoration devant lenfant Jesus, et un troisieme est appuye sur un agneau. A gauche, Saint Joseph faisant abreuver Pane a un ruisseau, tandis que trois anges jouent autour de la bete. Sur le degre, ou est assise la Vierge, on lit: p. v. AVONT.",412,94.2,False,title_direct,AVONT,,,,Sec. XVII
+BO0624_81745,167072,48,47,"POLENBURG (C.VAN) 1586-1667. PAYSAGE avec des ruines et des figures. Tableau tres-fin. Bois.Haut.20 cent.,larg.24 cent.",414,36.6,False,title_direct,POLENBURG,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_81745,167073,49,48,"BRIL (PAUL) 1556-1626. PAYSAGE. Sur le fond, des collines avec un chateau: sur le devant, a gauche, un moine, et a droite, des arbres majestueux. Cuivre. Haut. 21 cent., larg.29 cent.",421,77.7,False,title_direct,BRIL,,,,Sec. XVI
+BO0624_81745,167074,50,49,"BRIL (ECOLE DE) PAYSAGE. representant une foret avec des arbres de grande dimension et dans le fond un lac. 
+Cuivre. Haut.10 cent., larg.13 cent.",431,74.7,False,title_direct,BRIL,,,,
+BO0624_81745,167075,51,50,"BOUT (PIERRE) 1687. PAYSAGE avec groupe de bergers et dans les airs un ange qui leur annonce la naissance de N. S. Sur le tronc d'un arbre on voit la signature du peintre: P. BoUT. AN. 1687. Ce tableau d’une execution parfaite, est une des ceuvres plus remarquables de cet artiste.",443,73.1,False,title_direct,BOUT,,,,Sec. XVII
+BO0624_81745,167076,52,51,"BRIL (PAUL) 1556-1626. PAYSAGE. Halte de guerriers romains, sur le bord d'un feuve. Signe a droite: G. HOET.",456,83.5,False,title_direct,BRIL,,,,Sec. XVI
+BO0624_81745,167077,53,52,"ROMBOUTS XVII Siecle. PAYSAGE. Bergers et brebis.En bas, a gauche, la signature du peintre.",466,79.7,False,title_direct,BOUT,,,,Sec. XVII
+BO0624_81745,167078,54,53,"MANDER (CHARLES VAN) 1548-1606. LE MASSACRE DES INNOCENTS. 1733. Tableau de riche et belle composition. Signe a droite, sur un piedestal de granit: K. MANDER 1600. FE.",478,74.6,False,title_direct,MANDER,,,,Sec. XVI
+BO0624_81745,167079,55,54,"QUERFURT (AUGUSTUS). CHASSE AU FAUCON. Un gentilhomme en costume espagnol monte sur un cheval blanc, regarde un paysan qui est en train d'arranger les brides a son cheval. Derriere lui,un chasseur, tenant un faucon dans sa main droite, parle avec un camarade etendu sur le gazon ventre a terre. Dans le fond,a droite, un villageois sonnant du cor. Chiens en repos, etc. Signe a droite: A. Q.",493,92.2,False,title_direct,QUERFURT,,,,
+BO0624_81745,167080,56,55,"PENDANT AU PRECEDENT. Un gentilhomme en costume espagnol, descendu de son cheval, est en train de lier son soulier et parle avec un autre personnage a cheval. Ces deux tableaux proviennent de la collection Albani Castelbarco. Bout et Boudewyns.",503,71.7,False,none,LIER ADOLF,,,,
+BO0624_81745,167081,57,56,"PAYSAGE AVEC FIGURES. Bois.Haut. 14 cent., larg.22 cent.",511,74.1,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81745,167082,58,57,"POEL (EGBERT VAN DER). INTERIEUR D'UNE CABANE. 1661. Sur le devant, des animaux differents et dans le fond, un berger se rechauffant devant un foyer. Signe E. v. D. P. 1661.",521,82.4,False,title_direct,POEL,,ARREDAMENTI,,Sec. XVII
+BO0624_81745,167083,59,58,"PAYSAGE avec un feuve gele sur lequel plusieurs personnages samusent a patiner. Bois.Haut.23 cent., larg.19 cent.",526,67.9,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81745,167084,60,59,PENDANT AU PRECEDENT.,532,93.0,False,none,,,,,
+BO0624_81745,167085,61,60,L'AVARE ET LA MORT. Ce tableau provient de la collection Curier.,535,81.9,False,none,,,,COLLEZIONE CURIE,
+BO0624_81745,167086,62,61,"Ecole Allemande. PORTRAIT DE GASPARE MEYER, conseiller mort en l'annee 1595.",541,86.4,False,title_direct,,Ecole Allemande,,,Sec. XVI
+BO0624_81745,167087,63,62,"PORTRAIT DE JEAN WEGMAN, gouverneur de Zurich et ambassadeur a Frauenfeld en 1555.",547,79.4,False,none,,,,,Sec. XVI
+BO0624_81745,167088,64,63,ECOLE FLAMANDE. MARINE.,551,80.0,False,positional,,Ecole Flamande,,,
+BO0624_81745,167089,65,64,UN ARRACHEUR DE DENTS. Bois.,560,84.0,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81745,167090,66,65,PORTRAIT. Une Femme tenant dans ses mains une lettre.,566,90.3,False,none,,,,,
+BO0624_81745,167091,67,66,"TRYPTIQUE. Au milieu, le Christ depose dans le tombeau, a gauche et a droite,la Madone et la Madeleine.",572,94.7,False,none,,,PALE D'ALTARE,,
+BO0624_81745,167092,68,67,PORTRAIT. Demi-figure d’un gentilhomme cuirasse (maniere de Rembrandt. Toile.,578,83.2,False,none,REMBRANDT VAN RIJN,,,,
+BO0624_81745,167093,69,68,PAYSAGE AVEC FIGURES. Bois,582,83.3,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81745,167094,70,69,"LE SACRIFICE D'ABRAHAM, maniere de Rembrandt.",586,64.7,False,none,REMBRANDT VAN RIJN,,,,
+BO0624_81745,167095,71,70,"PORTRAIT. Une dame avec un livre dans les mains. En haut, dans le fond a droite, on lit:A°1633. ETATIs.33.R.D. Gancecht en Looft.",596,96.2,False,none,,,,,Sec. XVII
+BO0624_81745,167096,72,71,UN AVARE. Bois,598,60.9,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81745,167097,73,72,PORTRAIT D'UNE VIEILLE FEMME. Pendant au precedent.,601,97.0,False,none,,,,,
+BO0624_81745,167098,74,73,SAINT JEROME DANS UNE GROTTE. Bois,602,87.5,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81745,167099,75,74,L'ANNONCIATION. Bois,608,77.8,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81745,167100,76,75,PORTRAIT d’un jeune garcon en habit de moine.,611,88.6,False,none,,,,,
+BO0624_81745,167101,77,76,"PORTRAIT d’un gentilhomme. En haut dans le coin a droite, on lit: ETATIS. 55. 1603.",617,81.5,False,none,,,,,Sec. XVII
+BO0624_81745,167102,78,77,LE MASSACRE DES INNOCENTS. Esquisse en grisaille. Bois,619,24.2,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81745,167103,79,78,RAVENSTEIN (JEAN) 1580-1657.PORTRAIT d'un gentilhomme. Oeuvre remarcable de cer artiste.,623,69.2,False,title_direct,RAVENSTEIN,,,,Sec. XVII
+BO0624_81745,167104,80,79,Ecole Espagnole. INCONNUS XVII Siecle. SAINT JEAN BAPTISTE puisant de l'eau. Bois,648,63.2,False,title_direct,ANONIMO,Ecole Espagnole,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_81745,167105,81,80,PORTRAIT,652,84.2,False,none,,,,,
+BO0624_81745,167106,82,81,INITIALE avec un Saint. Miniature sur parchemin. Cadre en bois noir.,664,89.4,False,positional,,,MINIATURES,,
+BO0624_81745,167107,83,82,"GRANDE INITIALE avec Saint Francois entoure d'anges jouant des instruments de musique, sur fond bleu. Au dessus de Pinitiale le Pere Eternel et des anges. Cadre en bois noir.",666,78.6,False,positional,,,MINIATURES,,
+BO0624_81745,167108,84,83,"CINQ MINIATuREs sur parchemin dans trois cadres en bois noir; la Nativite, PAdoration des Mages, le Couronnement de la Vierge, Saint Luc et Saint Mathieu.",668,99.0,False,positional,,,MINIATURES,,
+BO0624_81745,167109,85,84,Deux MINIATuREs sur parchemin representant deux enterrements. Cadres noirs.,669,98.0,False,positional,,,MINIATURES,,
+BO0624_81745,167110,86,85,"INITIALE en miniature sur parchemin, au milieu, on voit David qui joue du violon, et le Pere Eternel dans une gloire d'anges. Cadre noir.",671,70.9,False,positional,,,MINIATURES,,
+BO0624_81745,167111,87,86,INITIALE en miniature sur parchemin. Au milieu un Pape sur un trone au pied duquel sont assis cinq savants. Cadre noir.,673,66.7,False,positional,,,MINIATURES,,
+BO0624_81745,167112,88,87,"MINIATuRE sur parchemin representant la Madone avec Enfant sur ses genoux. A cote, saint Laurent et sainte Agnes. Dans le fond, paysage et architecture. Ouvrage italien tres-in du XVI siecle.",674,99.2,False,positional,,,MINIATURES,,Sec. XVI
+BO0624_81745,167113,89,88,"INITIALE en miniature sur parchemin. Au milieu, lAscension. Cadre noir.",675,97.8,False,positional,,,MINIATURES,,
+BO0624_81745,167114,90,89,MInIATuRE sur parchemin representant le massacre des innocents. Cadre noir avec des ornements en bronze.,676,98.6,False,positional,,,MINIATURES,,
+BO0624_81745,167115,91,90,"INITIALE en miniature sur parchemin: au milieu, la demifigure d'un saint. Cadre noir.",677,81.4,False,positional,,,MINIATURES,,
+BO0624_81745,167116,92,91,"INITIALE en miniature sur parchemin. Au milieu, saint Jean. Cadre noir.",679,96.4,False,positional,,,MINIATURES,,
+BO0624_81745,167117,93,92,"GRANDE INITIALE en miniature sur parchemin, au milieu est representee la Resurrection du Christ. Cadre noir et en partie dore.",680,96.7,False,positional,,,MINIATURES,,
+BO0624_81745,167118,94,93,"INITIALE en miniature sur parchemin. Au milieu, Saint Pierre et Saint Paul. Cadre noir.",682,80.6,False,positional,,,MINIATURES,,
+BO0624_81745,167119,95,94,INIrIALE en miniature sur parchemin avec le Pere Eternel. au milieu. Cadre noir.,684,82.4,False,positional,,,MINIATURES,,
+BO0624_81745,167120,96,95,GRANDE INITIALE en miniature sur parchemin. Au milieu Dieu le Pere entoure de Cherubins. Cadre noir.,686,98.5,False,positional,,,MINIATURES,,
+BO0624_81745,167121,97,96,GRANDE INITIALE en miniature sur parchemin: au milieu Saint Paul qui dicte Pepitre a un de ses disciples. Cadre noir.,687,98.7,False,positional,,,MINIATURES,,
+BO0624_81745,167122,98,97,"GRANDE INITIALE en miniature sur parchemin. Au milieu, la Madone qui adore lenfant Jesus et deux anges jouant des instruments de musique. Cadre noir, en partie dore.",688,99.1,False,positional,,,MINIATURES,,
+BO0624_81745,167123,99,98,"DEMI-FIGURE DE FEMME representant Elisabeth Bianchini Vi ziani de lannee 1s89, ainsi quon le voit ecrit au bas a gauche du marbre. Cet ouvrage, de Lazzaro Cassari, sculpteur Bolognais, porte sa signature. Il est d'une finesse et d'une verite extraordinaire et fut cite par Paul Mantz dans larticle: Exposition retrospective de Milan.Gazette des Beaux Arts annee 1872, deuxieme periode,Tom.6,pag.461.",698,99.6,False,positional,,,Sculptures en marbre,,Sec. XIX
+BO0624_81745,167124,100,99,BusTE D'ANTINous. Belle reproduction d’un marbre romain.,704,97.3,False,positional,,,Sculptures en marbre,,
+BO0624_81745,167125,101,100,"HAuT-RELIEr,representant la Piete. Tres-bel ouvrage, probablement d'Augustin Busti dit le Bambaja.",707,70.6,False,positional,,,Sculptures en marbre,,
+BO0624_81745,167126,102,101,"STATUETTE d'un guerrier. Euvre d'Augustin Busti dit le Bambaja. Fragment du fameaux monument erige a Gaston de Foa. Ouvrage d'une grande finesse. Il manque de la main gauche, et des extremites des doigts de la main droite.",714,99.1,False,positional,,,OGGETTI VARI,,
+BO0624_81745,167127,103,102,BAs-RELIEF representant la Vierge qui adore lenfant Jesus.,718,96.6,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167128,104,103,STATUETTE representant Saint Jean Baptiste. Ouvrage de bonne execution attribue a Antoine Amedee de Pavie.,724,65.8,False,positional,,,Sculptures en marbre,,
+BO0624_81745,167129,105,104,"BAs-RELIEF de forme ronde, representant un sujet allegorique.",729,96.7,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167130,106,105,Bas-RELIEF de forme ronde representant un buste de femme.,735,96.6,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167131,107,106,TeTe d’un Roi; grandeur presque nature. Socle en marbre noir.,739,74.7,False,positional,,,Sculptures en marbre,,
+BO0624_81745,167132,108,107,STATUETTE representant Saint Andre. Ouvrage tres-important du commencement du XV Siecle.,744,77.6,False,positional,,,Sculptures en marbre,,Sec. XV
+BO0624_81745,167133,109,108,"CYMAISE en trois pieces, avec des ornements a feuillages; au milieu de chaque piece, il y'a une figure en bas relief. Dans la piece, au centre: la Piete et lateralement, un ange agenouille. Tres-bel ouvrage du celebre sculpteur Antoine Amedee de Pavie XV Siecle.",748,82.6,False,positional,,,BASSORILIEVI,,Sec. XV
+BO0624_81745,167134,110,109,BAS-RELIEF representant la Madone avec Enfant sur ses genoux; saint Jean debout et un devot. XIV Siecle.,753,67.1,False,positional,,,BASSORILIEVI,,Sec. XIV
+BO0624_81745,167135,111,110,"HAUT-RELIEF representant la Madone sur le trone, tenant 1'Enfant sur ses genoux. On apercoit quelques traces de peinture sur le trone. Ouvrage Venitien.",758,98.7,False,positional,,,Sculptures en marbre,,
+BO0624_81745,167136,112,111,"HaUT RELIEF representant la deposition de la Croix, orne de dorures",762,90.6,False,positional,,,Sculptures en marbre,,
+BO0624_81745,167137,113,112,"Bas-RELIEF representant dans la partie superieure: la Madone avec lEnfant et deux anges qui jouent des instruments de musique; dans la partie inferieure: armoiries entourees d'une couronne de chene, soutenue par deux petits enfants. Au dessus, une tete de cherubin. Ouvrage tres-important de lecole Lombarde.",767,99.3,False,title_direct,,Ecole Lombarde,BASSORILIEVI,,
+BO0624_81745,167138,114,113,"BAs-RELIEF, qui faisait partie d’un entablement, avec des ornements et des figures.",771,79.1,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167139,115,114,"BAs-RELIEF representant la Madone tenant lEnfant dans ses bras; a droite, un ange qui joue du luth. En bas, entablement avec des petits enfants et des guirlandes.",776,98.7,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167140,116,115,"Bas-RELIEF representant la Madone, l'Enfant et deux anges. L'Enfant manque de la tete.",779,78.3,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167141,117,116,"Bas-RELIEF representant la Piete au milieu de deux anges. On apercoit sur cet ouvrage des traces de peinture et dorure. Sur le tombeau on lit l'inscription suivante, qu'on croit pOSterieure: CHI.LIVERSI.DELA. PIETA. NOS.A.E. I5.PATER.E.I5. AVE MARIA. DEVOTAMENTE.DIRA.Q.6.1.ANI.DE.INDULXEZIA. AvERA. Tres-bel ouvrage provenant de la famille des marquis Rovelli de Como.",784,99.4,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167142,118,117,"GARDE POUR L'HUILE-SAINTE en forme de tabernacle, avec des ornements en bas-relief. Dans la lunette:la Piete, et a cote de la petite porte, six figures de devots, dont une manque de la tete. La petite porte en fer est moderne.",788,99.1,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167143,119,118,STATuETTE en albatre representant la Vierge avec Enfant dans les bras.,792,97.2,False,positional,,,Sculptures en marbre,,
+BO0624_81745,167144,120,119,"STATUETTE en albatre, sur une base en pierre, representant la Vierge tenant lEnfant dans ses bras.",796,97.9,False,positional,,,Sculptures en marbre,,
+BO0624_81745,167145,121,120,STATUETTE representant la Madone et lEnfant.,800,95.6,False,positional,,,Sculptures en marbre,,
+BO0624_81745,167146,122,121,"BAs-RELIEF en albatre, representant un eveque benissant de la croix qu'il tient dans sa main gauche. Quelques parties de ses vetements sont peints et dores.",806,98.7,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167147,123,122,"PeTITE NICHE en albatre representant l'Annonciation; dans la cymaise, le Pere Eternel. Cet ouvrage est enferme dans une boite en bois.",809,98.5,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81745,167148,124,123,"BAs-RELIEF representant Saint Martin, avec fond de paysage. XVI Siecle. Haut.18 cent., larg.12 cent.",813,73.5,False,positional,,,BASSORILIEVI,,Sec. XVI
+BO0624_81745,167149,125,124,"HAUT-RELIEF en pierre, representant Saint Jean. XVI Siecle.Haut.23 cent., larg.13 cent.",815,68.7,False,positional,,,Sculptures en marbre,,Sec. XVI
+BO0624_81745,167150,126,125,TETE DE MoINE sur une base en bois noir.,817,95.1,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81745,167151,127,126,BAs-RELIEF representant un religieux.,821,94.7,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167152,128,127,BUSTE D'UNE JEUNE FEMME. XV Siecle.Haut.37 cent.,827,64.7,False,positional,,,Sculptures en marbre,,Sec. XV
+BO0624_81745,167153,129,128,"DEUX FIGURES EGYPTIENNE en granit, avec inscription en hieroglyphes au dos.",829,39.6,False,positional,,,Sculptures en marbre,,
+BO0624_81745,167154,130,129,TETE D'uNE FEMME en marbre blanc sur une base en pierre et marbre colorie. Bel ouvrage romain provenant de collection Curie.,835,91.5,False,positional,,,Sculptures en marbre,COLLEZIONE CURIE,
+BO0624_81745,167155,131,130,TETE DE FEMME sur une base en bois noir. Travail romain. Haut.23 cent.,840,97.1,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81745,167156,132,131,TETE D'HoMME sur une base en pierre. Travail romain.,841,96.2,False,positional,,,Sculptures en marbre,,
+BO0624_81745,167157,133,132,TETE DE FEMME sur une base en bois noir. Travail romain.,844,96.4,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81745,167158,134,133,"URNE CINERAIRE avec ornements sur les parties laterales et L.CONEIANIVs. JUSTUS. CONIUGI. DULCISSIME, aVec un joli encadrementen bas-relief de guirlandes de feurs, mascarons, sphinx, sur le devant linscription suivante:D. M. M. ANroNIE JULIE oiseaux, etc. Joli travail romain et de belle conservation.",845,74.9,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167159,135,134,L'AMoUR assis sur le globe. Joli travail du XVII Siecle.,852,96.4,False,positional,,,Sculptures en terre cuite,,Sec. XVII
+BO0624_81745,167160,136,135,DeUx ENFANTs qui luttent. Travail forentin du XVI Siecle. Haut.46cent.,856,97.1,False,positional,,,Sculptures en terre cuite,,Sec. XVI
+BO0624_81745,167161,137,136,"GROUPE D'UN PETIT ENFANT, et d’un satyre. Travail italien du XVIII Siecle.",857,84.6,False,positional,,,Sculptures en terre cuite,,Sec. XVIII
+BO0624_81745,167162,138,137,Bas-RELIEF de forme ovale representant la Piete avec deux anges aux cotes. Travail italien du XVIII Siecle.,862,68.7,False,positional,,,BASSORILIEVI,,Sec. XVIII
+BO0624_81745,167163,139,138,TETE DUNE VIEILLE FEMME. Beau travail du XVII Siecle.,867,96.2,False,positional,,,Sculptures en terre cuite,,Sec. XVII
+BO0624_81745,167164,140,139,BAs-RELIEF representant des dames et des cavaliers. Travail du XVIII Siecle.,871,97.4,False,positional,,,BASSORILIEVI,,Sec. XVIII
+BO0624_81745,167165,141,140,"BAs-RELIEF avec trois figures. Travail du XVI Siecle. Haut. s3 cent.,larg.50cent",875,97.4,False,positional,,,BASSORILIEVI,,Sec. XVI
+BO0624_81745,167166,142,141,"Bas-RELIEF tres-fin representant Saint Antoine abbe dans un paysage, le tout dans une guirlande de feurs et de fruits. Signe: ALEXANDER. BROLVs. INV.ET.F. Ce travail est enfermé dans un cadre en bois. Ouvrage du XVIII Siecle.",877,83.5,False,positional,,,BASSORILIEVI,,Sec. XVIII
+BO0624_81745,167167,143,142,HAUT-RELIEF de forme ovale representant Apollon nu. Travail du XVIII Siecle.,881,81.8,False,positional,,,Sculptures en terre cuite,,Sec. XVIII
+BO0624_81745,167168,144,143,HaUT-RELIEF representant la Sainte Famille dans une niche. Travail du XVIII Siecle.,886,80.3,False,positional,,,Sculptures en terre cuite,,Sec. XVIII
+BO0624_81745,167169,145,144,"BAs-RELIEF en stuc, representant Saint Joseph et la Madone adorant P'enfant Jesus, entoures d'une gloire d'anges. Travail du XVI siecle.",892,72.1,False,positional,,,BASSORILIEVI,,Sec. XVI
+BO0624_81745,167170,146,145,"GROUPE DE PLUSIEURs FIGUREs dans des attitudes differentes, autour d'une chaire, les unes debout et d'autres assises; sur le devant, un enfant s'amusant avec un petit chien.",898,98.8,False,positional,,,Sculptures en bois,,
+BO0624_81745,167171,147,146,"LA DEposITroN. Travail famand, assez rare, du XV Siecle.",906,96.3,False,positional,,,Sculptures en bois,,Sec. XV
+BO0624_81745,167172,148,147,"LA MADoNE sUR LE TRONE avec lEnfant sur ses genoux et au dessus, deux anges qui soutiennent une couronne. Sculpture allemande du XVI Siecle.",909,98.6,False,positional,,,Sculptures en bois,,Sec. XVI
+BO0624_81745,167173,149,148,"BAs-RELIEF representant la Madone et l'Enfant, dans une niche de style gothique. Sculpture venitienne du XV Siecle. L'enfant manque du bras droit.",913,98.6,False,positional,,,Sculptures en bois,,Sec. XV
+BO0624_81745,167174,150,149,"Deux ANGEs agenouilles soutenant deux ecussons en partie peints et dores: un des anges manque des deux mains, et Pautre de la main droite. Travail italien du XV Siecle.",919,98.8,False,positional,,,Sculptures en bois,,Sec. XV
+BO0624_81745,167175,151,150,Deux sTATUETrEs sur piedestal noir representant la Vierge et Saint Jean. Dans la partie posterieure de la statuette representant la Vierge on voit le monogramme de Pauteur et la date: 16.D.E. 66.,923,99.0,False,positional,,,Sculptures en bois,,
+BO0624_81745,167176,152,151,"TrEs-BEAU CADRE, en bois sculpte et dore contenant un bas-relief en ivoire representant la tete de Plynius. Travail du XVIII Siecle.",927,98.5,False,positional,,,Sculptures en bois,,Sec. XVIII
+BO0624_81745,167177,153,152,"CRossE D'uN FUsI, avec des ornements, figures de guerriers, chiens de chasse etc.",931,97.5,False,positional,,,Sculptures en bois,,
+BO0624_81745,167178,154,153,"MorTIER entoure de bas-reliefs; au milieu, une bacchanale de petits enfants, sur la partie superieure, des figures allegoriques et des petits amours; dans le bas on lit linscription sui vante: ANToNIvs. DE. ALTENIs. ME. Tres-joli modele, de travail italien.XV Siecle.",941,99.2,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167179,155,154,"STATUETTe. Figure allegorique d'une femme assise tenant un agneau sur ses genoux, un vase de la main droite et des fruits et feuilles dans la main gauche. Sa tete est couronnee d'un diademe et la pupille des yeux est en argent. Travail du XVI Siecle.",947,99.2,False,positional,,,VASI,,Sec. XVI
+BO0624_81745,167180,156,155,"ENcRIEr de forme triangulaire, soutenu par trois petits amours; aux angles, des mascarons ailes; sur le couvercle, statuette d'enfant. Joli modele italien du XVI Siecle.",951,83.5,False,positional,,,BRONZES,,Sec. XVI
+BO0624_81745,167181,157,156,"MorTieR a deux anses; le bord superieur est orne d'un bas relief avec des amours et des guirlandes de feurs; au centre, quatre plaquettes rectangulaires, dont deux avec armoiries et les autres representant Diane Chasseresse et un chien avec deux cerfs.",957,99.2,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167182,158,157,"MorTIer a deux anses formees par deux dauphins; la partie exterieure est richement ornee de bas reliefs, chimeres,bucranes, crabes et ecussons armories.",963,98.7,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167183,159,158,"Vase, a amphore sur piedouche a base carree avec deux anses se terminant par des mascarons. Sur la panse deux medaillons avec bas-reliefs.",969,98.5,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167184,160,159,"STATUETTE de David debout, ayant sous ses pieds la tete de Goliath et dans la main droite une epee dont la pointe perce la tete du geant. Cette statuette est posee sur une base triangulaire a trois pieds formes par des tetes de belier.",975,84.9,False,positional,,,BRONZES,,
+BO0624_81745,167185,161,160,STATUETTE representant Saint Jean debout. Socle en bois noir XVII Siecle.,984,97.3,False,positional,,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_81745,167186,162,161,Groupe. Samson nu dechirant la gueule du lion. Bronze Venitien a cire perdue. XV Siecle.,988,66.7,False,positional,,,BRONZES,,Sec. XV
+BO0624_81745,167187,163,162,"BusTE DE FLoRA. Ce buste a la tete en bronze, le paludamentum en albatre et la base en marbre colorie. Travail italien du XVII Siecle.",992,85.0,False,positional,,,BRONZES,,Sec. XVII
+BO0624_81745,167188,164,163,STATUETTE de Saint Jean en bronze dore. Travail italien. XVII Siecle.,997,70.4,False,positional,,,BRONZES,,Sec. XVII
+BO0624_81745,167189,165,164,FIGURE de la Vierge et l'Enfant. Tres-beau travail italien du XVII Siecle.,1003,71.9,False,positional,,,BRONZES,,Sec. XVII
+BO0624_81745,167190,166,165,PerIT-sEAU a manche mobile orne de deux animaux. La partie exterieure est enrichie d'ornements graves et de deux ecussons armories.,1007,91.0,False,positional,,,OGGETTI VARI,,
+BO0624_81745,167191,167,166,CHIEN LEvRIER assis sur ses pattes de derriere.,1014,95.8,False,positional,,,BRONZES,,
+BO0624_81745,167192,168,167,CHANDELIER de jolie forme avec ornements graves. Travail Venitien. XVI Siecle.,1018,97.4,False,positional,,,CANDELABRI,,Sec. XVI
+BO0624_81745,167193,169,168,"CLocHETTE ornee de bas-reliefs, representant: Orphee, des tetes d'Empereurs romains, des animaux etc.: au centre, un ecusson autour duquel l'inscription suivante: opvs PETRI. (Manque le manche). Travail italien XVI Siecle.",1023,84.9,False,positional,,,BASSORILIEVI,,Sec. XVI
+BO0624_81745,167194,170,169,STATuETTE. Un Evangeliste assis lisant un livre qu'il tient ouvert sur ses genoux. Italien. XVI Siecle.,1027,87.4,False,positional,,,BRONZES,,Sec. XVI
+BO0624_81745,167195,171,170,PIED D'UN FLAMBEAU richement grave. Travail Venitien. XVI Siecle.,1032,96.9,False,positional,,,BRONZES,,Sec. XVI
+BO0624_81745,167196,172,171,AIGLE coURONNE faisant partie d’un ecusson.,1033,95.5,False,positional,,,BRONZES,,
+BO0624_81745,167197,173,172,DEMI-FIGURE de Saint. (Manque lavant bras droit).,1037,95.7,False,positional,,,BRONZES,,
+BO0624_81745,167198,174,173,BusTE DE FEMME faisant partie d'une anse de vase. Tres-belle patine. XIII Siecle.,1041,97.5,False,positional,,,VASI,,Sec. XIII
+BO0624_81745,167199,175,174,Groupe forme par un crapaud mordant la queue d'un lezard place sur son dos et qui a son tour tient dans sa bouche un scarabee.,1045,94.7,False,positional,LA TOUR MAURICE-QUENTIN DE,,BRONZES,,
+BO0624_81745,167200,176,175,FIGURINE D'APPLIQUE representant un Saint tenant dans sa main droite un encensoir. Bronze dore.,1050,73.2,False,positional,,,BRONZES,,
+BO0624_81745,167201,177,176,AuTRE FIGURINE D'APPLIQUE. Dieu le Pere assis. Fragment d'une croix.,1055,97.0,False,positional,,,OGGETTI VARI,,
+BO0624_81745,167202,178,177,LION ACCROUPI. Tres-belle patine. Italien. XIV Siecle.,1062,83.7,False,positional,,,BRONZES,,Sec. XIV
+BO0624_81745,167203,179,178,TETE DE FEMME.,1066,86.7,False,positional,,,BRONZES,,
+BO0624_81745,167204,180,179,EMPEREUR A CHEVAL. Socle en marbre. Belle composition du XV Siecle.,1070,65.3,False,positional,,,BRONZES,,Sec. XV
+BO0624_81745,167205,181,180,"Vase orné d'un manche. XVI Siecle. Haut,12 cent.",1076,67.6,False,positional,,,VASI,,Sec. XVI
+BO0624_81745,167206,182,181,FRAGMENT d’un encensoir. XVI Siecle.,1078,94.4,False,positional,,,OGGETTI VARI,,Sec. XVI
+BO0624_81745,167207,183,182,"BAISER DE PAIX en bronze dore et argente de forme monumentale avec pilastres et arc superpose orne de dauphins; il est soutenu par deux griffes de lion au dessus desquelles on voit deux anges couches. Lateralement deux ornements a volute et a dessin de feuillages se detachant du bas et se terminant ou commence l'arc. Le bas-relief du milieu, represente la Deposition; on y voit la Vierge et sept autres figures; dans le fond, le Calvaire et vue d'une ville. Celui de la lunette: lange qui annonce aux trois Marie la Resurrection.",1080,99.6,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167208,184,183,"BAISER DE PAIX en bronze dore representant la Piete au centre d'un monument dont le fronton est soutenu par des pilastres ornementes. Sur le socle, l'inscription: PAx. voBIs.",1088,79.4,False,positional,,,BRONZES,,
+BO0624_81745,167209,185,184,BAISER DE PAIX sans encadrement. La Madone tenant l'enfant Jesus; dans le fond une niche a coquille. Ecole de Donatello. Tres-bel exemplaire parfaitement conserve.,1096,98.8,False,positional,,,BRONZES,,
+BO0624_81745,167210,186,185,"BAISER DE PAIX en bronze avec traces de dorure, en forme de monument avec arc et pilastres; le bas-relief represente la Sainte Trinite et au centre de l'arc superieur, une tete de cherubin.",1100,96.4,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167211,187,186,"BAISER DE PAIX en bronze avec encandrement supporte par des cariatides. Au centre: la Vierge tenant le Christ mort sur ses genoux et la Madeleine. XVII Siecle.Haut. 14 cent., larg.9,cent.",1105,65.2,False,positional,,,BRONZES,,Sec. XVII
+BO0624_81745,167212,188,187,"BAISER DE PAIX dans en encadrement a forme de portique. L'arc superieur est soutenu par deux colonnes et surmonte de deux anges et ornements varies. Lateralement aux colonnes, deux figures de saints. Au milieu, la Vierge et l'Enfant dans une niche, au centre de l'arc, la Resurrection.",1109,99.3,False,positional,,,OGGETTI VARI,,
+BO0624_81745,167213,189,188,"BAISER DE PAIX avec encadrement architectural. Le fronton, ayant au centre un'ecusson, est soutenu par deux pilastres ornes dans le bas; au milieu, la Vierge donnant le sein a enfant Jesus et lateralement, deux saints. Dans le haut: Dieu le Pere et un cherubin.",1115,94.4,False,positional,,,BRONZES,,
+BO0624_81745,167214,190,189,"BAISER DE PAIX en bronze avec encadrement en forme d'architecture terminee dans le haut par un arc. Au centre, la Vierge assise sur le trone tenant lenfant Jesus debout sur ses genoux, lateralement au trone, deux saints et au pied de la Vierge, deux saintes agenouilles; dans le fond, six cherubins. Belle composition du XV Siecle.",1122,93.3,False,positional,,,BRONZES,,Sec. XV
+BO0624_81745,167215,191,190,"BAISER DE PAIX en bronze; encadrement architectural de style baroque. Au centre, la Piete avec plusieurs figures en bas-relief et au fond, vue d'une ville. Dans le haut, Dieu le Pere. XVII Siecle. Haut 17 cent., larg. I1 cent.",1132,70.3,False,positional,,,BASSORILIEVI,,Sec. XVII
+BO0624_81745,167216,192,191,"PLAQUETTE en bronze de forme rectangulaire, representant la Vierge debout avec le Divin Enfant dans ses bras; elle est placee devant un trone fanque de deux colonnes. Deux anges assis sur les colonnes, soutiennent des guirlandes; plusieurs autres, dans des attitudes differentes, samusent des fambeaux.",1139,89.5,False,positional,,,BRONZES,,
+BO0624_81745,167217,193,192,PLAQUETTE en bronze dore de forme rectangulaire representant la Flagellation.,1140,97.4,False,positional,,,BRONZES,,
+BO0624_81745,167218,194,193,"PLAQuETTE en bronze de forme rectangulaire avec la Vierge assise tenant l'Enfant sur ses genoux; a ses cotes, six anges; les deux d'en haut soutiennent des guirlandes.",1146,98.8,False,positional,,,BRONZES,,
+BO0624_81745,167219,195,194,PLAQUETTE en bronze de forme rectangulaire: La resurrection du Christ.,1152,97.1,False,positional,,,BRONZES,,
+BO0624_81745,167220,196,195,PETITE PLAQUETTE de forme rectangulaire avec buste de la Vierge de profil tenant dans ses.bras le Divin Enfant.,1156,65.9,False,positional,,,BRONZES,,
+BO0624_81745,167221,197,196,PETITE PLAQUETTE de forme carree representant un combat de guerriers a cheval.,1163,80.9,False,positional,,,BRONZES,,
+BO0624_81745,167222,198,197,"PLAQuETTE en bronze de forme rectangulaire,representant la deposition du Christ au tombeau; sur la partie superieure: le Calvaire avec nombre de guerriers soit a pied ou a cheval; on y voit les deux larrons en croix tandis que la croix du milieu est vide; dans la partie inferieure, deux anges volant soutiennent un ecusson armorie surmionte d''un chapeau de cardinal.",1167,99.4,False,positional,,,BRONZES,,
+BO0624_81745,167223,199,198,PLAQUETTE de forme carree avec la Sybille qui montre a Auguste la Sainte Vierge.,1173,78.8,False,positional,,,BRONZES,,
+BO0624_81745,167224,200,199,"PLAQUETTE en bronze, rectangulaire. Un sacrifice. Riche et belle composition avec nombre de figures et fond d'architecture.",1180,95.3,False,positional,,,BRONZES,,
+BO0624_81745,167225,201,200,PLAQUETTE en bronze de forme ovale. La Madone assise sur des nuages tient sur ses genoux le Divin Enfant.,1190,66.7,False,positional,,,BRONZES,,
+BO0624_81745,167226,202,201,"PLAQUETTE en bronze, rectangulaire. Saint-Jerome agenouille devant une croix.",1194,97.4,False,positional,,,BRONZES,,
+BO0624_81745,167227,203,202,PLAQUETTE en bronze rectangulaire. La Circoncision.,1198,96.1,False,positional,,,BRONZES,,
+BO0624_81745,167228,204,203,PLAQUETTE de forme ronde en bronze dore. La Vierge assise en trone avec l'enfant Jesus debout sur ses genoux et deux anges a ses cotes soutenant une draperie.,1202,80.9,False,positional,,,BRONZES,,
+BO0624_81745,167229,205,204,PLAQUETTE en bronze rectangulaire. Le Christ mort soutenu,1208,96.6,False,positional,,,BRONZES,,
+BO0624_81745,167230,206,205,"PLAQuETTE en bronze rectangulaire, representant deux Saints. Style Byzantin. XIII Siecle. Tres-rare.",1214,97.9,False,positional,,,BRONZES,,Sec. XIII
+BO0624_81745,167231,207,206,PLAQUETTE en bronze cintree. L'adoration des Mages.,1218,96.1,False,positional,,,BRONZES,,
+BO0624_81745,167232,208,207,PLAQUETTE rectangulaire en bronze. Le triomphe de la Religion avec les Vertus theologales.,1222,74.0,False,positional,,,BRONZES,,
+BO0624_81745,167233,209,208,PLAQuETTE en bronze de forme rectangulaire. L'adoration des Mages. Belle composition. XVI Siecle.,1230,71.5,False,positional,,,BRONZES,,Sec. XVI
+BO0624_81745,167234,210,209,PLAQUETTE ovale en bronze representant un sacrifice avec les initiales: L. C.I.,1236,97.4,False,positional,,,BRONZES,,
+BO0624_81745,167235,211,210,"GRANDE PLAQUE rectangulaire en bronze. La Deposition avec beaucoup de figures dont quelques-unes en tres-haut relief. Piece splendide, attribuee a Andrea Riccio de Padoue.",1244,98.8,False,positional,ANDREA BRIOSCO DETTO IL RICCIO,,BRONZES,,
+BO0624_81745,167236,212,211,"PLAQUETTE rectangulaire en bronze dore. Le Christ depose au tombeau et figures de la Vierge, la Madeleine et d'autres saints.",1248,98.4,False,positional,,,BRONZES,,
+BO0624_81745,167237,213,212,"PLAQuETTE en bronze de forme carree avec traces de dorure, representant la Vierge et l'Enfant entoures d'anges, dans un encadrement avec des ornements en relief.",1255,77.7,False,positional,,,OGGETTI VARI,,
+BO0624_81745,167238,214,213,PLAQuE en bronze rectangulaire. Le couronnement de la Vierge. Travail du XVIII Siecle.,1259,97.6,False,positional,,,LAMPADE,,Sec. XVIII
+BO0624_81745,167239,215,214,"PLAQUE en bronze de forme ovale avec traces de dorure, representant une Bacchante. Reproduction ancienne d'une des figures qui ornent la fameuse patere dite: di casa Martelli di Firenze actuellement a Londres.",1263,99.0,False,positional,,,BRONZES,,
+BO0624_81745,167240,216,215,"PLAQUETTE en bronze de forme rectangulaire representant en haut-relief la Lucrece romaine se poignardant. Fond de paysage et au pied d'un tronc d'arbre, un cartel avec les lettres: A.R. Reproduction ancienne d'une gravure de Marc Antonio Raimondi.",1269,99.2,False,positional,,Scuola Romana,STAMPE E INCISIONI,,
+BO0624_81745,167241,217,216,PLAQuE carree en bronze. La Piete avec la Vierge et Saint Jean. Tres-joli travail du XV Siecle.,1272,97.9,False,positional,,,BRONZES,,Sec. XV
+BO0624_81745,167242,218,217,PLAQUE en bronze rectangulaire. Le Crucifiement. Travail du XVII Siecle.,1278,97.2,False,positional,,,BRONZES,,Sec. XVII
+BO0624_81745,167243,219,218,PLAQUE en bronze de forme ovale. Le triomphe de Venus. Travail du XVIII Siecle.,1282,95.5,False,positional,,,BRONZES,,Sec. XVIII
+BO0624_81745,167244,220,219,"PLAQUETTE en bronze rectangulaire, a double face, d'un cote, Tres-beau travail de Valerio Belli; piece de superbe con l'adoration des Mages, de l'autre, la presentation au temple. servation. XVI Siecle.",1286,72.9,False,positional,,,BRONZES,,Sec. XVI
+BO0624_81745,167245,221,220,"PLAQUETTE en bronze, rectangulaire avec traces de dorure. La Piete. Piece rare du XV Siecle.",1291,74.8,False,positional,,,BRONZES,,Sec. XV
+BO0624_81745,167246,222,221,PETITE PLAQUETTE rectangulaire en bronze. La Piete et trois figures.,1296,97.1,False,positional,,,BRONZES,,
+BO0624_81745,167247,223,222,PLAQUETTE rectangulaire en bronze. Saint Jerome debout au milieu d'anciennes ruines. Piece signee: VLocRINo.,1302,98.1,False,positional,,,BRONZES,,
+BO0624_81745,167248,224,223,"PLAQUETTE cintree, en bronze dore, representant en haut relief, la deposition de la Croix.",1306,74.1,False,positional,,,BRONZES,,
+BO0624_81745,167249,225,224,"PLAQuE en bronze de forme rectangulaire,representant le Christ mort, la Sainte Vierge et deux anges.",1310,70.1,False,positional,,,BRONZES,,
+BO0624_81745,167250,226,225,"PLAQUE rectangulaire en bronze, representant la deposition du Christ au tombeau, dans le fond, le Calvaire et sur le devant du tombeau des petites figures en bas-relief. Tres-belle composition du XVI Siecle.",1315,99.0,False,positional,,,BASSORILIEVI,,Sec. XVI
+BO0624_81745,167251,227,226,PLAQuETTE en bronze de forme ovale. Le Jugement de Paris. Signee: VALE. vIN. F. Travail de Valerio Belli Vicentino.,1319,98.2,False,positional,,,BRONZES,,
+BO0624_81745,167252,228,227,"DEUx PLAQUETTEs en bronze de forme ovale, dont l'une represente le triomphe d'Amour, lautre, le triomphe de la Renommee.",1325,98.3,False,positional,,,BRONZES,,
+BO0624_81745,167253,229,228,"PLAQUETTE en bronze, rectangulaire. La Piete. Tres-joli travail et tres-belle conservation.",1331,97.8,False,positional,,,BRONZES,,
+BO0624_81745,167254,230,229,"PLAQUETTE rectangulaire en bronze. La Resurrection. Belle composition avec quantite de figures. Style du Pe rugin. Sur un ecusson dans le bas a gauche, les initiales de lauteur: I. F. P.",1335,94.8,False,positional,,,BRONZES,,
+BO0624_81745,167255,231,230,"PLAQUETTE rectangulaire en bronze, representant:les soins maternels. Fond de paysage. XVII Siecle.",1340,72.7,False,positional,,,BRONZES,,Sec. XVII
+BO0624_81745,167256,232,231,"PLAQUETTE en bronze de forme circulaire, representant: un boeuf assailli par un lion; dans le haut, un cartel avec l'inscription: CONSTANTIA.",1344,90.6,False,positional,,,BRONZES,,
+BO0624_81745,167257,233,232,PLAQUETTE carree en bronze. La Vierge et I'Enfant et deux moines.,1349,96.9,False,positional,,,BRONZES,,
+BO0624_81745,167258,234,233,"PLAQUETTE rectangulaire en bronze. Combat d'Hercule avec le Centaure; a droite, on voit les ruines d'un amphitheatre, a gauche, la porte d'entree d'une maison sur laquelle est ecrit le nom de lauteur: MoDERNI.",1353,99.0,False,positional,,,BRONZES,,
+BO0624_81745,167259,235,234,"PLAQUETTE en bronze de forme rectangulaire. La Madone assise avec l'enfant Jesus sur ses genoux et dans le bas, deux anges; le tout dans une niche.",1357,87.4,False,positional,,,BRONZES,,
+BO0624_81745,167260,236,235,PETITE PLAQUETTE de forme rectangulaire en bronze. Apollon et Marsias.,1362,97.1,False,positional,,,BRONZES,,
+BO0624_81745,167261,237,236,PLAQUETTE cintree en bronze. La Deposition.,1368,95.3,False,positional,,,BRONZES,,
+BO0624_81745,167262,238,237,"PLAQUETTE carree en bronze representant un guerrier a cheval aux prises avec trois lions. Signee, sur le bord inferieur: IOANNIS.FRANCISI. PARMENSIS.",1372,98.6,False,positional,,,BRONZES,,
+BO0624_81745,167263,239,238,"PLAQuETTE en bronze, forme a trapeze. La trahison de Judas, avec quantite de figures.",1375,97.6,False,positional,,,BRONZES,,
+BO0624_81745,167264,240,239,"PLAQuETTE en bronze, forme a trapeze. Christ au limbes des saints peres. Tres-beau travail de Valerio Belli. Parfaite conservation.",1383,98.4,False,positional,,,BRONZES,,
+BO0624_81745,167265,241,240,"PLAQUETTE en bronze, forme a trapeze. La deposition du Christ au tombeau. Signee: VALERIvs. F.",1387,72.2,False,positional,,,BRONZES,,
+BO0624_81745,167266,242,241,"PLAQUETTE ovale en bronze. La Nativite. Fond d'architecture et au dessus d'une porte, la signature de lauteur: JacoBUS.VER.",1392,98.3,False,positional,,,BRONZES,,
+BO0624_81745,167267,243,242,PLAQuETTE en bronze de forme circulaire. Saint Jerome.,1398,96.3,False,positional,,,BRONZES,,
+BO0624_81745,167268,244,243,"PLAQUETTE rectangulaire en bronze, avec Saint Jerome en haut-relief.",1402,97.1,False,positional,,,BRONZES,,
+BO0624_81745,167269,245,244,"PETITE PLAQUETTE ovale en bronze. Hercule etouffant le lion. XVI Siecle.Haut.4 cent.,larg.3 cent.",1406,70.7,False,positional,,,BRONZES,,Sec. XVII
+BO0624_81745,167270,246,245,PLAQUETTE ovale en bronze. Buste de Minerve.,1414,95.5,False,positional,,,BRONZES,,
+BO0624_81745,167271,247,246,"PETITE PLAQUETTE en bronze dore, de forme cintre, avec la figure a mi-corps de Dieu le Pere. Gracieux travail du XVI Siecle.",1417,98.4,False,positional,,,BRONZES,,Sec. XVI
+BO0624_81745,167272,248,247,PLAQUETTE ronde en bronze dore. Le triomphe de Bacchus. Tres-jolie composition. XVII Siecle.,1421,97.8,False,positional,,,BRONZES,,Sec. XVII
+BO0624_81745,167273,249,248,PLAQUETTE ovale en bronze. Un sacrifice. Tres-jolie composition. Probablement de Valerio Belli.,1425,97.8,False,positional,,,BRONZES,,
+BO0624_81745,167274,250,249,"PLAQuETTE en bronze a forme d’écusson, representant, Muzius Scevola posant la main sur un braisier ardent. Dans le bas: les initiales de lauteur: 1o. F.F. (Giovanni Fiorentino detto delle corniole).",1430,83.7,False,positional,,,BRONZES,,
+BO0624_81745,167275,251,250,"PLAQUETTE, pendant a la precedente et du meme auteur, representant: Horatius Cocles defendant le pont. Tres-belle conservation.",1437,71.6,False,positional,,,BRONZES,,
 BO0624_81745,167276,252,251,"PLAQUETTE rectangulaire en bronze, representant un combat de cavaliers. Sur le devant: la figure d'un feuve. Aux deux angles inferieurs, la signature de l'auteur: vAL. vIceN.",1441,98.8,False,positional,,,BRONZES,,
 BO0624_81745,167277,253,252,"PLAQUETTE ovale en bronze. La Nativite. Sur une pierre, ou est assis Saint Joseph, on lit la signature de l'auteur: vALERIVS.F.",1445,98.4,False,positional,,,BRONZES,,
 BO0624_81745,167278,254,253,"PLAQUETTE rectangulaire en bronze, representant David et Goliath.",1450,96.9,False,positional,,,BRONZES,,
@@ -259,7 +264,7 @@ BO0624_81745,167281,257,256,PLAQUETTE en bronze de forme ovale. Sujet de lhistoi
 BO0624_81745,167282,258,257,PLAQUETTE de forme ovale en bronze. Sujet allegorique. Signee VA. VIN.F.,1478,97.1,False,positional,,,BRONZES,,
 BO0624_81745,167283,259,258,PLAQUETTE ovale en bronze. Sujet Romain.,1484,95.0,False,positional,,,BRONZES,,
 BO0624_81745,167284,260,259,PiAQuETTE en bronze dore de forme circulaire. Le Jugement de Paris.,1488,97.0,False,positional,,,BRONZES,,
-BO0624_81745,167285,261,26,o. PLaQuETTE ronde en bronze dore representant un port de,1493,98.2,False,positional,,,BRONZES,,
+BO0624_81745,167285,261,260,PLaQuETTE ronde en bronze dore representant un port de mer avec deux figures se deshabillant et un pecheur.,1493,65.9,False,positional,,,BRONZES,,
 BO0624_81745,167286,262,261,PLAQuETTE en bronze de forme circulaire.Hercule etouffant le lion.,1498,90.5,False,positional,,,BRONZES,,
 BO0624_81745,167287,263,262,PLAQUETTE ronde en bronze. Sujet Mythologique. Signee dans le bas: Io. F. F.,1503,97.2,False,positional,,,BRONZES,,
 BO0624_81745,167288,264,263,PLAQUETTE ovale en bronze. Portrait de Virgile Napoletano.,1507,96.6,False,positional,,,BRONZES,,
@@ -268,7 +273,7 @@ BO0624_81745,167290,266,265,PLAQuETTE en bronze de forme circulaire. Sujet alleg
 BO0624_81745,167291,267,266,"PLAQUETTE ovale en bronze: Ganymede enleve par l'aigle. XVII Siecle.Haut.6 cent.,larg.9 cent.",1523,72.6,False,positional,,,BRONZES,,Sec. XVII
 BO0624_81745,167292,268,267,PLAQUETTE en bronze dore de forme circulaire. Le triomphe de Silene.,1525,97.1,False,positional,,,BRONZES,,
 BO0624_81745,167293,269,268,PLAQUETTE ovale en bronze:La Piete avec ornements aux quatre angles.,1529,97.1,False,positional,,,OGGETTI VARI,,
-BO0624_81745,167294,270,269,MEDAILLE. Buste d'Isotta de Rimini. Legende: ISOTE. ARI- MINENSIS. FORMA.ET. VIRTVTE.ITALIE. DECORI.Au revers:Un elephant et la legende: M. CCCc. x.LVI.— OPvs. MATHEI. DE.PAsTIs.v.(Bronze).,1535,82.2,False,positional,,,BRONZES,,
+BO0624_81745,167294,270,269,MEDAILLE. Buste d'Isotta de Rimini. Legende: ISOTE. ARIMINENSIS. FORMA.ET. VIRTVTE.ITALIE. DECORI.Au revers:Un elephant et la legende: M. CCCc. x.LVI.— OPvs. MATHEI. DE.PAsTIs.v.(Bronze).,1535,82.5,False,positional,,,BRONZES,,
 BO0624_81745,167295,271,270,MEDAILLE. Portrait de Pisanello avec linscription: PIsANvs. PICTOR. (Bronze).,1539,97.2,False,positional,,,BRONZES,,
 BO0624_81745,167296,272,271,"MEDAILLE. Portrait de Maximilien d'Autriche Duc de Bourgogne, avec la legende: MAxIMILIANvs. FR. CAEs. F. DUx. AVsTR. BvRGvND. Au revers: Buste de la Duchesse MarieCaroline et linscription: MARIA. CAROLI. F. DVx. BVRGVNDIAE. AVSTRIAE.BRAB.FLAM.(Bronze).",1544,88.0,False,positional,,,BRONZES,,
 BO0624_81745,167297,273,272,"MEDAILLE, representant un triomphe. Dans le haut on lit: SENATs. Pop. Ls. Dans la partie inferieure un trophee d'armes et sur un bouclier la lettre M. qu'on croit etre l'initiale de",1550,98.9,False,positional,,,BRONZES,,
@@ -282,9 +287,9 @@ BO0624_81745,167304,280,279,MEDAILLE avec le portrait de Speron Speroni. (Plomb)
 BO0624_81745,167305,281,280,MEDAILLE avec le Crucifiement. (Metal blanc).,1589,95.3,False,positional,,,OGGETTI IN METALLO,,
 BO0624_81745,167306,282,281,PLAQuETTE en plomb de forme rectangulaire representant un enfant tenant dans ses mains un livre ouvert. Legende peu visible.,1593,98.4,False,positional,,,BRONZES,,
 BO0624_81745,167307,283,282,"PLAQUETrE de forme ovale,representant la Vierge donnant le sein a l'Enfant. En haut, a gauche, les lettres: AN. AB.",1598,65.9,False,positional,,,BRONZES,,
-BO0624_81745,167308,284,283,BaisER DE PAIx en bronze de forme cintree representant la Vierge assise tenant l'enfant Jesus sur ses genoux. Traces de dorures. Tres-belle.,1603,98.6,False,positional,,,BRONZES,,
+BO0624_81745,167308,284,283,BAISER DE PAIX en bronze de forme cintree representant la Vierge assise tenant l'enfant Jesus sur ses genoux. Traces de dorures. Tres-belle.,1603,98.6,False,positional,,,BRONZES,,
 BO0624_81745,167309,285,284,GRAND ROBINET en bronze termine par une tete de lion et la clef formee par un sphinx.,1607,97.7,False,positional,,,BRONZES,,
-BO0624_81745,167310,286,285,PLar rond decore a refets metalliques avec bord a ornements et dans le centre un bufle sur un carrelage a echiquier. Retenu pour une des premieres ceuvres de Mastro Giorgio.,1619,98.8,False,positional,,,OGGETTI VARI,,
+BO0624_81745,167310,286,285,PLAT rond decore a refets metalliques avec bord a ornements et dans le centre un bufle sur un carrelage a echiquier. Retenu pour une des premieres ceuvres de Mastro Giorgio.,1619,98.3,False,positional,,,OGGETTI VARI,,
 BO0624_81745,167311,287,286,"PLAQuE en haut-relief a refets metalliques, representant le Christ en croix entre deux saints. Euvre de Mastro Giorgio, de sa premiere epoque.",1623,98.6,False,positional,,,FAIENCES ITALIENNES,,
 BO0624_81745,167312,288,287,"FRAGMENT d'ecuelle decoree a refets metalliques, avec bord a feuillages et fruits; dans le centre, un gracieux buste de femme en demi-relief. Au revers, la lettre A de Giorgio Andreoli, marque de ses premieres ceuvres au commencement du XVI Siecle.",1627,96.2,False,positional,,,OGGETTI VARI,,Sec. XVI
 BO0624_81745,167313,289,288,FRAGMENT d’un plat a refets metalliques representant Judith avec la tete d'Holopherne en relief.,1631,74.7,False,positional,,,OGGETTI VARI,,
@@ -342,14 +347,15 @@ BO0624_81745,167364,340,339,"PeTIT PLAT. Au centre: une marine; sur le rivage on
 BO0624_81745,167365,341,340,"GRAND PLAT avec des petits amours, animaux et feurs dans le marli; au centre, une chasse au sanglier; fond de paysage.",1896,67.4,False,positional,,,PIATTI,,
 BO0624_81745,167366,342,341,"PLAT evase; sur le marli, deux gracieux petits amours, un écusson armorie, des oiseaux, des feurs et des rinceaux. Au centre, une figure assise representant la Terre. Fond de paysage. Euvre de Liborio Grue.",1900,99.0,False,positional,,,PIATTI,,
 BO0624_81745,167367,343,342,"PLAT analoque avec les memes armoiries sur le marli; au centre, une figure allegorique representant le feu.",1907,98.1,False,positional,,,PIATTI,,
-BO0624_81745,167368,344,343,"PLAT rehausse de filets dores. Sur le marli, des animaux,",1911,96.4,False,positional,,,PIATTI,,
-BO0624_81745,167369,345,2,des fleurs et un ecusson armorie.,1912,97.0,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167368,344,343,"PLAT rehausse de filets dores. Sur le marli, des animaux, des fleurs et un ecusson armorie. Au centre, deux cavaliers poursuivant un lion. Euvre XVII Siecle. Castelli.",1911,49.8,False,positional,,,PIATTI,,Sec. XVII
+BO0624_81745,167369,345,344,"PETIT PLAT, sul le marli des ornementations. Au centre,  Andromede et le monstre marin. Euvre remarquable d'Ant.
+Grue. XVII Siecle. Castelli.Diam.18 cent.",1920,53.5,False,positional,,,PIATTI,,Sec. XVII
 BO0624_81745,167370,346,345,"PETIT PLAT. Sur le marli des animaux, des feurs, un’ecusson avec armoiries de cardinal et une inscription.Au centre, deux gracieux petits genies portant une mitre et une crosse. Fond de paysage. Sur un degre, la signature de Frangois Griue.",1926,86.1,False,positional,,,PIATTI,,
 BO0624_81745,167371,347,346,"PLAQuE rectangulaire. Portrait d'un gentilhomme et interieur d''une chambre avec un balcon d'ou l'on decouvre un gracieux paysage. Au bas du portrait, les initiales S. D. G. Z.",1930,98.8,False,positional,,,ARREDAMENTI,,
 BO0624_81745,167372,348,347,PLAQuE rectangulaire avec un Ecce Homo. Ouvrage tres-fin de Gentile Carmine.,1934,97.4,False,positional,,,FAIENCES ITALIENNES,,
 BO0624_81745,167373,349,348,PLAQUE ovale avec le bapteme du Christ.,1938,95.0,False,positional,,,FAIENCES ITALIENNES,,
 BO0624_81745,167374,350,349,"BAssiN avec l'enlevement d'Europe; autour, des petits amours et des fleurs.",1942,97.3,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167375,351,35,"o. PLAT a piedouche, a decors grotesques.",1945,97.4,False,positional,,,PIATTI,,
+BO0624_81745,167375,351,350,"PLAT a piedouche, a decors grotesques. XVIII Siecle. Fabrique des Abruzes. Diam.28 cent.",1947,71.3,False,positional,,,PIATTI,,Sec. XVIII
 BO0624_81745,167376,352,351,Vase de forme et de decoration chinoise.,1949,95.1,False,positional,,,VASI,,
 BO0624_81745,167377,353,352,"ENcRIER compose de trois pieces: godets pour l'encre et pour le sable et petit bassin, en couleurs variees avec flets dores. Au revers, la marque de fabrique de Pascal Rubati.",1953,98.8,False,positional,,,FAIENCES ITALIENNES,,
 BO0624_81745,167378,354,353,"PeTITE TAssE avec couvercle, a decor de feurs dorees.",1957,96.2,False,positional,,,FAIENCES ITALIENNES,,
@@ -372,19 +378,19 @@ BO0624_81745,167394,370,369,"PLATEAU ovALE, avec deux tasses et soucoupes de cou
 BO0624_81745,167395,371,370,FrurrieRE ayant la forme d'une nacelle avec bord festonne. A lexterieur des figures de chasseurs dansant et a l'interieur des feurs.,2028,98.5,False,positional,,,ARREDAMENTI,,
 BO0624_81745,167396,372,371,"PLAT rond avec le bord peint en bleu; au centre, grand ecusson armorie sur fond blanc. Au revers, Mil... Ru..",2032,66.7,False,positional,,,PIATTI,,
 BO0624_81745,167397,373,372,"PLAT ovale festonne, a decor bleu et or dans le genre chinois. Au revers, Milano et les initiales de Pascal Rubati.",2037,98.2,False,positional,,,PIATTI,,
-BO0624_81745,167398,374,374,"VasE avec couvercle, de forme et desseins japonais en rouge et bleu rehausse d'or. Dans le fond, le monogramme de Pascal Rubati.",2045,98.4,False,positional,,,VASI,,
-BO0624_81745,167399,375,375,"VasE a piedouche avec manche et bec. Decore de rinceaux,",2048,96.4,False,positional,,,VASI,,
-BO0624_81745,167400,376,376,VasE cylindrique avec deux figures peintes en bleu.,2053,96.2,False,positional,,,VASI,,
-BO0624_81745,167401,377,377,"PLAT avec paysage peint en bleu. Au revers, marque de",2057,96.2,False,positional,,,PIATTI,,
-BO0624_81745,167402,378,378,"GRAN PLAT avec bord festonne et decor en relief. Au centre, trois divinites peintes en bleu.Au revers, marque de fabrique.",2062,98.3,False,positional,,,PIATTI,,
-BO0624_81745,167403,379,379,GRAND PLAT a decor bleu. Figures et ecusson dans le fond.,2066,96.5,False,positional,,,PIATTI,,
-BO0624_81745,167404,380,2,"Au revers, marque de fabrique.",2067,96.6,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167405,381,38,"o. PeTIr PLAT rond avec figures et paysage. Au revers, marque",2071,98.3,False,positional,,,PIATTI,,
-BO0624_81745,167406,382,381,"PeTrT PLAT polychrome. Dans le fond, un ecusson et un",2076,96.2,False,positional,,,PIATTI,,
+BO0624_81745,167398,374,373,"SOUPIERE ovale a bord festone. avec deux mascarons et deux rebords formant les anses: plat ovale correspondant. Le tout avec decor de fleurs rouges, jaune et bleues.",2041,79.4,False,positional,,,PIATTI,,
+BO0624_81745,167399,375,374,"VasE avec couvercle, de forme et desseins japonais en rouge et bleu rehausse d'or. Dans le fond, le monogramme de Pascal Rubati.",2045,98.4,False,positional,,,VASI,,
+BO0624_81745,167400,376,375,"VasE a piedouche avec manche et bec. Decore de rinceaux,",2048,96.4,False,positional,,,VASI,,
+BO0624_81745,167401,377,376,VasE cylindrique avec deux figures peintes en bleu.,2053,96.2,False,positional,,,VASI,,
+BO0624_81745,167402,378,377,"PLAT avec paysage peint en bleu. Au revers, marque de",2057,96.2,False,positional,,,PIATTI,,
+BO0624_81745,167403,379,378,"GRAN PLAT avec bord festonne et decor en relief. Au centre, trois divinites peintes en bleu.Au revers, marque de fabrique.",2062,98.3,False,positional,,,PIATTI,,
+BO0624_81745,167404,380,379,"GRAND PLAT a decor bleu. Figures et ecusson dans le fond. Au revers, marque de fabrique.",2066,76.9,False,positional,,,PIATTI,,
+BO0624_81745,167405,381,380,"PeTIr PLAT rond avec figures et paysage. Au revers, marque de la fabrique Levantino.",2071,79.4,False,positional,,,PIATTI,,
+BO0624_81745,167406,382,381,"PETIT PLAT polychrome. Dans le fond, un ecusson et un",2076,94.3,False,positional,,,PIATTI,,
 BO0624_81745,167407,383,382,"PLAT rond avec pied et bord festonne. Dans le fond, grand ecusson. Sur le contour, des petits genies et des trophees d'armes en couleur bleue. Fabrique de Savone.",2082,78.3,False,positional,,,PIATTI,,
 BO0624_81745,167408,384,383,"GRAND PLAT avec bord orne de riches decors sureleves. Au centre, en couleur bleue une femme entre deux guerriers. Au revers, marque de fabrique.",2085,98.6,False,positional,,,PIATTI,,
 BO0624_81745,167409,385,384,"PLAT rond avec une cigogne, des feurs et des feuillages en couleur bleue. Au revers, marque de fabrique.",2089,98.0,False,positional,,,PIATTI,,
-BO0624_81745,167410,386,38,"s. PLAT rond avec des petits genies et les armoiries d'un cardinal, en bleu et jaune.",2093,98.8,False,positional,,,PIATTI,,
+BO0624_81745,167410,386,385,"PLAT rond avec des petits genies et les armoiries d'un cardinal, en bleu et jaune.",2093,97.6,False,positional,,,PIATTI,,
 BO0624_81745,167411,387,386,"PLAT evase avec figure et armoiries en bleu et jaune. Au revers, marque de la fabrique Siccardi.",2097,72.4,False,positional,,,PIATTI,,
 BO0624_81745,167412,388,387,"PLAT rond avec bord festonne, a decor d'animaux en bleu. Au revers, marque de la fabrique Pescetto.",2102,97.9,False,positional,,,PIATTI,,
 BO0624_81745,167413,389,388,"GRAND PLAT. Le marli, richement decore de sphinx, mascarons et feurs sureleves. Dans le fond, deux ecussons armories soutenus par des genies. Au revers, marque de fabrique. Plat rare.",2106,98.9,False,positional,,,PIATTI,,
@@ -424,7 +430,7 @@ BO0624_81745,167446,422,421,"GRAND PLAT avec decor en relief. Au centre, des deu
 BO0624_81745,167447,423,422,"Bassin a decor polychrome et de forme elegante. XVIII Siecle. Lodi. Long.42 cent., larg.36 cent.                                                                                |",2236,97.8,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
 BO0624_81745,167448,424,423,"PLAT evase ovale a decor bleu. Au revers, on lit: Rossetti. XVIII Siecle.Lodi. Long.42 cent., larg.32 cent.                                                                     |",2237,98.0,False,positional,,,PIATTI,,Sec. XVIII
 BO0624_81745,167449,425,424,"EcuELLE avec la Vierge et lEnfant, peints en couleurs variees XVIII Siecle. Lodi.Diam.16 cent.                                                                                   |",2238,97.8,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
-BO0624_81745,167450,426,425,"PerrTE TAssE. avec la Vierge et lEnfant, peints en couleurs differentes. XVIII Siecle.Lodi.Diam.11 cent.                                                                        |",2239,98.0,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
+BO0624_81745,167450,426,425,"PETITE TAssE. avec la Vierge et lEnfant, peints en couleurs differentes. XVIII Siecle.Lodi.Diam.11 cent.                                                                        |",2239,96.1,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
 BO0624_81745,167451,427,426,Tasse a cafe avec manche decore en vert. Marque de fabrique. XVI Siecle. Lodi. Haut. 7 cent.                                                                                    |,2240,97.7,False,positional,,,FAIENCES ITALIENNES,,Sec. XVI
 BO0624_81745,167452,428,427,"CeNDRIER a decor polychrome avec figures et paysage. Au revers, marque de fabrique. XVIII Siecle.Lodi.Diam.23 cent.                                                             |",2241,98.2,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
 BO0624_81745,167453,429,428,FruITIERE de forme elegante avec feurs de plusieurs couleurs. Marque de fabrique.,2242,83.9,False,positional,,,FAIENCES ITALIENNES,,
@@ -432,7 +438,7 @@ BO0624_81745,167454,430,429,GRAND PLAT a sujet mythologique; deux feuves; des ar
 BO0624_81745,167455,431,430,Le CHRIsT EN cRoIx dans un cadre de forme elegante et orne de feurs jaune-clair.,2248,82.3,False,positional,,,FAIENCES ITALIENNES,,
 BO0624_81745,167456,432,431,PLAT avec animaux et feurs peintes en bleu. XVIII Siecle.Lodi.Diam.4s cent.,2253,97.3,False,positional,,,PIATTI,,Sec. XVIII
 BO0624_81745,167457,433,432,"PLAT a decor polychrome. Sur le marli, des animaux et des feurs. Au centre, la Sainte Famille.",2254,70.8,False,positional,,,PIATTI,,
-BO0624_81745,167458,434,433,"PETIT coFrRET rectangulaire, pose sur quatre pattes de lion. Decor bleu et jaune.",2259,82.9,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167458,434,433,"PETIT COFFRET rectangulaire, pose sur quatre pattes de lion. Decor bleu et jaune.",2259,81.4,False,positional,,,FAIENCES ITALIENNES,,
 BO0624_81745,167459,435,434,Broc avec anse et goulot; decore en bleu et jaune. XVIII Siecle.Fabrique Venitienne. Haut. 28 cent.,2264,65.8,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
 BO0624_81745,167460,436,435,"Broc avec anse, portant un écusson bleu et jaune. XVIII Siecle. Fabrique Venitienne. Haut. 3o cent.",2266,97.9,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
 BO0624_81745,167461,437,436,"VasE en forme de poisson, sans couvercle. Au revers les lettres: C.A.",2267,97.0,False,positional,,,VASI,,
@@ -442,220 +448,246 @@ BO0624_81745,167464,440,439,"PLAT ovale avec le bord decore de feurs en relief. 
 BO0624_81745,167465,441,440,"PLAT avec paysage en plusieurs couleurs. Au revers, P. I. XVIII Sicle.Venise.Diam.40 cent.",2283,74.6,False,positional,,,PIATTI,,
 BO0624_81745,167466,442,441,"PLAT avec fond de constructions en perspective. Au revers, marque de fabrique.",2285,83.0,False,positional,,,PIATTI,,
 BO0624_81745,167467,443,442,"PLAT ovale a decor de feurs en relief. Au centre Neptune dans son char tire par des chevaux. Au revers, marque de fabrique.",2290,98.3,False,positional,,,PIATTI,,
-BO0624_81745,167468,444,444,"PLAT ovale avec le bord orne de petits amours, coquillages et feurs. Au centre, quatre autres petits amours jouant avec une chevre, le tout en relief et en couleur bleue.",2298,81.4,False,positional,,,PIATTI,,
-BO0624_81745,167469,445,445,"PLAT ovale avec bord decore de feurs. Dans le fond, paysage peint en couleurs differentes. Au revers, marque de fabrique.",2303,98.3,False,positional,,,PIATTI,,
-BO0624_81745,167470,446,446,"Deux PLATs de forme octogone. Bord avec decoration en relief de couleur verte. Dans le centre, une perspective et un paysage en plusieurs teintes.",2306,98.6,False,positional,,,PIATTI,,
-BO0624_81745,167471,447,447,"PLAT sur pied. Dans le centre, une figure allgorique peinte en couleur. Elle est appuyee sur un ecusson armorie;",2310,98.2,False,positional,,,PIATTI,,
-BO0624_81745,167472,448,448,"GRAN PLAT de forme octogone monte sur un pied. Decor polychrome a rinceaux et feurs. Au centre, huit coquetiers et deux salieres, plusieurs petits amours et animaux y sont peints en couleurs variees.",2315,99.0,False,positional,,,PIATTI,,
-BO0624_81745,167473,449,449,Broc forme par une figure d’homme assis.,2319,95.1,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167474,450,450,"VasE avec couvercle, forme a potiche, a decor polychrome. Marque de fabrique.",2323,97.3,False,positional,,,VASI,,
-BO0624_81745,167475,451,451,"PLAT avec paysage en bleu et blanc sur fond bleu-clair.Au revers, la marque de fabrique et la date 1634.",2327,98.1,False,positional,,,PIATTI,,Sec. XVII
-BO0624_81745,167476,452,452,"PLAT avec bord festonne. Au centre, la figure d’un Pape assis dans un fauteuil.",2331,79.7,False,positional,,,PIATTI,,
-BO0624_81745,167477,453,453,"Deux vAsEs avec anses, sur piedouche,fnement decores en couleurs variees rehaussees d'or.",2336,74.5,False,positional,,,VASI,,
-BO0624_81745,167478,454,454,"PeTITE TAssE avec manche, couvercle et soucoupes, finement decoree de feurs et rinceaux de couleurs variees rehaussees d'or. Au revers, Pesaro 1771.",2340,98.6,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
-BO0624_81745,167479,455,455,PLAT avec bord festonne et orne de feurs.,2344,95.2,False,positional,,,PIATTI,,
-BO0624_81745,167480,456,456,Broc forme par un enfant a cheval sur un lion.,2348,95.7,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167481,457,457,"PLAT avec decor de paysage en couleur. Au revers, signa- ture de Barthelemy Terchi de Bassano.",2352,72.1,False,positional,BASSANO GIACOMO,,PIATTI,,
-BO0624_81745,167482,458,458,"EcuELLE avec feurs de couleurs variees. Au dessous, on lit:Bassano T. (Initiale de Terchi).",2357,73.8,False,positional,BASSANO GIACOMO,,FAIENCES ITALIENNES,,
-BO0624_81745,167483,459,459,"PLAT avec pied, a decor blanc, bleu et jaune sur fond gris. Au revers, marque de fabrique.",2362,97.7,False,positional,,,PIATTI,,
-BO0624_81745,167484,460,46,"o. PLAT avec bord vertical. Au centre, Adam et Eve. Au revers, un poisson sur lequel est ecrit: J. BODI. IO. BE/° TU/u.",2366,99.1,False,positional,,,PIATTI,,
-BO0624_81745,167485,461,461,"PLAT avec bord festonne et ornementation de feurs. Au revers, marque de fabrique.",2370,97.5,False,positional,,,PIATTI,,
-BO0624_81745,167486,462,462,"PLAT avec decor de figures et feurs en relief; sur le bord, au revers, marque de fabrique.",2374,77.6,False,positional,,,PIATTI,,
-BO0624_81745,167487,463,463,"PLAT a decor polychrome; sur le bord, des feurs. Au centre, sujet mythologique.",2378,82.7,False,positional,,,PIATTI,,
-BO0624_81745,167488,464,464,"PLAT representant le Christ et la Samaritaine. Au revers, marque de fabrique.",2383,82.7,False,positional,,,PIATTI,,
-BO0624_81745,167489,465,465,"JARDINIeRE de forme spherique avec anses. Decor polychrome. Dans un ecusson, en caracteres en relief, on lit: FABBRIcA. MARINONI.ANGARANO.",2388,98.5,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167490,466,466,"Deux FRurrIEREs decoupees a jour. Au centre, un petit amour et un guerrier. Au revers, marque de fabrique.",2393,65.8,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167491,467,467,GrouPE de trois petits amours.,2397,93.5,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167492,468,468,Broc decore de feuillages et de feurs. Au dessous du man-,2401,96.5,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167493,469,469,"PeTIT sEAu avec couvercle, decore en bleu. Au revers, marque de fabrique.",2406,97.2,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167494,470,470,"FrurTIERE de forme elegante, a decor de feurs et de fruits. Au revers, marque de fabrique.",2410,77.6,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167495,471,471,FRuITIeRE avec un Saint peint en bleu. XVIII Siecle. Fabrique incertaine. Diam.26 cent.,2415,97.6,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
-BO0624_81745,167496,472,472,"Deux PLATs peints en bleu, avec marque au revers.                                                                              |",2416,95.9,False,positional,,,PIATTI,,
-BO0624_81745,167497,473,473,"PLAT de forme elegante a decor vert, avec marque de fa- brique. XVIII Siecle.Lodi,Diam.24 cent.                                |",2418,97.8,False,positional,,,PIATTI,,Sec. XVIII
-BO0624_81745,167498,474,475,"PLAT avec pied. Dans le centre, un ecusson. XVIII Siecle.Fabrique Venitienne. Diam.24 cent.                                    |",2420,97.7,False,positional,,,PIATTI,,Sec. XVIII
-BO0624_81745,167499,475,476,"SoupreRE avec couvercle, ornee de feurs sur fond jaune. Marque de fabrique.                                                    |",2421,97.3,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167500,476,477,"JARDINIERE de forme ovale a decors en reliefet en partie dores. XVII Siecle.Fabrique de Milan.Long. 45 cent., larg.33 cent.    |",2422,98.3,False,positional,,,FAIENCES ITALIENNES,,Sec. XVII
-BO0624_81745,167501,477,478,"PeTITE VAsQUE a six faces, avec marque de fabrique. XVIII Siecle. Fabrique incertaine. Larg.27 cent.                           |",2423,97.9,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
-BO0624_81745,167502,478,479,STATUETTE d'homme en costume venitien. XVIII Siecle. Fabrique de Venise. Haut. 13 cent.                                        |,2424,97.6,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
-BO0624_81745,167503,479,48,"o. Groupe d’une femme, d’un ange et de deux petits enfants. Email blanc. Marque de fabrique. XVIII Siecle. Savone. Haut. 3s cent. |",2425,99.2,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
-BO0624_81745,167504,480,481,SaucieRE ovale avec bord festonne et deux anses; decor bleu. Marque de fabrique.                                               |,2426,97.5,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167505,481,482,"GRANDE FRUITIERE de forme elegante, finement decoree en bleu avec un petit amour, des trophees d'armes et un ecusson armorie. Marque de fabrique.",2429,88.0,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167506,482,483,PeTITE TAssE avec couvercle decore de feurs de plusieurs couleurs. Marque de fabrique.,2434,97.7,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167507,483,484,EcuELLE avec feurs en couleur. Marque de fabrique.,2438,96.0,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167508,484,485,"PLAT avec buste d’homme dans un cadre. Au revers, PoMPIvs. CAIMVS. VTINSIS.",2442,85.3,False,positional,,,PIATTI,,
-BO0624_81745,167509,485,486,"PLAT decore a petits feuillages bleus et jaunes. Dans le centre, ecusson armorie.Au revers. F. F. D.Fortunatus Philigellus p. Asciani 1578 Dies 30 Augusti.",2448,76.9,False,positional,,,PIATTI,,Sec. XVI
-BO0624_81745,167510,486,487,"GRouPE representant Saint Antoine dans une grotte, peint en couleurs avec l'inscription: PAVLVs. TARDINI. MUTINENSIS. KAR. LAVDE. DIE XVII APRILIS. MDCCLVII.",2452,84.8,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167511,487,488,"PLAT avec un oiseau dans le fond. Au revers, les initiales: F.S.N.",2457,96.9,False,positional,,,PIATTI,,
-BO0624_81745,167512,488,489,"STATUETTE representant un marchand de ble, avec la marque V. C.",2461,96.8,False,positional,,,FAIENCES ITALIENNES,,
-BO0624_81745,167513,489,490,BAs-RELIEF representant le buste de Saint Jean avec la croix dans la main gauche. Email jaune sur fond bleu. Tres-belle ceuvre des Della Robbia.,2468,98.6,False,positional,DELLA ROBBIA ANDREA,Scuola di Giovanni Della Robbia,BASSORILIEVI,,
-BO0624_81745,167514,490,491,"Bas-RELIEF en terre cuite, vernis vert, representant Saint Georges.",2472,97.0,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167515,491,492,"Bas-RELIEF en' terre cuite émaillee, representant un petit amour.",2476,96.9,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167516,492,493,"BAs RELIEF en terre cuite emaillee, representant deux anges qui tiennent un vase.",2480,82.3,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167517,493,494,"PLAQUE ronde en terre cuite emaillee avec graffti, representant la Sainte Famille.",2485,97.6,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167518,494,495,"GRAND BRoc de forme spherique en terre cuite emaillee avec graffti, offrant un ecusson armorie.",2489,97.9,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167519,495,496,"VAse de forme spherique en terre cuite, au vernis, avec graf- fiti, offrant un buste d'homme et deux oiseaux.",2493,69.9,False,positional,,,VASI,,
-BO0624_81745,167520,496,497,"CHAUrFE-MAINs avec manche fixe, sureleve; terre cuite au",2497,96.4,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167521,497,498,"PLAT en terre cuite, au vernis, avec graffti. XVI Siecle. La Frata. Diam.37 cent.",2505,97.4,False,positional,,,PIATTI,,Sec. XVI
-BO0624_81745,167522,498,499,"PLAQUE rectangulaire en terre cuite emaille, representant la",2506,96.7,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167523,499,3,Deposition de la Croix.,2507,95.7,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167524,500,502,"Broc en terre cuite, au vernis, sur pied a jour, avec basreliefs representant des sujets religieux.",2519,97.9,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167525,501,503,"Vase en terre cuite, au vernis, de forme spherique avec long col et anse en torsade. Decor, partie en relief, et partie dore.",2523,98.3,False,positional,,,VASI,,
-BO0624_81745,167526,502,504,"Broc en terre cuite, au vernis, forme par une figure d’homme.",2527,96.7,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167527,503,5,o6. ENcRIER en terre cuite emaillee de couleur noire. XVIII Siecle.Fabrique incertaine. Haut. 20 cent.,2534,99.5,False,positional,,,Terres cuites émaillees,,Sec. XVIII
-BO0624_81745,167528,504,5,"o8. Perr vAsE a decor bleu, avec marque de fabrique. XVIII Siecle.Delft.Haut.18 cent.",2539,99.4,False,positional,,,VASI,,Sec. XVIII
-BO0624_81745,167529,505,509,"Vase, forme potiche, a desins chinois, decor bleu. Marque de fabrique. XVIII Siecle. Delft. Haut.2s cent.",2540,98.0,False,positional,,,VASI,,Sec. XVIII
-BO0624_81745,167530,506,511,THerERE avec couvercle. Dessins japonais de couleur bleue.,2542,96.6,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167531,507,513,"PLAT a dessins japonais. Au revers, marque de fabrique. XVIII Siecle.Delft.Diam.26 cent.",2548,97.7,False,positional,,,PIATTI,,Sec. XVIII
-BO0624_81745,167532,508,515,"SouPIERE avec couvercle, dessins sbleus. Marque de fa-",2553,96.2,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167533,509,516,Vase de forme classique avec anses formees par deux cariatides dorees. Base carree en biscuit.,2558,97.9,False,positional,,,BISCOTTI,,
-BO0624_81745,167534,510,518,Tasse et soucoupe avec feurs en relief. XVIII Sieele. Fabrique Allemande. Haut. 6 cent.,2563,97.6,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167535,511,519,PLAT avec bord decoupe a jour.,2564,93.5,False,positional,,,PIATTI,,
-BO0624_81745,167536,512,520,PeTITE TAssE avec manche .et couvercle decores de bas-reliefs dores. XVIII Siecle. Fabrique Anglaise. Haut. 13 cent.,2566,98.2,False,positional,,,BASSORILIEVI,,Sec. XVIII
-BO0624_81745,167537,513,521,"PeTIT PANIER ovale avec son plateau, decoupes a jour. XVIII Siecle.Fabrique Anglaise. Haut. 8 cent.",2567,97.9,False,positional,,,Terres cuites émaillees,,Sec. XVIII
-BO0624_81745,167538,514,522,PaNieR avec le bord decoupe a jour et riche decor en relief. XVIII Siecle. Fabrique Anglaise. Diam.3o cent.,2568,98.1,False,positional,,,Terres cuites émaillees,,Sec. XVIII
-BO0624_81745,167539,515,523,"PLAT avec bord festonne et un ecusson dans le fond, peint en bleu. XVIII Siecle. Gottingen.Diam.24 cent.",2569,98.0,False,positional,,,PIATTI,,Sec. XVIII
-BO0624_81745,167540,516,524,"Deux PETITs VAsEs avec couvercle, faits en forme d'artichauts. XVIII Siecle. Fabrique incertaine. Haut. 12 cent.",2570,98.1,False,positional,,,VASI,,Sec. XVIII
-BO0624_81745,167541,517,525,"VasQuE de forme ovale, a decor de feurs en plusieurs couleurs. Au revers, marque de fabrique.",2571,97.8,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167542,518,526,PeTITE sTATUE representant un musicien. Marque de fabrique. XVIII Siecle.Niederwiller.Haut.20 cent.                                                               |,2574,98.0,False,positional,,,Terres cuites émaillees,,Sec. XVIII
-BO0624_81745,167543,519,528,THEIERE sans couvercle avec figures et paysages. XVIII Siecle.Moustiers. Haut.18 cent.                                                                            |,2577,97.6,False,positional,,,Terres cuites émaillees,,Sec. XVIII
-BO0624_81745,167544,520,529,Deux vAsEs de forme cylindrique avec deux mascarons et des feurs en couleur jaune. Marque de fabrique. XVIII Siecle. Moustiers. Haut. II cent.                    |,2578,98.6,False,positional,,,VASI,,Sec. XVIII
-BO0624_81745,167545,521,530,PeTTE vAsQUE a decor polychrome. Marque de fabrique. XVIII Siecle. Moustiers.Haut.8 cent.                                                                         |,2579,97.7,False,positional,,,Terres cuites émaillees,,Sec. XVIII
-BO0624_81745,167546,522,532,"GRAND PLAT ovale avec bord festonne, a decor de feurs et figures de plusieurs couleurs. Marque de fabrique. XVII Siecle. Moustiers.Long. 40 cent., larg. 30 cent. |",2581,98.7,False,positional,,,PIATTI,,Sec. XVII
-BO0624_81745,167547,523,536,"PETITE sTATUE en faience representant une femme qui lit. Au dessous de la base, marque de fabrique.",2585,98.0,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167548,524,537,"GRouPE de deux patres assis, faisant de la musique; une brebis est a leurs pieds. Marque de fabrique.",2589,98.0,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167549,525,538,JARDINIERE a decor de feurs. Marque de fabrique. XVII Siecle. Strassbourg. Haut. 11 cent.,2593,97.6,False,positional,,,Terres cuites émaillees,,Sec. XVII
-BO0624_81745,167550,526,539,"PeTrr vAsE avec deux anses, decore de feurs de couleurs variees. Marque de fabrique.",2594,77.7,False,positional,,,VASI,,
-BO0624_81745,167551,527,540,"FrurTIERE en forme de coquille, decore de feurs de couleurs variees. Au revers, marque de fabrique.",2599,97.9,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167552,528,541,PoRTE-BUIRE avec feurs coloriees. Marque de fabrique. XVIII Siecle. Strassbourg. Haut. 10 cent.,2603,97.8,False,positional,,,Terres cuites émaillees,,Sec. XVIII
-BO0624_81745,167553,529,542,THEIERE decoree de feurs en couleur. Marque de fabrique. XVIII Siecle. Strassbourg. Haut.1s cent.,2604,97.9,False,positional,,,Terres cuites émaillees,,Sec. XVIII
-BO0624_81745,167554,530,543,"PLAT avec olives, a decor de feurs coloriees. Au revers, marque de fabrique.",2605,97.3,False,positional,,,PIATTI,,
-BO0624_81745,167555,531,544,"GRAND PLAT Hispano-arabe a refets metalliques, avec feurs et feuillages en bleu. Au revers, un grand aigle pareillement a refets metalliques. Piece tres-importante pour son epoque et sa dimension.",2609,99.0,False,positional,,,PIATTI,,
-BO0624_81745,167556,532,545,"Vase de forme spherique a refets metalliques, avec feurs et oiseaux. Fabrique Hispano-arabe.Diam.23 cent.",2614,98.1,False,positional,,,VASI,,
-BO0624_81745,167557,533,546,PLAr decore sur les deux faces avec.feurs et fruits a reflets metalliques. Fabrique Hispano-arabe.Diam.21 cent.,2615,98.2,False,positional,,,Terres cuites émaillees,,
-BO0624_81745,167558,534,3,S47. Vase a deux anses a decor polychrome. Fabrique Persane. Haut.21 cent.,2616,98.6,False,positional,,,VASI,,
-BO0624_81745,167559,535,548,"GRAND PLAT,a decor de feurs, feuillages et poissons en",2628,96.4,False,positional,,,PIATTI,,
-BO0624_81745,167560,536,549,"PLAT ovALE, a decor de feurs en couleur bleue.",2630,95.7,False,positional,,,PIATTI,,
-BO0624_81745,167561,537,5,"s1. Vase a une anse, a decor polychrome. Plusieurs figures",2634,99.1,False,positional,,,VASI,,
-BO0624_81745,167562,538,552,"VAsE en forme de e poisson, sur un socle carre, peint en plusieurs couleurs.",2639,97.3,False,positional,,,VASI,,
-BO0624_81745,167563,539,553,"Vase en celadon, sur pied en bronze dore.",2642,95.1,False,positional,,,VASI,,
-BO0624_81745,167564,540,5,"S53 A. Deux suPERBEs vAsEs de forme ovoide applatie, avec large",2646,99.2,False,positional,,,VASI,,
-BO0624_81745,167565,541,553,"B. Deux vAsEs de forme applatie avec anses formees par des dragons et couvercle surmonte d'un lion accroupi sur base rectangulaire. Le champ du vase est blanc piquette avec des ornements en relief dore. Sur chaque face un grand panneau, avec paysage, constructions et figures en couleurs variees tres-vives, encadre dans un flet en relief dore; sur le col, autre petit panneau a dessin de feurs.",2657,99.5,False,positional,,,OGGETTI VARI,,
-BO0624_81745,167566,542,554,GroupE en pate tendre. Une Venus avec deux petits amours.,2665,96.5,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167567,543,557,GrouPE en porcelaine blanche. Trois nymphes sur des rochers et un cygne.,2677,97.2,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167568,544,566,JARDINIERE avec groupe de trois petits amours qui chantent en s'accompagnant d'un instrument et tenant leur papier de musique a la main.,2707,98.5,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167569,545,568,"TassE A cAFE avec nombre de figures en relief coloriees, representant des sujets mythologiques.                                                                                |",2712,97.9,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167570,546,569,BoMBoNNIERE avec son couvercle en forme de coquille blan- che; decor de produits de la mer colories. Capodimonte.Haut.13 cent. Planche N.XXIII.                                |,2713,98.6,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167571,547,571,GroupE en porcelaine blanche. L'enlevement d'Europe. Venise.Haut. 12 cent.                                                                                                     |,2715,97.2,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167572,548,573,"GroupE de trois figures. [Pendant du precedent]. Un jeune homme embrassant une dame, derriere laquelle se trouve un domestique. Hochst Mayence. Haut.2o cent. Planche N.XXIII. |",2717,98.8,False,positional,,Manifattura di Hochst,Porcelaines europeennes,,
-BO0624_81745,167573,549,574,"TereR, a decor de figures et insectes, de couleurs varies. Hochst Mayence. Haut.12 cent.                                                                                       |",2718,97.6,False,positional,,Manifattura di Hochst,Porcelaines europeennes,,
-BO0624_81745,167574,550,575,"DEUx CHANDELIERs, avec des figures tres-fines, peintes en plusieurs couleurs.                                                                                                  |",2719,97.4,False,positional,,,CANDELABRI,,
-BO0624_81745,167575,551,576,"Vase, a decor de feurs de couleurs variees rehaussees d'or.",2722,96.6,False,positional,,,VASI,,
-BO0624_81745,167576,552,577,"Vase a une anse, avec diffrents monogrammes dores dans des medaillons.",2726,84.8,False,positional,,,VASI,,
-BO0624_81745,167577,553,578,GrouPE en porcelaine blanche. La Charite.,2731,95.1,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167578,554,579,Groupe en porcelaine blanche. La Famille.,2735,95.1,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167579,555,582,SrATUETTe. Homme debout a cote d’un banc a travail.,2747,96.1,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167580,556,584,Groupe porcelaine blanche. Deux petits amours et un cygne.,2755,96.6,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167581,557,585,"Vase en porcelaine blanche, de forme cylindrique, avec deux manches formes par des tetes de belier. Decor a lentour de rubans festonnes et de deux medaillons a sujets mythologiques en relief.",2759,98.9,False,positional,,,VASI,,
-BO0624_81745,167582,558,587,"PoMMEAU DE CANNE, decore tres-finement de feurs et insectes de couleurs variees.                                             |",2764,97.5,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167583,559,588,Vase avec couvercle a decor tres-delicat de feurs et insectes de couleurs variees.                                           |,2765,97.6,False,positional,,,VASI,,
-BO0624_81745,167584,560,590,STATUETTE sur un socle en bois noir. L'hiver.                                                                                |,2767,95.6,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81745,167585,561,591,"STATUETTe, Une femme avec panier de feurs.                                                                                   |",2768,95.2,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167586,562,592,Groupe. Un petit amour crivant et appuye a un buste.                                                                         |,2769,96.2,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167587,563,593,"GroupE, porcelaine blanche. Quatre petits amours, dont un a cheval sur une chevre. Vienne. Haut. 23 cent.                    |",2770,98.0,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167588,564,594,"GrouPe, porcelaine blanche. Saint Jerome et un ange. Au pied du Saint, un lion. Ginori. Haut.29 cent.                        |",2771,97.9,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167589,565,595,"STATUETTE, porcelaine blanche. Mercure.                                                                                      |",2772,94.7,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167590,566,596,"TAssE ET soucoupE, avec decor de paysages en couleur rouge. Le bord est bleu avec ornements dores.",2775,68.0,False,positional,,,OGGETTI VARI,,
-BO0624_81745,167591,567,597,TAssE ET soucoUPE analogues.,2780,93.1,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167592,568,598,"DEUx MEDAILLoNs de forme ovale. Portrait de Baldassare Franceschi,dit il Volterrano,et de Nanes Varplanen,dit Montago.",2784,98.3,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167593,569,599,GRoupe. Bacchus et un satyre lui faisant tomber dans la,2788,96.4,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167594,570,2,bouche le jus qu'il presse d’une grappe de raisin.,2789,98.0,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167595,571,6,oo. GroupE en porcelaine blanche. Quatre figures se rechauffant,2795,99.2,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167596,572,6,"o1. TassE avec couvercle et soucoupe, a decor d'animaux et fleurs de couleurs variees.",2800,99.4,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167597,573,602,"PLAT ovale. Au centre, en couleur rouge, de gracieux petits amours. Bord dore.",2804,97.3,False,positional,,,PIATTI,,
-BO0624_81745,167598,574,603,"CHANDELIER en biscuit avec ornements blancs en relief, sur fond bleu-ciel.",2808,85.7,False,positional,,,BISCOTTI,,
-BO0624_81745,167599,575,604,"PLAT, a decor doiseaux et feurs de couleurs variees, sur le bord, de legers rinceaux dores. Au revers, marque: ancre en or.",2813,98.3,False,positional,,,PIATTI,,
-BO0624_81745,167600,576,6,"o5. JATTE avec grand cuiller, a decor de feurs en rouge et or. Fabrique incertaine.Diam.22 cent.",2816,99.5,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167601,577,606,STaTuETTE. Une bergere ayant une brebis a ses pieds. Fabrique de Charles Theodore a Frankenthal. Haut. 1s cent.,2817,98.1,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167602,578,607,Groupe. Jeune femme assise offrant une feur a un berger. Treviso.Haut.12 cent.,2818,97.4,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167603,579,6,o8. THEleRE a decor de deux paons et deux papillons de couleurs variees. Les deux extremites du manche de la theiere finissent par des mascarons en relief.,2819,99.7,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167604,580,609,"PoRTE-BIjoux, representant une Nereide et un Triton qui soutiennent une coquille.",2823,97.5,False,positional,,,BIGIOTTERIA,,
-BO0624_81745,167605,581,610,"GroupE, porcelaine blanche. Deux jeunes Satyres portant un tonneau. Socle en bois.",2827,97.5,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81745,167606,582,611,STATUETTE. La Renommee.,2831,91.3,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167607,583,612,GroupE en porcelaine blanche. Une Nereide et deux Tri tons et plusieurs coquilles.,2835,97.6,False,positional,,,Porcelaines europeennes,,
-BO0624_81745,167608,584,613,SurTE DE TREIzE TAPIssERIEs formant le complement d'un Salon de Bruxelles executees par Leynier sur dessins de Teniers. XVII Siecle.,2859,98.5,False,positional,TENIERS DAVID IL GIOVANE,,OGGETTI VARI,,Sec. XVII
-BO0624_81745,167609,585,2,"un paysage avec des collines et un chateau; a gauche, la mer avec quantite de bateaux a voile de pecheurs; sur le rivage, plusieurs pecheurs sont en train de placer les poissons dans des paniers. Au premier plan,a droite, un groupe de trois figures et un chien, et du cote oppose un homme trainant une carriole chargee de poissons et fruits de mer.",2876,99.7,False,positional,,,Tapisserie et étoffes,,
-BO0624_81745,167610,586,2,B..B. D.L.,2886,100.0,False,positional,,,Tapisserie et étoffes,,
-BO0624_81745,167611,587,1,"TaprssERIE analogue a la precedente. Un paysage parseme de quelques constructions. Sur le devant, une femme qui e     s n SIx coUssINs ET UN PETIT TAPIs de table en soie jaune brodee a dessin de fleurs.",2909,73.5,False,positional,,,BIANCHERIA,,
-BO0624_81745,167612,588,615,"PARTIE D'UNE CHAPE en brocart, en plusieurs tons sur fond",2940,96.6,False,positional,,,Tapisserie et étoffes,,
-BO0624_81745,167613,589,616,BorDuRE en yelour rouge avec broderie dor.,2945,95.3,False,positional,,,Tapisserie et étoffes,,
-BO0624_81745,167614,590,617,"Mrrre d'Eveque, avec broderie en or sur fond d’argent.",2949,96.3,False,positional,,,Tapisserie et étoffes,,
-BO0624_81745,167615,591,618,CoupoN en brocart de soie avec broderies en argent sur fond rouge.,2953,97.0,False,positional,,,Tapisserie et étoffes,,
-BO0624_81745,167616,592,619,"CouvRE-LIT, en toile brodee en soie.",2957,94.4,False,positional,,,Tapisserie et étoffes,,
-BO0624_81745,167617,593,620,MANTEAu DE LA VIERGE en soie avec broderies en soies de couleur sur fond blanc.,2961,97.5,False,positional,,,Tapisserie et étoffes,,
-BO0624_81745,167618,594,621,MANTEAU DE LA VIERGE analogue.,2965,93.5,False,positional,,,Tapisserie et étoffes,,
-BO0624_81745,167619,595,622,CouvRE-cALIcE en brocart de soie avec broderies en couleur. XVII Siecle.,2968,87.9,False,positional,,,Tapisserie et étoffes,,Sec. XVII
-BO0624_81745,167620,596,623,CoussiN en damas rouge recouvert d’une guipure.,2970,95.8,False,positional,,,Tapisserie et étoffes,,
-BO0624_81745,167621,597,624,Tapis de table en velours a jardin.,2974,94.4,False,positional,DU JARDIN KAREL,,Tapisserie et étoffes,,
-BO0624_81745,167622,598,624,"A. PLuvIAL en brocart de soie, fond rouge et dessin de feurs en couleurs et ramages richement broches d'or, avec galon en argent dore.",2978,98.5,False,positional,,,Tapisserie et étoffes,,
-BO0624_81745,167623,599,624,"B. DALMATIQUE, couvre-calice, etole et manipule en brocart de soie, dessins de feurs et fruits sur fond blanc, galon car-",2982,98.3,False,positional,,,Tapisserie et étoffes,,
-BO0624_81745,167624,600,62,"s. GRANDE PENDuLE en boule avec ornement en bronze dore; dans le bas, figure de Diane. Au sommet figurine d'un petit amour assis. Cadran en bronze repousse et dore.",2990,99.4,False,positional,,,Meubles et objets d'ameublement,,
-BO0624_81745,167625,601,626,"PeNDuLe formant une cage, en bronze dore ayant au dessous, un cadran en émail blanc. Chaque cote de la base est orne d'une niche, dans deux desquelles sont places des vases et dans les deux autres de petites statuettes en porcelaine, Diane",2992,99.2,False,positional,,,VASI,,
-BO0624_81745,167626,602,627,"PENDULE APPLIQUE, en brnoze dore avec un petit amour sur la partie superieure. Beau travail de Pepoque Louis XV.",2997,98.2,False,positional,,Periodo di Luigi XV,Meubles et objets d'ameublement,,
-BO0624_81745,167627,603,628,"PeNDuLE en marbre avec ornements en bronze dore et petit camee en biscuit de Wegwood. Sur le cadran on lit le nom du Fabriquant Duprez, Paris. Tres-beau travail de Pepoque",3003,98.8,False,positional,,,BISCOTTI,,
-BO0624_81745,167628,604,629,"GRAND ET BEAU MEUBLE en bois de noyer, finement sculpte (Armoire). La partie superieure formant un arc fanque de deux colonnes, et soutenant la cymaise, pose sur quatre pilastres; le tout sur un soubassement a deux vantaux, dont les panneaux sont richement sculptes avec figures de femmes et enfants; lateralement, deux niches avec des figures de saintes en ronde bosse. L'interieur a ete recemment divise en etagere.",3009,99.5,False,title_direct,,,ARREDAMENTI,,
-BO0624_81745,167629,605,630,"PRIE-DIEu en bois de noyer richement sculpte. Ce meuble appartenait a la celebre famille Rusca de Come, dont on voit les armoiries sur le devant du tiroir dans un entourage",3017,98.8,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81745,167630,606,631,"PeTITE ARMoIRE en bois de noyer sculpte. Au centre, un ecusson armorie et des ornements.",3023,73.8,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81745,167631,607,632,"PETITE ARMOIRE en bois de noyer sculpte, avec caryatides et ornements varies, a deux rayons avec quatres portes vitrees.",3029,68.9,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81745,167632,608,633,"MeuBLE-CABINET a deux compartiments. Dans la partie infe rieure, deux tiroirs et un panneau carre avec deux figures laterales. Dans la partie superieure, des colonnes et des riches ornements sculptes. Au centre, porte a vitre avec des divisions a rayons dans l'interieur.",3033,99.2,False,positional,,,ARREDAMENTI,,
-BO0624_81745,167633,609,634,"TABLE FORMANT BUREAU, surmontee d'un petit coffre a tiroirs en bois noir incruste d'ivoire et de plaques gravees, representant des figures de femmes, de guerriers et d'animaux. Mascarons en bronze dore.",3037,92.2,False,positional,,,BAULI,,
-BO0624_81745,167634,610,635,"GRAND coFFRE (cassone) monte sur quatre griffes de lion, avec couvercle mobile, sculpte en relief et dore.",3042,98.1,False,positional,,,BAULI,,
-BO0624_81745,167635,611,636,"CoFrRE en bois de noyer, avec rinceaux sculptes et graves et deux écussons armories. Couvercle mobile.",3046,70.4,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81745,167636,612,637,"CoFFRE en bois, avec agrafes et ornements en fer.",3051,95.9,False,positional,,,BAULI,,
-BO0624_81745,167637,613,638,"PeTIT cOFFRET a bijoux, en bois des Indes, avec incrustations d'ivoire et plaques gravees, a deux portes et tiroirs a linterieur.",3055,98.4,False,positional,,,BIGIOTTERIA,,
-BO0624_81745,167638,614,639,"CorFRET en bois de noyer sculpte, reposant sur quatre griffes. XVIII Siecle.Haut. 30 cent., long.so cent.",3058,98.0,False,positional,,,OGGETTI IN LEGNO,,Sec. XVIII
-BO0624_81745,167639,615,640,"Borre oblongue en bois avec bas-reliefs. Sur la face principale, I'Annonciation. Dans les faces laterales, des petits amours et des ornements varies.",3059,89.6,False,positional,,,BASSORILIEVI,,
-BO0624_81745,167640,616,641,"CoFFRET en bois de noyer, reposant sur quatre pieds, avec deux pilastres sculptes.",3064,97.5,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81745,167641,617,642,"PETIr coFFREr en fer finement grave, avec deux poignees",3070,96.4,False,positional,,,Objets divers,,
-BO0624_81745,167642,618,643,"CorrRET en fer, avec incrustations d'or et d’argent. Travail italien.",3077,83.3,False,positional,,,Objets divers,,
-BO0624_81745,167643,619,644,PETITE CAssETTE rectangulaire en fer grave. Clef et serrure a l'interieur.,3082,97.3,False,positional,,,Objets divers,,
-BO0624_81745,167644,620,645,CAssETTE rectangulaire en fer avec les faces ornees de figures et de feurs peintes a Phuile. Clef et serrure a l'interieure. Travail allemand.,3088,98.6,False,positional,,,Objets divers,,
-BO0624_81745,167645,621,646,"AiGLE en fer, faisant partie d’un porte drapeau.                                                                                 |",3091,95.8,False,positional,,,Objets divers,,
-BO0624_81745,167646,622,647,"CasQuE en fer, avec ornements graves. Provenance: Noble famille Lambertenghi de Come. Travail italien. XVII Siecle.Haut.26 cent. |",3093,98.4,False,positional,,,Objets divers,,Sec. XVII
-BO0624_81745,167647,623,648,HALLEBARDE en fer. Travail italien. XVI Siecle. Long.40 cent.                                                                    |,3094,96.6,False,positional,,,Objets divers,,Sec. XVI
-BO0624_81745,167648,624,649,"PoiGNARD, avec fourreau, poignee en boie noir et lame trian- gulaire. XVIII Siecle.Long. 42 cent.                                |",3095,97.8,False,positional,,,Objets divers,,Sec. XVIII
-BO0624_81745,167649,625,65,"o. EpEE DE PARADE, avec poignee et garde en acier et fourreau en bois recouvert en parchemin. Travail italien. XVIII Siecle.        |",3096,99.2,False,positional,,,Objets divers,,Sec. XVIII
-BO0624_81745,167650,626,651,EpEE DE PARADE avec poignee et garde en acier. Fourreau en bois recouvert en parchemin. Travail italien. XVIII Siecle.           |,3097,98.3,False,positional,,,Objets divers,,Sec. XVIII
-BO0624_81745,167651,627,652,"PisToLET A RoUET, avec garniture en acier grave, reperce a jour. Travail italien. XVII Siecle.                                   |",3098,97.8,False,positional,,,Objets divers,,Sec. XVII
-BO0624_81745,167652,628,653,Deux BAs-RELIEFs en argent dans un cadre en bois noir. Travail du XVII Siecle.                                                   |,3099,97.4,False,positional,,,Objets divers,,Sec. XVII
-BO0624_81745,167653,629,654,BassiN en cuivre jaune repousse. Dans le fond Adam et Eve. Autour une inscription. Travail venitien.                             |,3100,98.0,False,positional,,,Objets divers,,
-BO0624_81745,167654,630,65,s. GoBELET en cuivre jaune repousse. Travail venitien.,3101,98.1,False,positional,,,Objets divers,,
-BO0624_81745,167655,631,656,"PeTIT-sEAu en cuivre jaune, avec mascarons en relief et ornements graves.",3105,83.7,False,positional,,,Objets divers,,
-BO0624_81745,167656,632,657,"PLAT en metal grave. Au centre, deux ecussons armories et la date 156o. Sur le marli des ornements, des sujets Empereurs Maximilien, Charles-Quint, Auguste-Ferdinand et Maximilien II. Au revers, les initiales M. S.",3112,86.6,False,positional,,,Objets divers,,
-BO0624_81745,167657,633,658,CaDRE ovale en filigrane d’argent.,3117,94.3,False,positional,,,Objets divers,,
-BO0624_81745,167658,634,659,BENITIER en argent.,3121,90.0,False,positional,,,Objets divers,,
-BO0624_81745,167659,635,66,"o. OsTENsoirE en cuivre, avec email polychrome. Travail venitien.",3125,98.4,False,positional,,,Objets divers,,
-BO0624_81745,167660,636,661,"EMAIL sur cuivre, de forme rectangulaire, representant Saint Gerome en priere. Au revers est grave un aigle de",3129,98.2,False,positional,,,Objets divers,,
-BO0624_81745,167661,637,662,Vase en bronze emaille de forme cylindrique avec couvercle,3137,96.7,False,positional,,,Objets divers,,
-BO0624_81745,167662,638,2,conique. Rinceaux et tro's demi-figures d’anges.,3138,97.9,False,positional,,,Objets divers,,
-BO0624_81745,167663,639,665,| 665. Croix analogue.,3140,30.8,False,positional,,,Objets divers,,
-BO0624_81745,167664,640,665,| 665. Croix analogue. | 665. Croix analogue. |,3144,79.6,False,positional,,,Objets divers,,
-BO0624_81745,167665,641,666,"| 666. VrrRAIL rond, representant la Vierge portant l'enfant Jesus. XVII Siecle.Diam.26 cent.                   |",3145,100.0,False,positional,,,Objets divers,,Sec. XVII
-BO0624_81745,167666,642,667,"| 667. VrrRA1L de forme rectangulaire, decore d’un groupe de XVII Siecle. Larg. 18 cent., haut. 14 cent.        |",3146,93.1,False,positional,,,Objets divers,,Sec. XVII
-BO0624_81745,167667,643,668,"| 668. VrrRAIL rond, representant la Flagellation. XVII Siecle. Diam.20 cent.                                   |",3147,100.0,False,positional,,,Objets divers,,Sec. XVII
-BO0624_81745,167668,644,669,"| 669. VirRAIL rond, representant un sujet de la Bible. XVII Siecle. Diam.20 cent.                              |",3148,100.0,False,positional,,,Objets divers,,Sec. XVII
-BO0624_81745,167669,645,670,| 670. VITRAIL.L'enfant Jesus. | XVI Siecle. Long. 30 cent.,3149,100.0,False,positional,,,Objets divers,,Sec. XVI
-BO0624_81745,167670,646,671,"| 671. VirRAiL de forme rectangulaire. La Vierge portant lenfant XVI Siecle.Long.25 cent., larg.20 cent.        |",3150,97.0,False,positional,,,Objets divers,,Sec. XVI
-BO0624_81745,167671,647,672,"| 672. VrrRAiL de forme rectangulaire, decore d’un ecusson armorie. XVII Siecle. Long. 20 cent., larg. 14 cent. |",3151,100.0,False,positional,,,Objets divers,,Sec. XVII
-BO0624_81745,167672,648,673,| 673. VrrRAIL de forme rectangulaire representant la Vierge qui                                                |,3152,84.1,False,positional,,,Objets divers,,
-BO0624_81745,167673,649,674,"VrrRAIL de forme rectangulaire, dans un cadre noir. La",3155,96.3,False,positional,,,Objets divers,,
-BO0624_81745,167674,650,2,Cene des Apotres.,3156,94.1,False,positional,,,Objets divers,,
-BO0624_81745,167675,651,67,"s. CADRE en bois sculpte, de forme monumentale.",3160,97.8,False,positional,,,Objets divers,,
-BO0624_81745,167676,652,676,"TABLEAu en cuir gaufre representant le Christ en croix, avec la Sainte Vierge, la Madeleine et Saint Jean.",3164,71.1,False,positional,,,Objets divers,,
-BO0624_81745,167677,653,677,"DEux BAs-RELIEFs en marbre, de forme ovale, contenant deux bustes de personnages. Cadre en bois.",3169,69.4,False,positional,,,Objets divers,,
-BO0624_81745,167678,654,678,"GRAND vAsE en gres de Hollande, avec anse, et couvercle en metal.",3174,96.9,False,positional,,,Objets divers,,
-BO0624_81745,167679,655,679,"TassE avec anse, en gres de Hollande.",3178,94.6,False,positional,,,Objets divers,,
-BO0624_81745,167680,656,68,"o. CHAPELET avec anneau, croix et treize grains en ivoire. Gland et medaille en argent, representant d'un cote la Vierge avec Penfant Jesus, de lautre, Saint Philippe, Saint Ludovic, Sainte Rose, Sainte Catherine et Saint Charles Borromee.",3182,99.6,False,positional,,,Objets divers,,
-BO0624_81745,167681,657,681,EcHIQuIER forme de deux pieces en bois avec incrustations et 25 pedines blanches et noires.,3187,97.8,False,positional,,,Objets divers,,
-BO0624_81745,167682,658,682,"STATUETTE en cire, representant Venus assise. Socle en bois.",3191,96.6,False,positional,,,Objets divers,,
-BO0624_81745,167683,659,683,"BENrIER en bronze dore de forme monumentale, decore en corail et email blanc. Dans l'interieur le Bapteme du Christ avec Dieu le Pere et le Saint Esprit. Sur la base, la Naissance de lenfant Jesus, le tout en corail. Tres-beau travail Sicilien.",3194,99.2,False,positional,,,Objets divers,,
-BO0624_81745,167684,660,684,"CHRIsT FN IvOIRE, finement sculpte, sur croix d'bene, avec de riches ornements d'argent aux trois extremites.",3198,98.1,False,positional,,,Objets divers,,
+BO0624_81745,167468,444,443,"GRAND PLAT avec decor polycrome; constructions en perspective et paysage. Au revers, C.R.F. 1727.",2294,60.6,False,positional,,,PIATTI,,Sec. XVIII
+BO0624_81745,167469,445,444,"PLAT ovale avec le bord orne de petits amours, coquillages et feurs. Au centre, quatre autres petits amours jouant avec une chevre, le tout en relief et en couleur bleue.",2298,81.4,False,positional,,,PIATTI,,
+BO0624_81745,167470,446,445,"PLAT ovale avec bord decore de feurs. Dans le fond, paysage peint en couleurs differentes. Au revers, marque de fabrique.",2303,98.3,False,positional,,,PIATTI,,
+BO0624_81745,167471,447,446,"Deux PLATs de forme octogone. Bord avec decoration en relief de couleur verte. Dans le centre, une perspective et un paysage en plusieurs teintes.",2306,98.6,False,positional,,,PIATTI,,
+BO0624_81745,167472,448,447,"PLAT sur pied. Dans le centre, une figure allgorique peinte en couleur. Elle est appuyee sur un ecusson armorie;",2310,98.2,False,positional,,,PIATTI,,
+BO0624_81745,167473,449,448,"GRAN PLAT de forme octogone monte sur un pied. Decor polychrome a rinceaux et feurs. Au centre, huit coquetiers et deux salieres, plusieurs petits amours et animaux y sont peints en couleurs variees.",2315,99.0,False,positional,,,PIATTI,,
+BO0624_81745,167474,450,449,Broc forme par une figure d’homme assis.,2319,95.1,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167475,451,450,"VasE avec couvercle, forme a potiche, a decor polychrome. Marque de fabrique.",2323,97.3,False,positional,,,VASI,,
+BO0624_81745,167476,452,451,"PLAT avec paysage en bleu et blanc sur fond bleu-clair.Au revers, la marque de fabrique et la date 1634.",2327,98.1,False,positional,,,PIATTI,,Sec. XVII
+BO0624_81745,167477,453,452,"PLAT avec bord festonne. Au centre, la figure d’un Pape assis dans un fauteuil.",2331,79.7,False,positional,,,PIATTI,,
+BO0624_81745,167478,454,453,"Deux vAsEs avec anses, sur piedouche,fnement decores en couleurs variees rehaussees d'or.",2336,74.5,False,positional,,,VASI,,
+BO0624_81745,167479,455,454,"PeTITE TAssE avec manche, couvercle et soucoupes, finement decoree de feurs et rinceaux de couleurs variees rehaussees d'or. Au revers, Pesaro 1771.",2340,98.6,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
+BO0624_81745,167480,456,455,PLAT avec bord festonne et orne de feurs.,2344,95.2,False,positional,,,PIATTI,,
+BO0624_81745,167481,457,456,Broc forme par un enfant a cheval sur un lion.,2348,95.7,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167482,458,457,"PLAT avec decor de paysage en couleur. Au revers, signa- ture de Barthelemy Terchi de Bassano.",2352,72.1,False,positional,BASSANO GIACOMO,,PIATTI,,
+BO0624_81745,167483,459,458,"EcuELLE avec feurs de couleurs variees. Au dessous, on lit:Bassano T. (Initiale de Terchi).",2357,73.8,False,positional,BASSANO GIACOMO,,FAIENCES ITALIENNES,,
+BO0624_81745,167484,460,459,"PLAT avec pied, a decor blanc, bleu et jaune sur fond gris. Au revers, marque de fabrique.",2362,97.7,False,positional,,,PIATTI,,
+BO0624_81745,167485,461,460,"PLAT avec bord vertical. Au centre, Adam et Eve. Au revers, un poisson sur lequel est ecrit: J. BODI. IO. BE/° TU/u.",2366,98.1,False,positional,,,PIATTI,,
+BO0624_81745,167486,462,461,"PLAT avec bord festonne et ornementation de feurs. Au revers, marque de fabrique.",2370,97.5,False,positional,,,PIATTI,,
+BO0624_81745,167487,463,462,"PLAT avec decor de figures et feurs en relief; sur le bord, au revers, marque de fabrique.",2374,77.6,False,positional,,,PIATTI,,
+BO0624_81745,167488,464,463,"PLAT a decor polychrome; sur le bord, des feurs. Au centre, sujet mythologique.",2378,82.7,False,positional,,,PIATTI,,
+BO0624_81745,167489,465,464,"PLAT representant le Christ et la Samaritaine. Au revers, marque de fabrique.",2383,82.7,False,positional,,,PIATTI,,
+BO0624_81745,167490,466,465,"JARDINIeRE de forme spherique avec anses. Decor polychrome. Dans un ecusson, en caracteres en relief, on lit: FABBRIcA. MARINONI.ANGARANO.",2388,98.5,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167491,467,466,"Deux FRurrIEREs decoupees a jour. Au centre, un petit amour et un guerrier. Au revers, marque de fabrique.",2393,65.8,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167492,468,467,GrouPE de trois petits amours.,2397,93.5,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167493,469,468,Broc decore de feuillages et de feurs. Au dessous du man-,2401,96.5,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167494,470,469,"PeTIT sEAu avec couvercle, decore en bleu. Au revers, marque de fabrique.",2406,97.2,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167495,471,470,"FrurTIERE de forme elegante, a decor de feurs et de fruits. Au revers, marque de fabrique.",2410,77.6,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167496,472,471,FRuITIeRE avec un Saint peint en bleu. XVIII Siecle. Fabrique incertaine. Diam.26 cent.,2415,97.6,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
+BO0624_81745,167497,473,472,"Deux PLATs peints en bleu, avec marque au revers.                                                                              |",2416,95.9,False,positional,,,PIATTI,,
+BO0624_81745,167498,474,473,"PLAT de forme elegante a decor vert, avec marque de fa- brique. XVIII Siecle. Lodi,Diam.24 cent.",2418,97.8,False,positional,,,PIATTI,,Sec. XVIII
+BO0624_81745,167499,475,474,"PLAT a decor de fleeurs en coleurs variees, avec mraque de fabrique. XVII Siecle. Fabrique Lombarde.Diam.24 cent.",2419,66.3,False,positional,,,PIATTI,,Sec. XVII
+BO0624_81745,167500,476,475,"PLAT avec pied. Dans le centre, un ecusson. XVIII Siecle.Fabrique Venitienne. Diam.24 cent.                                    |",2420,97.7,False,positional,,,PIATTI,,Sec. XVIII
+BO0624_81745,167501,477,476,"SoupreRE avec couvercle, ornee de feurs sur fond jaune. Marque de fabrique.                                                    |",2421,97.3,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167502,478,477,"JARDINIERE de forme ovale a decors en reliefet en partie dores. XVII Siecle.Fabrique de Milan.Long. 45 cent., larg.33 cent.    |",2422,98.3,False,positional,,,FAIENCES ITALIENNES,,Sec. XVII
+BO0624_81745,167503,479,478,"PeTITE VAsQUE a six faces, avec marque de fabrique. XVIII Siecle. Fabrique incertaine. Larg.27 cent.                           |",2423,97.9,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
+BO0624_81745,167504,480,479,STATUETTE d'homme en costume venitien. XVIII Siecle. Fabrique de Venise. Haut. 13 cent.                                        |,2424,97.6,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
+BO0624_81745,167505,481,480,"Groupe d’une femme, d’un ange et de deux petits enfants. Email blanc. Marque de fabrique. XVIII Siecle. Savone. Haut. 3s cent. |",2425,98.3,False,positional,,,FAIENCES ITALIENNES,,Sec. XVIII
+BO0624_81745,167506,482,481,SaucieRE ovale avec bord festonne et deux anses; decor bleu. Marque de fabrique.                                               |,2426,97.5,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167507,483,482,"GRANDE FRUITIERE de forme elegante, finement decoree en bleu avec un petit amour, des trophees d'armes et un ecusson armorie. Marque de fabrique.",2429,88.0,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167508,484,483,PeTITE TAssE avec couvercle decore de feurs de plusieurs couleurs. Marque de fabrique.,2434,97.7,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167509,485,484,EcuELLE avec feurs en couleur. Marque de fabrique.,2438,96.0,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167510,486,485,"PLAT avec buste d’homme dans un cadre. Au revers, PoMPIvs. CAIMVS. VTINSIS.",2442,85.3,False,positional,,,PIATTI,,
+BO0624_81745,167511,487,486,"PLAT decore a petits feuillages bleus et jaunes. Dans le centre, ecusson armorie.Au revers. F. F. D.Fortunatus Philigellus p. Asciani 1578 Dies 30 Augusti.",2448,76.9,False,positional,,,PIATTI,,Sec. XVI
+BO0624_81745,167512,488,487,"GRouPE representant Saint Antoine dans une grotte, peint en couleurs avec l'inscription: PAVLVs. TARDINI. MUTINENSIS. KAR. LAVDE. DIE XVII APRILIS. MDCCLVII.",2452,84.8,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167513,489,488,"PLAT avec un oiseau dans le fond. Au revers, les initiales: F.S.N.",2457,96.9,False,positional,,,PIATTI,,
+BO0624_81745,167514,490,489,"STATUETTE representant un marchand de ble, avec la marque V. C.",2461,96.8,False,positional,,,FAIENCES ITALIENNES,,
+BO0624_81745,167515,491,490,BAs-RELIEF representant le buste de Saint Jean avec la croix dans la main gauche. Email jaune sur fond bleu. Tres-belle ceuvre des Della Robbia.,2468,98.6,False,positional,DELLA ROBBIA ANDREA,Scuola di Giovanni Della Robbia,BASSORILIEVI,,
+BO0624_81745,167516,492,491,"Bas-RELIEF en terre cuite, vernis vert, representant Saint Georges.",2472,97.0,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167517,493,492,"Bas-RELIEF en' terre cuite émaillee, representant un petit amour.",2476,96.9,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167518,494,493,"BAs RELIEF en terre cuite emaillee, representant deux anges qui tiennent un vase.",2480,82.3,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167519,495,494,"PLAQUE ronde en terre cuite emaillee avec graffti, representant la Sainte Famille.",2485,97.6,False,positional,,,Terres cuites émaillees,,
+BO0624_81745,167520,496,495,"GRAND BRoc de forme spherique en terre cuite emaillee avec graffti, offrant un ecusson armorie.",2489,97.9,False,positional,,,Terres cuites émaillees,,
+BO0624_81745,167521,497,496,"VAse de forme spherique en terre cuite, au vernis, avec graf- fiti, offrant un buste d'homme et deux oiseaux.",2493,69.9,False,positional,,,VASI,,
+BO0624_81745,167522,498,497,"CHAUrFE-MAINs avec manche fixe, sureleve; terre cuite au",2497,96.4,False,positional,,,Terres cuites émaillees,,
+BO0624_81745,167523,499,498,"PLAT en terre cuite, au vernis, avec graffti. XVI Siecle. La Frata. Diam.37 cent.",2505,97.4,False,positional,,,PIATTI,,Sec. XVI
+BO0624_81745,167524,500,499,"PLAQUE rectangulaire en terre cuite emaille, representant la Deposition de la Croix. XVII Siecle. Fabrique Italienne.",2506,67.0,False,positional,,,Terres cuites émaillees,,Sec. XVII
+BO0624_81745,167525,501,500,"FRUITIERE en terre cuite, au vernis, de couleur verte. XVIII Siecle. Fabrique、Allemande. Diam. 24 cent.",2511,66.2,False,positional,,,Terres cuites émaillees,,Sec. XVIII
+BO0624_81745,167526,502,501,"Vase en forme de poisson, en terre cuite, au vernis, de couleur verte. XVII Siecle. Fabrique Allemande. Long. 3s cent.",2515,73.3,False,positional,,,VASI,,Sec. XVII
+BO0624_81745,167527,503,502,"Broc en terre cuite, au vernis, sur pied a jour, avec basreliefs representant des sujets religieux.",2519,97.9,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167528,504,503,"Vase en terre cuite, au vernis, de forme spherique avec long col et anse en torsade. Decor, partie en relief, et partie dore.",2523,98.3,False,positional,,,VASI,,
+BO0624_81745,167529,505,504,"Broc en terre cuite, au vernis, forme par une figure d’homme. Fabrique Allemande.",2527,83.5,False,positional,,,Terres cuites émaillees,,
+BO0624_81745,167530,506,505,"VAsE avec anse, dit de gageure. XVIII Siecle. Fabrique Allemande. Haut. 8 cent.",2533,74.1,False,positional,,,VASI,,Sec. XVIII
+BO0624_81745,167531,507,506,ENcRIER en terre cuite emaillee de couleur noire. XVIII Siecle.Fabrique incertaine. Haut. 20 cent.,2534,97.9,False,positional,,,Terres cuites émaillees,,Sec. XVIII
+BO0624_81745,167532,508,507,"Deux vAsEs avec couvercle, forme potiche, avec decor en bleu, dessin de feurs et oiseaux. Marque de fabrique. XVIII Siecle. Delft. Haut. 40 cent.",2535,85.2,False,positional,,,VASI,,Sec. XVIII
+BO0624_81745,167533,509,508,"Perr vAsE a decor bleu, avec marque de fabrique. XVIII Siecle.Delft.Haut.18 cent.",2539,97.5,False,positional,,,VASI,,Sec. XVIII
+BO0624_81745,167534,510,509,"Vase, forme potiche, a desins chinois, decor bleu. Marque de fabrique. XVIII Siecle. Delft. Haut.2s cent.",2540,98.0,False,positional,,,VASI,,Sec. XVIII
+BO0624_81745,167535,511,510,Vase de forme octogone et dessins chinois en bleu. Marque de fabrique. XVIII Siecle.Delft. Haut.II cent.,2541,98.0,False,positional,,,VASI,,Sec. XVIII
+BO0624_81745,167536,512,511,THerERE avec couvercle. Dessins japonais de couleur bleue.,2542,96.6,False,positional,,,Terres cuites émaillees,,
+BO0624_81745,167537,513,512,PLAT avec dessins japonais de couleur blanche. Marque de fabrique. XVIII Siecle. Delft. Diam.22 cent.,2547,98.0,False,positional,,,PIATTI,,Sec. XVIII
+BO0624_81745,167538,514,513,"PLAT a dessins japonais. Au revers, marque de fabrique. XVIII Siecle.Delft.Diam.26 cent.",2548,97.7,False,positional,,,PIATTI,,Sec. XVIII
+BO0624_81745,167539,515,514,"GRAND PLAT avec dessins chinois de couleur bleue. Au revers, marque de fabrique. XVIII Siecle. Delft. Diam.36 cent.",2549,81.1,False,positional,,,PIATTI,,Sec. XVIII
+BO0624_81745,167540,516,515,"SouPIERE avec couvercle, dessins sbleus. Marque de fa-",2553,96.2,False,positional,,,Terres cuites émaillees,,
+BO0624_81745,167541,517,516,Vase de forme classique avec anses formees par deux cariatides dorees. Base carree en biscuit.,2558,97.9,False,positional,,,BISCOTTI,,
+BO0624_81745,167542,518,517,CAFETIERE et plat avec feurs en relief. XVIII Siecle. Fabrique Allemande. Haut. 2o cent.,2562,97.6,False,positional,,,PIATTI,,Sec. XVIII
+BO0624_81745,167543,519,518,Tasse et soucoupe avec feurs en relief. XVIII Sieele. Fabrique Allemande. Haut. 6 cent.,2563,97.6,False,positional,,,Terres cuites émaillees,,
+BO0624_81745,167544,520,519,PLAT avec bord decoupe a jour.,2564,93.5,False,positional,,,PIATTI,,
+BO0624_81745,167545,521,520,PeTITE TAssE avec manche .et couvercle decores de bas-reliefs dores. XVIII Siecle. Fabrique Anglaise. Haut. 13 cent.,2566,98.2,False,positional,,,BASSORILIEVI,,Sec. XVIII
+BO0624_81745,167546,522,521,"PeTIT PANIER ovale avec son plateau, decoupes a jour. XVIII Siecle.Fabrique Anglaise. Haut. 8 cent.",2567,97.9,False,positional,,,Terres cuites émaillees,,Sec. XVIII
+BO0624_81745,167547,523,522,PaNieR avec le bord decoupe a jour et riche decor en relief. XVIII Siecle. Fabrique Anglaise. Diam.3o cent.,2568,98.1,False,positional,,,Terres cuites émaillees,,Sec. XVIII
+BO0624_81745,167548,524,523,"PLAT avec bord festonne et un ecusson dans le fond, peint en bleu. XVIII Siecle. Gottingen.Diam.24 cent.",2569,98.0,False,positional,,,PIATTI,,Sec. XVIII
+BO0624_81745,167549,525,524,"Deux PETITs VAsEs avec couvercle, faits en forme d'artichauts. XVIII Siecle. Fabrique incertaine. Haut. 12 cent.",2570,98.1,False,positional,,,VASI,,Sec. XVIII
+BO0624_81745,167550,526,525,"VasQuE de forme ovale, a decor de feurs en plusieurs couleurs. Au revers, marque de fabrique.",2571,97.8,False,positional,,,Terres cuites émaillees,,
+BO0624_81745,167551,527,526,PeTITE sTATUE representant un musicien. Marque de fabrique. XVIII Siecle.Niederwiller.Haut.20 cent.                                                               |,2574,98.0,False,positional,,,Terres cuites émaillees,,Sec. XVIII
+BO0624_81745,167552,528,527,"GRANDE VAsQUE avec figures danimaux et des feurs en couleur jaune et verte. XVIII Siecle. Moustiers. Long.38 cent., larg.32 cent.",2576,98.4,False,positional,,,Terres cuites émaillees,,Sec. XVIII
+BO0624_81745,167553,529,528,THEIERE sans couvercle avec figures et paysages. XVIII Siecle.Moustiers. Haut.18 cent.                                                                            |,2577,97.6,False,positional,,,Terres cuites émaillees,,Sec. XVIII
+BO0624_81745,167554,530,529,Deux vAsEs de forme cylindrique avec deux mascarons et des feurs en couleur jaune. Marque de fabrique. XVIII Siecle. Moustiers. Haut. II cent.                    |,2578,98.6,False,positional,,,VASI,,Sec. XVIII
+BO0624_81745,167555,531,530,PeTTE vAsQUE a decor polychrome. Marque de fabrique. XVIII Siecle. Moustiers.Haut.8 cent.                                                                         |,2579,97.7,False,positional,,,Terres cuites émaillees,,Sec. XVIII
+BO0624_81745,167556,532,531,TassE ET soucoupe finement decorees avec figures et feurs. XVIII Siecle.Moustiers.Haut. 8 cent.,2580,97.9,False,positional,,,Terres cuites émaillees,,Sec. XVIII
+BO0624_81745,167557,533,532,"GRAND PLAT ovale avec bord festonne, a decor de feurs et figures de plusieurs couleurs. Marque de fabrique. XVII Siecle. Moustiers.Long. 40 cent., larg. 30 cent. |",2581,98.7,False,positional,,,PIATTI,,Sec. XVII
+BO0624_81745,167558,534,536,"PETITE sTATUE en faience representant une femme qui lit. Au dessous de la base, marque de fabrique.",2585,98.0,False,positional,,,Terres cuites émaillees,,
+BO0624_81745,167559,535,537,"GRouPE de deux patres assis, faisant de la musique; une brebis est a leurs pieds. Marque de fabrique.",2589,98.0,False,positional,,,Terres cuites émaillees,,
+BO0624_81745,167560,536,538,JARDINIERE a decor de feurs. Marque de fabrique. XVII Siecle. Strassbourg. Haut. 11 cent.,2593,97.6,False,positional,,,Terres cuites émaillees,,Sec. XVII
+BO0624_81745,167561,537,539,"PeTrr vAsE avec deux anses, decore de feurs de couleurs variees. Marque de fabrique.",2594,77.7,False,positional,,,VASI,,
+BO0624_81745,167562,538,540,"FRUITIERE en forme de coquille, decore de feurs de couleurs variees. Au revers, marque de fabrique.",2599,96.9,False,positional,,,Terres cuites émaillees,,
+BO0624_81745,167563,539,541,PoRTE-BUIRE avec feurs coloriees. Marque de fabrique. XVIII Siecle. Strassbourg. Haut. 10 cent.,2603,97.8,False,positional,,,Terres cuites émaillees,,Sec. XVIII
+BO0624_81745,167564,540,542,THEIERE decoree de feurs en couleur. Marque de fabrique. XVIII Siecle. Strassbourg. Haut.1s cent.,2604,97.9,False,positional,,,Terres cuites émaillees,,Sec. XVIII
+BO0624_81745,167565,541,543,"PLAT avec olives, a decor de feurs coloriees. Au revers, marque de fabrique.",2605,97.3,False,positional,,,PIATTI,,
+BO0624_81745,167566,542,544,"GRAND PLAT Hispano-arabe a refets metalliques, avec feurs et feuillages en bleu. Au revers, un grand aigle pareillement a refets metalliques. Piece tres-importante pour son epoque et sa dimension.",2609,99.0,False,positional,,,PIATTI,,
+BO0624_81745,167567,543,545,"Vase de forme spherique a refets metalliques, avec feurs et oiseaux. Fabrique Hispano-arabe.Diam.23 cent.",2614,98.1,False,positional,,,VASI,,
+BO0624_81745,167568,544,546,PLAr decore sur les deux faces avec.feurs et fruits a reflets metalliques. Fabrique Hispano-arabe.Diam.21 cent.,2615,98.2,False,positional,,,Terres cuites émaillees,,
+BO0624_81745,167569,545,547,Vase a deux anses a decor polychrome. Fabrique Persane. Haut.21 cent.,2616,95.7,False,positional,,,VASI,,
+BO0624_81745,167570,546,548,"GRAND PLAT,a decor de feurs, feuillages et poissons en couleur bleue. Japon.Diam.46 cent.",2628,74.1,False,positional,,,PIATTI,,
+BO0624_81745,167571,547,549,"PLAT ovALE, a decor de feurs en couleur bleue. Japon.Long.26 cent., larg.23 cent.",2630,71.0,False,positional,,,PIATTI,,
+BO0624_81745,167572,548,550,"PLAT ovALE, a decor de feurs en couleur bleue.  Japon. Long.30 cent.,larg.25 ce",2632,72.1,False,positional,,,PIATTI,,
+BO0624_81745,167573,549,551,"Vase a une anse, a decor polychrome. Plusieurs figures chinoises, des oiseaux et un paysage.",2634,72.2,False,positional,,,VASI,,
+BO0624_81745,167574,550,552,"VAsE en forme de e poisson, sur un socle carre, peint en plusieurs couleurs.",2639,97.3,False,positional,,,VASI,,
+BO0624_81745,167575,551,553,"Vase en celadon, sur pied en bronze dore.",2642,95.1,False,positional,,,VASI,,
+BO0624_81745,167576,552,553-a,"Deux suPERBEs vAsEs de forme ovoide applatie, avec large embouchure, ornes chacun de deux anses formees par des dragons dores et couvercle surmonte d'un lion accroupi.",2647,79.4,False,positional,,,VASI,,
+BO0624_81745,167577,553,553-b,"Deux vAsEs de forme applatie avec anses formees par des dragons et couvercle surmonte d'un lion accroupi sur base rectangulaire. Le champ du vase est blanc piquette avec des ornements en relief dore. Sur chaque face un grand panneau, avec paysage, constructions et figures en couleurs variees tres-vives, encadre dans un flet en relief dore; sur le col, autre petit panneau a dessin de feurs.",2657,99.2,False,positional,,,OGGETTI VARI,,
+BO0624_81745,167578,554,554,GroupE en pate tendre. Une Venus avec deux petits amours.,2665,96.5,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167579,555,555,STATUETTE. Jeune nymphe tenant une coupe et s'appuyant a un tronc d'arbre. Ouvrage tres-fin.,2668,72.6,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167580,556,556,STATUETTE. Jeune femme portant un vase de feurs. Venise. Haut.16 cent.,2673,77.6,False,positional,,,VASI,,
+BO0624_81745,167581,557,557,GrouPE en porcelaine blanche. Trois nymphes sur des rochers et un cygne.,2677,97.2,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167582,558,558,Groupe en porcelaine blanche en partie doree. Diane chas-seresse. Venise. Haut. 1I cent.,2681,78.0,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167583,559,559,DEUX STATUETTES. Petits amours costumes. Saxe. Hant.9 cent.,2686,78.4,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167584,560,560,DeUx sTATUETTEs pareilles aux precedentes.,2690,95.3,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167585,561,561,DEUX STATUETTES analogues.,2692,92.6,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167586,562,562,DEUX STATUETTES analogues.,2694,92.6,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167587,563,563,UNE STATUETTE analogue.,2696,91.7,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167588,564,564,Vase a deux anses sur pied carre. Decor polychrome a dessin de feurs et rubans. Saxe. Haut.26 cent.,2698,68.0,False,positional,,,VASI,,
+BO0624_81745,167589,565,565,STATUETTE. Un petit amour sur un rocher. Capodimonte Haut. 1s cent.,2703,72.4,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167590,566,566,JARDINIERE avec groupe de trois petits amours qui chantent en s'accompagnant d'un instrument et tenant leur papier de musique a la main.,2707,98.5,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167591,567,567,BUSTE DE SPHINX sur base carree.,2710,93.9,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167592,568,568,"TassE A cAFE avec nombre de figures en relief coloriees, representant des sujets mythologiques.",2712,97.9,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167593,569,569,BoMBoNNIERE avec son couvercle en forme de coquille blanche; decor de produits de la mer colories. Capodimonte.Haut.13 cent. Planche N.XXIII.,2713,98.2,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167594,570,570,GRoupE en porcelaine blanche. Deux jeunes satyres et un Faune. Venise. Haut.20 cent.,2714,97.6,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167595,571,571,GroupE en porcelaine blanche. L'enlevement d'Europe. Venise.Haut. 12 cent.                                                                                                     |,2715,97.2,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167596,572,572,"Groupe de trois figures. Un gentilhomme embrassant une bergere, derriere laquelle se trouve un paysan. Hochst Mayence. Haut.20 cent. Planche N.XXIII.",2716,98.6,False,positional,,Manifattura di Hochst,Porcelaines europeennes,,
+BO0624_81745,167597,573,573,"GroupE de trois figures. [Pendant du precedent]. Un jeune homme embrassant une dame, derriere la quelle se trouve un domestique. Hochst Mayence. Haut.2o cent. Planche N.XXIII. |",2717,98.5,False,positional,,Manifattura di Hochst,Porcelaines europeennes,,
+BO0624_81745,167598,574,574,"TereR, a decor de figures et insectes, de couleurs varies. Hochst Mayence. Haut.12 cent.                                                                                       |",2718,97.6,False,positional,,Manifattura di Hochst,Porcelaines europeennes,,
+BO0624_81745,167599,575,575,"DEUx CHANDELIERs, avec des figures tres-fines, peintes en plusieurs couleurs.                                                                                                  |",2719,97.4,False,positional,,,CANDELABRI,,
+BO0624_81745,167600,576,576,"Vase, a decor de feurs de couleurs variees rehaussees d'or.",2722,96.6,False,positional,,,VASI,,
+BO0624_81745,167601,577,577,"Vase a une anse, avec diffrents monogrammes dores dans des medaillons. Venise.",2726,80.3,False,positional,,,VASI,,
+BO0624_81745,167602,578,578,GrouPE en porcelaine blanche. La Charite. Venise,2731,87.6,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167603,579,579,Groupe en porcelaine blanche. La Famille. Venise,2735,87.6,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167604,580,580,SouprERE avec couvercle et deux anses formees par des tigres. Decor de feurs de couleurs variees. Vienne.Haut.28 cent.,2739,88.8,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167605,581,581,Groupe. Deux enfants jouant des intruments de musique et un singe habille. Vienne. Haut.20 cent.,2743,85.7,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167606,582,582,SrATUETTe. Homme debout a cote d’un banc a travail. Vienne,2747,89.9,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167607,583,583,Groupe. Une mere avec son enfant debout sur un tabouret. Vienne. Haut.19 cent. Planche N.XVIII.,2751,73.0,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167608,584,584,Groupe porcelaine blanche. Deux petits amours et un cygne. Vienne,2755,91.1,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167609,585,585,"Vase en porcelaine blanche, de forme cylindrique, avec deux manches formes par des tetes de belier. Decor a lentour de rubans festonnes et de deux medaillons a sujets mythologiques en relief. Vienne",2759,97.1,False,positional,,,VASI,,
+BO0624_81745,167610,586,586,TAssE ET soucouPE avec feurs peintes en rouge.                                                                           |,2762,95.7,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167611,587,587,"PoMMEAU DE CANNE, decore tres-finement de feurs et insectes de couleurs variees.                                             |",2764,97.5,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167612,588,588,Vase avec couvercle a decor tres-delicat de feurs et insectes de couleurs variees.                                           |,2765,97.6,False,positional,,,VASI,,
+BO0624_81745,167613,589,589,TassE ET soucoupe a decor de figures chinoises coloriees. Le bord interieur de ces deux pieces est dore. Saxe. Haut. S cent. |,2766,98.3,False,positional,,,ARREDAMENTI,,
+BO0624_81745,167614,590,590,STATUETTE sur un socle en bois noir. L'hiver.                                                                                |,2767,95.6,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81745,167615,591,591,"STATUETTe, Une femme avec panier de feurs.                                                                                   |",2768,95.2,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167616,592,592,Groupe. Un petit amour crivant et appuye a un buste.                                                                         |,2769,96.2,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167617,593,593,"GroupE, porcelaine blanche. Quatre petits amours, dont un a cheval sur une chevre. Vienne. Haut. 23 cent.                    |",2770,98.0,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167618,594,594,"GrouPe, porcelaine blanche. Saint Jerome et un ange. Au pied du Saint, un lion. Ginori. Haut.29 cent.                        |",2771,97.9,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167619,595,595,"STATUETTE, porcelaine blanche. Mercure.                                                                                      |",2772,94.7,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167620,596,596,"TAssE ET soucoupE, avec decor de paysages en couleur rouge. Le bord est bleu avec ornements dores.",2775,68.0,False,positional,,,OGGETTI VARI,,
+BO0624_81745,167621,597,597,TAssE ET soucoUPE analogues.,2780,93.1,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167622,598,598,"DEUx MEDAILLoNs de forme ovale. Portrait de Baldassare Franceschi,dit il Volterrano,et de Nanes Varplanen,dit Montago.",2784,98.3,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167623,599,599,GRoupe. Bacchus et un satyre lui faisant tomber dans la bouche le jus qu'il presse d’une grappe de raisin. Capodimonte. Haut.28 cent.,2788,57.8,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167624,600,600,GroupE en porcelaine blanche. Quatre figures se rechauffant a un feu.,2795,89.9,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167625,601,601,"TassE avec couvercle et soucoupe, a decor d'animaux et fleurs de couleurs variees.",2800,97.6,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167626,602,602,"PLAT ovale. Au centre, en couleur rouge, de gracieux petits amours. Bord dore.",2804,97.3,False,positional,,,PIATTI,,
+BO0624_81745,167627,603,603,"CHANDELIER en biscuit avec ornements blancs en relief, sur fond bleu-ciel.",2808,85.7,False,positional,,,BISCOTTI,,
+BO0624_81745,167628,604,604,"PLAT, a decor doiseaux et feurs de couleurs variees, sur le bord, de legers rinceaux dores. Au revers, marque: ancre en or.",2813,98.3,False,positional,,,PIATTI,,
+BO0624_81745,167629,605,605,"JATTE avec grand cuiller, a decor de feurs en rouge et or. Fabrique incertaine.Diam.22 cent.",2816,97.8,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167630,606,606,STaTuETTE. Une bergere ayant une brebis a ses pieds. Fabrique de Charles Theodore a Frankenthal. Haut. 1s cent.,2817,98.1,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167631,607,607,Groupe. Jeune femme assise offrant une feur a un berger. Treviso.Haut.12 cent.,2818,97.4,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167632,608,608,THEleRE a decor de deux paons et deux papillons de couleurs variees. Les deux extremites du manche de la theiere finissent par des mascarons en relief.,2819,98.7,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167633,609,609,"PoRTE-BIjoux, representant une Nereide et un Triton qui soutiennent une coquille.",2823,97.5,False,positional,,,BIGIOTTERIA,,
+BO0624_81745,167634,610,610,"GroupE, porcelaine blanche. Deux jeunes Satyres portant un tonneau. Socle en bois.",2827,97.5,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81745,167635,611,611,STATUETTE. La Renommee.,2831,91.3,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167636,612,612,GroupE en porcelaine blanche. Une Nereide et deux Tri tons et plusieurs coquilles.,2835,97.6,False,positional,,,Porcelaines europeennes,,
+BO0624_81745,167637,613,613,SUITE DE TREIZE TAPISSERIES formant le complement d'un Salon de Bruxelles executees par Leynier sur dessins de Teniers. XVII Siecle.,2859,97.7,False,positional,TENIERS DAVID IL GIOVANE,,OGGETTI VARI,,Sec. XVII
+BO0624_81745,167638,614,614,SIx coUssINs ET UN PETIT TAPIs de table en soie jaune brodee a dessin de fleurs.,2935,83.9,False,positional,,,BIANCHERIA,,
+BO0624_81745,167639,615,615,"PARTIE D'UNE CHAPE en brocart, en plusieurs tons sur fond d'argent.",2940,89.6,False,positional,,,Tapisserie et étoffes,,
+BO0624_81745,167640,616,616,BorDuRE en yelour rouge avec broderie dor.,2945,95.3,False,positional,,,Tapisserie et étoffes,,
+BO0624_81745,167641,617,617,"Mrrre d'Eveque, avec broderie en or sur fond d’argent.",2949,96.3,False,positional,,,Tapisserie et étoffes,,
+BO0624_81745,167642,618,618,CoupoN en brocart de soie avec broderies en argent sur fond rouge.,2953,97.0,False,positional,,,Tapisserie et étoffes,,
+BO0624_81745,167643,619,619,"CouvRE-LIT, en toile brodee en soie.",2957,94.4,False,positional,,,Tapisserie et étoffes,,
+BO0624_81745,167644,620,620,MANTEAu DE LA VIERGE en soie avec broderies en soies de couleur sur fond blanc.,2961,97.5,False,positional,,,Tapisserie et étoffes,,
+BO0624_81745,167645,621,621,MANTEAU DE LA VIERGE analogue.,2965,93.5,False,positional,,,Tapisserie et étoffes,,
+BO0624_81745,167646,622,622,CouvRE-cALIcE en brocart de soie avec broderies en couleur. XVII Siecle.,2968,87.9,False,positional,,,Tapisserie et étoffes,,Sec. XVII
+BO0624_81745,167647,623,623,CoussiN en damas rouge recouvert d’une guipure.,2970,95.8,False,positional,,,Tapisserie et étoffes,,
+BO0624_81745,167648,624,624,Tapis de table en velours a jardin.,2974,94.4,False,positional,DU JARDIN KAREL,,Tapisserie et étoffes,,
+BO0624_81745,167649,625,624-a,"PLuvIAL en brocart de soie, fond rouge et dessin de feurs en couleurs et ramages richement broches d'or, avec galon en argent dore.",2978,97.7,False,positional,,,Tapisserie et étoffes,,
+BO0624_81745,167650,626,624-b,"DALMATIQUE, couvre-calice, etole et manipule en brocart de soie, dessins de feurs et fruits sur fond blanc, galon correspondant.",2982,92.6,False,positional,,,Tapisserie et étoffes,,
+BO0624_81745,167651,627,625,"GRANDE PENDuLE en boule avec ornement en bronze dore; dans le bas, figure de Diane. Au sommet figurine d'un petit amour assis. Cadran en bronze repousse et dore. Socle correspondant. Epoque Louis XV.",2990,88.6,False,positional,,Periodo di Luigi XV,Meubles et objets d'ameublement,,
+BO0624_81745,167652,628,626,"PeNDuLe formant une cage, en bronze dore ayant au dessous, un cadran en émail blanc. Chaque cote de la base est orne d'une niche, dans deux desquelles sont places des vases et dans les deux autres de petites statuettes en porcelaine, Diane",2992,99.2,False,positional,,,VASI,,
+BO0624_81745,167653,629,627,"PENDULE APPLIQUE, en brnoze dore avec un petit amour sur la partie superieure. Beau travail de Pepoque Louis XV.",2997,98.2,False,positional,,Periodo di Luigi XV,Meubles et objets d'ameublement,,
+BO0624_81745,167654,630,628,"PeNDuLE en marbre avec ornements en bronze dore et petit camee en biscuit de Wegwood. Sur le cadran on lit le nom du Fabriquant Duprez, Paris. Tres-beau travail de Pepoque",3003,98.8,False,positional,,,BISCOTTI,,
+BO0624_81745,167655,631,629,"GRAND ET BEAU MEUBLE en bois de noyer, finement sculpte (Armoire). La partie superieure formant un arc fanque de deux colonnes, et soutenant la cymaise, pose sur quatre pilastres; le tout sur un soubassement a deux vantaux, dont les panneaux sont richement sculptes avec figures de femmes et enfants; lateralement, deux niches avec des figures de saintes en ronde bosse. L'interieur a ete recemment divise en etagere.",3009,99.5,False,title_direct,,,ARREDAMENTI,,
+BO0624_81745,167656,632,630,"PRIE-DIEu en bois de noyer richement sculpte. Ce meuble appartenait a la celebre famille Rusca de Come, dont on voit les armoiries sur le devant du tiroir dans un entourage de rinceaux.",3017,95.5,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81745,167657,633,631,"PeTITE ARMoIRE en bois de noyer sculpte. Au centre, un ecusson armorie et des ornements.",3023,73.8,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81745,167658,634,632,"PETITE ARMOIRE en bois de noyer sculpte, avec caryatides et ornements varies, a deux rayons avec quatres portes vitrees.",3029,68.9,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81745,167659,635,633,"MeuBLE-CABINET a deux compartiments. Dans la partie infe rieure, deux tiroirs et un panneau carre avec deux figures laterales. Dans la partie superieure, des colonnes et des riches ornements sculptes. Au centre, porte a vitre avec des divisions a rayons dans l'interieur.",3033,99.2,False,positional,,,ARREDAMENTI,,
+BO0624_81745,167660,636,634,"TABLE FORMANT BUREAU, surmontee d'un petit coffre a tiroirs en bois noir incruste d'ivoire et de plaques gravees, representant des figures de femmes, de guerriers et d'animaux. Mascarons en bronze dore.",3037,92.2,False,positional,,,BAULI,,
+BO0624_81745,167661,637,635,"GRAND COFFRE (cassone) monte sur quatre griffes de lion, avec couvercle mobile, sculpte en relief et dore. XVII Siecle. Haut. 6o cent., long.I m.70 cent.",3042,81.5,False,positional,,,BAULI,,Sec. XVII
+BO0624_81745,167662,638,636,"COFFRET en bois de noyer, avec rinceaux sculptes et graves et deux écussons armories. Couvercle mobile.",3046,68.8,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81745,167663,639,637,"CoFFRE en bois, avec agrafes et ornements en fer.",3051,95.9,False,positional,,,BAULI,,
+BO0624_81745,167664,640,638,"PeTIT cOFFRET a bijoux, en bois des Indes, avec incrustations d'ivoire et plaques gravees, a deux portes et tiroirs a linterieur.",3055,98.4,False,positional,,,BIGIOTTERIA,,
+BO0624_81745,167665,641,639,"COFFRET en bois de noyer sculpte, reposant sur quatre griffes. XVIII Siecle.Haut. 30 cent., long.so cent.",3058,97.0,False,positional,,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_81745,167666,642,640,"Borre oblongue en bois avec bas-reliefs. Sur la face principale, I'Annonciation. Dans les faces laterales, des petits amours et des ornements varies.",3059,89.6,False,positional,,,BASSORILIEVI,,
+BO0624_81745,167667,643,641,"COFFRET en bois de noyer, reposant sur quatre pieds, avec deux pilastres sculptes.",3064,97.5,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81745,167668,644,642,"PETIT COFFRET en fer finement grave, avec deux poignees et autres decorations en bronze dore.",3070,69.8,False,positional,,,Objets divers,,
+BO0624_81745,167669,645,643,"COFFRET en fer, avec incrustations d'or et d’argent. Travail italien.",3077,80.0,False,positional,,,Objets divers,,
+BO0624_81745,167670,646,644,PETITE CAssETTE rectangulaire en fer grave. Clef et serrure a l'interieur.,3082,97.3,False,positional,,,Objets divers,,
+BO0624_81745,167671,647,645,CAssETTE rectangulaire en fer avec les faces ornees de figures et de feurs peintes a Phuile. Clef et serrure a l'interieure. Travail allemand.,3088,98.6,False,positional,,,Objets divers,,
+BO0624_81745,167672,648,646,"AiGLE en fer, faisant partie d’un porte drapeau.                                                                                 |",3091,95.8,False,positional,,,Objets divers,,
+BO0624_81745,167673,649,647,"CasQuE en fer, avec ornements graves. Provenance: Noble famille Lambertenghi de Come. Travail italien. XVII Siecle.Haut.26 cent. |",3093,98.4,False,positional,,,Objets divers,,Sec. XVII
+BO0624_81745,167674,650,648,HALLEBARDE en fer. Travail italien. XVI Siecle. Long.40 cent.                                                                    |,3094,96.6,False,positional,,,Objets divers,,Sec. XVI
+BO0624_81745,167675,651,649,"PoiGNARD, avec fourreau, poignee en boie noir et lame triangulaire. XVIII Siecle.Long. 42 cent.                                |",3095,97.3,False,positional,,,Objets divers,,Sec. XVIII
+BO0624_81745,167676,652,650,"EpEE DE PARADE, avec poignee et garde en acier et fourreau en bois recouvert en parchemin. Travail italien. XVIII Siecle.        |",3096,98.3,False,positional,,,Objets divers,,Sec. XVIII
+BO0624_81745,167677,653,651,EpEE DE PARADE avec poignee et garde en acier. Fourreau en bois recouvert en parchemin. Travail italien. XVIII Siecle.           |,3097,98.3,False,positional,,,Objets divers,,Sec. XVIII
+BO0624_81745,167678,654,652,"PisToLET A RoUET, avec garniture en acier grave, reperce a jour. Travail italien. XVII Siecle.                                   |",3098,97.8,False,positional,,,Objets divers,,Sec. XVII
+BO0624_81745,167679,655,653,Deux BAs-RELIEFs en argent dans un cadre en bois noir. Travail du XVII Siecle.                                                   |,3099,97.4,False,positional,,,Objets divers,,Sec. XVII
+BO0624_81745,167680,656,654,BassiN en cuivre jaune repousse. Dans le fond Adam et Eve. Autour une inscription. Travail venitien.                             |,3100,98.0,False,positional,,,Objets divers,,
+BO0624_81745,167681,657,655,GoBELET en cuivre jaune repousse. Travail venitien.,3101,96.1,False,positional,,,Objets divers,,
+BO0624_81745,167682,658,656,"PeTIT-sEAu en cuivre jaune, avec mascarons en relief et ornements graves.",3105,83.7,False,positional,,,Objets divers,,
+BO0624_81745,743692,659,657,"PLAT en metal grave. Au centre, deux ecussons armories et la date 156o. Sur le marli des ornements, des sujets Empereurs Maximilien, Charles-Quint, Auguste-Ferdinand et Maximilien II. Au revers, les initiales M. S.",3112,86.6,False,positional,,,Objets divers,,
+BO0624_81745,743693,660,658,CaDRE ovale en filigrane d’argent.,3117,94.3,False,positional,,,Objets divers,,
+BO0624_81745,743694,661,659,BENITIER en argent.,3121,90.0,False,positional,,,Objets divers,,
+BO0624_81745,743695,662,660,"OsTENsoirE en cuivre, avec email polychrome. Travail venitien.",3125,96.7,False,positional,,,Objets divers,,
+BO0624_81745,743696,663,661,"EMAIL sur cuivre, de forme rectangulaire, representant Saint Gerome en priere. Au revers est grave un aigle dechirant un lievre.",3129,91.1,False,positional,,,Objets divers,,
+BO0624_81745,743697,664,662,Vase en bronze emaille de forme cylindrique avec couvercle conique. Rinceaux et tro's demi-figures d’anges.,3137,69.5,False,positional,,,Objets divers,,
+BO0624_81745,743698,665,663,GRANDE CRoIx en cuivre dore et emaille. XIII Siecle. Long. 6o cent.,3141,86.9,False,positional,,,Objets divers,,Sec. XIII
+BO0624_81745,743699,666,664,"PeTITE CroIx en cuivre emaille, placee sur une autre Croix XVI Siecle. Long.22 cent.",3143,93.1,False,positional,,,Objets divers,,Sec. XVI
+BO0624_81745,743700,667,665,Croix analogue.,3144,40.0,False,positional,,,Objets divers,,
+BO0624_81745,743708,668,666,"VITRAIL rond, representant la Vierge portant l'enfant Jesus. XVII Siecle.Diam.26 cent.                   |",3145,95.3,False,positional,,,Objets divers,,Sec. XVII
+BO0624_81745,743709,669,667,"VITRAIL de forme rectangulaire, decore d’un groupe de XVII Siecle. Larg. 18 cent., haut. 14 cent.        |",3146,87.9,False,positional,,,Objets divers,,Sec. XVII
+BO0624_81745,743710,670,668,"VITRAIL rond, representant la Flagellation. XVII Siecle. Diam.20 cent.                                   |",3147,94.1,False,positional,,,Objets divers,,Sec. XVII
+BO0624_81745,743712,671,669,"VITRAIL  rond, representant un sujet de la Bible. XVII Siecle. Diam.20 cent.                              |",3148,95.9,False,positional,,,Objets divers,,Sec. XVII
+BO0624_81745,743713,672,670,VITRAIL. L'enfant Jesus. | XVI Siecle. Long. 30 cent.,3149,95.8,False,positional,,,Objets divers,,Sec. XVI
+BO0624_81745,743714,673,671,"VITRAIL de forme rectangulaire. La Vierge portant lenfant XVI Siecle.Long.25 cent., larg.20 cent.        |",3150,93.9,False,positional,,,Objets divers,,Sec. XVI
+BO0624_81745,743715,674,672,"VITRAIL de forme rectangulaire, decore d’un ecusson armorie. XVII Siecle. Long. 20 cent., larg. 14 cent. |",3151,95.9,False,positional,,,Objets divers,,Sec. XVII
+BO0624_81745,743716,675,673,| 673. VrrRAIL de forme rectangulaire representant la Vierge qui                                                |,3152,84.1,False,positional,,,Objets divers,,
+BO0624_81745,743717,676,674,"VITRAIL de forme rectangulaire, dans un cadre noir. La Cene des Apotres. XVIII Siecle.",3155,72.5,False,positional,,,Objets divers,,Sec. XVIII
+BO0624_81745,743718,677,675,"CADRE en bois sculpte, de forme monumentale.",3160,95.5,False,positional,,,Objets divers,,
+BO0624_81745,743719,678,676,"TABLEAu en cuir gaufre representant le Christ en croix, avec la Sainte Vierge, la Madeleine et Saint Jean.",3164,71.1,False,positional,,,Objets divers,,
+BO0624_81745,743720,679,677,"DEux BAs-RELIEFs en marbre, de forme ovale, contenant deux bustes de personnages. Cadre en bois.",3169,69.4,False,positional,,,Objets divers,,
+BO0624_81745,743721,680,678,"GRAND vAsE en gres de Hollande, avec anse, et couvercle en metal.",3174,96.9,False,positional,,,Objets divers,,
+BO0624_81745,743722,681,679,"TassE avec anse, en gres de Hollande.",3178,94.6,False,positional,,,Objets divers,,
+BO0624_81745,743723,682,680,"CHAPELET avec anneau, croix et treize grains en ivoire. Gland et medaille en argent, representant d'un cote la Vierge avec Penfant Jesus, de lautre, Saint Philippe, Saint Ludovic, Sainte Rose, Sainte Catherine et Saint Charles Borromee.",3182,99.1,False,positional,,,Objets divers,,
+BO0624_81745,743724,683,681,EcHIQuIER forme de deux pieces en bois avec incrustations et 25 pedines blanches et noires.,3187,97.8,False,positional,,,Objets divers,,
+BO0624_81745,743725,684,682,"STATUETTE en cire, representant Venus assise. Socle en bois.",3191,96.6,False,positional,,,Objets divers,,
+BO0624_81745,743726,685,683,"BENrIER en bronze dore de forme monumentale, decore en corail et email blanc. Dans l'interieur le Bapteme du Christ avec Dieu le Pere et le Saint Esprit. Sur la base, la Naissance de lenfant Jesus, le tout en corail. Tres-beau travail Sicilien.",3194,99.2,False,positional,,,Objets divers,,
+BO0624_81745,743727,686,684,"CHRIsT FN IvOIRE, finement sculpte, sur croix d'bene, avec de riches ornements d'argent aux trois extremites.",3198,98.1,False,positional,,,Objets divers,,

@@ -1,154 +1,276 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_83645,38094,1,10,Les Amours de Psyche et de Cupidon.,153,95.8,False,positional,BOREL,,,,
-BO0624_83645,38095,2,3,"On part enfin,et Psyche se met en chemin, sous la conduite de ses parents.",163,98.6,False,none,,,,,
-BO0624_83645,38096,3,4,"α La voila sur un char d'ebene, une urne aupres d'elle, la tete penchee sur sa mere, son pere marchant a cote du char, et faisant autant de soupirs qu'il faisait de pas.",164,99.4,False,none,,,,,
-BO0624_83645,38097,4,5,"Tandis que Psyche considerait ces merveilles, une troupe de Nymphes la vint recevoir jusque par dela le",165,99.0,False,none,,,,,
-BO0624_83645,38098,5,6,"α Au sortir du bain,on la revetit d'habits nuptiaux.",167,98.1,False,none,,,,,
-BO0624_83645,38099,6,7,"Cependant, on avait mis le couvert dans la salle la plus prochaine. ll y fut servi de l'ambroisie en toutes les sortes. Quant au nectar, les Amours en furent",168,99.4,False,none,,,,,
-BO0624_83645,38100,7,8,"Qui que vous soyez, dit-elle, et vous ne sauriez etre qu'un Dieu, je vous tiens,  charmant poux, et je vous verrai tant qu'il me plaira.",170,99.2,False,none,,,,,
-BO0624_83645,38101,8,9,"α Ce n'etaient que danses et combats de Nymphes qui se separaient souvent en deux troupes et distinguees par des echarpes de feurs, comme par des ordres de chevalerie, se jetaient ensuite tout ce que Flore leur pre-",171,99.5,False,none,,,,,
-BO0624_83645,38102,9,10,"Helas! disait-elle aux arbres, je ne saurais graver sur votre ecorce que mon nom seul, car je ne sais pas",173,98.6,False,none,,,,,
-BO0624_83645,38103,10,11,"A son lever,elle fut tout etonnee que les Nymphes lui amenerent ses sceurs.",175,98.0,False,none,,,,,
-BO0624_83645,38104,11,12,"- essences et des pierreries, force raretes a leurs maris, toutes sortes de jouets a leurs enfants.",177,100.0,False,none,,,,,
-BO0624_83645,38105,12,13,"Les voici,dit ce couple et nous vous assurons De la clarte que fait la lampe. Pour le poignard il est des bons,",178,98.6,False,none,,,,,
-BO0624_83645,38106,13,14,"—(La,finit de Psyché le bonheur et la gloire.",180,96.6,False,none,,,,,
-BO0624_83645,38107,14,16,"Aussitot elle se precipita dans le feuve,bien etonnee de se voir incontinent entre les bras de Cimadoce et de la gentille Nais.",188,98.8,False,none,,,,,
-BO0624_83645,38108,15,17,"α C'etait un tronc a demi pourri, avec deux batons de saule pour garde-fous.",189,98.0,False,none,,,,,
-BO0624_83645,38109,16,18,"( Pendant que Psyche dormait, les Bergeres coururent aux fruits. On lui en fit prendre a son reveil et un peu de lait; il n'entrait guere d'autre nourriture en",190,99.0,False,none,,,POLTRONE,,
-BO0624_83645,38110,17,19,"α Et qui es-tu, insolente qui oses ainsi m’approcher? garde qu'elle etait nue.",192,79.1,False,none,,,,,
-BO0624_83645,38111,18,20,"( Ici repose Myrtis, qui parvint a la royaute par",194,96.8,False,none,,,,,
-BO0624_83645,38112,19,21,"α Cytheree la fit monter effectivement sur son char, mais ce fut avec trois divinites de sa suite peu gra-",196,98.6,False,none,,,,,
-BO0624_83645,38113,20,22,"α Dragon, gentil dragon a la gorge beante,",198,96.4,False,none,,,,,
-BO0624_83645,38114,21,23,"α Puis; sans tarder davantage,elle mit entre les mains de Psyche une boite bien fermee, avec defense de louvrir et avec charge d'assurer Venus de son",200,99.0,False,none,,,SCATOLE,,
-BO0624_83645,38115,22,24,"Psyche ouvrit la boite en tremblant et a peine l'eut-elle ouverte qu'il en sortit une vapeur fuligineuse, une fumee noire et penetrante qui se repandit, en moins d'un moment, par tout le visage de notre heroine et sur une partie de son sein.",202,99.4,False,none,,,SCATOLE,,
-BO0624_83645,38116,23,25,"α Il s'agenouilla d'abord aupres de Psyche et lui souleva une main,laquelle il etendit sur la sienne; puis, usant de l'autorite d'un Dieu et de celle d'un mari, il y imprima deux baisers.",203,99.2,False,none,,,,,
-BO0624_83645,38117,24,26,"α Je me rends, dit-elle, Psyche, oubliez le mal que",204,97.0,False,none,,,,,
-BO0624_83645,38118,25,2,## BOREL,248,100.0,False,title_direct,BOREL,,,,
-BO0624_83645,38119,26,16,La Brouette.,298,88.0,False,positional,BOUCHER,,,,
-BO0624_83645,38120,27,18,Philaminte.,329,87.0,False,positional,BOUCHER,,,,
-BO0624_83645,38121,28,20,— Julie.,347,76.9,False,positional,BOUCHER,,,,
-BO0624_83645,38122,29,I,ls sont reunis dans un beau cadre en bois sculpte.,392,99.0,False,positional,BOUCHER,,OGGETTI IN LEGNO,,
-BO0624_83645,38123,30,26,Nymphes et Satyres.,417,92.3,False,positional,CARESME,,,,
-BO0624_83645,38124,31,I,"ls prennent leurs ebats dans la campagne. L'un d'eux, assis sur un tertre, joue de la fute devant un groupe; une bacchante lui presente son enfant. A droite, un satyre fustige une nymphe avec des roses que lui tend un amour.",419,99.8,False,none,,,,,
-BO0624_83645,38125,32,29,29.,463,22.2,False,positional,CARMONTELLE,,,,
-BO0624_83645,38126,33,30,"Vetu d'un habit rouge, assis dans un paysage,les jambes croisees.",483,100.0,False,positional,CARMONTELLE,,,,
-BO0624_83645,38127,34,39,Uranie.,601,80.0,False,positional,COCHIN,,,,
-BO0624_83645,38128,35,40,Portraits d’acteurs et dactrices.,617,95.5,False,positional,COUTELLIER,,,,
-BO0624_83645,38129,36,42,pour la Fete de la Federation (14 juillet 1790).,672,96.8,False,positional,DEBUCOURT,,,,Sec. XVIII
-BO0624_83645,38130,37,44,spour un opera-comique du,726,94.3,False,positional,DESRAIS,,,,
-BO0624_83645,38131,38,I,mportante composition. Gravee par Dupin.,743,98.7,False,positional,DESRAIS,,,,
-BO0624_83645,38132,39,48,Le Charlatan frangais.,776,93.3,False,positional,DUPLESSIS-BERTAUX,,,,
-BO0624_83645,38133,40,49,—Le Charlatan allemand.,778,93.3,False,none,,,,,
-BO0624_83645,38134,41,I,ls regardent des villageois faisant les vendanges.,860,99.0,False,positional,EISEN,,,,
-BO0624_83645,38135,42,60,Frontispice.,945,100.0,False,positional,EISEN,,,,
-BO0624_83645,38136,43,59,"一 Le soleil est dans sa hauteur Et ses rayons, par-dessus ce feuillage, Tombant a plomb sur son visage, Je vais en moderer l'ardeur.",961,98.8,False,positional,EISEN,,,,
-BO0624_83645,38137,44,62,Une Nereide.,974,88.0,False,positional,EISEN,,,,
-BO0624_83645,38138,45,I,"mportante composition, de la meilleure époque du maitre, reproduite dans le livre du baron Roger Portalis (H.Fragonard,sa vie, son euvre, p.1g8),ou il est ainsi decrit:",1013,99.7,False,positional,FRAGONARD,,,,
-BO0624_83645,38139,46,66,"drapes, a manches bouffantes, une collerette autour du cou. Vue presque de face, la tete inclinee vers la gauche, le bras tendu, elle tient une couronne.",1034,100.0,False,positional,FRAGONARD,,,,
-BO0624_83645,38140,47,I,l a ete reproduit dans l'ouvrage du baron Roger Portalis (p. 103). Vente Walferdin.,1044,99.4,False,none,,,,,
-BO0624_83645,38141,48,68,L'Occupation.,1099,88.9,False,positional,FREUDEBERG,,,,
-BO0624_83645,38142,49,69,La Legon de clavecin.,1116,93.0,False,positional,FREUDEBERG,,,,
-BO0624_83645,38143,50,70,Portrait de Gretry.,1132,92.3,False,none,,,,,
-BO0624_83645,38144,51,72,—— Le Conseil.,1159,87.0,False,positional,GERARD,,,,
-BO0624_83645,38145,52,78,Paysage accidente.,1256,91.9,False,positional,HUET,,,,
-BO0624_83645,38146,53,80,Bergers et Bergeres gardant leurs moutons.,1293,96.5,False,positional,HUET,,POLTRONE,,
-BO0624_83645,38147,54,81,Chevre et Moutons.,1305,91.9,False,positional,HUET,,,,
-BO0624_83645,38148,55,82,Les Chaumieres.,1315,90.3,False,positional,HUET,,,,
-BO0624_83645,38149,56,I,SABEY,1346,90.9,False,title_direct,ISABEY,,,,
-BO0624_83645,38150,57,84,Portrait du marechal Ney.,1352,94.1,False,none,,,,,
-BO0624_83645,38151,58,88,Combats dans une ville.,1406,93.6,False,positional,LENGENDYK,,,,
-BO0624_83645,38152,59,93,"— Jeune Femme, en buste.",1472,93.0,False,positional,LE PRINCE,,,,
-BO0624_83645,38153,60,94,Jeune Femme en costume chinois.,1498,95.2,False,positional,LE PRINCE,,,,
-BO0624_83645,38154,61,95,"96. Paysages, avec figures et animaux.",1511,95.9,False,positional,LE PRINCE,,,,
-BO0624_83645,38155,62,99,## MALLET,1525,100.0,False,title_direct,MALLET,,,,
-BO0624_83645,38156,63,100,Reunion sous un bosquet.,1574,92.0,False,positional,MARILLIER,,,,
-BO0624_83645,38157,64,101,Onze dessins dans le meme cadre.,1593,93.9,False,positional,MARILLIER,,,,
-BO0624_83645,38158,65,102,Scene de la Nouvelle Heloise de Jean-Jacques Rousseau.,1611,96.4,False,positional,MARILLIER,,,,
-BO0624_83645,38159,66,103,Une Fete a Lille.,1624,88.9,False,positional,MASQUELIER,,,,
-BO0624_83645,38160,67,104,105.— Interieurs de parcs.,1639,92.0,False,positional,MONGIN,,,,
-BO0624_83645,38161,68,106,"Encadrement pour les affiches du theatre de la Cour. l est ainsi decrit dans l'Euvre de Moreau le Jeune, par J.-F.Maherault,p. 35o,n° 3o8:",1656,76.1,False,positional,MOREAU LE JEUNE,,STAMPE E INCISIONI,,
-BO0624_83645,38162,69,107,Portrait de la reine Marie-Antoinette.,1679,94.9,False,positional,MOREAU LE JEUNE,,,,
-BO0624_83645,38163,70,108,Translation d'une pierre destine au pont de Neuilly.,1697,96.2,False,positional,MOREAU LE JEUNE,,,,
-BO0624_83645,38164,71,109,Figure d'homme.,1706,87.5,False,positional,MOREAU LE JEUNE,,,,
-BO0624_83645,38165,72,110,"Portrait de Chelard, professeur de lAcademie royale de musique.",1720,96.8,False,positional,MOREAU LE JEUNE,,,,
-BO0624_83645,38166,73,112,Paysage avec cours deau.,1755,92.0,False,positional,MOREAU,,,,
-BO0624_83645,38167,74,113,114.— Cavaliers dans un paysag'e.,1771,93.8,False,positional,MOREAU,,,,
-BO0624_83645,38168,75,I15,Le Chene et le Roseau.,1786,91.3,False,positional,MOREAU,,,,
-BO0624_83645,38169,76,I6,Le Torrent et la Riviere.,1788,94.1,False,none,,,,,
-BO0624_83645,38170,77,117,"Soldats campes dans les ruines, au bord d'un cours d'eau.",1800,96.5,False,positional,MOREAU,,,,
-BO0624_83645,38171,78,118,"Vue de Paris, prise d'un eil-de-boeuf de la colonnade du Louvre.",1812,96.9,False,positional,NICOLE,,,,
-BO0624_83645,38172,79,119,Suite de figures de modes frangaises.,1829,94.7,False,positional,NILSON,,,,
-BO0624_83645,38173,80,120,121.Interieurs d'artistes.,1845,92.6,False,positional,NOORDE,,,,
-BO0624_83645,38174,81,I,"ls representent des ateliers avec tous leurs accessoires. Dans l'un, un peintre, assis devant son chevalet et peignant, cause avec ses eleves.",1847,99.6,False,none,,,,,
-BO0624_83645,38175,82,I23,Cadre en bois sculpte.,1858,100.0,False,none,,,OGGETTI IN LEGNO,,
-BO0624_83645,38176,83,122,Vues de Paris.,1866,86.7,False,positional,OZANNE,,,,
-BO0624_83645,38177,84,8,Cadre en bcis sculpte.,1899,100.0,False,positional,OZANNE,,,,
-BO0624_83645,38178,85,I24,Feux d'artifice tires a Brest par la flotte et le Chateau.,1905,96.6,False,positional,OZANNE,,,,
-BO0624_83645,38179,86,126,Vues de divers ports:,1931,90.9,False,positional,OZANNE,,,,
-BO0624_83645,38180,87,127,"Vue prise de linterieur du port de Brest, du cote des Corderies, en 1764.",1950,97.2,False,positional,OZANNE,,,,Sec. XVIII
-BO0624_83645,38181,88,128,"Vue de linterieur du port de Brest,prise devant le Chateau, en 1764.",1951,97.1,False,none,,,,,Sec. XVIII
-BO0624_83645,38182,89,129,Scenes galantes :,1963,88.2,False,positional,OZANNE,,,,
-BO0624_83645,38183,90,130,Les Plaisirs champetres.,1988,92.0,False,positional,OZANNE,,,,
-BO0624_83645,38184,91,131,"I32.—Sous ces numeros, qui seront divises, plusieurs vues des ports de France, entre autres, Brest, Rochefort, Marseille, Toulon, etc.",2002,98.4,False,positional,OZANNE,,,,
-BO0624_83645,38185,92,133,一 Le Misanthrope.,2012,88.9,False,positional,PIERRE,,,,
-BO0624_83645,38186,93,135,一 Frontispice.,2037,86.7,False,positional,PIERRE,,,,
-BO0624_83645,38187,94,136,Paysage accidente.,2061,89.5,False,positional,PILLEMENT,,,,
-BO0624_83645,38188,95,138,"La jeune femme, vetue d'un gracieux costume d''interieur, coiffee d'un petit bonnet orne de rubans, la tete de profil, est assise et joue du clavecin, tandis que le jeune homme, debout aupres d'elle, tourne les feuillets de la partition.",2074,100.0,False,none,,,ARREDAMENTI,,
-BO0624_83645,38189,96,141,L'Industrie.,2132,84.6,False,positional,PRUD'HON,,,,
-BO0624_83645,38190,97,142,Les Quatre heures de la journee:,2146,93.9,False,positional,PRUD'HON,,OGGETTI VARI,,
-BO0624_83645,38191,98,143,Le Pont-levis.,2179,86.7,False,positional,ROBERT,,,,
-BO0624_83645,38192,99,I,l est abaisse et traverse par une charrette suivie de plusieurs personnages.,2181,99.3,False,none,,,,,
-BO0624_83645,38193,100,9,"(H.,0,08.-L.,0,15.)",2191,100.0,False,none,,,,,
-BO0624_83645,38194,101,14,## ROBERT,2194,100.0,False,title_direct,ROBERT,Scuola di Hubert Robert,,,
-BO0624_83645,38195,102,144,Vue d'Italie.,2198,85.7,False,none,,,,,
-BO0624_83645,38196,103,147,Vue des Monuments de Rome.,2241,92.6,False,positional,ROBERT,,,,
-BO0624_83645,38197,104,148,Scene de naumachie.,2263,90.0,False,positional,SAINT-AUBIN,,,,
-BO0624_83645,38198,105,149,Palais des Sciences et des Arts.,2282,93.9,False,positional,BOVET,,,,
-BO0624_83645,38199,106,150,Portrait de La Fontaine.,2298,92.0,False,positional,SAINT-AUBIN,,,,
-BO0624_83645,38200,107,152,La Halte.,2327,80.0,False,positional,SWEBACH-DESFONTAINES,,,,
-BO0624_83645,38201,108,154,154. Carrousel.,2364,36.1,False,positional,SWEBACH-DESFONTAINES,,,,
-BO0624_83645,38202,109,155,## SWEBACH-DESFONTAINES,2381,100.0,False,title_direct,SWEBACH-DESFONTAINES,,,,
-BO0624_83645,38203,110,156,"Pres d'un pavillon a colonnes, un jeune capitaine donne des ordres pour le depart d'un corps d'armee dont les etendards sont portes derriere lui.",2401,100.0,False,positional,SWEBACH-DESFONTAINES,,OGGETTI VARI,,
-BO0624_83645,38204,111,158,.一 La Rixe.,2422,81.8,False,positional,SWEBACH-DESFONTAINES,,,,
-BO0624_83645,38205,112,159,Le Repos a la campagne.,2438,91.7,False,positional,TRINQUESSE,,,,
-BO0624_83645,38206,113,160,.—— Jeune Femme assise.,2461,100.0,False,positional,TRINQUESSE,,,,
-BO0624_83645,38207,114,161,"Personnages sfrancais et anglais, en costumes de l'epoque. mportante et spirituelle aquarelle.",2475,76.2,False,positional,VERNET,,,,
-BO0624_83645,38208,115,162,## VERNET,2488,100.0,False,title_direct,VERNET,Scuola di J. Vernet,,,
-BO0624_83645,38209,116,I,mportante composition gravee.,2498,98.2,False,none,,,,,
-BO0624_83645,38210,117,165,Bataille de Valmy. Napoleon et la garde nationale (i814). Passage d'une riviere par larmee francaise. Bataille de Leipzig. Attaque de Granville. Bataille de Bautzen.,2513,100.0,False,positional,VERNET,,,,
-BO0624_83645,38211,118,166,Portrait de jeune femme.,2552,92.0,False,positional,VIGEE-LEBRUN,,,,
-BO0624_83645,38212,119,168,Etude dhomme.,2581,85.7,False,positional,WATTEAU,,,,
-BO0624_83645,38213,120,170,—Les Jardins de Cythere.,2605,91.7,False,positional,WATTEAU,,,,
-BO0624_83645,38214,121,175,— La Premiere gerbe.,2659,89.5,False,positional,"WATTEAU,DE LILLE",,,,
-BO0624_83645,38215,122,178,Noce villageoise.,2688,88.9,False,positional,"WATTEAU,DELILLE",,,,
-BO0624_83645,38216,123,180,## WATTEAU,2698,100.0,False,title_direct,WATTEAU,Scuola Di J. A. Watteau,,,
-BO0624_83645,38217,124,181,"(Ce cafe est le rendez-vous des politiques, des beaux esprits, des conteurs de nouvelles, des gens a projets, des agents de change, des speculateurs et des oisifs a pretention.",2743,100.0,False,positional,WILLE,,,,
-BO0624_83645,38218,125,182,一 Interieur rustique.,2760,90.9,False,positional,WILLE,,ARREDAMENTI,,
-BO0624_83645,38219,126,184,Jeune Fille tricotant.,2790,91.3,False,positional,WILLE,,,,
-BO0624_83645,38220,127,185,Le Concert dans le parc.,2801,92.0,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38221,128,186,Le Triomphe des Arts. ls sont figures par des Amours traines sur un char. I mportante composition allegorique.,2817,89.7,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38222,129,187,188.—,2829,60.0,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38223,130,89,-Le Sabot brise.,2844,90.3,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38224,131,190,"La Beaute sacrifie aux Graces, recompense les",2856,95.7,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38225,132,191,Portrait de la reine Marie-Antoinette.,2867,94.9,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38226,133,192,Portrait de la princesse F.-L.-Wilhelmine de Prusse.,2879,96.1,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38227,134,196,— Portrait d'un officier.,2935,91.7,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38228,135,197,Combat d'artillerie.,2947,90.5,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38229,136,198,Le Depart pour la promenade.,2957,93.1,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38230,137,199,"-— Portrait de Mlle Camille, actrice.",2968,94.1,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38231,138,200,"Portrait de La Perouse, chef d’escadre.",2980,94.9,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38232,139,201,"Marchez tout doux, parlez tout bas.",2992,94.3,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38233,140,I,"ls representent des sujets allegoriques, figures par des jeux d'enfants.",3009,99.3,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38234,141,203,## MINIATURES,3018,100.0,False,title_direct,,,MINIATURES,,
-BO0624_83645,38235,142,204,## HALL,3041,100.0,False,title_direct,HALL,,,,
-BO0624_83645,38236,143,203,Portrait de jeune femme.,3065,92.0,False,none,,,,,
-BO0624_83645,38237,144,206,Portrait presume de Mme Necker,3082,93.8,False,positional,ISABEY,,,,
-BO0624_83645,38238,145,208,Portrait de limperatrice Josephine.,3117,94.4,False,positional,SAINT,,,,
-BO0624_83645,38239,146,209,"Vue a mi-corps, assise dans un jardin, tenant un bouquet, elle porte une robe blanche legerement decolletee, ornee d'une ceinture de soie violette,un fichu noue sur la poitrine.",3137,100.0,False,positional,CAMPANA,,,,
-BO0624_83645,38240,147,210,## MOSNIER,3146,100.0,False,title_direct,MOSNIER,,,,
-BO0624_83645,38241,148,211,"Roses, pivoines, anemones, jacinthes, volubilis, etc., dans un vase de marbre pose sur une console, aupres d'un nid d'oiseaux et de quelques fruits.",3168,100.0,False,positional,SPAENDONCK,,VASI,,
-BO0624_83645,38242,149,212,Vase de fleurs sur une console de marbre.,3185,95.2,False,positional,SPAENDONCK,,VASI,,
-BO0624_83645,38243,150,213,—Fleurs diverses.,3201,88.2,False,positional,REDOUTE,,OGGETTI VARI,,
-BO0624_83645,38244,151,214,Portrait du comte de Waroquier.,3213,93.8,False,positional,THIBOUST,,,,
-BO0624_83645,38245,152,I,"mpression typographique de MOTTEROZ, Lib.Imp.reunies 7,rue Saint-Benoit.",3243,99.3,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83645,38246,153,I,"mpression en taille-douce de CH.WITTMANN 10,rue de l'Abbaye.",3247,99.2,False,none,,,,,
+BO0624_83645,38094,1,10,"BOREL (ANTOINE). Les Amours de Psyche et de Cupidon...Suite d'aquarelles pour illustrer le poeme de La Fontaine publie en 1669...(Les sujets principaux mesurent: H., 0,17. -L.,0,12.). (Les frontispices: H.,0,06.-L.,0,12.). Cadres en bois sculpte.",207,48.6,False,title_direct,BOREL,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_83645,38095,2,11,BOREL (ANTOINE). La Surprise,224,66.7,False,title_direct,BOREL,,,,
+BO0624_83645,38096,3,12,"BOREL (ANTOINE). Le Chatiment... (H., 0,37. L., 0,24.)",238,49.1,False,title_direct,BOREL,,,,
+BO0624_83645,38097,4,13,"BOSIO. Un Salon parisien en 1801.. Aquarelle gouachee. Signee D. Bosio 1801. Vente Dubois Du Bais... (H., 0,31. - L-, 0,46.).",255,55.2,False,title_direct,BOSIO,,OGGETTI VARI,,Sec. XIX
+BO0624_83645,38098,5,14,"BOUCHER (FRANCOIS) (1703-1770). Berger et Bergeres..Beau et gracieux dessin, a la pierre d'Italie, legerement lave d’encre de Chine. Signe a droite. Frappe du poincon de Lempereur, graveur et collectionneur du xvIn siecle. (H.,0,23.-L.,0,30.)",257,44.7,False,title_direct,BOUCHER,,POLTRONE,,Sec. XVIII
+BO0624_83645,38099,6,15,"BOUCHER (FRANCOIS) (1703-1770). Pendant du precedent. Pastorale.. Charmant dessin, a la pierre d'Italie. Frappe du poincon de Lempereur.
+Signe a gauche. (H.,0,23.-L.,0,30.)",271,48.5,False,title_direct,BOUCHER,,,,Sec. XVIII
+BO0624_83645,38100,7,16,"BOUCHER (FRANCOIS). La Brouette..Spirituelle composition,a la pierre dItalie, sur papier gris. Vente Laperlier. Cadre en bois sculpte. (H.,0,16.--L,0,20.)",302,59.3,False,title_direct,BOUCHER,,OGGETTI IN LEGNO,,
+BO0624_83645,38101,8,17,"BOUCHER (FRANCOIS). Groupe de trois Amours.
+Beau dessin, au crayon noir, sur papier de couleur et rehausse de pastel. Cadre en bois sculpte. (H.,0,20.--L,0,28.)",325,64.8,False,title_direct,BOUCHER,,OGGETTI IN LEGNO,,
+BO0624_83645,38102,9,18,"BOUCHER (FRANCOIS). Philaminte. (Les Femmes savantes.) (H.,0,28.-L.,0,18.)",335,47.5,False,title_direct,BOUCHER,,,,
+BO0624_83645,38103,10,19,"BOUCHER (FRANCOIS). Agnes. (L'Ecole des femmes.)
+(H.,0,28.-L.,0,18.)",343,49.3,False,title_direct,BOUCHER,,,,
+BO0624_83645,38104,11,20,"BOUCHER (FRANCOIS). Julie. (La Comtesse d'Escarbagnas.). (H.,0,28.-L.,0,16.)",351,57.5,False,title_direct,BOUCHER,,,,
+BO0624_83645,38105,12,21,"BOUCHER (FRANCOIS). Cleante. (L'Avare.). (H.,0,26.-L.,0,13.)",366,44.1,False,title_direct,BOUCHER,,,,
+BO0624_83645,38106,13,22,"BOUCHER (FRANCOIS). Philinte. (Le Misanthrope.).(H.,0,33.-L.,0,19.).  Suite d'etudes, a la sanguine, d'une remarquable fermete d'execution, pour illustrer le Moliere de 1734. Cadres en bois sculpte, les deux premiers se faisant pendant.",374,63.5,False,title_direct,BOUCHER,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38107,14,23,"BOUCHER (FRANCOIS). Les Facheux. La Comtesse d'Escarbagnas. George Dandin. Les Fourberies de Scapin. Quatre dessins, a la mine de plomb, sur velin,pour le Moliere de 1734. (Vente Beuzon,1875.)
+(Chacun mesure:H.,0,19.-L.,0,13.). Ils sont reunis dans un beau cadre en bois sculpte.",386,41.2,False,title_direct,BOUCHER,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38108,15,24,"BOUCHER (FRANCOIS). Amour pose sur un nuage. Dessin a la sanguine. Cadre en bois sculpte. (H.,0,19.-L.,0,23).",392,51.7,False,title_direct,BOUCHER,,OGGETTI IN LEGNO,,
+BO0624_83645,38109,16,25,"BOUCHER (FRANCOIS). L'Adoration des bergers.
+Dessin a la plume, sur papier jaune. (H.,0,16.-L.,0,16).",409,55.3,False,title_direct,BOUCHER,,,,
+BO0624_83645,38110,17,26,"CARESME (PHILIPPE). Nymphes et Satyres... Dessin a la sepia. (H.,0,23.-L.0,37.)",417,43.2,False,title_direct,CARESME,,,,
+BO0624_83645,38111,18,27,"CARESME (PHILIPPE). (Pendant du precedent). Bacchanale... Dessin a la sepia. (H.,0,23.-L.,0,37.)",436,42.0,False,title_direct,CARESME,,,,
+BO0624_83645,38112,19,28,"CAPET (M.lle MARIE-GABRIELLE) (1761-1818). Portrait de Jean-Baptiste baigneres, docteur, regent des Facultes de medecine de Paris et de Montpellier, medecin des hopitaux et de tribunaux de Paris. Electeur de 1789...Dessin au crayon noir, de forme ronde (Diam., 0,16.)",450,79.2,False,title_direct,CAPET,,,,Sec. XVIII
+BO0624_83645,38113,20,29,"CARMONTELLE (LOUIS) (1717-1806). Portrait du chevalier de Chastellu... Aquarelle. Cadre en bois sculpte. (H.,0,28.-L.,0,15.)",465,49.7,False,title_direct,CARMONTELLE,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38114,21,30,"CARMONTELLE (LOUIS). Portrait du duc de Duras.. Aquarelle. Cadre en bois sculpte. (H.,0,28.-L.,0,15.)",479,42.9,False,title_direct,CARMONTELLE,,OGGETTI IN LEGNO,,
+BO0624_83645,38115,22,31,"CARMONTELLE (LOUIS). Portrait de Crebillon fils... Aquarelle. Cadre en bois sculpte. (H.,0,29.-L.,0,18.)",495,44.8,False,title_direct,CARMONTELLE,,OGGETTI IN LEGNO,,
+BO0624_83645,38116,23,32,"CARMONTELLE (LOUIS). Portrait de Mme de Vermenoux...Aquarelle. Cadre en bois sculpte.
+(H.,0,29.-L.,0,19.)",508,49.2,False,title_direct,CARMONTELLE,,OGGETTI IN LEGNO,,
+BO0624_83645,38117,24,33,"CHALGRIN.(JEAN-FRANCOIS) (1739-1811) Salle de bal et de festin, construite a Versailles, a loccasion du mariage du Dauphin et de Marie-Antoinette d'Autriche (16 mai 1770)...Aquarelle. Cadre en bois sculpte.
+(H.,0,59.-L.,0,69.)",522,59.9,False,title_direct,CHALGRIN,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38118,25,34,"CHALLE. La Comparaison... Peinture a l'huile. Cadre en bois sculpte. (H.,0,37.-L.,0,54.)",536,43.3,False,title_direct,CHALLE,,OGGETTI IN LEGNO,,
+BO0624_83645,38119,26,35,"CHALLE. La Promenade dans le parc... Peinture a l'huile. (Toile,H.,0,31.-L.,0,23.) Cadre en bois sculpte.",578,50.8,False,title_direct,CHALLE,,OGGETTI IN LEGNO,,
+BO0624_83645,38120,27,36,"CHARDIN: (JEAN-BAPTISTE-SIMEON) (1699-1779)
+Six etudes de jeunes filles et de jeunes garcons, en buste..Dessins a la mine de plomb. (Chacun mesure: H.,0,18.-L., 0,13.) Le tout dans un cadre en bois sculpte.",588,38.2,False,title_direct,CHARDIN,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38121,28,37,"COCHIN (CHARLES-NICOLAS) (1715). La Bergere des Alpes..Dessin a la sanguine. Signe C. Cochin 1761.
+Monture ancienne signee G. (Glomi). (H.,0.30.-L.,0,20.)",619,38.3,False,title_direct,COCHIN,,,,Sec. XVIII
+BO0624_83645,38122,29,38,"COCHIN (CHARLES-NICOLAS). Portrait de M. Coqueleu de Chaussepierre, avocat au Parlement de Paris. Dessin a la mine de plomb. Signe C.-N. Cochin 1775. (H.,0,13.-L.,0,11.)",625,61.6,False,title_direct,COCHIN,,,,Sec. XVIII
+BO0624_83645,38123,30,39,"COCHIN (CHARLES-NICOLAS). Uranie.. Dessin a la plume et au lavis d’encre de Chine. Cadre en bois sculpte. (H,0,09.-L.,0,05.)",636,41.0,False,title_direct,COCHIN,,OGGETTI IN LEGNO,,
+BO0624_83645,38124,31,40,"COUTELLIER (E.) Portraits d’acteurs et dactrices. Michu,role du Magnifique. Maillard (Mle), de I'Academie Royale de Musique. Colombe (Mlle), dela Comedie Italienne. Contat (Mlle), de la Comedie Francaise. Role de Suzanne, du Mariage de Figaro. Dugazon (Mme), de la Comedie Italienne. Role de paysanne Ollivier (Mlle), de la Comedie Francaise. Role de Cherubin, du Mariage de Figaro. Six aquarelles de forme ovale gravees en couleur. (Chacune mesure:H.,0,14.-L.,0,12.)
+Le tout dans un cadre en bois sculpte.",638,42.9,False,title_direct,COUTELLIER,,OGGETTI IN LEGNO,,
+BO0624_83645,38125,32,41,"DANLOUX (PIERRE) (1753-1809). Portrait d’une jeune femme..Dessin au lavis d'encre de Chine. Cadre en bois sculpte. (H.,0,23.-L.,0,18.)",646,43.3,False,title_direct,DANLOUX,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38126,33,42,"DEBUCOURT (PHILIBERT-LOUIS) (1755-1832). Les Parisiens au Champ de Mars. Preparatifspour la Fete de la Federation (14 juillet 1790)... Aquarelle gouachee... Vente Delbergue-Cormon. Cadre en bois sculpte. (H.,0,42.——L.,0,95.)",679,39.0,False,title_direct,DEBUCOURT,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38127,34,43,"DESRAIS (CLAUDE-LOUIS) (1746-1816)
+L'Ecolier, le Pedant et le Maitre du jardin.
+L'Amour et la Folie.
+Le Vieillard et les trois jeunes hommes.
+Le Marchand,le Gentilhomme,le Patre et le Fils du roi.
+La Fille.
+Les Poissons et le Berger qui joue de la flute.
+Six compositions de forme ovale, executees a la plume avec lavis de bistre et rehausses de blanc, pour les Fables de La Fontaine.
+Gravees. (Mesure de chacune :H.,0,15.—L.,0,12.)
+Le tout dans un cadre en bois sculpte.",691,46.2,False,title_direct,DESRAIS,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38128,35,44,"DESRAIS (CLAUDE-LOUIS).  Six compositions pour un opera-comique du  xvn siecle. Dessins de forme ovale, a la plume avec lavis de bistre. (Chacune mesure:H.,0,15.-L.,0,12.). Le tout dans un cadre en bois sculpte.",714,54.2,False,title_direct,DESRAIS,,OGGETTI IN LEGNO,,
+BO0624_83645,38129,36,45,"DESRAIS (CLAUDE-LOUIS). Voltaire couronne par Mlle Clairon. Dessin a la plume et au lavis d'encre de Chine.   Importante composition. Gravee par Dupin. Vente Maherault. Cadre en bois sculpte.(H.,0,22.-L.,0,19.)",761,44.3,False,title_direct,DESRAIS,,OGGETTI IN LEGNO,,
+BO0624_83645,38130,37,46-47,"DEVELLY (G.). (Deux pendants). La Fete de Saint-Cloud...Le Bassin de la Villette... Dessins a la sepia, rehausses de blanc. Signes:1e premier, G.Develly,1820.(H.,0,42.-L.,0,31.) le second,G.Develly,1821.(H.,0,42.-L.,0,31.)",765,58.6,False,title_direct,DEVELLY,,,,Sec. XIX
+BO0624_83645,38131,38,48-49,"DUPLESSIS-BERTAUX (JOSEPH) (1725-1802). (Deux pendants). Le Charlatan francais. Le Charlatan allemand. Scenes de la vie parisienne.
+Dessins a la plume et au lavis d'encre de Chine.
+(Chacun mesure :H.,o,20.-L.o,17.)
+Cadres en bois sculpte.",796,42.2,False,title_direct,DUPLESSIS-BERTAUX,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38132,39,50,"EISEN (FRANCOIS) (1700-1777). Les Jeunes Musiciens..Jolie composition, de forme ovale,peinte sur paillon. (H.,0,45.-L.,0,35.). Cadre en bois sculpte avec nceud de ruban.",798,50.0,False,title_direct,EISEN,,OGGETTI IN FERRO,,Sec. XVIII
+BO0624_83645,38133,40,51,"EISEN (CHARLES) (1720-1778). Le Char de l'Hymen. Un des six chars ayant figure a la fete publique donnee par la ville de Paris a l'occasion du mariage de Monseigneur le Dauphin avec la Princesse Marie-Josephe de Saxe,le 13 fevrier 1747...Tres beau dessin,au lavis d’encre de Chine.
+(H.,0,30.-L.,0,39.)
+Beau cadre en bois sculpte.",811,74.5,False,title_direct,EISEN,,OGGETTI IN FERRO,,Sec. XVIII
+BO0624_83645,38134,41,52,"EISEN (CHARLES). Les Plaisirs champetres..Charmant et gracieux dessin a l'encre de Chine.
+Grave par de Longueil.
+Cadre en bois sculpte avec fronton. (H.,0,14.-L.,0,19.)",841,45.8,False,title_direct,EISEN,,OGGETTI IN FERRO,,
+BO0624_83645,38135,42,53,"EISEN (CHARLES). (Pendant du precedent). L'Automne... Joli dessin,a l'encre de Chine. Grave par de Longueil. Cadre en bois sculpte avec fronton. (H.,0,14.-L.,0,19.)",878,45.0,False,title_direct,EISEN,,OGGETTI IN FERRO,,
+BO0624_83645,38136,43,54,"EISEN (CHARLES). Le Marche aux poissons. Le Repas des pecheurs...Dessins a la plunie avec lavis d'encre de Chine, rehausses d'aquarelle. (H.,0,13.-L.,0,20.)",880,65.4,False,title_direct,EISEN,,OGGETTI IN FERRO,,
+BO0624_83645,38137,44,55,"EISEN (CHARLES). Deux culs-de-lampe.
+Pour illustrer les Baisers de Dorat (cinquieme et onzieme baisers). Dessins d'une grande finesse, a la plume et au lavis d'encre de Chine, legerement rehausses d'aquarelle. L'un d'eux est reproduit a la fin de ce catalogue. Cadre en bois sculpte.",893,54.3,False,title_direct,EISEN,,OGGETTI IN FERRO,,
+BO0624_83645,38138,45,56,"EISEN (CHARLES). Ne menviez point la douceur De passer en ces lieux mes jours avec ma mere. Pour illustrer les Moissonneurs, opera-comique de Favart.
+Dessin de forme ovale, a la plume avec lavis d'encre de Chine. Cadre en bois sculpte. (H.,0,15.-L.,0,13.)
+Cadre en bois sculpte.",903,43.6,False,title_direct,EISEN,,OGGETTI IN FERRO,,
+BO0624_83645,38139,46,57,"EISEN (CHARLES). O le bon temps que la moisson, On est ensemble sans facon. Pour illustrer les Moissonmeurs, opera-comique de Favart.
+Dessin de forme ovale, a la plume avec lavis d’encre de Chine. (H.,0,15.-L.,0,13.). Cadre en bois sculpte.",909,42.4,False,title_direct,EISEN,,OGGETTI IN FERRO,,
+BO0624_83645,38140,47,58,"EISEN (CHARLES). Pourquoi la chagriner, elle est jolie et sage. Laisse tomber beaucoup d'epis Pour qu'elle en glane davantage. Pour illustrer les Moissonneurs, opera-comique de Favart. Dessin de forme ovale,a la plume avec lavis d’encre de Chine. Cadre en bois sculpte. (H.,0,15.-L.,0,13.)",932,55.9,False,title_direct,EISEN,,OGGETTI IN FERRO,,
+BO0624_83645,38141,48,59,"EISEN (CHARLES). Le soleil est dans sa hauteur Et ses rayons, par-dessus ce feuillage, Tombant a plomb sur son visage, Je vais en moderer l'ardeur. Pour illustrer les Moissonneurs, opera-comique de Favart.
+Dessin de forme ovale, a la plume avec lavis d'encre de Chine.（H.,0,15.-L.,0,13.)",961,63.7,False,title_direct,EISEN,,OGGETTI IN FERRO,,
+BO0624_83645,38142,49,60,"EISEN (CHARLES). Frontispice... Dessin de forme ronde, a l'encre de Chine. Signe: Ch.Eisen, inv. Cadre en bois sculpte. (Diametre,0,15.)",967,46.4,False,title_direct,EISEN,,OGGETTI IN FERRO,,
+BO0624_83645,38143,50,61,"EISEN (CHARLES). La Convalescence.. Composition destinee a lillustration d'une ceuvre de Bacular d'Arnault. Dessin a la mine deplomb. Signe et date: 1767. Cadre en bois sculpte. (H.,0,14.-L.0,09.)",992,55.8,False,title_direct,EISEN,,OGGETTI IN FERRO,,Sec. XVIII
+BO0624_83645,38144,51,62,"FALCONNET (ETIENNE) (161-911). Une Nereide. Debout, tenant une corne d'ou s'échappe une nappe d'eau. Dessin, au lavis d’encre de Chine, rehausse de blanc. Cadre en bois sculpte. (H.,0,25.-L.,0,16.)",998,21.0,False,title_direct,FALCONNET,,OGGETTI IN LEGNO,,
+BO0624_83645,38145,52,63,"FRAGONARD (HONORE) (1732-1806) Jupiter et Danae.Importante composition, de la meilleure époque du maitre, reproduite dans le livre du baron Roger Portalis (H.Fragonard,sa vie, son euvre, p.198),ou il est ainsi decrit:..Dessin au bistre.
+Provient de Iatelier de Mue Vigee-Lebrun. Vente Tripier-Lefranc. Cadre en bois sculpte. (H.,0，27.- L.,0,39.)",1013,66.5,False,title_direct,FRAGONARD,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38146,53,64,"FRAGONARD (HONORE). Etude pour l'Amant couronne..Crayon noir rehausse de blanc.
+Signe a gauche:Frago.
+Ce superbe et gracieux dessin est une etude tres poussee pour une des compositions du celebre salon de Grasse.Il a ete reproduit dans l'ouvrage du baron Roger Portalis (p. 103). Vente Walferdin. (H.,0,38.-—L.,0,29.). Cadre en bois sculpte a couronnes de fleurs et branches de laurier.",1040,45.9,False,title_direct,FRAGONARD,,OGGETTI IN LEGNO,,
+BO0624_83645,38147,54,65,"FRAGONARD (HONORE). Parc d’'Italie..
+Spirituel dessin a la sanguine. Vente Walferdin.
+Cadre en bois sculpte. (H.,0,30.- L.,0,38.)",1058,42.0,False,title_direct,FRAGONARD,,OGGETTI IN LEGNO,,
+BO0624_83645,38148,55,66,"FRAGONARD (HONORE). La Jarretiere..Dessin au crayon noir et a l'estompe. Cadre en bois sculpte. (H.,0,35.-L.0,24.)",1075,51.8,False,title_direct,FRAGONARD,,OGGETTI IN LEGNO,,
+BO0624_83645,38149,56,67,"FRAGONARD (HONORE). Satyres et Bacchantes. Deux dessins a la sepia provenant dun album de l'artiste. (Chacun mesure:H.,0,12.-L.,0,08.)",1087,62.6,False,title_direct,FRAGONARD,,,,
+BO0624_83645,38150,57,68,"FREUDEBERG (SIGISMOND). L'Occupation.. Premiere pensee de la composition qui servit a illustrer Histoire du costume. Dessin a lencre de Chine. Cadre en bois sculpte. (H.,0,15.-L.,0,10.)",1103,61.5,False,title_direct,FREUDEBERG,,OGGETTI IN LEGNO,,
+BO0624_83645,38151,58,69,"FREUDEBERG (SIGISMOND). (Pendant du precedent). La Legon de clavecin.. Dessin a lenere de Chine (H.,0,15.-L,0,10.)",1118,42.1,False,title_direct,FREUDEBERG,,,,
+BO0624_83645,38152,59,70,"GERARD (M.lle MARGUERITE) (1761-1837). Portrait de Gretry... Peinture a l'huile. Signee a gauche en toutes lettres. (Bois,H.,0,21.-L,0,5.）",1140,42.3,False,title_direct,GERARD,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38153,60,71,"GERARD (M.lle MARGUERITE). L'Offrande a l'Amour..
+Peinture a l'huile.（Toile,H.,0,60.-L.,0,49.)",1161,42.5,False,title_direct,GERARD,,,,
+BO0624_83645,38154,61,72,"GORP (VAN). Le Conseil..Gouache. Cadre en bois sculpte. (H.,0,25.-L.,0,21.)",1165,50.0,False,none,,,OGGETTI IN LEGNO,,
+BO0624_83645,38155,62,73,"GRAVELOT (HUBERT) (1699-1773). Le Souper..Fin et spirituel dessin au lavis d'encre de Chine. (H.,0,22.-L.,0,58.). Cadre en bois sculpte avec fronton.",1180,53.6,False,title_direct,GRAVELOT,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_83645,38156,63,74,"GRAVELOT (HUBERT). (Pendant du precedent). Le Bal. Fin et spirituel dessin au lavis d'encre de Chine. (H.,0,22.-L.,0,58.). Cadre en bois sculpte avec fronton, formant pendant du precedent.",1200,53.8,False,title_direct,GRAVELOT,,OGGETTI IN LEGNO,,
+BO0624_83645,38157,64,75,"GREUZE (JEAN-BAPTISTE) (1725-1805). Portrait d'homme.. Beau dessin, au crayon noir et a l'estompe. (H.,0,35.-L.,0,30.). Cadre en bois sculpte.",1215,49.4,False,title_direct,GREUZE,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38158,65,76,"GREUZE (JEAN-BAPTISTE). Jeune Fille nue. 
+Dessin a la sanguine. Cadre en bois sculpte.
+(H.,0,43.-L.,0,34.)",1245,43.3,False,title_direct,GREUZE,,OGGETTI IN LEGNO,,
+BO0624_83645,38159,66,77,"HOIN (CLAUDE) (1750-1817). Jeune Femme en pied..
+Dessin a la plume et au lavis d’encre de Chine.
+(H.,0,18.-L.,0,14.)",1247,62.2,False,title_direct,HOIN,,,,Sec. XVIII
+BO0624_83645,38160,67,78,"HUET (JEAN-BAPTISTE) (1745-1811). Paysage accidente. Jolie gouache. Signee a droite : J.-B. Huet, 1788. Cadre en bois sculpte. (H.,0,18.-L,0,27.)",1260,40.3,False,title_direct,HUET,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38161,68,79,"HUET (JEAN-BAPTISTE). (Pendant du precedent). Paysage boise coupe par une riviere. Jolie gouache.
+Signee a droite: J.B. Huet, 1788. Cadre en bois sculpte.
+(H.,0,18.-L.,0,27.)",1278,41.1,False,title_direct,HUET,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38162,69,80,"HUET (JEAN-BAPTISTE). (Deux pendants)  Bergers et Bergeres gardant leurs moutons. Fines peintures a l'huile. (Bois,H.,0,07.—L.,0,07.). Cadres en bois sculpte.",1293,45.2,False,title_direct,HUET,,OGGETTI IN LEGNO,,
+BO0624_83645,38163,70,81,"HUET (JEAN-BAPTISTE). Chevre et Moutons. Dessin a la sanguine. Cadre en bois sculpte. （H.,0,20.-L.,0,27.)",1317,44.6,False,title_direct,HUET,,OGGETTI IN LEGNO,,
+BO0624_83645,38164,71,82,"HUET (JEAN-BAPTISTE). Les Chaumieres. Dessin au crayon noir, rehausse de blanc sur papier gris. Cadre en bois sculpte. (H.,0,35.-L.,0,47.)",1319,61.1,False,title_direct,HUET,,OGGETTI IN LEGNO,,
+BO0624_83645,38165,72,83,"HUET (JEAN-BAPTISTE). (Pendant du precedent)
+Paysage rustique..Dessin au crayon noir, rehausse de blanc sur papier gris. Signe :J.-B. Huet, 1768. Cadre en bois sculpte. (H.,0,35.-L.,0,47.)",1338,49.3,False,title_direct,HUET,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38166,73,84,"ISABEY (JEAN-BAPTISTE). (1767-1855)    Portrait du marechal Ney...Dessin a la sepia. (H.,0,50.-L.,0,34.)",1352,45.6,False,title_direct,ISABEY,,,,Sec. XVIII
+BO0624_83645,38167,74,85,"KLINGSTET (CLAUDE-GUSTAVE). (1657-1734). Douze petits bustes de femmes. Modeles de miniatures pour orner des boites. Feuille de dessins a l'encre de Chine, legerement rehausses d'aquarelle. (H.,0,17.-L.,0,20.)",1370,53.2,False,title_direct,KLINGSTET,,MINIATURE,,Sec. XVII
+BO0624_83645,38168,75,86,"LE MOYNE (JEAN-BAPTISTE). Portrait de Mlle Colombe, actrice de la Comedie Italienne. Dessin a la mine de plomb et a la sanguine. Medaillon de forme ronde. Cadre en bois sculpte. (Diametre,0,13.)",1377,47.1,False,title_direct,LE MOYNE,,OGGETTI IN LEGNO,,
+BO0624_83645,38169,76,87,"LENGENDYK (DIRCK). Corps d’armee quittant la ville d'Anvers. Episode des guerres de Flandre. Precieux petit dessin a la plume et au lavis d’encre de Chine.
+Signe : Dirck Lengendick, 1790. Cadre en bois sculpte.
+(H.,0,13.-L.,0,21.)",1393,44.5,False,title_direct,LENGENDYK,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38170,77,88,"LENGENDYK (DIRCK). Combats dans une ville. Episodes des guerres de l'Empire. Deux tres fins dessins a la plume et au lavis d'encre de Chine. Signes et dates: 1802. (Chacun mesure:H.,0,15.-L.,0,23.) Cadre en bois sculpte.",1412,46.4,False,title_direct,LENGENDYK,,OGGETTI IN LEGNO,,Sec. XIX
+BO0624_83645,38171,78,89,"LENGENDYK (DIRCK). Etat-major en observation..
+Fin dessin a lencre de Chine. Signe et date : 1797.
+Cadre en bois sculpte. (H.,0,16.-L.,0,23.)",1426,43.0,False,title_direct,LENGENDYK,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38172,79,90,"LENGENDYK (DIRCK). (Pendant du precedent). Convoi surpris par lennemi.. Fin dessin a l'encre de Chine.
+Signe et date: 1798. (H.,0,16.-L.,0,23.) Cadre en bois sculpte.",1459,38.2,False,title_direct,LENGENDYK,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38173,80,91,"LE PRINCE (JEAN-BAPTISTE) (1733-1781). Projet d'un panneau decoratif.. Charmante aquarelle gouachee, d’une remarquable finesse. (H.,0,40.-L.,0,27.). Cadre en bois sculpte.",1461,51.9,False,title_direct,LE PRINCE,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38174,81,92,"LE PRINCE (JEAN-BAPTISTE).  Jeune Femme, en buste.. Dessin a la sanguine. Cadre en bois sculpte.
+(H., 0,20.-—L.,0,16.)",1474,42.2,False,title_direct,LE PRINCE,,OGGETTI IN LEGNO,,
+BO0624_83645,38175,82,93,"LE PRINCE (JEAN-BAPTISTE). Jeune Femme, debout..Dessin a la sanguine. (H.,0,22.-L,0,18.)",1476,41.2,False,title_direct,LE PRINCE,,,,
+BO0624_83645,38176,83,94,"LE PRINCE (JEAN-BAPTISTE). Jeune Femme en costume chinois..Dessin a la pierre d'Italie. (H.,0,35.-L.,0,19.)",1498,48.1,False,title_direct,LE PRINCE,,,,
+BO0624_83645,38177,84,95-96,"LE PRINCE (JEAN-BAPTISTE). (Deux pendants) Paysages, avec figures et animaux...Signe: Le Prince, 1777...Dessins a la sepia. (Chacun mesure:H.,0,37.—L.,0,27.)",1523,41.2,False,title_direct,LE PRINCE,,,,Sec. XVIII
+BO0624_83645,38178,85,97,"MALLET (JEAN-BAPTISTE) (1753-1835). Scene d’interieur..Gouache. Signe a gauche:Mallet,1795 (H.,0,27.—L,0,36.)",1537,42.3,False,title_direct,MALLET,,ARREDAMENTI,,Sec. XVIII
+BO0624_83645,38179,86,98,"MALLET (JEAN-BAPTISTE). Le Serment..Gouache.
+Signee: Mallet, 1822. Cadre en bois sculpte. (H.,0,16.—L,0,12.)",1576,42.8,False,title_direct,MALLET,,OGGETTI IN LEGNO,,Sec. XIX
+BO0624_83645,38180,87,99,"MALLET (JEAN-BAPTISTE). Un Bapteme,a Rome. Gouache. Cadre en bois sculpte. (H.,0,32.- L.,0,40.)",1581,40.0,False,title_direct,MALLET,,OGGETTI IN LEGNO,,
+BO0624_83645,38181,88,100,"MARILLIER (PIERRE-CLEMENT) (1740-1808) . Reunion sous un bosquet..Dessin a la plume releve de bistre. Cadre en bois sculpte. (H.,0,13.-L.,0,09.)",1583,41.7,False,title_direct,MARILLIER,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38182,89,101,"MARILLIER (PIERRE-CLEMENT). Onze dessins dans le meme cadre... Dessin a la plume et a la sepia. Signe:C.-P.Marillier, inv.,1776. Les dix autres sujets semblent s'adresser a une histoire d'Angleterre. Dessins a la plume et au lavis d’encre de Chine, rehausses de blanc. Cadre en bois sculpte.",1601,40.0,False,title_direct,MARILLIER,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38183,90,102,"MARILLIER (PIERRE-CLEMENT). Scene de la Nouvelle Heloise de Jean-Jacques Rousseau. Fin dessin a la sanguine. D'apres Moreau le Jeune. Cadre en bois sculpte. (H.,0,12,--L.,0,09.)",1611,49.1,False,title_direct,MARILLIER,,OGGETTI IN LEGNO,,
+BO0624_83645,38184,91,103,"MASQUELIER (L.-J.). Une Fete a Lille.. Dessin a l'encre de Chine, rehausse de blanc, sur papier teinte. (H.,0,10.-L.,0,17.)",1631,72.6,False,title_direct,MASQUELIER,,,,
+BO0624_83645,38185,92,104-105,"MONGIN (Deux pendants). Interieurs de parcs..Aquarelles gouachees. Signees:Mongin,1795.
+（H.,0,39.-L.,0,53.)",1656,42.0,False,title_direct,MONGIN,,,,Sec. XVIII
+BO0624_83645,38186,93,106,"MOREAU LE JEUNE (JEAN-MICHEL) (1741-1814)   Encadrement pour les affiches du theatre de la Cour..Tres beau dessin a la sepia. Signe : J.-M. Moreau le Jeune. Grave par Lempereur. Cadre en bois sculpte. (H.,0,32.-L.,0,48.)",1664,49.2,False,title_direct,MOREAU,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38187,94,107,"MOREAU LE JEUNE (JEAN-MICHEL). Portrait de la reine Marie-Antoinette..Dessin a la plume releve de bistre. Grave par Gaucher, en 1775, pour les Annales de Marie-Therese. Signe:J.-M.Moreau le Jeune. Vente Maherault. (H.,0,09.-L.,0,08.) Cadre en bois sculpte.",1685,52.6,False,title_direct,MOREAU,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38188,95,108,"MOREAU LE JEUNE (JEAN-MICHEL). Translation d'une pierre destine au pont de Neuilly..Dessin a la plume et a la sepia. (H.,0,70.-L.,0,99.)",1697,57.8,False,title_direct,MOREAU,,,,
+BO0624_83645,38189,96,109,"MOREAU LE JEUNE (JEAN-MICHEL). Figure d'homme..Dessin au crayon noir et a la sanguine rehausse de blanc. Cadre en bois sculpte. (H.,0,24.-L.,0,16.)",1710,58.6,False,title_direct,MOREAU,,OGGETTI IN LEGNO,,
+BO0624_83645,38190,97,110,"MOREAU LE JEUNE (JEAN-MICHEL). Portrait de Chelard, professeur de l'Academie royale de musique. Buste de profil,medaillon de forme ronde. Dessin a la mine de plomb..Signe:J.-M.Moreau le Jeune,1789. Cadre en bois sculpte. (H,0,10.-L.,0,08.)",1720,42.9,False,title_direct,MOREAU,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38191,98,111,"MOREAU (LOUIS) (1712-1806).  Paysage avec chaumiere. Gouache. Signe du monogramme. Cadre en bois sculpte. (H,0,23.-L.,0,34.)",1743,39.6,False,title_direct,MOREAU,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38192,99,112,"MOREAU (LOUIS). Paysage avec cours deau..Gouache. Cadre en bois sculpte. (H.,0,20.-L.,0,29.)",1755,44.9,False,title_direct,MOREAU,,OGGETTI IN LEGNO,,
+BO0624_83645,38193,100,113-114,"MOREAU (LOUIS). (Deux pendants). Cavaliers dans un paysage..Gouaches. (Chacun mesure:H.,0,14.-L.,0,13.)",1771,45.5,False,title_direct,MOREAU,,,,
+BO0624_83645,38194,101,115-116,"MOREAU (LOUIS). (Deux pendants)   Le Chene et le Roseau. Le Torrent et la Riviere. Effets d'orage. Gouaches. (Chacun mesure:H.,0,18.-L.,0,22.)",1788,34.2,False,title_direct,MOREAU,,,,
+BO0624_83645,38195,102,117,"MOREAU (LOUIS). Soldats campes dans les ruines, au bord d'un cours d'eau. Gouache. Cadre en bois sculpte.
+(H.,0,16.-L.,0,11.)",1800,65.5,False,title_direct,MOREAU,,OGGETTI IN LEGNO,,
+BO0624_83645,38196,103,118,"NICOLE (V-J.). Vue de Paris, prise d'un eil-de-boeuf de la colonnade du Louvre..Belle aquarelle. Signee:V.-J. Nicole. Cadre en bois sculpte. (H.,0,50.-L.,0,38.)",1812,60.3,False,title_direct,NICOLE,,OGGETTI IN LEGNO,,
+BO0624_83645,38197,104,119,"NILSON (JEAN) (1788-1825)  Suite de figures de modes frangaises..Quatre dessins a lencre de Chine et trois aquarelles. (Chacun mesure : H., 0,12.-L., 0,07.). Cadre en bois sculpte.",1831,41.9,False,title_direct,NILSON,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38198,105,120-121,"NOORDE (C.-V.) (Deux pendants). Interieurs d'artistes...Dessins a l'encre de Chine. Signes:C.-V.Noorde, 1775. (H.,0,20.--L.,0,25.)",1833,46.9,False,title_direct,NOORDE,,,,Sec. XVIII
+BO0624_83645,38199,106,122,"OZANNE (NICOLAS) (1728-1811). Vues de Paris..(Titres écrits au verso par l'artiste.). Quatre dessins au lavis d'encre de Chine. (Chacun mesure:H.,0,14.—L.,0,21.). Cadre en bois sculpte.",1847,44.1,False,title_direct,OZANNE,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38200,107,123,"OZANNE (NICOLAS). La Seine et les Tuileries, vers 1754. Dessin au lavis d’encre de Chine. (H.,0,09.-L.,0,22.). Cadre en bois sculpte.",1874,46.8,False,title_direct,OZANNE,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38201,108,124,"OZANNE (NICOLAS). Feux d'artifice tires a Brest par la flotte et le Chateau..Dessin a l'encre de Chine, rehausse d'aquarelle. (H.,0,15.-L,0,22.). Cadre en bois sculpte.",1905,54.6,False,title_direct,OZANNE,,OGGETTI IN LEGNO,,
+BO0624_83645,38202,109,125,"OZANNE (NICOLAS). La Seine a Quillebeuf..Dessin a la plume et au lavis d'encre de Chine. Cadre en bois sculpte. (H.,0,15.-L.,0,27.)",1921,55.8,False,title_direct,OZANNE,,OGGETTI IN LEGNO,,
+BO0624_83645,38203,110,126,"OZANNE (NICOLAS). Vues de divers ports: Le port de Quimperle. Le port de Quimper-Corentin. Le port d’Hennebont. Le port de Saint-Malo. Quatre aquarelles.
+(Chacune mesure:H.,0,14.-L.,0,22.)",1950,42.1,False,title_direct,OZANNE,,,,
+BO0624_83645,38204,111,127-128,"OZANNE (NICOLAS) (Deux pendants).  Vue prise de linterieur du port de Brest, du cote des Corderies, en 1764. Vue de linterieur du port de Brest,prise devant le Chateau, en 1764. Dessins a la plume et au lavis d’encre de Chine, rehausses de blanc. Signes. Cadre en bois sculpte avec frontons. (H.,0,14.-L.,0,23.)",1951,37.8,False,title_direct,OZANNE,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38205,112,129,"OZANNE (NICOLAS). Scenes galantes: Les Indiscrets.
+Les Lavandieres. Le Rendez-vous. L'Abbe galant. La Serenade. L'Escarpolette. Six dessins au lavis d’encre de Chine. (Chacun mesure:H.,0,10.-L.,0,13.). Cadre en bois sculpte.",1953,41.3,False,title_direct,OZANNE,,OGGETTI IN LEGNO,,
+BO0624_83645,38206,113,130,"OZANNE (NICOLAS). Les Plaisirs champetres..Dessin a l'encre de Chine.. H.,0,10.-L.,0,12.). Joli cadre en bois sculpte.",1996,39.7,False,title_direct,OZANNE,,OGGETTI IN LEGNO,,
+BO0624_83645,38207,114,131-132,"OZANNE (NICOLAS). Sous ces numeros, qui seront divises, plusieurs vues des ports de France, entre autres, Brest, Rochefort, Marseille, Toulon, etc. Dessins a l'encre de Chine.",2002,84.8,False,title_direct,OZANNE,,,,
+BO0624_83645,38208,115,133,"PIERRE (JEAN-BAPTISTE) (1713-1789). Le Misanthrope..Dessin a lencre de Chine,rehausse de blanc,a la gouache, sur papier gris. Signe a droite.
+Cadre en bois sculpte. (H.,0,20.-L.,0,27.)",2016,59.4,False,title_direct,PIERRE,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38209,116,134,"PIERRE (JEAN-BAPTISTE). George Dandin..Dessin a l'encre de Chine,rehausse de blanc,a la gouache,sur papier gris. Cadre en bois sculpte. (H.,0,20.-L.,0,27.)",2033,66.4,False,title_direct,PIERRE,,OGGETTI IN LEGNO,,
+BO0624_83645,38210,117,135,"PICART (BERNARD) (1663-1733). Frontispice. Figures symboliques entourant des armoiries. Dessin a la plume et au lavis d'encre de Chine. Cadre en bois sculpte.
+(H.,0,12.-L.,0,22.)",2039,41.7,False,title_direct,PICART,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_83645,38211,118,136,"PILLEMENT (JEAN) (1728-1808). Paysage accidente...Dessin a la mine de plomb. Signe dans la marge et date 1804.（H.,0,19.-—L.,0,28.)",2041,37.3,False,title_direct,PILLEMENT,,,,Sec. XVIII
+BO0624_83645,38212,119,137,"PILLEMENT (JEAN) Les Bords d’une riviere..Dessin au crayon noir.Signe a gauche. (H.,0,21.--L.,0,30.)",2063,45.1,False,title_direct,PILLEMENT,,,,
+BO0624_83645,38213,120,138,"PORTAIL (JACQUES-ANDRE) (1691-1759). Le Duo... Tres beau dessin a la sanguine et a la pierre d'Italie.(H.,29.-L.,0,20.). Cadre en bois sculpte.",2076,59.7,False,title_direct,PORTAIL,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_83645,38214,121,139,"PORTAIL (JACQUES-ANDRE). Un Commissionnaire parisien, au XVIII siecle.  Dessin a la sanguine et au crayon noir, rehausse d’aquarelle. (H.,0,28.-L.,0,15.)",2107,59.6,False,title_direct,PORTAIL,,,,Sec. XVIII
+BO0624_83645,38215,122,140,"POURCELLY. La Fete des Loges en 1791...Gracieuse peinture a l'huile. Signee:Pourcelly,1791.Cadre en bois sculpte. (Bois,H.,0,25.-L.,0,50.)",2117,42.1,False,title_direct,POURCELLY,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38216,123,141,"PRUD'HON (PIERRE-PAUL) (1758-1823)   L'Industrie...Beau dessin au crayon noir, rehausse de blanc, sur papir gris. Vente Camille Marcille. Cadre en bois sculpte. (H.,0,34.-L.,0,23.)",2136,53.6,False,title_direct,PIERRE,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,38217,124,142,"PRUD'HON (PIERRE-PAUL). Les Quatre heures de la journee: Le Matin...Le Milieu du jour... Le Soir.. La Nuit..Ces quatre compositions ont ete executees comme dessus de porte, en grisaille, pour l'hotel Lanois,aujourd'hui rue Laffitte, 17. Dessins au crayon noir, rehausses de blanc, sur papier gris. Vente Camille Marcille. Cadre en bois sculpte. (H.,0,08.-L.,0,15.)",2165,53.5,False,title_direct,PIERRE,,OGGETTI IN LEGNO,,
+BO0624_83645,38218,125,143,"ROBERT (HUBERT) (1733-1808). Le Pont-levis... Dessin a la sanguine.（H.,0,22.-L.,0,35.)",2185,43.5,False,title_direct,ROBERT,,,,Sec. XVIII
+BO0624_83645,38219,126,144,"ROBERT (HUBERT). Vue d'Italie.. Dessin a la sanguine. Cadre en bois sculpte. (H.,0,37.-L.,0,50.)",2200,42.1,False,title_direct,ROBERT,,OGGETTI IN LEGNO,,
+BO0624_83645,38220,127,145,"ROBERT (HUBERT). Un Parc,avec terrasse..Dessin a la sanguine. (H.,0,28.-L.,0,36.)",2210,46.2,False,title_direct,ROBERT,,,,
+BO0624_83645,38221,128,146,"ROBERT (HUBERT). L'Entree d'un parc...Dessin a la sanguine. Cadre en bois sculpte. (H.,0,29.- L.,0,39.)",2212,42.5,False,title_direct,ROBERT,,OGGETTI IN LEGNO,,
+BO0624_83645,38222,129,147,"ROBERT (HUBERT).Vue des Monuments de Rome... Dessin a la sanguine. Signe et date 1759. (H.,0,22.-L.,0,31.)",2241,42.6,False,title_direct,ROBERT,,,,Sec. XVIII
+BO0624_83645,38223,130,148,"SAINT-AUBIN (GABRIELDE) (1724-1780) BOVET
+(S.-L.). Scene de naumachie...Dessin a la plume et a l'encre de Chine. Signe, a gauche:les figures; par de Saint-Aubin, 1751. a droite:J.L.Bovet, invenit et del architecturam. (H.,0,30.-L.,0,49.) Cadre en bois sculpte",2269,58.9,False,title_direct,BOVET,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750218,131,149,"SAINT-AUBIN (GABRIELDE) BOVET
+(S.-L.). (Pendant du precedent). Palais des Sciences et des Arts...Dessin a la plume et a lencre de Chine. Signe,a gauche:les figures, par de Saint-Aubin, 1751. adroite:J.-L.Bovet,ivenit et del architecturam. Cadre en bois sculpte. （H.,0,30.-L,0,49.)",2288,54.5,False,title_direct,BOVET,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750219,132,150,"SAINT-AUBIN (AUGUSTIN DE) (1736-1807). Portrait de La Fontaine...Dessin a la mine de plomb. Signe dans la marge. Tres joli cadre en bois sculpte.
+(H.,0,13.-L.,0,09.)",2300,43.8,False,title_direct,AUGUSTIN,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750221,133,151,"SWEBACH-DESFONTAINES (JACQUES-F.-J.) (1769-1823). La Plaine des Sablons...Tres spirituelle peinture a l'huile. Cadre en bois sculpte. (H.,0,27.-L.,0,62.)",2317,40.9,False,title_direct,SWEBACH-DESFONTAINES,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750222,134,152,"SWEBACH-DESFONTAINES (JACQUES-F.-J.). La Halte... Peinture a l'huile. Signee a gauche et datee 1791. (Toile,H.,0,35.-L,0,42.). Cadre en bois sculpte avec fronton aux armes du marquis de Marigny.",2339,54.3,False,title_direct,SWEBACH-DESFONTAINES,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750227,135,153,"SWEBACH-DESFONTAINES (JACQUES-F.-J.). La Ferme..Peinture a l'huile. Signee a droite (Toile,H.,0,35.-L,0,42.). Cadre semblable au precedent",2368,40.3,False,title_direct,SWEBACH-DESFONTAINES,,,,
+BO0624_83645,750228,136,154,"SWEBACH-DESFONTAINES (JACQUES-F.-J.). Revue passee par napoleon Ier, dans le cour du Carrousel...Beau et important dessin a l'encre de Chine.
+Provenant de la collection du comte de La Beraudiere.
+Cadre en bois sculpte. (H.,0,43.-L.,0,64.)",2387,43.9,False,title_direct,SWEBACH-DESFONTAINES,,OGGETTI IN LEGNO,COLLEZIONE LA BERAUDIERE; COLLEZIONE MÜHLBACHER; COLLEZIONE ODIOT; COLLEZIONE EDOUARD CHAPPEY; COLLEZIONE LELONG; COLLEZIONE M.D. SCHEVITCH; COLLEZIONE SEDELMAYER; COLLEZIONE MOREAU; COLLEZIONE NELATON; COLLEZIONE DESMOTTES; COLLEZIONE ROUGIER; COLLEZIONE LEROUX; COLLEZIONE CASTELLANI; COLLEZIONE TOLLIN; COLLEZIONE SELLIERE,
+BO0624_83645,750229,137,155,"SWEBACH-DESFONTAINES (JACQUES-F.-J.). Foire de campagne.. Dessin a la plume et au lavis d'encre de Chine. (H.,0,36.-L.,0,50.)",2389,58.6,False,title_direct,SWEBACH-DESFONTAINES,,,,
+BO0624_83645,750230,138,156,"SWEBACH-DESFONTAINES (JACQUES-F.-J.). La Levee du camp..Dessin a lencre de Chine, rehausse de blanc, sur papier gris. Cadre en bois sculpte. (H.,0,40.-L.,0,51.)",2405,57.4,False,title_direct,SWEBACH-DESFONTAINES,,OGGETTI IN LEGNO,,
+BO0624_83645,750232,139,157,"SWEBACH-DESFONTAINES (JACQUES-F.-J.). Le Rendez-vous.. Aquarelle. (H.,0,22.-L.,0,35.)",2410,44.0,False,title_direct,SWEBACH-DESFONTAINES,,,,
+BO0624_83645,750233,140,158,"TAUNAY (NICOLAS-ANTOINE) (1755-1830). La Rixe. Peinture a l'huile. Tres bon tableau connu par la gravure. Cadre en bois sculpte. (Toile,H.,0,32.-L.,0,24.)",2424,43.0,False,title_direct,TAUNAY,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750244,141,159,"TRINQUESSE (L.). Le Repos a la campagne..Gracieux dessin a la sanguine, rehausse de blanc. Cadre en bois sculpte. (H.,0,21.-L.,0,26.)",2449,56.6,False,title_direct,TRINQUESSE,,OGGETTI IN LEGNO,,
+BO0624_83645,750247,142,160,"TRINQUESSE (L.). Jeune Femme assise.. Dessin a la sanguine. (H.,0,32.-L.,0,23.)",2465,46.5,False,title_direct,TRINQUESSE,,,,
+BO0624_83645,750260,143,161,"VERNET (CARLE) (1758-1836). Ah! c'est bien ça..Importante et spirituelle aquarelle. Signee:C.Vernet,1802 Gravee en couleur sous le titre ci-dessus. Cadre en bois sculpte. (H.,0,36.-L.,0,57.)",2479,52.5,False,title_direct,VERNET,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750307,144,162,"VERNET (CARLE). La Bataille de Marengo..Dessin a la plume et a la sepia, rehausse de blanc. (H.,0,30-L.,0,50.)",2500,66.2,False,title_direct,VERNET,,,,
+BO0624_83645,750308,145,163,"VERNET (CARLE). Seize compositions pour une histoire du premier Empire: Bataille de Fleurus. Attaque de Nantes. Le Vengeur. Retour de l'ile d'Elbe. Bataille du Mans. Bataille d' Arcis-sur-Aube, signee : C. V. Entree a Amsterdam. Veille de la bataille de la Moskowa. Bataille d'Aldenhoven. Prise de Mayence. Bataille de Valmy. Napoleon et la garde nationale (i814). Passage d'une riviere par larmee francaise. Bataille de Leipzig. Attaque de Granville. Bataille de Bautzen. Dessins a la plume et a la sepia. (Chacune mesure:H.,0,11.—L., 0,15.)",2510,60.3,False,title_direct,VERNET,,,,
+BO0624_83645,750309,146,164,"VERNET (CARLE). L'Imperatrice Josephine a la Malmaison..Dessin a la sepia, rehausse de blanc. Cadre en bois sculpte. （H.,0,27.-L.,0,39.)",2525,47.2,False,title_direct,VERNET,,OGGETTI IN LEGNO,,
+BO0624_83645,750311,147,165,"VESTIER (ANTOINE) (1740-1824). Portrait presume de Camille Desmoulins...Dessin de forme ronde, aux crayons noir et rouge,rehausse de pastel. (Diam.,0,20.)
+Monture ancienne, signee: Ard., et son adresse au verso. Cadre en bois sculpte avec noeud de rubans.",2545,57.0,False,title_direct,VESTIER,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750315,148,166,"VIGEE-LEBRUN (Mme LOUISE-ELISABETH) (1755-1842)  Portrait de jeune femme..Peinture a l'huile. (Toile de forme ovale, H.,0,25.-L.,0,20.) Cadre en bois sculpte.",2568,42.9,False,title_direct,VIGEE-LEBRUN,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750316,149,167,"WATTEAU (ANTOINE) (1684-1721). Feuille d’etude..
+Dessin a la sanguine, sur papier blane, d'une remarquable facilité d'execution. (H.,0,26.-L.,0,16.). Cadre en bois sculpte.",2572,66.1,False,title_direct,WATTEAU,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750363,150,168,"WATTEAU (ANTOINE) Etude d'homme..Fin et beau dessin,a la sanguine et a la pierre d'Italie, sur papier blanc.Grave par F.Boucher. Joli cadre en bois sculpte（H.,0,23.-L.,0,17.)",2585,61.6,False,title_direct,WATTEAU,,OGGETTI IN LEGNO,,
+BO0624_83645,750368,151,169,"WATTEAU (ANTOINE) Scene galante..Spirituel dessin.a la sanguine.（H.,0,22.-L.,0,30.)",2599,57.7,False,title_direct,WATTEAU,,,,
+BO0624_83645,750378,152,170,WATTEAU (ANTOINE)  Les Jardins de Cythere.,2605,71.9,False,title_direct,WATTEAU,,,,
+BO0624_83645,750379,153,171,WATTEAU (ANTOINE). Les Jardins de Bacchus.,2614,73.3,False,title_direct,WATTEAU,,,,
+BO0624_83645,750380,154,172,WATTEAU (ANTOINE). Empereur chinois.,2620,66.7,False,title_direct,WATTEAU,,,,
+BO0624_83645,750381,155,173,WATTEAU (ANTOINE).  Divinite chinoise.,2628,68.0,False,title_direct,WATTEAU,,,,
+BO0624_83645,750382,156,174,"WATTEAU (ANTOINE). L'Air... Suite de cinq gracieux projets de decoration. Dessins a la pierre d'Italie et a l'encre de Chine. Graves par Huquier, sous les titres ci-dessus. Les quatre premiers forment pendants et mesurent: (H.,0,26.-L.,0,37.). (Le cinquieme,H.,0,37.--L., 0,25.) Cadres en bois sculpte.",2640,45.7,False,title_direct,WATTEAU,,OGGETTI IN LEGNO,,
+BO0624_83645,750383,157,175,"WATTEAU,DE LILLE (LOUIS) (1731-1803). La Premiere gerbe..Peinture a l'huile. Signee et datee 1794. (Bois,H.,0,29.-L.,0,47.)",2644,40.3,False,title_direct,WATTEAU,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750384,158,176-177,"WATTEAU,DE LILLE (LOUIS). (Deux pendants). Les Amusements champetres.. Dessins a la pierre d'Italie et a la sanguine.Signes et dates 1775. Cadres en bois sculpte avec frontous. (H.,0,21.-L.,0,28.)",2675,43.4,False,title_direct,WATTEAU,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750385,159,178,"WATTEAU,DE LILLE (LOUIS). Noce villageoise..Dessin a la pierre d'Italie. (H.,0,24.-L.,0,48.)",2679,50.8,False,title_direct,WATTEAU,,,,
+BO0624_83645,750403,160,179,"WATTEAU (FRANCOIS) (1758-1823) Trois personnages dans un parc..Dessin a la sanguine.
+Cadre en bois sculpte.（H.,0,22.-L.,0,15.)",2704,43.2,False,title_direct,WATTEAU,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750406,161,180,"WATTEAU (FRANCOIS). La jeune musicienne..
+Dessin au crayon noir et a la sanguine. Cadre en bois sculpté.（H.,0,20.-L.,0,15.)",2727,51.0,False,title_direct,WATTEAU,,OGGETTI IN LEGNO,,
+BO0624_83645,750408,162,181,"WILLE PIERRE-ALEXANDRE) (1748-1821). Le Cafe du Caveau, au Palais-Royal..Tres curieuse aquarelle.
+Signee:P.-A.Wille,1788. Cadre en bois sculpte.（H.,0,35.-L.,0,49.)",2743,43.5,False,title_direct,PIERRE,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750409,163,182,"WILLE (PIERRE-ALEXANDRE). Interieur rustique..Dessin a la plume, lave de bistre. Signe : P.-A. Wille, 1809. (H.,0,32.-L.,0,26.)",2764,45.4,False,title_direct,PIERRE,,ARREDAMENTI,,Sec. XIX
+BO0624_83645,750410,164,183,"WILLE (PIERRE-ALEXANDRE). Jeune Femme a une fenetre..Dessin au crayon noir et a l'estompe.Signe:P.-A.Wille,1813. Cadre en bois sculpté. (H.,0,37.-L,0,27.)",2778,40.4,False,title_direct,PIERRE,,OGGETTI IN LEGNO,,Sec. XIX
+BO0624_83645,750411,165,184,"WILLE (PIERRE-ALEXANDRE). Jeune Fille tricotant..Dessin a la sanguine. Cadre en bois sculpte.
+(H.,0,23.-L.,0,18.)",2803,36.3,False,title_direct,PIERRE,,OGGETTI IN LEGNO,,
+BO0624_83645,750412,166,185,"ECOLE FRANCAISE  Le Concert dans le parc..Jolie gouache. (H.,0,32.-L.,0,23.) Beau cadre en bois sculpte a bouquets de roses.",2809,57.5,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83645,750413,167,186,"ECOLE FRANCAISE Le Triomphe des Arts..Dessin au crayon noir, colore au pastel. (H.,0,48.-L.,0,77.) Cadre en bois sculpte avec fronton.",2819,46.9,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83645,750414,168,187-188,"ECOLE FRANCAISE (Deux pendants)  Modeles presume's des rideaux de la scene du theatre des Petits Appartements,a Versailles..Aquarelles. (Chacune mesure : H., 0,19. -L., 0,27.) Cadres en bois sculpte.",2831,65.7,False,title_direct,,ECOLE FRANCAISE,BIANCHERIA,,
+BO0624_83645,750415,169,189,"ECOLE FRANCAISE. Le Sabot brise..Dessin au lavis d'encre de Chine. (H.,0,24.-L.,0,17.)
+Cadre en bois sculpte avec fronton.",2852,46.6,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83645,750416,170,190,"ECOLE FRANCAISE. La Beaute sacrifie aux Graces, recompense les Talents et est couronnee par l' Amour. Dessin a la plume et au lavis d'encre de Chine.
+Signe du monogramme : D. G. V., 1776.
+Cadre en bois sculpte.",2860,37.9,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750417,171,191,"ECOLE FRANCAISE. Portrait de la reine Marie-Antoinette..Pastel de forme ovale.
+(H.,0,32.-L.,0,26.) Cadre en bois sculpte.",2867,50.0,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83645,750418,172,192,"ECOLE FRANCAISE. Portrait de la princesse F.-L.-Wilhelmine de Prusse. Grave par Decourtis. Pastel de forme ovale. (H.,0,31.-L.,0,25.) Cadre en bois sculpte.",2879,51.0,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83645,750419,173,193,"ECOLE FRANCAISE Le Baiser. Pastel de forme ovale.
+Vente Walferdin. Cadre en bois sculpte.
+(H.,0,25.-L.,0,21.)",2881,41.2,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83645,750420,174,194,"ECOLE FRANCAISE La Rose mal defendue..Peinture a l'huile. Cadre en bois sculpte. (Bois,H.,0,26.- L.,0,20.)",2910,36.4,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83645,750421,175,195,"ECOLE FRANCAISE. Portrait du marechal de Villars..
+Esquisse a l'huile. Cadre en bois sculpte. (Toile,H.,0,42.-L.,0,32.)",2922,48.9,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83645,750422,176,196,"ECOLE FRANCAISE. Portrait d'un officier. Peinture a lhuile. Cadre en bois sculpté.（Toile de forme ovale,H,0,23.-L.,0,17.)",2943,43.5,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83645,750464,177,197,"ECOLE FRANCAISE. Combat d'artillerie. Peinture a l'huile. (Toile,H.,0,17.-L.,0,26.)",2947,41.2,False,title_direct,,ECOLE FRANCAISE,,,
+BO0624_83645,750478,178,198,"ECOLE FRANCAISE. Le Depart pour la promenade..Aquarelle. Cadre en bois sculpte. (H.,0,19.-L.,0,14.)",2957,46.7,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83645,750479,179,199,"ECOLE FRANCAISE. Portrait de Mlle Camille, actrice..Dessin de forme ovale, au crayon noir. Signe: L.D.1767. (H.,0,15.-L.,0,13.)",2972,48.0,False,title_direct,,ECOLE FRANCAISE,,,Sec. XVIII
+BO0624_83645,750480,180,200,"ECOLE FRANCAISE. Portrait de La Perouse, chef d’escadre..Dessin au crayon noir.（H.,0,13.-L.,0,09.)
+Cadre en bois sculpte avec ruban et guirlande de lauriers.",2988,55.9,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83645,750481,181,201,"ECOLE FRANCAISE. Marchez tout doux, parlez tout bas..Fixe sur verre. (H.,0,28.-L.,0,21.) Cadre en bois sculpte avec fronton et guirlandes",3003,54.9,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83645,750483,182,202,"ECOLE FRANCAISE. Douze boutons d'habit. Gouaches sur soie. Reunis dans deux charmants cadres en bois sculpte, se faisant pendants.",3013,71.1,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,
+BO0624_83645,750512,183,203,"WEYLER (JEAN-BAPTISTE) (1745-1791). Portrait du comte d'Angevillier,conseiller du roi, surintendant des beaux-arts..Signee:Weyler,1780. (H.,0,010.-L.,0,035.)
+Cadre en bronze dore avec nceud de ruban, sur fond de velours entoure d'un autre cadre en bois sculpte.",3038,58.4,False,title_direct,WEYLER,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83645,750526,184,204,"HALL (PIERRE-ADOLPHE) (1739-1793). Portrait de la comtesse de Simiane, nee DianeAdelaide de Damas d' Aubigny, dame d' honneur de la comtesse de Provence..Charmante miniature,de forme ovale,montee en or,de la plus remar- quable finesse, d’une purete et d’une conservation parfaites. Signee a gauche: Hall.
+（H.,0,055.-L.,0,045.)",3053,57.8,False,title_direct,HALL,,MINIATURE,,Sec. XVIII
+BO0624_83645,750527,185,205,"SICARDI (LOUIS) (1746-1825). Portrait de jeune femme..Tres jolie miniature de forme ovale, d’une remarquable fraicheur. （H.,0,060.-L.,0,050.)
+Cadre en bronze dore.",3070,59.7,False,none,,,MINIATURE,,Sec. XVIII
+BO0624_83645,750528,186,206,"ISABEY (JEAN-BAPTISTE) (1767-1855). Portrait presume de Mme Necker..Jolie miniature de forme ronde. Signee : Isabey. (Diam., 0,065.). Cadre en bronze dore et cisele avec ors de couleur.",3092,45.9,False,title_direct,ISABEY,,MINIATURE,,Sec. XVIII
+BO0624_83645,750529,187,207,"HEINSIUS (JEAN-ERNEST) (1787). Portrait de Mme Adelaide-Marie de Neuflize, baronne Cottin de Fontaine..Belle miniature de forme ronde. (Diam.,0,067.). Cadre en bronze dore et cisele avec ors de couleur, formant pendant du precedent.",3109,53.4,False,title_direct,HEINSIUS,,MINIATURE,,Sec. XVIII
+BO0624_83645,750530,188,208,"SAINT (DANIEL) (1778-1847). Portrait de limperatrice Josephine..Miniature de forme ovale. Signee: Saint.
+Cadre en bronze dore.（H.,0,065.-L.,0,050.)",3117,42.4,False,title_direct,SAINT,,MINIATURE,,Sec. XVIII
+BO0624_83645,750535,189,209,"CAMPANA Portrait de jeune femme..Miniature de forme ronde. Cadre en bois sculpte. (Diam., 0,080.)",3133,41.1,False,title_direct,CAMPANA,,MINIATURE,,
+BO0624_83645,750536,190,210,"MOSNIER (JEAN-LAURENT) Portrait de femme.. Miniature de forme ovale. (H.,0,045.-L.,0,035.) Cadre en or.",3137,41.8,False,title_direct,MOSNIER,,MINIATURE,,
+BO0624_83645,750537,191,211,"SPAENDONCK (CORNEILLE VAN) (1756-1840). Fleurs et fruits..Peinture de forme ronde. Signee en toutes lettres. Cadre en bronze. (Cuivre, diametre,0,070.)",3152,45.0,False,title_direct,SPAENDONCK,,,,Sec. XVIII
+BO0624_83645,750546,192,212,"SPAENDONCK (GERARD VAN) (1746-1822). Vase de fleurs sur une console de marbre..Miniature de forme ronde. Signee en toutes lettres. Cadre en bronze. (Diam., 0,080)",3168,45.8,False,title_direct,GERARD,,MINIATURE,,Sec. XVIII
+BO0624_83645,750547,193,213,"REDOUTE (PIERRE-JOSEPH) (1759-1840). Fleurs diverses..Miniature de forme ronde. Signee et datee 1788. (Diam., 0,073.)",3205,60.4,False,title_direct,PIERRE,,MINIATURE,,Sec. XVIII
+BO0624_83645,750548,194,214,"THIBOUST (JEAN-PIERRE) (1763-?). Portrait du comte de Waroquier..Miniature de forme ronde. Signee a gauche et datee 1792. (Diam.,0,060.)",3213,41.0,False,title_direct,PIERRE,,MINIATURE,,Sec. XVIII
+BO0624_83645,750549,195,215,"ECOLE FRANCAISE. Portrait de Mme de Sevigne, d'apres Mignard..Miniature de forme ronde (Diam.,0,055.)",3234,65.8,False,title_direct,MIGNARD PIERRE,ECOLE FRANCAISE,MINIATURE,,

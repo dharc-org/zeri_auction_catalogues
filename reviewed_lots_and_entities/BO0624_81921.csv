@@ -1,337 +1,418 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_81921,645251,1,1,a-b,5,75.0,False,none,Scuola di Huet J.B.,,,,
-BO0624_81921,645252,2,2,a-b,9,75.0,False,none,Scuola di Huet J.B.,,,,
+BO0624_81921,645251,1,1 a-b,Due piccole BOCCE in vetro dell'800.,7,100.0,False,none,,,,,
+BO0624_81921,645252,2,2 a-b,Due BOCCE in vetro sferiche dell'800.,11,100.0,False,none,,,,,
 BO0624_81921,645253,3,3,CANDELIERE veneziano in bronzo tornito a balaustra. Secolo XVI.,15,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645254,4,5,"Paio di ALARI bresciani in ferro battuto, con piede a volute e finale in bronzo lavorato.",29,100.0,False,none,,,,,
-BO0624_81921,645255,5,6,PoRTA CAMPANA in ferro battuto a volute di fogliami e fiori. Lavoro emiliano del XVll sec.,33,100.0,False,none,,,,,
-BO0624_81921,645256,6,8,"Un paio di CANDELIERI TOsCANI in legno scolpito, dorato e policromato a fondo blu. Piede rettangolare e fusto a balaustra. Secolo XVll.",42,100.0,False,none,,,OGGETTI IN LEGNO,,
-BO0624_81921,645257,7,9,a-b,46,85.7,False,none,Scuola di Huet J.B.,,,,
-BO0624_81921,645258,8,10,"PIATTo MAIOLICA a decorazioni di fogliame ed uccellini gialli e verdi su fondo bianco. La parte centrale e modellata a sgusci. Umbria, secolo XVII.",54,100.0,False,none,,,,,Sec. XVII
-BO0624_81921,645259,9,12,a-b,62,75.0,False,none,Scuola di Huet J.B.,,,,
-BO0624_81921,645260,10,13,a-b,68,66.7,False,none,Scuola di Huet J.B.,,,,
-BO0624_81921,645261,11,14,"INGINOcCHIATOIo in noce scolpito di forma sagomata, con sportello. ornato da una testina di bronzo. La parte superiore a ribalta. Lavoro lucchese del '700.",73,100.0,False,none,,,,,
-BO0624_81921,645262,12,15,b - Una detta.,87,88.0,False,none,,,,,
-BO0624_81921,645263,13,15,d-,89,40.0,False,none,DELACROIX VICTOR EUGENE,Scuola di Teniers,AUBUSSONS,,
-BO0624_81921,645264,14,15,c -,91,40.0,False,none,COROT JEAN-BAPTISTE-CAMILLE,Scuola di Corneille Poelenburg,,,
-BO0624_81921,645265,15,I,"NGINocCHIATOIo in noce finemente scolpito, patina chiara ; lavoro bergamasco della fine del '600.",95,99.5,False,none,,,,,
-BO0624_81921,645266,16,18,b- Una detta.,117,91.7,False,none,,,,,
-BO0624_81921,645267,17,18,d -),119,50.0,False,none,DELACROIX VICTOR EUGENE,Scuola di Teniers,AUBUSSONS,,
-BO0624_81921,645268,18,18,c -,121,50.0,False,none,COROT JEAN-BAPTISTE-CAMILLE,Scuola di Corneille Poelenburg,,,
-BO0624_81921,645269,19,20,CREDENZINA in noce sagomata e scolpita a patina bruna contiene un cassetto e due sportelli con tiranti originali in bronzo. Ai lati pilastri a capitello ionico con intaglio a ( crazie ). Riposa su piedi in forma di leoni (restaurati). Lavoro toscano del '600.,128,100.0,False,none,,,,,
-BO0624_81921,645270,20,21,Paio di ALARI in ferro battuto con piede ad arco di stile gotico finemente lavorato. Finali in bronzo. Lavoro toscano della fine del del XVlI secolo.,138,100.0,False,none,,,,,
-BO0624_81921,645271,21,22,TAvOLA in noce patina chiara a un cassetto. Arte toscana della fine del XVI secolo.,144,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645272,22,23,Due BRACCI PER LUMI a forma di cornucopia porta torciera in legno scolpito e dorato. Lavoro bolognese dei primi anni del 600.,152,100.0,False,none,,,,,
-BO0624_81921,645273,23,24,CANCELLo in ferro battuto finemente lavorato a giorno con finali in bronzo e decorazione a volute. Arte italiana del XVll sec.,160,100.0,False,none,,,,,
-BO0624_81921,645274,24,26,* 27,177,100.0,False,none,,,,,
-BO0624_81921,645275,25,28,CREDENZINA in noce scolpita con cassette a cartella con fregio di dop- pie crazie e volute. Tiranti a maniglie in bronzo; nella parte inferiore 2 sportelli con tiranti in bronzo e pilastri finemente scolpiti. Riposa su piedi di leoni (restaurati). Lavoro toscano della meta del XVll sec. Patina chiara.,185,100.0,False,none,,,,,
-BO0624_81921,645276,26,29,a,193,40.0,False,none,MOREAU ADRIAN,Scuola di A. Coypel,ARREDAMENTI,,
-BO0624_81921,645277,27,29,6,197,40.0,False,none,,,,,
-BO0624_81921,645278,28,31,PoLTRoNA TosCANA in noce. Braccioli diritti : ciabatte a forma di zampe di leone. Ricoperta con velluto giallo contratagliato e bordura di altro velluto arancione dell'epoca. Fine del sec. XVI.,212,100.0,False,none,,,POLTRONE,,Sec. XVI
-BO0624_81921,645279,29,32,"STIPo in noce scolpito a ( bambocci ). La parte superiore offre una teoria di putti musicanti con stemma al centro e vien chiusa a mezzo di 3 cassetti, 1' interno offre 8 cassette laterali e 3 sportelli che racchiudono altri cassettini a segreto. ll tutto poggia su piedi ornati anteriormente da teste di leone. Lavoro probabilmente umbro di stile ligure. XVll sec.",218,100.0,False,none,,,,,
-BO0624_81921,645280,30,33,TAvoLINo IN NoCE scolpito con quattro gambe a colonnine riunite fra loro da traverse. Offre due cassette con tiranti in bronzo. Arte bo- lognese del XVll sec.,230,100.0,False,none,,,ARREDAMENTI,,
-BO0624_81921,645281,31,34,BELLA POLTRoNA toscana in noce. Braccioli leggermente incurvati con rosetta intagliata e traversa a giorno : finali intagliati. Ricoperta di velluto blu zaffiro. Fine sec. XVI.,234,100.0,False,none,,,POLTRONE,,Sec. XVI
-BO0624_81921,645282,32,36,Una DETTA pendant del N. 35 TAv. N. 51.,255,100.0,False,none,,,,,
-BO0624_81921,645283,33,37,"ARMADio in noce a patina bruna riccamente scolpito. ll mobile e a 2 s e oe d ap  : oaoe  ns iod a i telli ed hanno al centro 2 cassetti. Bellissimo e raro esemplare del XVll sec., e perfetta conservazione. TAv. N. 21.",259,100.0,False,none,,,,,
-BO0624_81921,645284,34,38,PA10 DI ALARI in ferro battuto terminanti a volute fiorite. Lavoro bergamasco della fine del XVll sec.,271,100.0,False,none,,,,,
-BO0624_81921,645285,35,39,af,273,66.7,False,none,,Scuola Veneziana,,,
-BO0624_81921,645286,36,39,a nella spalliera figura di donna;,283,95.7,False,none,,,,,
-BO0624_81921,645287,37,39,b id. id.;,285,82.4,False,none,,,,,
-BO0624_81921,645288,38,39,c d id. fgura di uomo e frutta;,287,95.1,False,none,,,,,
-BO0624_81921,645289,39,39,e f id. paesaggi.,289,90.9,False,none,,,,,
-BO0624_81921,645290,40,41,CAssoNE in noce di stile sansovinesco riccamente intagliato. Il davanti e diviso in tre pannelli di cui quello centrale offre uno stemma e i due laterali figure allegoriche. Agli angoli cariatidi con teste di leone che stringono fra i denti festoni di fiori e frutta. Lavoro veneziano dei primi del XVIl sec.,296,100.0,False,none,,,PANNELLI,,
-BO0624_81921,645291,41,42,a,304,50.0,False,none,MOREAU ADRIAN,Scuola di A. Coypel,ARREDAMENTI,,
-BO0624_81921,645292,42,42,b -Una detta.,310,91.7,False,none,,,,,
-BO0624_81921,645293,43,42,c- d-),312,33.3,False,none,,,,,
-BO0624_81921,645294,44,43,BASSORILIEVo RETTANGOLARE IN STUCCO policromato. La Madonna rappresentata a mezzo corpo si abbandona in dolce meditazione mentre il Bambino sulle sue ginocchia stringe con le due mani un uccellino che tenta di volare. Replica in stucco di un marmo di Tommaso Flamberti. Tabernacolo in legno scolpito e dipinto. Firenze XV sec.,318,100.0,False,none,,,OGGETTI IN LEGNO,,Sec. XV
-BO0624_81921,645295,45,45,PoRTA CERo PAsQUALE in ferro battuto con decorazione a volute fiorite e viticci. Bell'esemplare. Sec. XVIl.,327,100.0,False,none,,,,,
-BO0624_81921,645296,46,46,CREDENZA IN NocE scolpito con decorazione baccellata. Offre due cassetti e due sportelli scolpiti e ornati di borchie in legno. Riposa su zampe di leone. Lavoro toscano del XVI sec. di perfetta con- servazione e di bella patina bruna. Tav. N. 24.,333,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645297,47,47,"PoLTRoNA in noce intagliato, con braccioli ricurvi e sostegni e traverse a torciglioni e ricoperta con velluto e frange violacee dell'epoca. Arte ligure del XVll sec.",343,100.0,False,none,,,POLTRONE,,
-BO0624_81921,645298,48,48,"( SAvONAROLA ), Poltrona a stecche, pieghevole, in noce, patina chiara. Cuscino in velluto. Umbria, XVI sec.",349,100.0,False,none,,,POLTRONE,,Sec. XVI
-BO0624_81921,645299,49,49,"INGINoccHIAToIo in noce scolpito. Sullo sportello stemma gentilizio e su due delle tre cassette teste di serafini, ai lati due cariatidi. Bell'esemplare di arte bresciana del XVI sec.",353,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645300,50,50,b - Una detta.,364,88.0,False,none,,,,,
-BO0624_81921,645301,51,50,c-,366,50.0,False,none,COROT JEAN-BAPTISTE-CAMILLE,Scuola di Corneille Poelenburg,,,
-BO0624_81921,645302,52,50,d-,368,50.0,False,none,DELACROIX VICTOR EUGENE,Scuola di Teniers,AUBUSSONS,,
-BO0624_81921,645303,53,50,e ) f )）,370,33.3,False,none,GAISSER JAKOB EMANUEL,,,,
-BO0624_81921,645304,54,51,Magnifico CAssoNE in noce con formelle a punta di diamante decorato di stemmi gentilizi ed interrotte da quattro mensole. Pregievole lavoro vicentino del '500. Gia collez. Pedulli.,376,100.0,False,none,,,,,
-BO0624_81921,645305,55,52,ALTRo sIMILE con varianti negli intagli e con un solo stemma al centro.,386,100.0,False,none,,,,,
-BO0624_81921,645306,56,53,"LAMPIONE IN LEGNO scolpito, dorato e policromato. Lanterna a foggia di tempietto esagonale su base triangolare e fusto a balaustro. Sulla base vi sono tre insegne. Arte veneziana della fine del '600.",396,100.0,False,none,,,OGGETTI IN LEGNO,,
-BO0624_81921,645307,57,55,"- SAvoNAROLA ) a 10 stecche, braccioli diritti, cuscino in velluto rosso, arte marchigiana dei primi anni del '600.",405,100.0,False,none,,,,,
-BO0624_81921,645308,58,56,- ( SAvoNAROLA ) in faggio di leggiadra forma a cinque stecche e cuscino in velluto rosso. Arte toscana (Casentino) del sec. XVll.,411,100.0,False,none,,,,,
-BO0624_81921,645309,59,57,SEGGIOLONE TIPO ( SAvONAROLA )) in noce con braccioli ricurvi e corpo a sette stecche. Cuscino in velluto rosso. Lavoro toscano dei primi anni del '600.,417,100.0,False,none,,,,,
-BO0624_81921,645310,60,58,ScRIvANIA toscana in noce a forma di banchino con sovrapposto gradino a sportelli. La parte inferiore con sportelli laterali contiene numerosi cassetti. Nella parte superiore uno spazio aperto. Patina bruna. Sec. XVIlI.,423,100.0,False,none,,,,,
-BO0624_81921,645311,61,59,Due SEGGIOLINE in noce dette ( da balia ) ricoperte velluto rosso. Spalliera a birilli. Lavoro toscano principio del XVIll sec.,437,100.0,False,none,,,,,
-BO0624_81921,645312,62,62,a,448,50.0,False,none,MOREAU ADRIAN,Scuola di A. Coypel,ARREDAMENTI,,
-BO0624_81921,645313,63,62,b - Una detta.,454,88.0,False,none,,,,,
-BO0624_81921,645314,64,62,c -,456,50.0,False,none,COROT JEAN-BAPTISTE-CAMILLE,Scuola di Corneille Poelenburg,,,
-BO0624_81921,645315,65,62,d -,458,50.0,False,none,DELACROIX VICTOR EUGENE,Scuola di Teniers,AUBUSSONS,,
-BO0624_81921,645316,66,62,e -》,460,50.0,False,none,DELACROIX VICTOR EUGENE,Scuola Toscana,MINIATURE,,
-BO0624_81921,645317,67,62,g -,462,40.0,False,none,BASSANO GIACOMO,Scuola di G. Romney,STAMPE E INCISIONI,,
-BO0624_81921,645318,68,62,f--》 h-,464,33.3,False,none,DROUAIS FRANCOIS-HUBERT,,,,
-BO0624_81921,645319,69,63,MoRIoNE in ferro battuto con ornati sbalzati e dorati a foggia di giglio Farnese. Lavoro del sec. XVI.,470,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645320,70,64,ALTRo sIMILE con sbalzo a foggia di mezza luna.,474,100.0,False,none,,,,,
-BO0624_81921,645321,71,65,Due CANDELIERI in legno scolpito e dorato con piede triangolare ornato da teste di serafini. Lavoro italiano del XVlI sec.,478,100.0,False,none,,,,,
-BO0624_81921,645322,72,66,VAso di ottone di forma sferica con tre piedi a palla. Sec. XVIl.,484,100.0,False,none,,,VASI,,
-BO0624_81921,645323,73,68,a b,491,66.7,False,none,Scuola di Huet J.B.,,,,
-BO0624_81921,645324,74,69,70,495,57.1,False,none,,,,,
-BO0624_81921,645325,75,71,TAvOLINo in noce a ( bischetto )) con cassetta e quattro piedi a balaustro. Lavoro bolognese del XVll sec. a patina bruna.,503,100.0,False,none,,,ARREDAMENTI,,
-BO0624_81921,645326,76,72,"Paio DI CANDELIERI in bronzo a fusto tornito, e piede triangolare finamente lavorato, poggiante su zampe di leone. Lavoro toscano della fine del XVII sec.",516,100.0,False,none,,,,,Sec. XVII
-BO0624_81921,645327,77,73,a Due BoccE in vetro sferiche dell'800.,528,97.3,False,none,,,,,
-BO0624_81921,645328,78,74,VAso DI BRoNzo a patina chiara. Lavoro modenese dei primi anni del sec. XVII.,532,100.0,False,none,,,VASI,,Sec. XVII
-BO0624_81921,645329,79,75,Nove PIATTI in maiolica antica fra i quali 4 di Montelupo e 2 Ispano-,536,100.0,False,none,,,PIATTI,,
-BO0624_81921,645330,80,76,a,540,40.0,False,none,MOREAU ADRIAN,Scuola di A. Coypel,ARREDAMENTI,,
-BO0624_81921,645331,81,76,b -Una detta.,545,88.0,False,none,,,,,
-BO0624_81921,645332,82,76,d- c -),549,57.1,False,none,,,,,
-BO0624_81921,645333,83,77,Un VAsETTo maiolica. XVIlI sec.,553,100.0,False,none,,,,,
-BO0624_81921,645334,84,78,79,555,57.1,False,none,,,,,
-BO0624_81921,645335,85,80,"Due ToRCIERE processionali in legno tornito, scolpito e dorato. Lavoro della fine del XVIll sec.",565,100.0,False,none,,,,,
-BO0624_81921,645336,86,81,ORGANo a mano contenuto in mobile dipinto. La decorazione e stata ravvivata su tracce esistenti. Le canne sono di latta e quelle dei bassi di legno. XVIll sec.,577,100.0,False,none,,,,,
-BO0624_81921,645337,87,82,IsTRUMENTo MUSICALE detto ( Girondino ). Lavoro del XVlI sec.,581,100.0,False,none,,,,,
-BO0624_81921,645338,88,83,a,583,50.0,False,none,MOREAU ADRIAN,Scuola di A. Coypel,ARREDAMENTI,,
-BO0624_81921,645339,89,83,b - Una detta.,588,88.0,False,none,,,,,
-BO0624_81921,645340,90,83,c - d-)）,590,33.3,False,none,,,,,
-BO0624_81921,645341,91,84,"SCATOLA NUZIALE IN LEGNo di forma circolare, con decorazioni foreali in blu scuro su fondo rosso. Nel centro del coperchio due stemmi gentilizi. Lavoro senese del XV sec.",596,100.0,False,none,,,,,Sec. XV
-BO0624_81921,645342,92,85,Due BoccE DI vETRo di Murano a forma quadrata delle quali una orlata di smalto bianco. Sec. XVIl.,604,100.0,False,none,,Scuola di Murano,,,
-BO0624_81921,645343,93,86,Otto STEMMI RICAMATI in seta ed oro. Secc. XVIl e XVIll.,610,100.0,False,none,,,,,
-BO0624_81921,645344,94,87,"GRANDE TAvoLA da centro in noce con piedi torniti ad ( asso di coppe ) e con traversa sagomata a decorazione di ( grembiule ) sotto la cintura. Nella cintura o ( tamburo ) vi sono tre tiretti con maniglie di bronzo. Il piano e decorato, sull'orlo, con quattro fletti di cipresso. Bell'esemplare di arte toscana (Pistoia) della fine del secolo XVI con patina bruna scura. Prov. Salvadori, Firenze. TAVOLA N. 32.",614,100.0,False,none,,,COPPE,,Sec. XVI
-BO0624_81921,645345,95,89,TRITTIco rappresentante nella tavoletta centrale la Madonna col Bam-bino in maesta fra due Sante e sui pannelli laterali due fgure di Santi. Arte marchigiana del XVll sec.,629,100.0,False,none,,,PANNELLI,,
-BO0624_81921,645346,96,90,"FRAMMENTo DI MOBILE composto di due pannelli riccamente scolpiti. separati da pilastri scannellati. Sui pannelli scene bibliche rappre-. sentanti il Sacrifizio d' Isacco e finissime decorazioni di festoni, frutta e grotteschi. Lavoro francese della fine del XVI sec.",637,100.0,False,none,,,PANNELLI,,Sec. XVI
-BO0624_81921,645347,97,16,MoBILINo IN NOCE scolpito con un cassetto e uno sportello. Ai lati pilastri scannellati e mensola. Lavoro bresciano della fine del secolo XVI.,645,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645348,98,92,LUCERNINA TosCANA in bronzo a due becchi. XVIll sec.,655,100.0,False,none,,,,,
-BO0624_81921,645349,99,94,CoPERTA lunga composta di parecchi teli di velluto verde smeraldo. Principio del XVlI sec.,664,100.0,False,none,,,,,
-BO0624_81921,645350,100,95,"ture a foggia di figure allegoriche ed offre uno sportello a ribalta con ferrature dell'epoca. L' interno e al solito composto di cassette laterali finamente intagliate e di tre sportelli centrali ornati di figure che celano altri cassetti a segreto. I tiranti dei cassetti sono in bronzo a forma d'aquila ad ali aperte. Lavoro dell'alta talia, XVIl sec.",670,97.8,False,none,,,,,
-BO0624_81921,645351,101,96,"PIcCOLA CREDENZA in noce intagliato, con tre tiretti ed uno sportello. Due delle cassette hanno il tirante a forma di mensola intagliata. Lavoro bergamasco del XVll sec.",688,100.0,False,none,,,,,
-BO0624_81921,645352,102,97,PANCHINA o canape in noce intagliato. La spalliera e a due ordini con intagli e stemma al centro; i braccioli sono diritti e la traversa intagliata. E ricoperta con velluto cremisi dell'epoca. Esemplare rarissimo. XVll sec.,692,100.0,False,none,,,,,
-BO0624_81921,645353,103,99,ORCIo IN TERRAGLIA smaltata di colore giallo bruno. Arte toscana del XVll sec. (Pistoia).,705,100.0,False,none,,,,,
-BO0624_81921,645354,104,100,CoNFESSIONALE IN NOCE SCOLPITO con cappello a stemma gentilizio sostenuto da angioli a cariatidi di forte rilievo. Bell'esemplare di scultura in legno dell' Italia settentrionale del sec. XVIll.,709,100.0,False,none,,,,,
-BO0624_81921,645355,105,101,"VAso IN BRoNzo a forma di pentola con due manici. Modena, XVI sec.",719,100.0,False,none,,,VASI,,Sec. XVI
-BO0624_81921,645356,106,102,Paio DI GRANDI ToRCERE in legno riccamente scolpito. Base triangolare poggiante su zampe di leone. Fusto a balaustro. Arte veneziana sansovinesca del XVll sec.,727,100.0,False,none,,,,,
-BO0624_81921,645357,107,103,a,731,40.0,False,none,MOREAU ADRIAN,Scuola di A. Coypel,ARREDAMENTI,,
-BO0624_81921,645358,108,103,b -Una detta.,737,84.6,False,none,,,,,
-BO0624_81921,645359,109,103,c-),739,40.0,False,none,COROT JEAN-BAPTISTE-CAMILLE,Scuola di Corneille Poelenburg,,,
-BO0624_81921,645360,110,105,TAvOLINo IN NocE con quattro gambe tornite a balaustra e cassetta laterale. Arte bolognese della fine del XVll sec.,750,100.0,False,none,,,ARREDAMENTI,,
-BO0624_81921,645361,111,106,PANCHINA IN NoCE a braccioli con spalliera intagliata e con birilli. Grazioso esemplare toscano del XVlI sec.,760,100.0,False,none,,,,,
-BO0624_81921,645362,112,107,Due PUTTI ALATI porta ceri in noce. Sono in piedi nell'atteggiamento di sorreggere un candelabro (scomparso). Arte del Roccatagliata di finissima esecuzione. Provengono dal Castello di Arcore (Milano). XVIl sec.,766,100.0,False,none,,,,,
-BO0624_81921,645363,113,108,Piccolo CAssoNE da armeria a forma di baule in legno dipinto con insegne araldiche. Arte toscana del XVI sec.,772,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645364,114,116,GHIRLANDA IN TERRACOTTA smaltata e policromata a frutta e fiori. In,832,100.0,False,none,,,,,
-BO0624_81921,645365,115,117,GRANDE POLTRONA in noce ; ricoperta di velluto antico verde. Braccciuoli ricurvi e traverse traforate. Italia del Nord. Fine del XVI secolo.,840,100.0,False,none,,,POLTRONE,,Sec. XVI
-BO0624_81921,645366,116,118,TAvoLA a piano ovale e tamburo rettangolare in noce scolpito. Un cas- setto flettato di legno piu chiaro. I piedi riuniti da quattro traverse formano delle cornici finemente scolpite. Tipo molto raro. Bologna fine del XVI sec. Gia coll. Salvadori. Tav. N. 36.,844,100.0,False,none,,Scuola Bolognese,CORNICI,,Sec. XVI
-BO0624_81921,645367,117,119,Grande POLTRoNA pieghevoie (tipo detto a ( Dantesca )) in noce scolpita. Sul davanti una rosetta intagliata. Ricoperta in velluto viola con cuscino e frange dell'epoca. Bologna o Venezia. Principio del XVll secolo.,854,100.0,False,none,,Scuola Bolognese,POLTRONE,,
-BO0624_81921,645368,118,121,"MoBILE INGINOcCHIATOIo, in noce scolpito ornato da colonne laterali. Finissimo esemplare dell'arte fiorentina del XVl secolo.",863,100.0,False,none,,,,,
-BO0624_81921,645369,119,122,Bellissima POLTRoNA veneta del XVI secolo in noce scolpito. Bracciuoli ricurvi su balaustri; traverse con scudetti ricoperti di velluto violaceo antico.,869,100.0,False,none,,,POLTRONE,,Sec. XVI
-BO0624_81921,645370,120,123,"Due ANGIOLI porta candelabri, inginocchiati, in marmo bianco. (Pietra d' Istria). Stile veneziano. ll dott. Bodmer li attribuisce a Giorgio Sebenico, artista dalmata che lavorava a Venezia verso il 14501475. Lavoro importante della seconda meta del XV secolo. Gia coll. A. Barsanti Roma. Tav. N. 12.",873,100.0,False,none,,,CANDELABRI,,Sec. XV
-BO0624_81921,645371,121,124,Piccolo modello di POLTRoNA in noce con lumeggiature d'oro e ciabatte. Arte toscana della fine del XVI secolo.,879,100.0,False,none,,,POLTRONE,,Sec. XVI
-BO0624_81921,645372,122,125,Due BALAUsTRE in noce scolpito e decorate con colonne a fogliami. Arte toscana della fine del XVI sec.,883,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645373,123,1,"' insieme misura m. 2,50 x 0,53.",894,96.6,False,none,,,,,
-BO0624_81921,645374,124,128,"INGINoccHIAToIo in noce, con cassette e pilastri finamente scolpiti, sportelli con borchie e tiranti in bronzo. Firenze XVll sec. Proven. Salvadori, Firenze.",898,100.0,False,none,,,,,
-BO0624_81921,645375,125,129,Vaso in maiolica con immagine della Vergine e decorazione foreale policromata su fondo bianco. XVIll sec.,908,100.0,False,none,,,VASI,,
-BO0624_81921,645376,126,130,CAssETTINA in legno dorato e policromato con zampe di leone. XVll s.,914,100.0,False,none,,,OGGETTI IN LEGNO,,
-BO0624_81921,645377,127,131,Una lucerna del XVIll secolo in ottone con piede sagomato e beccucci.,922,100.0,False,none,,,,,
-BO0624_81921,645378,128,132,SEccHIELLo a paniere in ottone con manico. Lavoro toscano della fine del XVII secolo.,926,100.0,False,none,,,,,Sec. XVII
-BO0624_81921,645379,129,134,Due CANDELIERI in bronzo torniti a forma di balaustro. Toscana XVII secolo.,935,100.0,False,none,,,,,Sec. XVII
-BO0624_81921,645380,130,135,CANDELIERE in ottone base a tondo e fusto a colonna. Fine del XVll sec.,941,100.0,False,none,,,,,
-BO0624_81921,645381,131,136,BRACCIo PORTA CERO a guisa d' insegna in ferro battuto. Alta Italia XVII sec.,947,100.0,False,none,,,OGGETTI VARI,,Sec. XVII
-BO0624_81921,645382,132,137,CoPERTA in velluto contratagliato a piccoli disegni di colore viola su fondo crema. Venezia XVIll secolo.,955,100.0,False,none,,,,,
-BO0624_81921,645383,133,138,Graziosa SEGGIOLINA (( da balia ) con spalliera intagliata a ( tacca ) ricoperta di velluto blu. Lavoro umbro del '600.,961,100.0,False,none,,,,,
-BO0624_81921,645384,134,139,PIccOLo RILIEVo SANsovINEsCo in pastiglia il tutto a doratura con decorazione bulinata. Venezia XVI sec.,967,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645385,135,141,Due PIATTI di ottone con centro a sbalzo e doppio circolo d' iscrizione. XVI sec.,976,100.0,False,none,,,PIATTI,,Sec. XVI
-BO0624_81921,645386,136,143,"GRANDE FRONToNE in legno scolpito con volute, cornucopie e putti che sorreggono una cartella. Arte toscana del '600.",986,100.0,False,none,,,,,
-BO0624_81921,645387,137,144,VAso in bronzo a tre piedi con manico di ferro. Arte bresciana del XVIll sec.,998,100.0,False,none,,,VASI,,
-BO0624_81921,645388,138,145,Paio di ALARI in ferro battuto con piede a volute e sopra grosse palle in bronzo finamente cesellate. Bellissimo lavoro veneziano della fine del '500.,1002,100.0,False,none,,,,,
-BO0624_81921,645389,139,146,Quattro BoccE in vetro dell' 800.,1006,100.0,False,none,,,,,
-BO0624_81921,645390,140,147,"Otto PIATTI di maiolica di epoche diverse : di cui 5 di Valenza, 2 di Montelupo ed uno di fabbrica incerta.",1017,100.0,False,none,,,PIATTI,,
-BO0624_81921,645391,141,148,149,1021,100.0,False,none,,,,,
-BO0624_81921,645392,142,150,MoRIoNE in ferro battuto con giglio Farnese sbalzato e dorato. Sec. XVI.,1027,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645393,143,151,TAPPETINo in velluto controtagliato rosso rubino (Mantellina per Doge veneziano) con disegni di fiori e festoni. Venezia XVI secolo. Bel- lissimo esemplare.,1031,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645394,144,152,"GRANDE TABELLA ARALDICA dipinta su legno con gli stemmi dei Gonfalonieri dei quartieri di Firenze a cominciare dal 1293 fino al XVI sec. Interessante documento storico proveniente dalla Villa del poeta Browning, Firenze. Vedi Tav. B.",1039,100.0,False,none,BROWNING R.B.,,,,Sec. XVI
-BO0624_81921,645395,145,154,"Alt.m.0,24.",1050,100.0,False,none,,,,,
-BO0624_81921,645396,146,155,"Una TAvOLA bolognese rettangolare con piedi a balaustro, tavola bruna, sec. XVII.",1060,100.0,False,none,,,,,Sec. XVII
-BO0624_81921,645397,147,156,a-b,1062,66.7,False,none,Scuola di Huet J.B.,,,,
-BO0624_81921,645398,148,157,"Due SEGGIOLE con spalliera a balaustri (birilli) in noce e ricoperte di velluto bleu. Arte toscana del XVll secolo. Gia collezione Salvadori, Firenze.",1078,100.0,False,none,,,,COLLEZIONE SALVADORI,
-BO0624_81921,645399,149,158,"Un TAvoLINo bolognese sec. XVIll, rettangolare, con gambe a balau-",1082,100.0,False,none,,,ARREDAMENTI,,
-BO0624_81921,645400,150,160,Due VAsETTI d'altare in ottone. Italia XVll sec.,1093,100.0,False,none,,,,,
-BO0624_81921,645401,151,161,Due MoRTAI in bronzo XVI sec.,1097,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645402,152,162,PALIoTTo di velluto verde smeraldo scuro. Venezia XVll secolo composto di quattro teli larghi cm. 50 e lunghi cm. 90. Insieme frammento dello stesso velluto.,1101,100.0,False,none,,,,,
-BO0624_81921,645403,153,163,VAso a rocchetto in antica Faenza italiana a decorazione di fiori e iscrizione gotica ( Balanga 》. Faenza XVI secolo.,1105,100.0,False,none,,Scuola Faentina,VASI,,Sec. XVI
-BO0624_81921,645404,154,164,Piccola TAvoLA da centro da lavoro in noce scolpito a decorazione di rosette con piano rettangolare sporgente. Rarissimo. Italia. Ta- vola N. 41. Gia Collez. Barsanti. Roma.,1109,100.0,False,none,,,,,
-BO0624_81921,645405,155,165,"ALToRILIEvo in stucco policromato. Maniera di Jacopo della Quercia 1371-1438 (Periodo Fonte Gaia). Figura a mezzo corpo della Vergine, la testa ammantata e coperta da un velo bianco e reclinata a destra in amoroso gesto verso il Bambino che le cerca il seno.",1113,100.0,False,none,,,,,Sec. XV
-BO0624_81921,645406,156,1371,1438 -(Periodo Fonte Gaia).,1117,90.2,False,none,,,,,Sec. XV
-BO0624_81921,645407,157,167,"MoBILE sCRIvANIA in noce scolpito con grande pannello a ribalta. Ai lati cariatidi, nell' interno 19 cassetti di cui il piu grande al centro, e ornato da una figura allegorica di donna e volute fiorite. Mobile fiorentino della fine del XVI sec. di magnifica arte. Tav. N. 19.",1130,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645408,158,168,MoBILE CREDENZA in noce scolpito e decorato da cariatidi e volute fio- rite. Raro e grazioso esemplare d'arte ligure del XVll sec. Tav. N. 19.,1140,100.0,False,none,,,,,
-BO0624_81921,645409,159,169,VAso di forma sferica in antica maiolica veneziana smaltata e policroma a decorazione di frutta. ll coperchio e formato da un mazzo di frutta in maiolica. Bellissimo esemplare sec. XVI.,1154,100.0,False,none,,,VASI,,Sec. XVI
-BO0624_81921,645410,160,170,a,1156,40.0,False,none,MOREAU ADRIAN,Scuola di A. Coypel,ARREDAMENTI,,
-BO0624_81921,645411,161,170,b -Una detta.,1160,88.0,False,none,,,,,
-BO0624_81921,645412,162,170,c-),1162,40.0,False,none,COROT JEAN-BAPTISTE-CAMILLE,Scuola di Corneille Poelenburg,,,
-BO0624_81921,645413,163,170,d-,1164,40.0,False,none,DELACROIX VICTOR EUGENE,Scuola di Teniers,AUBUSSONS,,
-BO0624_81921,645414,164,170,e-,1166,40.0,False,none,DELACROIX VICTOR EUGENE,Scuola Toscana,MINIATURE,,
-BO0624_81921,645415,165,170,f-）,1168,40.0,False,none,DELACROIX VICTOR EUGENE,Scuola di F. Boucher,,,
-BO0624_81921,645416,166,172,"Grande CREDENZA in noce scolpito con bella patina chiara. Due tiretti e due sportelli. La parte superiore decorata da un ordine di piccole mensole, e il corpo principale decorato a colonne scanalate e cariatidi. Il mobile e sostenuto da zampe di leone. Firenze XVI",1175,100.0,False,none,,,,,
-BO0624_81921,645417,167,173,GRADINo D'ALTARE in legno scolpito e lumeggiato d'oro. Sulla cartella centrale decorazioni a fogliame. Gia collezione Salvadori.,1183,100.0,False,none,,,,COLLEZIONE SALVADORI,
-BO0624_81921,645418,168,174,STRIsCIA in velluto controtagliato con decorazione di fiorellini verdi sul fondo rosa. Genova XV secolo.,1189,100.0,False,none,,,,,Sec. XV
-BO0624_81921,645419,169,175,Grande PIvIALE di velluto paonazzo della fine del XVI secolo.,1193,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645420,170,176,Grande CAssoNE in noce con intarsi di legno chiaro detto ( Certosino . Il frontone e suddiviso in quattro pannelli rettangolari a disegni geometrici incorniciati da un fregio d'' intarsio a volute,1199,100.0,False,none,,,PANNELLI,,
-BO0624_81921,645421,171,178,mi. Italia XVI secolo. Tav. N. 47.,1218,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645422,172,179,gliami. (Cadeau de mariage). Arte italiana del XVI sec. Tav. N. 46.,1224,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645423,173,180,Superbo SGABELLo in noce scolpito e decorato da conchiglie (scudetti gentilizi e fogliami). Arte italiana del XVI sec. Tav. N. 47.,1230,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645424,174,181,SGABELLo in noce scolpito - da sala d'armi. Dossello e piede intagliato a decorazioni di mascheroni in volute di foglie e stemmi della Famiglia. Dietro il dossello si legge il nome della famiglia e quello dell'artista: Sanseverino 166l — Primo Montelli fecit. Tav. N.46.,1234,100.0,False,none,,,,,
-BO0624_81921,645425,175,182,a-b,1236,66.7,False,none,Scuola di Huet J.B.,,,,
-BO0624_81921,645426,176,183,TESTA DI PoMoNA con l'acconciatura dei capelli a boccoli ornata di frutta e annodata con un nastro. L'espressione e quella di una,1242,100.0,False,none,,,,,
-BO0624_81921,645427,177,184,Bellissima TAvoLA italiana in noce scolpito a due tiretti. Le gambe a tortiglione su delle ciabatte riunite da una traversa a decorazioni di volute e mezzi leoni accovacciati. Le cassette sono ornate da mascheroni e intagli a fogliame. Lavoro genovese di bellissima patina. Molto raro. Gia nella coll. Villa di Genova. Tav. N. 34.,1251,100.0,False,none,,,,,
-BO0624_81921,645428,178,185,CAssETTINA in noce scolpito. Sul davanti pannello e decorazioni di volute: al centro scudetto; ai lati cariatidi d'uomo e di donna.,1263,100.0,False,none,,,,,
-BO0624_81921,645429,179,186,TELo di velluto controtagliato genovese del XVI secolo con disegno di roselline e volute in rosso a lumeggiature d'argento su fondo tramato di fli d'oro.,1273,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645430,180,187,Paio di PoLTRoNE in noce scolpito di tipo detto ( Sansovino ）) ricoperte di velluto bleu dell'epoca. Gia coll. Salvadori. Italia XVll secolo. Tav. N. 34.,1277,100.0,False,none,SANSOVINO JACOPO,,POLTRONE,,
-BO0624_81921,645431,181,189,TAvoLo A FoRzIERE in noce scolpito detto ( tavolo da notaro ). Piano rettangolare che poggia su di un tamburo a due tiretti a sua volta sostenuto da una base a due tiretti laterali. ll tavolo termina con due piedi a ciabatta. Da notarsi le finissime mensoline intagliate sotto il tamburo. Sui fianchi intarsio. Arte toscana della meta del XVI secolo. Superbo esemplare dell'antica collezione Volpi nel Palazzo Davanzati. Tav. N. 30.,1284,100.0,False,none,,,,COLLEZIONE ELIA VOLPI,Sec. XVI
-BO0624_81921,645432,182,190,(# DANTEsCA ) in noce scolpito. Dossello e sedile in antico velluto bleu dell'epoca fissato con grossi bulloni in bronzo. Bell'esemplare di arte toscana del XVI sec. Gia nella coll. Romano. Tav. N. 39.,1294,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645433,183,191,CoPERTA in velluto verde della fine del XVI secolo.,1298,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645434,184,192,"Due ANGIOLI PORTA CANDELABRO in piedi in legno scolpito dipinto e dorato a lunga veste con pieghe stilizzate. Base dorata e scolpita a cartella gotica. Conservazione perfetta. Magnifici esemplari dell'arte italiana settentrionale della prima meta del XV sec. Gia coll. A. De Clemente, Firenze. Tav. N. 13.",1304,100.0,False,none,,,,,Sec. XV
-BO0624_81921,645435,185,193,"BAsso RILIEvo in terracotta smalatata e policromata: rappresenta due angioli in adorazione del calice, sul quale discende lo Spirito Santo. ll bassorilievo serviva come sportello al tabernacolo con-",1310,100.0,False,none,,,,,
-BO0624_81921,645436,186,194,"- iMagnifico CAssoNE NUZIALE in noce scolpito a forma ( bombe , pa-",1317,100.0,False,none,,,,,
-BO0624_81921,645437,187,195,"- ( DANTEscA ) in noce, dossello e sedile in antico velluto rosso dell'epoca fissato con grossi bulloni in bronzo. Bell'esemplare d'arte toscana",1331,100.0,False,none,,,,,
-BO0624_81921,645438,188,196,- Magnifica (# DANTEsCA ) in noce e bella patina. Sul davanti rosone intagliato. Cuscino e dossello in velluto rosso dell'epoca. Esemplare rarissimo per la mirabile conservazione. Arte toscana del XV secolo. Gia coll. Salvatori. Tav. N. 38.,1336,100.0,False,none,,,,,Sec. XV
-BO0624_81921,645439,189,197,CAPPA composta di vari teli di velluto bleu del XVll secolo.,1340,100.0,False,none,,,,,
-BO0624_81921,645440,190,198,"- LEGGio in noce scolpito. La parte inferiore e costituita da una grande base rettangolare decorata da rosoni e da teste di cherubino, e riposa su zampe di leone. La parte superiore e formata da un vaso",1346,100.0,False,none,,,VASI,,
-BO0624_81921,645441,191,199,"PRIORISTA FIoRENTINo. Libro con copertina in carta pecora ed interno in carta a mano con tutti gli stemmi ed insegne dei sestieri e della citta, dei gonfaloni etc., e delle armi gentilizie fiorentine. Lavoro eseguito a mano del XVlI secolo. Tav. N. 1l.",1351,100.0,False,none,,,,,
-BO0624_81921,645442,192,200,"CoPERTA a piccolo punto a disegno di rosette policrome su fondo bleu incorniciato a volute intrecciate. Arte veneziana del XVll secolo. 2,30 XI, 70.",1355,100.0,False,none,,,,,
-BO0624_81921,645443,193,201,VAso a due manici di antica maiolica di Montelupo a decorazioni di fogliame policromo. XVll secolo.,1359,100.0,False,none,,,VASI,,
-BO0624_81921,645444,194,202,"GRAZIOSO ED INTERESSANTE MOBILINO SCOLPITO con cassetto e sportello. Brescia,XVll secolo.",1365,100.0,False,none,,,,,
-BO0624_81921,645445,195,203,ADORAZIoNE DEI MAGI. Predella di Scuola Fiorentina verso (1450-1460).,1377,100.0,False,none,,Scuola Fiorentina,,,Sec. XV
-BO0624_81921,645446,196,204,"Paio di cANDELIERI ad anelli in ottone. Italia, XVI sec.",1386,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645447,197,205,"BELLIsSIMA CREDENZA in noce scolpito e patina chiara. Sui pannelli intagli a guisa di stoffati, tipici dello stile gotico. Cardini e cerniere in ferro battuto. Rarissimo esemplare di gotico italiano. Provenienza : Valle d'Aosta. Fine del XV secolo. Gia coll. A. Barsanti, Roma.",1392,100.0,False,none,,,PANNELLI,,Sec. XV
-BO0624_81921,645448,198,206,"PIATTo IN OTToNE sbalzato : al centro, in rilievo, fgura di San Cristoforo che traversa il torrente e intorno iscrizioni gotiche. Gia collezione Pedulli, Firenze. Italia settentrionale XV sec.",1398,100.0,False,none,,,,COLLEZIONE PEDULLI,Sec. XV
-BO0624_81921,645449,199,207,"PIATTo IN oTToNE sbalzato con al centro l'Agnus Dei, emblema dell'arte della lana. All' intorno iscrizioni gotiche. Italia settentrionale, principio del XV sec.",1402,100.0,False,none,,,,,Sec. XV
-BO0624_81921,645450,200,209,SEGGIoLINA con dossello sagomato in noce scolpito. Ricoperta di velluto rosso. Tipo detto ( Casentinese ). Fine del XV secolo.,1415,100.0,False,none,,,,,Sec. XV
-BO0624_81921,645451,201,210,"Paio di ALARI in ferro battuto con finali in bronzo e piedi a volute di stile gotico. Firenze, XVll secolo.",1419,100.0,False,none,,,,,
-BO0624_81921,645452,202,211,"MoBILINo in noce scolpito a patina chiara, decorato da colonnine e pilastri con scudetto. Sportello centrale. Bell'esemplare dell'arte fiorentina del XVI sec.",1425,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645453,203,212,"Un VAsETTo D'ALTARE in ottone. Italia, XVlI secolo.",1435,100.0,False,none,,,,,
-BO0624_81921,645454,204,213,"CoFANETTo in legno dipinto ornato da medaglioni a chiaroscuro (donna e bambini) sopra un fondo a scomparti rossi, blu e oro. Arte toscana del XVI secolo.",1439,100.0,False,none,,,SCOMPARTI,,Sec. XVI
-BO0624_81921,645455,205,214,Una BACINELLA in ottone sbalzato. Sec. XVI.,1443,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645456,206,215,CANDELIERE d'altare in ottone. Italia XV secolo.,1447,100.0,False,none,,,,,Sec. XV
-BO0624_81921,645457,207,217,a-b,1458,60.0,False,none,Scuola di Huet J.B.,,,,
-BO0624_81921,645458,208,218,"Paio di ALARI in ferro battuto e lavorato con finali in ottone e piedi a volute. Italia, XVlI secolo.",1464,100.0,False,none,,,,,
-BO0624_81921,645459,209,219,"VAso IN RAME argentato e decorazione a sbalzo. Italia, XVII secolo.",1468,100.0,False,none,,,VASI,,Sec. XVII
-BO0624_81921,645460,210,220,"Un FERRo BATTUTo del sec. XV con disegno gotico, probabilmente de- corazione di pozzo.",1472,100.0,False,none,,,,,Sec. XV
-BO0624_81921,645461,211,221,Un piccolo RELIQUIARIo gotico in bronzo dorato. Italia XVI sec.,1479,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645462,212,222,Bella PENToLA in bronzo di forma sferica con 2 manici a corda. Modena XVI secolo.,1483,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645463,213,223,CuLLA in legno scolpito e decorato da rosoni. Italia. Brescia. XVll sec.,1487,100.0,False,none,,,,,
-BO0624_81921,645464,214,224,BAcILE in ottone sbalzato con sostegno in ferro battuto a grandi volute. Epoca Luigi XIV.,1491,100.0,False,none,,Periodo di Luigi XIV,,,
-BO0624_81921,645465,215,225,( SAvoNAROLA ) in noce scolpito a numerose stecche. Braccioli ricurvi e cuscino in velluto rosso. Arte bolognese del XVll secolo.,1495,100.0,False,none,,,,,
-BO0624_81921,645466,216,226,( SAvoNARoLA 》 in noce scolpito a numerose stecche e dossello inciso. Italia XVI secolo.,1499,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645467,217,227,TAvoLo in noce a patina bruna con un tiretto e gambe a colonne su ciabatte scorniciate. Piano sporgente. Bologna fine del XVI secolo.,1503,100.0,False,none,,Scuola Bolognese,,,Sec. XVI
-BO0624_81921,645468,218,230,a-b,1514,66.7,False,none,Scuola di Huet J.B.,,,,
-BO0624_81921,645469,219,231,"Un PIATTo in ottone sbalzato, ornato di un rosone al centro ed incisione gotica. XVI sec.",1524,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645470,220,232,Due PIATTI in ottone sbalzato a roscni e iscrizioni gotiche. Italia sett. principio del xV sec.,1528,100.0,False,none,,,PIATTI,,
-BO0624_81921,645471,221,234,a,1538,40.0,False,none,MOREAU ADRIAN,Scuola di A. Coypel,ARREDAMENTI,,
-BO0624_81921,645472,222,234,b -Una detta,1543,84.6,False,none,,,,,
-BO0624_81921,645473,223,234,c-》 ),1545,40.0,False,none,COROT JEAN-BAPTISTE-CAMILLE,Scuola di Corneille Poelenburg,,,
-BO0624_81921,645474,224,234,d-),1547,40.0,False,none,DELACROIX VICTOR EUGENE,Scuola di Teniers,AUBUSSONS,,
-BO0624_81921,645475,225,236,Due CANDELIERI bronzo di arte Padovana finemente lavorati con piedi a sfinge e fusto a balaustro con testine. XVI secolo.,1557,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645476,226,239,b - Una detta.,1575,84.6,False,none,,,,,
-BO0624_81921,645477,227,239,c -,1577,33.3,False,none,COROT JEAN-BAPTISTE-CAMILLE,Scuola di Corneille Poelenburg,,,
-BO0624_81921,645478,228,239,d-,1579,33.3,False,none,DELACROIX VICTOR EUGENE,Scuola di Teniers,AUBUSSONS,,
-BO0624_81921,645479,229,239,e- f-》,1581,28.6,False,none,GAISSER JAKOB EMANUEL,,,,
-BO0624_81921,645480,230,240,g ) h-,1587,28.6,False,none,,,,,
-BO0624_81921,645481,231,241,"Alt. m. 0,36.",1592,100.0,False,none,,,,,
-BO0624_81921,645482,232,242,(# SAvoNAROLA ) in noce scolpito di leggiadra forma a numerose stecche. Dossello sagomato con scudetto inciso nel centro. Cuscino in velluto rosso. Gia Coll. Costantini. Arte Toscana del XVI sec.,1598,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645483,233,243,TAvOLo a un cassetto con piano rettangolare in noce scolpito. I piedi su ciabatte a traversa a guisa di vasi da fiori. Raro e finissimo lavoro d’arte toscana del XVI sec. Tav. N. 31.,1602,100.0,False,none,,,VASI,,Sec. XVI
-BO0624_81921,645484,234,244,Due VAsETTI D'ALTARE in ottone con manichi a voluta. Italia XVIl sec.,1612,100.0,False,none,,,,,
-BO0624_81921,645485,235,245,Due VAsi da farmacia a rocchetto in maiolica decorati in blu su fondo bianco con volute e cartella con iscrizione gotica. Faenza XV sec. Gia Coll. Galliani di Bologna.,1616,100.0,False,none,,Scuola Bolognese,VASI DA FARMACIA,,Sec. XV
-BO0624_81921,645486,236,246,"Alt. m. 0,18.",1620,100.0,False,none,,,,,
-BO0624_81921,645487,237,247,"Due PACI in legno dipinto, rappresentanti uno : la Vergine e il Bambino, e l'altro : la Pieta. Cornici in legno scolpito e dorato. Scuola fiorentina del XVll sec. Prov. Antica, coll. Sangiorgi.",1633,100.0,False,none,,Scuola Fiorentina,CORNICI,,
-BO0624_81921,645488,238,249,"MADONNA e BAMBINo. Bassorilievo inedito di scuola fiorentina : di maestro molto vicino al Verrocchio, in stucco policromo, forse Francesco di Simone Ferrucci, in un magnifico tabernacolo dell'epoca in legno dipinto e dorato, avente, nella parte inferiore uno stemma e 1' iscrizione ( Ave Maria gratia pl. ). La Madonna e rappresentata velata, a mezzo corpo quasi di fronte, la testa leggermente reclinata sulla spalla, sfiora la guancia del Bambino in piedi presso di Lei in atto di abbracciarla. Gia coll. Salvadori, Firenze. Tavola N. 10.",1647,100.0,False,none,,Scuola del Verrocchio,,,
-BO0624_81921,645489,239,250,Grande coPERTA a parecchi teli di velluto rosso della fine del XVI sec.,1651,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645490,240,252,"Paio di ALARI in bronzo lavorato in forma di vasi di fiori sopra uno zoccolo a volute. Bellissimi e rari esemplari. Arte veronese del XVI sec. Gia coll. Bertoldi, Verona.",1664,100.0,False,none,PAOLO VERONESE,,VASI,,Sec. XVI
-BO0624_81921,645491,241,253,GRAZIosIssIMA sCULTURINA in terracotta antica ; smalto policromo meno che in alcune parti dove la terra e stata lasciata allo stato naturale. Scultura attribuita a Giovanni Della Robbia. Rappresenta il Buon Pastore in piedi con l'agnello sotto il braccio destro e accarezza con la mano sinistra il collo d'una pecora che gli cammina accanto. Tav. N. 4. Base in legno scolpito e dorato. Gia coll. Barsanti.,1670,100.0,False,none,DELLA ROBBIA ANDREA,Scuola di Giovanni Della Robbia,OGGETTI VARI,,
-BO0624_81921,645492,242,254,CAssoNE NUZIALE in noce scolpito con finissime decorazioni di piccoli archetti gotici e pannelli riccamente intagliati. Tracce di doratura. Bellissimo esemplare dell'ultimo gotico nell' Italia. XV sec.,1676,100.0,False,none,,,PANNELLI,,Sec. XV
-BO0624_81921,645493,243,255,a - Una detta.,1689,84.6,False,none,,,,,
-BO0624_81921,645494,244,255,b-,1691,40.0,False,none,COROT JEAN-BAPTISTE-CAMILLE,Scuola di Greuze,,,
-BO0624_81921,645495,245,255,c- ),1693,40.0,False,none,COROT JEAN-BAPTISTE-CAMILLE,Scuola di Corneille Poelenburg,,,
-BO0624_81921,645496,246,255,d-,1695,40.0,False,none,DELACROIX VICTOR EUGENE,Scuola di Teniers,AUBUSSONS,,
-BO0624_81921,645497,247,255,e-,1697,40.0,False,none,DELACROIX VICTOR EUGENE,Scuola Toscana,MINIATURE,,
-BO0624_81921,645498,248,257,b - Una detta.,1713,88.0,False,none,,,,,
-BO0624_81921,645499,249,257,c- ),1715,40.0,False,none,COROT JEAN-BAPTISTE-CAMILLE,Scuola di Corneille Poelenburg,,,
-BO0624_81921,645500,250,257,d-,1717,40.0,False,none,DELACROIX VICTOR EUGENE,Scuola di Teniers,AUBUSSONS,,
-BO0624_81921,645501,251,259,a,1726,40.0,False,none,MOREAU ADRIAN,Scuola di A. Coypel,ARREDAMENTI,,
-BO0624_81921,645502,252,259,b-Una detta. c-)),1730,81.5,False,none,,,,,
-BO0624_81921,645503,253,260,Grande TAVOLA DA REFETToRIo in noce scolpito. I piedi sono riuniti tra loro da ferri battuti a volute e ornati di ricchi intagli a fogliami. Il piano intagliato nel bordo a foglioline. Gia collezione Cigerza. Arte ligure della fine del XVI sec. Tav. N. 35.,1736,100.0,False,none,,,,COLLEZIONE CIGERZA,Sec. XVI
-BO0624_81921,645504,254,261,"SuPERBo TELo detto telo di S. Giovanni, in velluto controtagliato e la- minato d'oro. E decorato con grandi fogliami ondulati che avviluppano dei melograni in rosso rubino su fondo d'oro. Arte veneziana del XVI-XVll sec. Questi teli di velluto servivano come premio ai vincitori delle corse cosidette del ( Palio ). Tav. N. 52.",1746,100.0,False,none,,,,,
-BO0624_81921,645505,255,262,a,1752,40.0,False,none,MOREAU ADRIAN,Scuola di A. Coypel,ARREDAMENTI,,
-BO0624_81921,645506,256,263,- Bellissima POLTRONA fiorentina del XVI sec. in noce scolpito. Larghi bracciuoli e balaustri; traversa con scudetto e ricoperta con magnifico velluto blu dell'epoca. Tav. N. 44.,1767,100.0,False,none,,,POLTRONE,,Sec. XVI
-BO0624_81921,645507,257,264,- Bellissima POLTRONA del XVI sec. di tipo gotico in noce scolpito e decorata con piccoli mascheroni e grotteschi ; ricoperta di velluto blu,1771,100.0,False,none,,,POLTRONE,,Sec. XVI
-BO0624_81921,645508,258,265,"- Piccolo CAssoNE NUZIALE in noce scolpito, di dimensioni e forma rarissima. Coperchio intagliato a squame; il cassone leggermente bombe e ornato da teste di cherubini, da rosoni. Nel pannello cen-",1776,100.0,False,none,,,,,
-BO0624_81921,645509,259,266,a,1785,33.3,False,none,MOREAU ADRIAN,Scuola di A. Coypel,ARREDAMENTI,,
-BO0624_81921,645510,260,266,b - Una detta.,1791,84.6,False,none,,,,,
-BO0624_81921,645511,261,266,c-)),1793,40.0,False,none,COROT JEAN-BAPTISTE-CAMILLE,Scuola di Corneille Poelenburg,,,
-BO0624_81921,645512,262,268,"CAssETTINA italiana, del XVI sec., in noce scolpito. Coperchio a squame, sul davanti scudetto con lo stemma dei Bevilacqua (un'ala) sosteGia coll. Barsanti, Roma.",1810,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645513,263,269,"PLAccA in stucco policromo, rappresentante in bassorilievo la Vergine e il Bambino: quasi di faccia leggermente voltata verso destra. La Vergine velata ——a mezzo corpo ——t tiene il Bambino per la mano sinistra. Lo sguardo vago, la mano destra che s'abbandona, Ella ha una deliziosa espressione di sogno, mentre il Bambino stringe tra le mani un uccellino che vorrebbe scappargli. Sul fondo due candelabri ornati da festoni. Magnifico tabernacolo : nella lunetta pittura rappresentante Cristo in croce tra S. Francesco e S. Girolamo, nel basso iscrizione ( Ave Regina Celorum ). Gia Coll. Salvadori. Tav.N. 9.",1814,100.0,False,none,,,CANDELABRI,,
-BO0624_81921,645514,264,273,"CAssoNE NUZIALE in noce scolpito. ll davanti e suddiviso in tre pannelli: nei due laterali scudetto incorniciato in un rosone gotico tissimi a griglia sui quali si disegnano quattro rosoni gotici. Superbo lavoro della Val d'Aosta del XV sec. sotto una doppia infuenza francese e svizzera. Molto raro. Gia coll. Bacchi, Milano.",1831,100.0,False,none,,,PANNELLI,,Sec. XV
-BO0624_81921,645515,265,274,CoPERTA di velluto rosso composto di parecchi teli. XVIl sec. Circa metri sei.,1837,100.0,False,none,,,,,
-BO0624_81921,645516,266,275,"CoPERTA composta di parecchi teli, di velluto violetto, del XVII sec.",1841,100.0,False,none,,,,,Sec. XVII
-BO0624_81921,645517,267,276,TAvOLo A FORZIERE detto ( tavolo da notaro ) in noce modanato e scol- pito (decorazione a rosette). Piano scorrevole; nell' interno cas-,1847,100.0,False,none,,,,,
-BO0624_81921,645518,268,5,"Lungh. m. 1,80.",1851,100.0,False,none,,,,,
-BO0624_81921,645519,269,278,VAso di forma sferica in antica maiolica faentina smaltata e con decorazioni a fogliame blu su fondo bianco. Con coperchio robbiano e frutta. Fine sec.XVI.,1872,100.0,False,none,,,VASI,,
-BO0624_81921,645520,270,279,"MoBILE A DUE coRPI ciascuno a due sportelli, in noce scolpito. E decorato inferiormente da rilievi nello stile di Jean Goujon. (Figure allegoriche, in bassorilievo sugli sportelli, cariatidi a tutto tondo sui pilastri, mascheroni sui tiretti). Nella parte superiore figure scolpite a tutto tondo di guerrieri e signori, sul pilastro centrale figura di donna che suona il mandolino, sugli sportelli soggetti",1878,100.0,False,none,,,,,
-BO0624_81921,645521,271,280,Grande CAPPA composta di parecchie striscie di velluto rosso con nappe.,1885,100.0,False,none,,,,,
-BO0624_81921,645522,272,281,"- Piccola AsCIA DA PARATA in ferro con ageminature in oro. Decorazioni a volute di foglie d'uva, di animali e rosette in entrambe le parti. In un medaglione, il ritratto del Principe e della Principessa. Arte indo-persiana del XVII sec.",1891,100.0,False,none,,,,,Sec. XVII
-BO0624_81921,645523,273,282,"- STIPo A ( BAMBocCI ) in noce e radica di noce con parecchi cassetti e grande pannello a ribalta. Ai lati e nella parte superiore numerose figurine scolpite a tutto tondo rappresentanti putti ed altri soggetti mitologici e allegorici. Internamente molti cassetti e scomparti ornati ugualmente da figurine scolpite. Arte del nord d' Italia, sec. XVl. Gia coll. Todaro, Firenze. Lo stipo poggia sopra un tavolo antico di noce a due cassetti. Tav. N. 18.",1895,100.0,False,none,,,SCOMPARTI,,
-BO0624_81921,645524,274,283,"TAvOLINo, come sopra descritto, Bologna XVIl sec.",1901,100.0,False,none,,Scuola Bolognese,ARREDAMENTI,,
-BO0624_81921,645525,275,284,"- La MADONNA DELL'ANNUNCIAZIONE, di Benedetto da Maiano (14421497). La Madonna e in piedi lievemente rivolta verso sinistra, la testa inclinata sulla spalla, ella posa la mano destra sul petto, al suo mantello di scivolare. L'espressione di raccoglimento di questa figura e resa con una grazia, che la mette nel rango delle a",1905,99.7,False,none,,,,,
-BO0624_81921,645526,276,285,"BACILE in rame battuto, con ondulazioni, riposa su tre zampe di leone. Bella patina bruna. Arte veneziana del XVll sec.",1920,100.0,False,none,,,,,
-BO0624_81921,645527,277,286,287,1926,100.0,False,none,,,,,
-BO0624_81921,645528,278,288,"Un VAsETTo DA ALTARE in ottone, XVIl sec.",1932,100.0,False,none,,,,,
-BO0624_81921,645529,279,289,"Alt. m. 1,10.",1936,100.0,False,none,,,,,
-BO0624_81921,645530,280,290,a,1941,33.3,False,none,MOREAU ADRIAN,Scuola di A. Coypel,ARREDAMENTI,,
-BO0624_81921,645531,281,290,b - Un paio detti. c-),1947,83.3,False,none,,,,,
-BO0624_81921,645532,282,291,"Un BACILE in ottone con supporto in ferro battuto a tripode. XVI sec,",1953,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645533,283,292,"MoBILINo in noce scolpito, con cassetta e due sportelli. Ai lati due colonnine e al centro rosette intagliate. Arte toscana del XVI sec.",1957,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645534,284,293,"Grande PENToLA in bronzo, di forma sferica a vaso con due manici. Bell'esemplare, sec. XVll. Bologna.",1961,100.0,False,none,,Scuola Bolognese,VASI,,
-BO0624_81921,645535,285,294,295,1965,100.0,False,none,,,,,
-BO0624_81921,645536,286,297,a-b,1972,66.7,False,none,Scuola di Huet J.B.,,,,
-BO0624_81921,645537,287,298,"Due PIATTI in ottone sbalzato, ornato di rosoni e iscrizioni gotiche. Due PiATTI in ottone shalzato, ornato di rosoni e iscrizioni gotiche. XV sec.",1980,100.0,False,none,,,PIATTI,,Sec. XV
-BO0624_81921,645538,288,299,a-b,1982,60.0,False,none,Scuola di Huet J.B.,,,,
-BO0624_81921,645539,289,300,"ANFoRINA detta (# Rebecca ) con apertura a beccuccio, manico a volute, ottone. Arte nord Italia, XVI sec.",1988,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645540,290,301,"Paio di cANDELIERI in ottone ad anelli di sapore gotico. Italia, XVI scc",1992,100.0,False,none,,,,,
-BO0624_81921,645541,291,302,"Due PIATTI in antica maiolica di Montelupo l'uno decorato da un Liocorno che galoppa, l'altro da due cervi che s'abbeveran. Italia,",1996,100.0,False,none,,,PIATTI,,
-BO0624_81921,645542,292,303,"Un paio ALARI ferro battuto toscani, con piede ad archetto e finale in bronzo,XVI sec.",2000,100.0,False,none,,,,,
-BO0624_81921,645543,293,304,Grande coPERTA di parecchi teti in velluto giallastro. Fine del XVll sec.,2004,100.0,False,none,,,,,
-BO0624_81921,645544,294,306,Due PIATTI ottone sbalzato con rosone al centro ed iscrizione gotica. XVI sec.,2011,100.0,False,none,,,PIATTI,,Sec. XVI
-BO0624_81921,645545,295,307,"ALBERELLo da farmacia con la marca di fabbrica e lo stemma della Famiglia, ai lati le lettere G. F. su un nastro e scritto ( Noce Lonce ). Maiolica italiana a smalto blu grigio del XVI sec.",2015,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645546,296,308,"Un MoRTAlo in bronzo da farmacia con armi gentilizie, sul retro in rilievo la Vergine col Bambino. Bell'esemplare arte lucchese. Fine del '500.",2021,100.0,False,none,,,,,
-BO0624_81921,645547,297,309,"VAso in maiolica a smalto verde, munito di due anse a forma di busti femminili. Montelupo, XVll sec.",2025,100.0,False,none,,,VASI,,
-BO0624_81921,645548,298,310,"Grande vAso (orcio) in maiolica smaltata e policromata con decorazione di fogliami su fondo bianco. Montelupo, XVll sec.",2031,100.0,False,none,,,VASI,,
-BO0624_81921,645549,299,311,"CARIATIDE di mobile in legno scolpito, dipinto e dorato : rappresenta mezzo corpo di donna, nella parte inferiore testa di cherubino. Arte veneziana del XVI sec.",2037,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645550,300,3126,PANNELLo rettangolare in velluto controtagliato del principio del XVI sec. con decorazioni a festoni bleu su trama giallo-oro. Questo telo e per lo stallo descritto al n. 312 a.,2046,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645551,301,313,Due GRUPPI DI NAPPE in seta con argento. Lavoro spagnolo del XVII sec. (Ogni gruppo comporta 5 nappe con cordoni).,2052,100.0,False,none,,,,,Sec. XVII
-BO0624_81921,645552,302,314,Otto NAPPE IN SETA a colori di cui alcune appaiate. Epoca XVll e XVIll sec.,2056,100.0,False,none,,,,,
-BO0624_81921,645553,303,315,Dieci NAPPE IN sETA di vari colori e di varie dimensioni. Sec. XVIll.,2060,100.0,False,none,,,,,
-BO0624_81921,645554,304,316,Un LIBRETTo A MANo in pergamena. XVI sec.,2064,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645555,305,317,"Due VAsETTI d'altare in ottone. Italia, XVIl sec.",2068,100.0,False,none,,,,,
-BO0624_81921,645556,306,318,α,2071,33.3,False,none,,,,,
-BO0624_81921,645557,307,319,Grande cREDENZA in noce scolpita a patina chiara. Si sviluppa a pannelli separati da colonne a capitello corinzio. Il pannello centrale E ornato da uno stemma gentilizio (quercia tra due leoni rampanti). Gli altri pannelli sono ornati da mascheroni in bronzo. Il basamento del mobile e a baccelliera sgusciata. Magnifico esemplare dell'arte toscana della fine del XVI sec. (restauri nell'interno).,2077,100.0,False,none,,,PANNELLI,,Sec. XVI
-BO0624_81921,645558,308,320,321,2089,100.0,False,none,,,,,
-BO0624_81921,645559,309,322,a,2093,33.3,False,none,MOREAU ADRIAN,Scuola di A. Coypel,ARREDAMENTI,,
-BO0624_81921,645560,310,322,b,2097,40.0,False,none,COROT JEAN-BAPTISTE-CAMILLE,Scuola di Greuze,,,
-BO0624_81921,645561,311,324,BRoccA in antica maiolica italiana del XVI sec. con beccuccio e manico piatto. Decorazione di volute e iscrizione ( De Epittamo ). Dietro data : 1515.,2104,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645562,312,325,ALBERELLo da farmacia in antica maiolica italiana del XVI sec. Decodi lauro.,2108,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645563,313,326,ALBERELLo da farmacia in antica maiolica italiana del XVI sec. Decorato a trofei con cartella e le lettere S. P. Q. R. e l' iscrizione (LCO.DE. P.VVL）in una ghirlanda di lauro e frutta.Dietro la data 1524.,2112,100.0,False,none,,,,,Sec. XVI
-BO0624_81921,645564,314,327,Piccolo TAvoLo da centro detto (# a banchina ). Arte toscana del XVll sec.,2116,100.0,False,none,,,,,
-BO0624_81921,645565,315,328,"BoTTIGLIA in vetro soffato a collo lungo. La pancia ornata di fili bianchi.Italia,XVIl sec.",2128,100.0,False,none,,,,,
-BO0624_81921,645566,316,329,BocciA DI vETRo a sifone con tappo a nappe in seta verde. Sec. XIX.,2132,100.0,False,none,,,,,Sec. XIX
-BO0624_81921,645567,317,330,Una BocCIA IN vETRo verde esagonale del '700.,2138,100.0,False,none,,,,,
-BO0624_81921,645568,318,74,SCRivANIA in noce a banchino con ribalta; nell' interno cassette variamente disposte. Lavoro toscano della fine del '700. Decorazioni dipinte con qualche rifacimento.,2141,100.0,False,none,,,,,
-BO0624_81921,645569,319,332,"Paio di ALARI in ferro battuto, copia da originale pregevolissimo posseduto anteriormente dal proprietario.",2151,100.0,False,none,,,,,
-BO0624_81921,645570,320,333,QuADRo moderno su tela : natura morta. Cornice noce ed oro.,2157,100.0,False,none,,,,,
-BO0624_81921,645571,321,334,"TAvOLo IN NoCE con quattro gambe .tornite a balaustra, tamburo intagliato a foggia di nastro avvolto. Le quattro gambe sono collegate da una traversa centrale a decorazione di rosette. Epoca XVII sec.",2161,100.0,False,none,,,,,Sec. XVII
-BO0624_81921,645572,322,335,Due MoRTAl in bronzo. Uno patina scura ed uno chiara con piccole decorazioni.XVI sec.,2169,100.0,False,none,,,,,
-BO0624_81921,645573,323,336,"PoLTRoNcINA in noce scolpito. Braccioli diritti, traverse con archettini e finali a mensola. Ricoperta con velluto roseo a frangie rosse. XVIII sec.",2173,100.0,False,none,,,,,Sec. XVIII
-BO0624_81921,645574,324,338,"Grande coPERTA composta di parecchi teli di damasco bleu chiaro con disegni di grandi volute a fogliame. Italia, XVll sec. Circa m. 8,80.",2184,100.0,False,none,,,,,
-BO0624_81921,645575,325,339,"Grande coPERTA di parecchi teli di damasco verde con disegni a grandi volute a fogliame. Italia, XVIl sec. Circa m. 10,40.",2188,100.0,False,none,,,,,
-BO0624_81921,645576,326,340,"Un TAPPET0 m. 3,70 × 3. (Persia moderno).",2192,100.0,False,none,,,,,
-BO0624_81921,645577,327,341,"Un TAPPETO m. 3,65x 2,80.(Persia moderno).",2196,100.0,False,none,,,,,
-BO0624_81921,645578,328,342,"Un TAPPET0 m. 3,65 x 2,70. (Persia moderno).",2200,100.0,False,none,,,,,
-BO0624_81921,645579,329,343,"Un TAPPET0 m. 5 x 1,10. (Persia moderno).",2204,100.0,False,none,,,,,
-BO0624_81921,645580,330,344,"Una PEDANA m. 2 x 1,25 (Persia, XVIll sec.).",2208,100.0,False,none,,,,,
-BO0624_81921,645581,331,345,"Un TAPPETo m. 2,35 x 1,50. (Persia XVIlI sec.).",2212,100.0,False,none,,,,,
-BO0624_81921,645582,332,76,Un TAPPETo m. 3 x 2. (Persia moderno).,2215,100.0,False,none,,,,,
-BO0624_81921,645583,333,347,"Una PEDANA m. 2 x 1,10. (Persia XVIlI sec.).",2219,100.0,False,none,,,,,
-BO0624_81921,645584,334,348,"Un TAPPET0 m. 3,30 x 1,60. (Persia XVIII sec.).",2223,100.0,False,none,,,,,
-BO0624_81921,645585,335,349,"Un TAPPETO m. 3 x*1,40. (Persia XVIII sec.).",2227,100.0,False,none,,,,,
-BO0624_81921,645586,336,350,"Un TAPPET0 m. 4,80 × 4,20. (Persia XVIII sec.).",2231,100.0,False,none,,,,,
+BO0624_81921,645254,4,4,"Paio di VASI da farmacia ad alberello decorati con Immagine della Vergine e bambino. Colori, blu, giallo e verde su fondo bianco. Maiolica marchigiana del XVIll sec.",19,87.7,False,none,,,VASI DA FARMACIA,,
+BO0624_81921,645255,5,5,"Paio di ALARI bresciani in ferro battuto, con piede a volute e finale in bronzo lavorato.",29,100.0,False,none,,,,,
+BO0624_81921,645256,6,6,PoRTA CAMPANA in ferro battuto a volute di fogliami e fiori. Lavoro emiliano del XVll sec.,33,100.0,False,none,,,,,
+BO0624_81921,645257,7,7,"SEDIA BASSA in noce con spalliera a birilli ed intagli, ricoperta con velluto rosso e frangia dell'epoca. Secolo XVIl.",34,100.0,False,none,,,,,
+BO0624_81921,645258,8,8,"Un paio di CANDELIERI TOSCANI in legno scolpito, dorato e policromato a fondo blu. Piede rettangolare e fusto a balaustra. Secolo XVll.",42,100.0,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81921,645259,9,9 a-b,"Due POLTRONE in noce con braccioli a sostegni torniti e perlati; finali a fogliami, ricoperte con velluto violaceo; spalliera con ricami dell'epoca e frange verdi originali. Liguria, fine del XVll sec.",48,100.0,False,none,,,POLTRONE,,
+BO0624_81921,645260,10,10,"PIATTO MAIOLICA a decorazioni di fogliame ed uccellini gialli e verdi su fondo bianco. La parte centrale e modellata a sgusci. Umbria, secolo XVII.",54,100.0,False,none,,,,,Sec. XVII
+BO0624_81921,645261,11,11,"PIATTo MAlOLICA. La parte centrale e modellata a sgusci e offre una decorazione in blu, giallo e verde su fondo bianco. Umbria, fine sec. XVII.",58,96.6,False,none,,,,,Sec. XVII
+BO0624_81921,645262,12,12 a-b,Due ANGIOLI in legno scolpito e policromato in piedi ed in senso opposto sorreggenti ciascuno una cornucopia porta candelabro.,64,100.0,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81921,645263,13,13 a-b,"Due POLTRONE in noce del '700, con spalliera a giorno e sedile cuoio.",70,97.0,False,none,,,POLTRONE,,
+BO0624_81921,645264,14,14,"INGINOCCHIATO in noce scolpito di forma sagomata, con sportello ornato da una testina di bronzo. La parte superiore a ribalta. Lavoro lucchese del '700.",73,99.3,False,none,,,,,
+BO0624_81921,645265,15,15 a,Una SEGGIOLA in noce scolpito con traverse a diversi intagli e finali a. mensola. Sono ricoperte con velluto giallo e galloni e frange di colore assortito.,83,100.0,False,none,,,,,
+BO0624_81921,645266,16,15 b,Una detta.,85,27.6,False,none,,,,,
+BO0624_81921,645267,17,15 c,Una detta.,87,78.3,False,none,,,,,
+BO0624_81921,645268,18,15 d,Una detta.,89,30.8,False,none,,,,,
+BO0624_81921,645269,19,16,"INGINNOCCHIATO in noce finemente scolpito, patina chiara ; lavoro bergamasco della fine del '600.",95,98.4,False,none,,,,,
+BO0624_81921,645270,20,17 a-b,"Due SEGGIOLINE in noce scolpito, dette da balia. Hanno spalliere a birilli e sono ricoperte con velluto rosso dell'epoca.",105,100.0,False,none,,,,,
+BO0624_81921,645271,21,18 a,Una ToRCERA in ferro battuto a volute e a tripode. Secolo XVlll.,111,100.0,False,none,,,,,
+BO0624_81921,645272,22,18 b,Una detta.,113,33.3,False,none,,,,,
+BO0624_81921,645273,23,18 c,Una detta.,115,21.1,False,none,,,,,
+BO0624_81921,645274,24,18 d,Una detta.,117,81.8,False,none,,,,,
+BO0624_81921,645275,25,19 a-b,Due STAMPE antiche: vedute di Firenze con cornice in ferro battuto e dorato (cornici moderne).,122,100.0,False,none,,,CORNICI,,
+BO0624_81921,645276,26,20,CREDENZINA in noce sagomata e scolpita a patina bruna contiene un cassetto e due sportelli con tiranti originali in bronzo. Ai lati pilastri a capitello ionico con intaglio a crazie. Riposa su piedi in forma di leoni restaurati. Lavoro toscano del '600.,128,100.0,False,none,,,,,
+BO0624_81921,645277,27,21,Paio di ALARI in ferro battuto con piede ad arco di stile gotico finemente lavorato. Finali in bronzo. Lavoro toscano della fine del del XVlI secolo.,138,100.0,False,none,,,,,
+BO0624_81921,645278,28,22,TAVOLA in noce patina chiara a un cassetto. Arte toscana della fine del XVI secolo.,144,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645279,29,23,Due BRACCI PER LUMI a forma di cornucopia porta torciera in legno scolpito e dorato. Lavoro bolognese dei primi anni del 600.,152,100.0,False,none,,,,,
+BO0624_81921,645280,30,24,CANCELLO in ferro battuto finemente lavorato a giorno con finali in bronzo e decorazione a volute. Arte italiana del XVll sec.,160,100.0,False,none,,,,,
+BO0624_81921,645281,31,25,CANCELLO in ferro battuto finemente lavorato a giorno con finali in bronzo e decorazioni a volute. Arte italiana XVll sec.,165,100.0,False,none,,,,,
+BO0624_81921,645282,32,26,DETTO riproduzione.,173,100.0,False,none,,,,,
+BO0624_81921,645283,33,27,"BELLA POLTRONA in noce intagliato. Braccioli ricurvi, traversa con mascherone al centro e gambe tornite. Ricoperta con arazzo verdura dell'epoca. Liguria fine del XVll sec.",179,100.0,False,none,,,POLTRONE,,
+BO0624_81921,645284,34,28,CREDENZINA in noce scolpita con cassette a cartella con fregio di doppie crazie e volute. Tiranti a maniglie in bronzo; nella parte inferiore 2 sportelli con tiranti in bronzo e pilastri finemente scolpiti. Riposa su piedi di leoni (restaurati). Lavoro toscano della meta del XVll sec. Patina chiara.,185,99.8,False,none,,,,,
+BO0624_81921,645285,35,29 a,TAVOLA DA REFETTORIo in noce scolpito con gambe a forma di vaso riunite da traversa diritta. Piano con gocciolatoio a sgusci. Bell'esemplare a patina bruna di arte toscana dei primi anni del '600. Provenienza coll. Bellini.,195,99.8,False,none,,,VASI,,
+BO0624_81921,645286,36,29 b,Una detta con flettatura sul piano.,199,100.0,False,none,,,,,
+BO0624_81921,645287,37,31,PoLTRoNA TosCANA in noce. Braccioli diritti : ciabatte a forma di zampe di leone. Ricoperta con velluto giallo contratagliato e bordura di altro velluto arancione dell'epoca. Fine del sec. XVI.,212,100.0,False,none,,,POLTRONE,,Sec. XVI
+BO0624_81921,645288,38,32,"STIPo in noce scolpito a ( bambocci ). La parte superiore offre una teoria di putti musicanti con stemma al centro e vien chiusa a mezzo di 3 cassetti, 1' interno offre 8 cassette laterali e 3 sportelli che racchiudono altri cassettini a segreto. ll tutto poggia su piedi ornati anteriormente da teste di leone. Lavoro probabilmente umbro di stile ligure. XVll sec.",218,100.0,False,none,,,,,
+BO0624_81921,645289,39,33,TAvoLINo IN NoCE scolpito con quattro gambe a colonnine riunite fra loro da traverse. Offre due cassette con tiranti in bronzo. Arte bo- lognese del XVll sec.,230,100.0,False,none,,,ARREDAMENTI,,
+BO0624_81921,645290,40,34,BELLA POLTRoNA toscana in noce. Braccioli leggermente incurvati con rosetta intagliata e traversa a giorno : finali intagliati. Ricoperta di velluto blu zaffiro. Fine sec. XVI.,234,100.0,False,none,,,POLTRONE,,Sec. XVI
+BO0624_81921,645291,41,35,Una BELLISSIMA PANCHINA toscana in noce con sostegni a balaustra. Patina chiara. Ricoperte con arazzo finissimo fiammingo a fiori e frutta. Fine del 600. TAV. N. 51. Gia Collez. Salvadori.,245,77.8,False,none,,,,,
+BO0624_81921,645292,42,36,Una DETTA pendant del N. 35 TAv. N. 51.,255,100.0,False,none,,,,,
+BO0624_81921,645293,43,37,"ARMADIO in noce a patina bruna riccamente scolpito. ll mobile è a 2 corpi e poggia su leoni accovacciati: le due parti aprono a sportelli ed hanno al centro 2 cassetti. Bellissimo e raro esemplare del XVll sec., e perfetta conservazione.",259,84.9,False,none,,,,,
+BO0624_81921,645294,44,38,PAIO DI ALARI in ferro battuto terminanti a volute fiorite. Lavoro bergamasco della fine del XVll sec.,271,98.0,False,none,,,,,
+BO0624_81921,645295,45,39 a f,"FINIMENTO DI SEI BELLISSIME POLTRONE lucchesi in noce a patina chiara con imprimitura a fuoco dell'arma nobiliare (scudo con entro una spada). Sono con braccioli diritti, con gambe a traverse tornite a balaustre e ricoperte con finissimi arazzi fiamminghi di cui 4 spalliere a soggetti allegorici, 2 altre spalliere a soggetto di paesaggio e sedili a fiori e frutta di colori bellissimi e vari. Tav. N. 50. Gia Collez. Salvadori.",277,97.9,False,none,,,POLTRONE,,
+BO0624_81921,645296,46,39 a,nella spalliera figura di donna;,283,92.5,False,none,,,,,
+BO0624_81921,645297,47,39 b,id. id.;,285,66.7,False,none,,,,,
+BO0624_81921,645298,48,39 c d,id. figura di uomo e frutta;,287,86.2,False,none,,,,,
+BO0624_81921,645299,49,39 e f,id. paesaggi.,289,75.9,False,none,,,,,
+BO0624_81921,645300,50,40,RICCO TABERNACOLO a colonne in legno scolpito e policromato. Bell'esemplare del '700. Nel centro è stato posto un antico bassorilievo in carta pesta policromata rappresentante la Madonna e il Bambino. (Modello di Luca della Robbia).,290,97.6,False,none,DELLA ROBBIA LUCA,Scuola di Giovanni Della Robbia,OGGETTI IN LEGNO,,
+BO0624_81921,645301,51,41,CASSONE in noce di stile sansovinesco riccamente intagliato. Il davanti e diviso in tre pannelli di cui quello centrale offre uno stemma e i due laterali figure allegoriche. Agli angoli cariatidi con teste di leone che stringono fra i denti festoni di fiori e frutta. Lavoro veneziano dei primi del XVIl sec.,296,100.0,False,none,,,PANNELLI,,
+BO0624_81921,645302,52,42 a,Una bella POLTRONA IN NOCE scolpito di forma rara con braccioli larghi. E ricoperta di bellissimo velluto roseo e di ricche frange di epoca. Lavoro Ligure del XVII sec.,306,88.9,False,none,,,POLTRONE,,Sec. XVII
+BO0624_81921,645303,53,42 b,Una detta.,308,27.6,False,none,,,,,
+BO0624_81921,645304,54,42 c,Una detta.,310,81.8,False,none,,,,,
+BO0624_81921,645305,55,42 d,Una detta.,314,16.7,False,none,,,,,
+BO0624_81921,645306,56,43,BASSORILIEVO RETTANGOLARE IN STUCCO policromato. La Madonna rappresentata a mezzo corpo si abbandona in dolce meditazione mentre il Bambino sulle sue ginocchia stringe con le due mani un uccellino che tenta di volare. Replica in stucco di un marmo di Tommaso Flamberti. Tabernacolo in legno scolpito e dipinto. Firenze XV sec.,318,100.0,False,none,,,OGGETTI IN LEGNO,,Sec. XV
+BO0624_81921,645307,57,44,"PANIERE ricolmo di frutta in terracotta smaltata e policromata della bottega dei Della Robbia. Colori vivaci e accuratissima fattura. Italia, XVI sec.",323,100.0,False,none,DELLA ROBBIA ANDREA,Scuola di Giovanni Della Robbia,,,Sec. XVI
+BO0624_81921,645308,58,45,PORTA CERO PASQUALE in ferro battuto con decorazione a volute fiorite e viticci. Bell'esemplare. Sec. XVIl.,327,100.0,False,none,,,,,
+BO0624_81921,645309,59,46,CREDENZA IN NOCE scolpito con decorazione baccellata. Offre due cassetti e due sportelli scolpiti e ornati di borchie in legno. Riposa su zampe di leone. Lavoro toscano del XVI sec. di perfetta conservazione e di bella patina bruna.,333,97.8,False,none,,,,,Sec. XVI
+BO0624_81921,645310,60,47,"POLTRONA in noce intagliato, con braccioli ricurvi e sostegni e traverse a torciglioni e ricoperta con velluto e frange violacee dell'epoca. Arte ligure del XVll sec.",343,100.0,False,none,,,POLTRONE,,
+BO0624_81921,645311,61,48,"SAVONAROLA, Poltrona a stecche, pieghevole, in noce, patina chiara. Cuscino in velluto. Umbria, XVI sec.",349,100.0,False,none,,,POLTRONE,,Sec. XVI
+BO0624_81921,645312,62,49,"INGHINOCCHIATORIO in noce scolpito. Sullo sportello stemma gentilizio e su due delle tre cassette teste di serafini, ai lati due cariatidi. Bell'esemplare di arte bresciana del XVI sec.",353,99.4,False,none,,,,,Sec. XVI
+BO0624_81921,645313,63,50 a,FINIMENTO DI SEI SEGGIOLINE in noce con sedili in legno e spalliera a stecche intagliate. Rari esemplari di lavoro italiano di tipo spagnolo nei primi anni del '600.,360,100.0,False,none,,,,,
+BO0624_81921,645314,64,50 b,Una detta.,362,27.6,False,none,,,,,
+BO0624_81921,645315,65,50 c,Una detta.,364,78.3,False,none,,,,,
+BO0624_81921,645316,66,50 d,Una detta.,366,0.0,False,none,,,,,
+BO0624_81921,645317,67,50 e,Una detta.,368,16.7,False,none,,,,,
+BO0624_81921,645318,68,50 f,Una detta.,370,16.7,False,none,,,,,
+BO0624_81921,645319,69,51,Magnifico CASSONE in noce con formelle a punta di diamante decorato di stemmi gentilizi ed interrotte da quattro mensole. Pregievole lavoro vicentino del '500. Gia collez. Pedulli.,376,100.0,False,none,,,,,
+BO0624_81921,645320,70,52,ALTRo SIMILE con varianti negli intagli e con un solo stemma al centro.,386,100.0,False,none,,,,,
+BO0624_81921,645321,71,53,"LAMPIONE IN LEGNO scolpito, dorato e policromato. Lanterna a foggia di tempietto esagonale su base triangolare e fusto a balaustro. Sulla base vi sono tre insegne. Arte veneziana della fine del '600.",396,100.0,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81921,645322,72,54,SAVONAROLA IN NOCE a otto stecche e braccioli ricurvi con rosette intagliate. Cuscino di velluto rosso. Arte umbra della fine del XVI sec.,401,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645323,73,55,"SAVONAROLA a 10 stecche, braccioli diritti, cuscino in velluto rosso, arte marchigiana dei primi anni del '600.",405,100.0,False,none,,,,,
+BO0624_81921,645324,74,56,SAVONAROLA in faggio di leggiadra forma a cinque stecche e cuscino in velluto rosso. Arte toscana (Casentino) del sec. XVll.,411,100.0,False,none,,,,,
+BO0624_81921,645325,75,57,SEGGIOLONE TIPO SAVONAROLA in noce con braccioli ricurvi e corpo a sette stecche. Cuscino in velluto rosso. Lavoro toscano dei primi anni del '600.,417,100.0,False,none,,,,,
+BO0624_81921,645326,76,58,SCRIVANIA toscana in noce a forma di banchino con sovrapposto gradino a sportelli. La parte inferiore con sportelli laterali contiene numerosi cassetti. Nella parte superiore uno spazio aperto. Patina bruna. Sec. XVIlI.,423,100.0,False,none,,,,,
+BO0624_81921,645327,77,59,Due SEGGIOLINE in noce dette da balia ricoperte velluto rosso. Spalliera a birilli. Lavoro toscano principio del XVIll sec.,437,100.0,False,none,,,,,
+BO0624_81921,645328,78,60-61,"Due POLTRONE in noce scolpito, una con braccioli diritti e traverse a traforo, l'altra con braccioli leggermente incurvati e traversa con stemma al centro. Sono ricoperte con velluto roseo a frange verdi. Sec. XVII.",442,100.0,False,none,,,POLTRONE,,Sec. XVII
+BO0624_81921,645329,79,62 a,Una SPECCHIERA in legno scolpito e dorato. Finissimo intaglio a giorno con volute e fogliami decorati con pastiglia. Lavoro della fine. del '700. (Luci moderne).,450,100.0,False,none,,,,,
+BO0624_81921,645330,80,62 b,Una detta.,452,19.0,False,none,,,,,
+BO0624_81921,645331,81,62 c,Una detta.,454,78.3,False,none,,,,,
+BO0624_81921,645332,82,62 d,Una detta.,456,0.0,False,none,,,,,
+BO0624_81921,645333,83,62 e,Una detta.,458,16.7,False,none,,,,,
+BO0624_81921,645334,84,62 f,Una detta.,460,16.7,False,none,,,,,
+BO0624_81921,645335,85,62 g,Una detta.,462,15.4,False,none,,,,,
+BO0624_81921,645336,86,62 h,Una detta.,464,0.0,False,none,,,,,
+BO0624_81921,645337,87,63,MORIONE in ferro battuto con ornati sbalzati e dorati a foggia di giglio Farnese. Lavoro del sec. XVI.,470,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645338,88,64,ALTRO SIMILE con sbalzo a foggia di mezza luna.,474,100.0,False,none,,,,,
+BO0624_81921,645339,89,65,Due CANDELIERI in legno scolpito e dorato con piede triangolare ornato da teste di serafini. Lavoro italiano del XVlI sec.,478,100.0,False,none,,,,,
+BO0624_81921,645340,90,66,VASO di ottone di forma sferica con tre piedi a palla. Sec. XVIl.,484,100.0,False,none,,,VASI,,
+BO0624_81921,645341,91,67 a b,"Due BROCCHE da farmacia in maiolica di Faenza. Decorazione foreale in blu su fondo bianco; nel centro cartelle a sprazzi di verde e di giallo con le seguenti iscrizioni : A. de Betonica, A. de Fenochio. Sec. XVII.",487,100.0,False,none,,Scuola Faentina,,,Sec. XVII
+BO0624_81921,645342,92,68 a b,Due CARIATIDI di cassone in noce scolpito. Lavoro bolognese del XVlI s.,493,100.0,False,none,,,,,
+BO0624_81921,645343,93,69 - 70,Due SEGGIOLINE in noce scolpito con spalliere a traforo ed a birilli una con doppia fila di birilli; finali a fogliami. Sono ricoperte con velluto violaceo e frange dell'epoca. Lavoro del '600.,497,99.7,False,none,,,,,
+BO0624_81921,645344,94,71,TAVOLINO in noce a bischetto con cassetta e quattro piedi a balaustro. Lavoro bolognese del XVll sec. a patina bruna.,503,100.0,False,none,,,ARREDAMENTI,,
+BO0624_81921,645345,95,72,"Paio DI CANDELIERI in bronzo a fusto tornito, e piede triangolare finemente lavorato, poggiante su zampe di leone. Lavoro toscano della fine del XVII sec.",516,99.3,False,none,,,,,Sec. XVII
+BO0624_81921,645346,96,73 a,Due piccole BOCCE in vetro dell'800.,524,100.0,False,none,,,,,
+BO0624_81921,645347,97,73 b,Due BOCCE in vetro sferiche dell'800.,528,100.0,False,none,,,,,
+BO0624_81921,645348,98,74,VASO DI BRONZO a patina chiara. Lavoro modenese dei primi anni del sec. XVII.,532,100.0,False,none,,,VASI,,Sec. XVII
+BO0624_81921,645349,99,75,Nove PIATTI in maiolica antica fra i quali 4 di Montelupo e 2 Ispano-Siculi.,536,95.1,False,none,,,PIATTI,,
+BO0624_81921,645350,100,76 a,Una SEDIA bresciana in noce scolpita con traversa intagliata a mascherone. Sono ricoperte con velluto giallo e frange e galloni dorati originali. Epoca XVll sec.,542,100.0,False,none,,,,,
+BO0624_81921,645351,101,76 b,Una detta.,544,27.6,False,none,,,,,
+BO0624_81921,645352,102,76 c,Una detta.,545,78.3,False,none,,,,,
+BO0624_81921,645353,103,76 d,Una detta.,547,16.7,False,none,,,,,
+BO0624_81921,645354,104,77,Un VASETTO maiolica. XVIlI sec.,553,100.0,False,none,,,,,
+BO0624_81921,645355,105,78-79,Due CARTELLE in legno scolpito con iscrizioni bibliche. Primi anni del '700.,557,100.0,False,none,,,,,
+BO0624_81921,645356,106,80,"Due TORCIERE processionali in legno tornito, scolpito e dorato. Lavoro della fine del XVIll sec.",565,100.0,False,none,,,,,
+BO0624_81921,645357,107,81,ORGANO a mano contenuto in mobile dipinto. La decorazione e stata ravvivata su tracce esistenti. Le canne sono di latta e quelle dei bassi di legno. XVIll sec.,577,100.0,False,none,,,,,
+BO0624_81921,645358,108,82,ISTRUMENTO MUSICALE detto ( Girondino ). Lavoro del XVlI sec.,581,100.0,False,none,,,,,
+BO0624_81921,645359,109,83 a,Una SEGGIOLINA detta ( da balia ) con spalliera a birilli. E ricoperta di velluto cremisi e di frange dell'epoca. Lavoro toscano del sec. XVI.,585,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645360,110,83 b,Una detta.,587,27.6,False,none,,,,,
+BO0624_81921,645361,111,83 c,Una detta.,588,78.3,False,none,,,,,
+BO0624_81921,645362,112,83 d,Una detta.,592,16.7,False,none,,,,,
+BO0624_81921,645363,113,84,"SCATOLA NUZIALE IN LEGNO di forma circolare, con decorazioni foreali in blu scuro su fondo rosso. Nel centro del coperchio due stemmi gentilizi. Lavoro senese del XV sec.",596,100.0,False,none,,,,,Sec. XV
+BO0624_81921,645364,114,85,Due BOCCE DI VETRO di Murano a forma quadrata delle quali una orlata di smalto bianco. Sec. XVIl.,604,100.0,False,none,,Scuola di Murano,,,
+BO0624_81921,645365,115,86,Otto STEMMI RICAMATI in seta ed oro. Secc. XVIl e XVIll.,610,100.0,False,none,,,,,
+BO0624_81921,645366,116,87,"GRANDE TAVOLA da centro in noce con piedi torniti ad asso di coppe e con traversa sagomata a decorazione di grembiule sotto la cintura. Nella cintura o tamburo vi sono tre tiretti con maniglie di bronzo. Il piano e decorato, sull'orlo, con quattro fletti di cipresso. Bell'esemplare di arte toscana (Pistoia) della fine del secolo XVI con patina bruna scura. Prov. Salvadori, Firenze. TAVOLA N. 32.",614,100.0,False,none,,,COPPE,,Sec. XVI
+BO0624_81921,645367,117,88,PIVIALE IN vELLUTo Rosso con bordura e cappuccio in broccato lamato. dell'epoca. Sec. XVI.,621,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645368,118,89,TRITTICO rappresentante nella tavoletta centrale la Madonna col Bambino in maesta fra due Sante e sui pannelli laterali due figure di Santi. Arte marchigiana del XVll sec.,629,99.4,False,none,,,PANNELLI,,
+BO0624_81921,645369,119,90,"FRAMMENTO DI MOBILE composto di due pannelli riccamente scolpiti. separati da pilastri scannellati. Sui pannelli scene bibliche rappresentanti il Sacrifizio d' Isacco e finissime decorazioni di festoni, frutta e grotteschi. Lavoro francese della fine del XVI sec.",637,99.8,False,none,,,PANNELLI,,Sec. XVI
+BO0624_81921,645370,120,91,MOBILINO IN NOCE scolpito con un cassetto e uno sportello. Ai lati pilastri scannellati e mensola. Lavoro bresciano della fine del secolo XVI.,645,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645371,121,92,LUCERNINA TOSCANA in bronzo a due becchi. XVIll sec.,655,100.0,False,none,,,,,
+BO0624_81921,645372,122,93,GRAZIOSA FIGURINA ALLEGORICA in legno scolpito dorato e policromato che sostiene una bilancia. Arte veneziana del XVIll sec.,658,100.0,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81921,645373,123,94,COPERTA lunga composta di parecchi teli di velluto verde smeraldo. Principio del XVlI sec.,664,100.0,False,none,,,,,
+BO0624_81921,645374,124,95,"STIPO IN NOCE (A BAMBOCCI) del tipo detto a viaggio e ricco di sculture a foggia di figure allegoriche ed offre uno sportello a ribalta con ferrature dell'epoca. L' interno e al solito composto di cassette laterali finamente intagliate e di tre sportelli centrali ornati di figure che celano altri cassetti a segreto. I tiranti dei cassetti sono in bronzo a forma d'aquila ad ali aperte. Lavoro dell'alta Italia, XVIl sec.",670,89.2,False,none,,,,,
+BO0624_81921,645375,125,96,"PIcCOLA CREDENZA in noce intagliato, con tre tiretti ed uno sportello. Due delle cassette hanno il tirante a forma di mensola intagliata. Lavoro bergamasco del XVll sec.",688,100.0,False,none,,,,,
+BO0624_81921,645376,126,97,PANCHINA o canape in noce intagliato. La spalliera e a due ordini con intagli e stemma al centro; i braccioli sono diritti e la traversa intagliata. E ricoperta con velluto cremisi dell'epoca. Esemplare rarissimo. XVll sec.,692,100.0,False,none,,,,,
+BO0624_81921,645377,127,98,Due PIATTI di ottone appaiati con centro a sbalzo e bulinati. XVI sec.,697,100.0,False,none,,,PIATTI,,Sec. XVI
+BO0624_81921,645378,128,99,ORCIO IN TERRAGLIA smaltata di colore giallo bruno. Arte toscana del XVll sec. (Pistoia).,705,100.0,False,none,,,,,
+BO0624_81921,645379,129,100,CONFESSIONALE IN NOCE SCOLPITO con cappello a stemma gentilizio sostenuto da angioli a cariatidi di forte rilievo. Bell'esemplare di scultura in legno dell' Italia settentrionale del sec. XVIll.,709,100.0,False,none,,,,,
+BO0624_81921,645380,130,101,"VASO IN BRONZO a forma di pentola con due manici. Modena, XVI sec.",719,100.0,False,none,,,VASI,,Sec. XVI
+BO0624_81921,645381,131,102,Paio DI GRANDI TORCERE in legno riccamente scolpito. Base triangolare poggiante su zampe di leone. Fusto a balaustro. Arte veneziana sansovinesca del XVll sec.,727,100.0,False,none,,,,,
+BO0624_81921,645382,132,103 a,Una SEGGIOLINA IN NOCE con spalliera a cartella ricoperta di velluto rosso. Lavoro emiliano del XVll sec.,733,100.0,False,none,,,,,
+BO0624_81921,645383,133,103 b,Una detta.,735,27.6,False,none,,,,,
+BO0624_81921,645384,134,103 c,Una detta.,737,75.0,False,none,,,,,
+BO0624_81921,645385,135,104,PICCOLA CREDENZA in noce di stile vasariano con due cassetti e due sportelli muniti di tiranti in bronzo. Arte toscana del XVll sec.,740,100.0,False,none,,,,,
+BO0624_81921,645386,136,105,TAVOLINO IN NOCE con quattro gambe tornite a balaustra e cassetta laterale. Arte bolognese della fine del XVll sec.,750,100.0,False,none,,,ARREDAMENTI,,
+BO0624_81921,645387,137,106,PANCHINA IN NoCE a braccioli con spalliera intagliata e con birilli. Grazioso esemplare toscano del XVlI sec.,760,100.0,False,none,,,,,
+BO0624_81921,645388,138,107,Due PUTTI ALATI porta ceri in noce. Sono in piedi nell'atteggiamento di sorreggere un candelabro (scomparso). Arte del Roccatagliata di finissima esecuzione. Provengono dal Castello di Arcore (Milano). XVIl sec.,766,100.0,False,none,,,,,
+BO0624_81921,645389,139,108,Piccolo CASSONE da armeria a forma di baule in legno dipinto con insegne araldiche. Arte toscana del XVI sec.,772,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645390,140,109,PALIOTTO DI VELLUTO rosso cremisi con strisce di gallone dorato. Alta Italia XVII sec.,779,100.0,False,none,,,,,Sec. XVII
+BO0624_81921,645391,141,110,MOBILE in noce scolpito. Due cassetti e due sportelli. Ai lati e al centro magnifiche cariatidi riccamente scolpite di Barrili e Sambin. Patina lucida. Lavoro toscano del XVll sec. Gia coll. G. Salvadori. Firenze.,787,97.0,False,none,,,,,
+BO0624_81921,645392,142,111,"STIPO a ( bambocci ) simile al N. 32 di finissimo intaglio. Poggia su
+mensole rovesciate.",797,86.9,False,none,,,,,
+BO0624_81921,645393,143,112,SAVONAROLA in noce scolpito. Bracciuoli ricurvi. Alto dossello sagomato con cuscino in velluto rosso dell'epoca. Bell'esemplare di arte toscana o bolognese del secolo XVl. Gia collez. Barsanti.,811,97.7,False,none,,,,,
+BO0624_81921,645394,144,113,SAVONAROLA in noce scolpito a numierose stecche e dossello sagomato decorato al centro da uno scudetto inciso con le lettere B. V. Cuscino in velluto rosso. Bellissimo esemplare d'arte italiana del XVI secolo. Gia coll. Barsanti Roma.,815,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645395,145,114,Paio di POLTRONE in noce scolpito ricoperte di tappezzeria in seta a piccolo punto con decorazioni a grandi fogliami policromi. Gia coll. Salvadori. Lavoro Lucchese del XVll sec.,819,97.5,False,none,,,POLTRONE,,
+BO0624_81921,645396,146,115,TAVOLA in noce a patina chiara con gambe riccamente intagliate a scarocci e dorate. Sono collegate al piano a mezzo di volute in ferro battuto. Esemplare rarissimo del secolo XVIII.,820,98.6,False,none,,,,,Sec. XVIII
+BO0624_81921,645397,147,116,GHIRLANDA IN TERRACOTTA smaltata e policromata a frutta e fiori. In Francia chiamavano queste cornici: chapeaux de triomphe perche racchiudevano sovente stemmi o immagini sante. In questa e stato messo un basso rilievo in stucco di squisita fattura rappresentante la Madonna col Bambino. Bottega dei Della Robbia. Firenze XVll sec. Gia nella coll. Palazzo Davanzati poi in quella C. Tedeschi a Firenze.,834,90.7,False,none,DELLA ROBBIA ANDREA,Scuola di Giovanni Della Robbia,CORNICI,,
+BO0624_81921,645398,148,117,GRANDE POLTRONA in noce ; ricoperta di velluto antico verde. Bracciuoli ricurvi e traverse traforate. Italia del Nord. Fine del XVI secolo.,840,99.6,False,none,,,POLTRONE,,Sec. XVI
+BO0624_81921,645399,149,118,TAVOLA a piano ovale e tamburo rettangolare in noce scolpito. Un cassetto filettato di legno più chiaro. I piedi riuniti da quattro traverse formano delle cornici finemente scolpite. Tipo molto raro. Bologna fine del XVI sec. Gia coll. Salvadori.,844,97.3,False,none,,Scuola Bolognese,CORNICI,,Sec. XVI
+BO0624_81921,645400,150,119,Grande POLTRONA pieghevole (tipo detto a Dantesca) in noce scolpita. Sul davanti una rosetta intagliata. Ricoperta in velluto viola con cuscino e frange dell'epoca. Bologna o Venezia. Principio del XVll secolo.,854,99.5,False,none,,Scuola Bolognese,POLTRONE,,
+BO0624_81921,645401,151,120,TAVOLA circolare in noce. Un solo piede a balaustro e ciabatte a volute. Lavoro fiorentino della fine del XVll sec. Tav. N. 43.,855,100.0,False,none,,,,,
+BO0624_81921,645402,152,121,"MOBILE INGINOCCHIATOIO, in noce scolpito ornato da colonne laterali. Finissimo esemplare dell'arte fiorentina del XVl secolo.",863,100.0,False,none,,,,,
+BO0624_81921,645403,153,122,Bellissima POLTRONA veneta del XVI secolo in noce scolpito. Bracciuoli ricurvi su balaustri; traverse con scudetti ricoperti di velluto violaceo antico.,869,100.0,False,none,,,POLTRONE,,Sec. XVI
+BO0624_81921,645404,154,123,"Due ANGIOLI porta candelabri, inginocchiati, in marmo bianco. (Pietra d' Istria). Stile veneziano. ll dott. Bodmer li attribuisce a Giorgio Sebenico, artista dalmata che lavorava a Venezia verso il 1450-1475. Lavoro importante della seconda meta del XV secolo. Gia coll. A. Barsanti Roma.",873,98.2,False,none,,,CANDELABRI,,Sec. XV
+BO0624_81921,645405,155,124,Piccolo modello di POLTRONA in noce con lumeggiature d'oro e ciabatte. Arte toscana della fine del XVI secolo.,879,100.0,False,none,,,POLTRONE,,Sec. XVI
+BO0624_81921,645406,156,125,Due BALAUSTRE in noce scolpito e decorate con colonne a fogliami. Arte toscana della fine del XVI sec.,883,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645407,157,126,SEGGIOLA in noce e radica di noce con spalliera centinata tipo detto a cartella. Bergamo XVll secolo.,888,100.0,False,none,,,,,
+BO0624_81921,645408,158,127,SCUOLA LOMBARDA. Due pannelli decorativi d'una sala d'armi dei primi anni del XVI sec. cinque ritratti di giovani signori sotto degli archi; uno di essi porta scritto sul petto il motto Ami et un monogramma.,892,99.5,False,none,,Scuola Lombarda,PANNELLI,,Sec. XVI
+BO0624_81921,645409,159,128,"INGINOCCHIATOIO in noce, con cassette e pilastri finamente scolpiti, sportelli con borchie e tiranti in bronzo. Firenze XVll sec. Proven. Salvadori, Firenze.",898,100.0,False,none,,,,,
+BO0624_81921,645410,160,129,Vaso in maiolica con immagine della Vergine e decorazione foreale policromata su fondo bianco. XVIll sec.,908,100.0,False,none,,,VASI,,
+BO0624_81921,645411,161,130,CASSETTINA in legno dorato e policromato con zampe di leone. XVll s.,914,100.0,False,none,,,OGGETTI IN LEGNO,,
+BO0624_81921,645412,162,131,Una lucerna del XVIll secolo in ottone con piede sagomato e beccucci.,922,100.0,False,none,,,,,
+BO0624_81921,645413,163,132,SECCHIELLO a paniere in ottone con manico. Lavoro toscano della fine del XVII secolo.,926,100.0,False,none,,,,,Sec. XVII
+BO0624_81921,645414,164,133,"Due SEGGIOLINE in noce con traversa e finali intagliati, ricoperte di velluto rosso. Arte umbra sec. XVIl.",929,100.0,False,none,,,,,
+BO0624_81921,645415,165,134,Due CANDELIERI in bronzo torniti a forma di balaustro. Toscana XVII secolo.,935,100.0,False,none,,,,,Sec. XVII
+BO0624_81921,645416,166,135,CANDELIERE in ottone base a tondo e fusto a colonna. Fine del XVll sec.,941,100.0,False,none,,,,,
+BO0624_81921,645417,167,136,BRACCIO PORTA CERO a guisa d'insegna in ferro battuto. Alta Italia XVII sec.,947,100.0,False,none,,,OGGETTI VARI,,Sec. XVII
+BO0624_81921,645418,168,137,COPERTA in velluto contratagliato a piccoli disegni di colore viola su fondo crema. Venezia XVIll secolo.,955,100.0,False,none,,,,,
+BO0624_81921,645419,169,138,Graziosa SEGGIOLINA da balia con spalliera intagliata a tacca ricoperta di velluto blu. Lavoro umbro del '600.,961,100.0,False,none,,,,,
+BO0624_81921,645420,170,139,PICCOLO RILIEVO SANSONIVESCO in pastiglia il tutto a doratura con decorazione bulinata. Venezia XVI sec.,967,98.0,False,none,,,,,Sec. XVI
+BO0624_81921,645421,171,140,"Due SEGGIOLINE da balia in noce con traversa traforata, ricoperte di velluto rosso dell'epoca, e decorate con galloni ricamati e frange a nappine.",972,100.0,False,none,,,,,
+BO0624_81921,645422,172,141,Due PIATTI di ottone con centro a sbalzo e doppio circolo d' iscrizione. XVI sec.,976,100.0,False,none,,,PIATTI,,Sec. XVI
+BO0624_81921,645423,173,142 a-b,"BOCCALE DA FARMACIA di maiolica faentina decorazione a vari colori su fondo bianco. Cartella con iscrizione  S. Y. MIRTINO e data 1614.
+Un VASETTO a rocchetto d'antica maiolica.",980,86.4,False,none,,,,,Sec. XVII
+BO0624_81921,645424,174,143,"GRANDE FRONTONE in legno scolpito con volute, cornucopie e putti che sorreggono una cartella. Arte toscana del '600.",986,100.0,False,none,,,,,
+BO0624_81921,645425,175,144,VASO in bronzo a tre piedi con manico di ferro. Arte bresciana del XVIll sec.,998,100.0,False,none,,,VASI,,
+BO0624_81921,645426,176,145,Paio di ALARI in ferro battuto con piede a volute e sopra grosse palle in bronzo finamente cesellate. Bellissimo lavoro veneziano della fine del '500.,1002,100.0,False,none,,,,,
+BO0624_81921,645427,177,146,Quattro BOCCE in vetro dell' 800.,1006,100.0,False,none,,,,,
+BO0624_81921,645428,178,147,"Otto PIATTI di maiolica di epoche diverse: di cui 5 di Valenza, 2 di Montelupo ed uno di fabbrica incerta.",1017,100.0,False,none,,,PIATTI,,
+BO0624_81921,645429,179,148,Due BOCCE in vetro dell'800.,1019,6.7,False,none,,,,,
+BO0624_81921,645430,180,149,Due BOCCIONI in vetro da farmacia uno dei quali con tappo ornato di velluto. Fine sec. XVIll.,1023,100.0,False,none,,,,,
+BO0624_81921,645431,181,150,MORIONE in ferro battuto con giglio Farnese sbalzato e dorato. Sec. XVI.,1027,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645432,182,151,TAPPETINO in velluto controtagliato rosso rubino (Mantellina per Doge veneziano) con disegni di fiori e festoni. Venezia XVI secolo.,1031,92.1,False,none,,,,,Sec. XVI
+BO0624_81921,645433,183,152,"GRANDE TABELLA ARALDICA dipinta su legno con gli stemmi dei Gonfalonieri dei quartieri di Firenze a cominciare dal 1293 fino al XVI sec. Interessante documento storico proveniente dalla Villa del poeta Browning, Firenze.",1039,97.5,False,none,BROWNING R.B.,,,,Sec. XVI
+BO0624_81921,645434,184,153,Due CANDELIERI in bronzo con fusto e piede torniti. Lavoro veneziano del XVI secolo.,1046,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645435,185,154,"STIPO detto a bambocci in noce scolpito. Ribalta in radica di noce. Ai lati, cariatidi allegoriche finemente scolpite, nella parte superiore delle testine allegoriche ornano i tiranti di 2 cassetti. L' interno, con intagli finissimi, offre lateralmente sei cassette e al centro altri cassetti segreti chiusi da 2 sportelli. Il tutto poggia su traverse terminate da mezze figure di leoncini. Lunigiana XVll secolo.",1052,100.0,False,none,,,,,
+BO0624_81921,645436,186,155,"Una TAVOLA bolognese rettangolare con piedi a balaustro, tavola bruna, sec. XVII.",1060,100.0,False,none,,,,,Sec. XVII
+BO0624_81921,645437,187,156 a-b,Due bellissimi SPECCHI intagliati a giorno e dorati a mecca. Lavoro finissimo di stile veneziano del '700.,1064,100.0,False,none,,,SPECCHI,,
+BO0624_81921,645438,188,157,"Due SEGGIOLE con spalliera a balaustri (birilli) in noce e ricoperte di velluto bleu. Arte toscana del XVll secolo. Gia collezione Salvadori, Firenze.",1078,100.0,False,none,,,,COLLEZIONE SALVADORI,
+BO0624_81921,645439,189,158,"Un TAVOLINO bolognese sec. XVIll, rettangolare, con gambe a balaustra patina chiara.",1082,87.3,False,none,,,ARREDAMENTI,,
+BO0624_81921,645440,190,159,"SEGGIOLA con spalliera a balaustri e scudetto in noce scolpito ricoperto in velluto verde. Italia XVll sec. Bell'esemplare. Gia collez. prof. Pedulli, Firenze.",1089,100.0,False,none,,,,,
+BO0624_81921,645441,191,160,Due VASETTI d'altare in ottone. Italia XVll sec.,1093,100.0,False,none,,,,,
+BO0624_81921,645442,192,161,Due MORTAI in bronzo XVI sec.,1097,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645443,193,162,PALIOTTo di velluto verde smeraldo scuro. Venezia XVll secolo composto di quattro teli larghi cm. 50 e lunghi cm. 90. Insieme frammento dello stesso velluto.,1101,100.0,False,none,,,,,
+BO0624_81921,645444,194,163,VASO a rocchetto in antica Faenza italiana a decorazione di fiori e iscrizione gotica Balanga. Faenza XVI secolo.,1105,100.0,False,none,,Scuola Faentina,VASI,,Sec. XVI
+BO0624_81921,645445,195,164,Piccola TAVOLA da centro da lavoro in noce scolpito a decorazione di rosette con piano rettangolare sporgente. Rarissimo. Italia. Gia Collez. Barsanti. Roma.,1109,95.9,False,none,,,,,
+BO0624_81921,645446,196,165,"ALTORILIEVO in stucco policromato. Maniera di Jacopo della Quercia 1371-1438 (Periodo Fonte Gaia). Figura a mezzo corpo della Vergine, la testa ammantata e coperta da un velo bianco e reclinata a destra in amoroso gesto verso il Bambino che le cerca il seno. 1371-1438 - (Periodo Fonte Gaia).",1113,94.6,False,none,,,,,Sec. XV
+BO0624_81921,645447,197,166,SEGGIOLA a dossello in noce scolpito ricoperto di velluto rosso. Brescia. Fine del XVI secolo.,1126,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645448,198,167,"MOBILE SCRIVANIA in noce scolpito con grande pannello a ribalta. Ai lati cariatidi, nell' interno 19 cassetti di cui il piu grande al centro, e ornato da una figura allegorica di donna e volute fiorite. Mobile fiorentino della fine del XVI sec. di magnifica arte.",1130,98.3,False,none,,,,,Sec. XVI
+BO0624_81921,645449,199,168,MOBILE CREDENZA in noce scolpito e decorato da cariatidi e volute fiorite. Raro e grazioso esemplare d'arte ligure del XVll sec.,1140,96.2,False,none,,,,,
+BO0624_81921,645450,200,169,VASO di forma sferica in antica maiolica veneziana smaltata e policroma a decorazione di frutta. ll coperchio e formato da un mazzo di frutta in maiolica. Bellissimo esemplare sec. XVI.,1154,100.0,False,none,,,VASI,,Sec. XVI
+BO0624_81921,645451,201,170 a,"Una bellissima POLTRONA in noce scolpito e fiamme dorate, traverse a giorno e ricoperte di velluto rosso dell'epoca. Ammirevoli per il perfetto stato di conservazione. Gia coll. Salvadori. Italia fine del XVI secolo. Tav.",1158,98.8,False,none,,,POLTRONE,,Sec. XVI
+BO0624_81921,645452,202,170 b,Una detta.,1160,78.3,False,none,,,,,
+BO0624_81921,645453,203,170 c,Una detta.,1162,0.0,False,none,,,,,
+BO0624_81921,645454,204,170 d,Una detta.,1164,15.4,False,none,,,,,
+BO0624_81921,645455,205,170 e,Una detta.,1166,15.4,False,none,,,,,
+BO0624_81921,645456,206,170 f,Una detta.,1168,0.0,False,none,,,,,
+BO0624_81921,645457,207,171,"Bellissima PENTOLINA modenese in bronzo chiaro, forma sferica con 2 manici, con davanti festoncini ed iscrizione Cherubini fecit.",1169,100.0,False,none,,,,,
+BO0624_81921,645458,208,172,"Grande CREDENZA in noce scolpito con bella patina chiara. Due tiretti e due sportelli. La parte superiore decorata da un ordine di piccole mensole, e il corpo principale decorato a colonne scanalate e cariatidi. Il mobile e sostenuto da zampe di leone. Firenze XVI secolo (stile Vasariano). Gia coll. Salvadori.",1175,92.5,False,none,,,,,Sec. XVI
+BO0624_81921,645459,209,173,GRADINO D'ALTARE in legno scolpito e lumeggiato d'oro. Sulla cartella centrale decorazioni a fogliame. Gia collezione Salvadori. Tav. N. 22. XVII sec.,1183,93.3,False,none,,,,COLLEZIONE SALVADORI,Sec. XVII
+BO0624_81921,645460,210,174,STRISCIA in velluto controtagliato con decorazione di fiorellini verdi sul fondo rosa. Genova XV secolo.,1189,100.0,False,none,,,,,Sec. XV
+BO0624_81921,645461,211,175,Grande PIVIALE di velluto paonazzo della fine del XVI secolo.,1193,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645462,212,176,"Grande CASSONE in noce con intarsi di legno chiaro detto Certosino. Il frontone e suddiviso in quattro pannelli rettangolari a disegni geometrici incorniciati da un fregio d'' intarsio a volute fiorite. Bell'esemplare e perfetta conservazione. Italia XVI sec. Gia coll. Musatti, Firenze.",1199,81.2,False,none,,,PANNELLI,,Sec. XVI
+BO0624_81921,645463,213,177,"Bellissimo SGABELLO in noce scolpito con ricca decorazione a conchiglie, scudetti e volute a fogliami. Interessante esemplare di arte italiana del XVI secolo. Gia coll. Salvadori.",1212,96.9,False,none,,,,,Sec. XVI
+BO0624_81921,645464,214,178,"SGABELLO in noce scolpito con decorazioni di scudetti gentilizi (Castello con tre torri di cui due sormontante da colombi, - lo stesso stemma si trova sulla credenza N. 40 di catalogo) volute a fogliami. Italia XVI secolo.",1220,94.6,False,none,,,,,Sec. XVI
+BO0624_81921,645465,215,179,SGABELLo in noce scolpito con due stemmi contornati da volute a fogliami. (Cadeau de mariage). Arte italiana del XVI sec. Tav. N. 46.,1226,69.1,False,none,,,,,Sec. XVI
+BO0624_81921,645466,216,180,Superbo SGABELLo in noce scolpito e decorato da conchiglie (scudetti gentilizi e fogliami). Arte italiana del XVI sec. Tav. N. 47.,1230,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645467,217,181,SGABELLO in noce scolpito - da sala d'armi. Dossello e piede intagliato a decorazioni di mascheroni in volute di foglie e stemmi della Famiglia. Dietro il dossello si legge il nome della famiglia e quello dell'artista: Sanseverino 1661 — Primo Montelli fecit.,1234,97.8,False,none,,,,,Sec. XVII
+BO0624_81921,645468,218,182 a-b,Due SGABELLI appaiati in noce scolpito con decorazione di scudetti e volute. Arte italiana del XVI secolo.,1238,93.3,False,none,,,,,Sec. XVI
+BO0624_81921,645469,219,183,"TESTA DI POMONA con l'acconciatura dei capelli a boccoli ornata di frutta e annodata con un nastro. Marmo bianco attribuito a Pietro Francavilla di Cambrai scolaro di Gian Bologna (1548-1616). Questa scultura e accompagnata da un certificato del dott. H. Bodmer, che l'attribuisce a Pietro Francavilla e come una delle sue migliori opere. Gia coll. A. Barsanti, Roma.",1247,63.7,False,none,,Scuola Bolognese,,,Sec. XVI
+BO0624_81921,645470,220,184,Bellissima TAVOLA italiana in noce scolpito a due tiretti. Le gambe a tortiglione su delle ciabatte riunite da una traversa a decorazioni di volute e mezzi leoni accovacciati. Le cassette sono ornate da mascheroni e intagli a fogliame. Lavoro genovese di bellissima patina. Molto raro. Gia nella coll. Villa di Genova. Tav. N. 34.,1251,100.0,False,none,,,,,
+BO0624_81921,645471,221,185,CASSETTINA in noce scolpito. Sul davanti pannello e decorazioni di volute: al centro scudetto; ai lati cariatidi d'uomo e di donna. Lavoro finissimo. Firenze fine del XVI sec.,1263,85.8,False,none,,,,,Sec. XVI
+BO0624_81921,645472,222,186,TELO di velluto controtagliato genovese del XVI secolo con disegno di roselline e volute in rosso a lumeggiature d'argento su fondo tramato di fili d'oro.,1273,99.7,False,none,,,,,Sec. XVI
+BO0624_81921,645473,223,187,Paio di POLTRONE in noce scolpito di tipo detto Sansovino ricoperte di velluto bleu dell'epoca. Gia coll. Salvadori. Italia XVll secolo.,1277,96.7,False,none,SANSOVINO JACOPO,,POLTRONE,,
+BO0624_81921,645474,224,188,Un CUSCINO rettangolare in velluto rosso cremisi. Fine sec. XVI.,1280,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645475,225,189,TAVOLO A FORZIERE in noce scolpito detto tavolo da notaro. Piano rettangolare che poggia su di un tamburo a due tiretti a sua volta sostenuto da una base a due tiretti laterali. ll tavolo termina con due piedi a ciabatta. Da notarsi le finissime mensoline intagliate sotto il tamburo. Sui fianchi intarsio. Arte toscana della meta del XVI secolo. Superbo esemplare dell'antica collezione Volpi nel Palazzo Davanzati. Tav. N. 30.,1284,100.0,False,none,,,,COLLEZIONE ELIA VOLPI,Sec. XVI
+BO0624_81921,645476,226,190,DANTESCA in noce scolpito. Dossello e sedile in antico velluto bleu dell'epoca fissato con grossi bulloni in bronzo. Bell'esemplare di arte toscana del XVI sec. Gia nella coll. Romano. Tav. N. 39.,1294,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645477,227,191,COPERTA in velluto verde della fine del XVI secolo.,1298,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645478,228,192,"Due ANGIOLI PORTA CANDELABRO in piedi in legno scolpito dipinto e dorato a lunga veste con pieghe stilizzate. Base dorata e scolpita a cartella gotica. Conservazione perfetta. Magnifici esemplari dell'arte italiana settentrionale della prima meta del XV sec. Gia coll. A. De Clemente, Firenze.",1304,98.4,False,none,,,,,Sec. XV
+BO0624_81921,645479,229,193,"BASSO RILIEVO in terracotta smalatata e policromata: rappresenta due angioli in adorazione del calice, sul quale discende lo Spirito Santo. ll bassorilievo serviva come sportello al tabernacolo contenente il ciborio. Arte toscana: bottega di Giovanni Della Robbia. Gia coll. B. Bellini, Firenze.",1310,81.0,False,none,DELLA ROBBIA ANDREA,Scuola di Giovanni Della Robbia,,,
+BO0624_81921,645480,230,194,"Magnifico CASSONE NUZIALE in noce scolpito a forma bombe, patina bruna. Nel centro medallione con stemma della Famiglia Pucci-Saracini (testa di negro). Superbo esempio di arte toscana del XVI sec. Gia collez. Salvadori, Firenze.",1319,65.7,False,none,,,,,Sec. XVI
+BO0624_81921,645481,231,195,"DANTESCA in noce, dossello e sedile in antico velluto rosso dell'epoca fissato con grossi bulloni in bronzo. Bell'esemplare d'arte toscana XVI secolo",1331,96.1,False,none,,,,,Sec. XVI
+BO0624_81921,645482,232,196,Magnifica DANTESCA in noce e bella patina. Sul davanti rosone intagliato. Cuscino e dossello in velluto rosso dell'epoca. Esemplare rarissimo per la mirabile conservazione. Arte toscana del XV secolo. Gia coll. Salvatori. Tav. N. 38.,1336,100.0,False,none,,,,,Sec. XV
+BO0624_81921,645483,233,197,CAPPA composta di vari teli di velluto bleu del XVll secolo.,1340,100.0,False,none,,,,,
+BO0624_81921,645484,234,198,"LEGGIO in noce scolpito. Arte toscana della fine del XVI secolo. Alt. m. 1,17 parte inferiore. Gia nella Coll. Volpi al Palazzo Davanzati. Tav. N. 37.",1347,80.5,False,none,,,,,Sec. XVI
+BO0624_81921,645485,235,199,"PRIORISTA FIoRENTINo. Libro con copertina in carta pecora ed interno in carta a mano con tutti gli stemmi ed insegne dei sestieri e della citta, dei gonfaloni etc., e delle armi gentilizie fiorentine. Lavoro eseguito a mano del XVlI secolo.",1351,98.1,False,none,,,,,
+BO0624_81921,645486,236,200,COPERTA a piccolo punto a disegno di rosette policrome su fondo bleu incorniciato a volute intrecciate. Arte veneziana del XVll secolo.,1355,96.0,False,none,,,,,
+BO0624_81921,645487,237,201,VASO a due manici di antica maiolica di Montelupo a decorazioni di fogliame policromo. XVll secolo.,1359,100.0,False,none,,,VASI,,
+BO0624_81921,645488,238,202,"GRAZIOSO ED INTERESSANTE MOBILINO SCOLPITO con cassetto e sportello. Brescia, XVll secolo.",1365,100.0,False,none,,,,,
+BO0624_81921,645489,239,203,ADORAZIONE DEI MAGI. Predella di Scuola Fiorentina verso (1450-1460).,1377,100.0,False,none,,Scuola Fiorentina,,,Sec. XV
+BO0624_81921,645490,240,204,"Paio di CANDELIERI ad anelli in ottone. Italia, XVI sec.",1386,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645491,241,205,"BELLISSIMA CREDENZA in noce scolpito e patina chiara. Sui pannelli intagli a guisa di stoffati, tipici dello stile gotico. Cardini e cerniere in ferro battuto. Rarissimo esemplare di gotico italiano. Provenienza: Valle d'Aosta. Fine del XV secolo. Gia coll. A. Barsanti, Roma.",1392,100.0,False,none,,,PANNELLI,,Sec. XV
+BO0624_81921,645492,242,206,"PIATTO IN OTTONE sbalzato : al centro, in rilievo, figura di San Cristoforo che traversa il torrente e intorno iscrizioni gotiche. Gia collezione Pedulli, Firenze. Italia settentrionale XV sec.",1398,99.7,False,none,,,,COLLEZIONE PEDULLI,Sec. XV
+BO0624_81921,645493,243,207,"PIATTO IN OTTONE sbalzato con al centro l'Agnus Dei, emblema dell'arte della lana. All' intorno iscrizioni gotiche. Italia settentrionale, principio del XV sec.",1402,100.0,False,none,,,,,Sec. XV
+BO0624_81921,645494,244,208,"Due PIATTI formanti pendant in ottone sbalzato e decorati a rosoni e grotteschi. Gia coll. Pedulli, Faenza. Italia Settentrionale, XV sec.",1411,100.0,False,none,,Scuola Faentina,PIATTI,,Sec. XV
+BO0624_81921,645495,245,209,SEGGIoLINA con dossello sagomato in noce scolpito. Ricoperta di velluto rosso. Tipo detto Casentinese. Fine del XV secolo.,1415,100.0,False,none,,,,,Sec. XV
+BO0624_81921,645496,246,210,"Paio di ALARI in ferro battuto con finali in bronzo e piedi a volute di stile gotico. Firenze, XVll secolo.",1419,100.0,False,none,,,,,
+BO0624_81921,645497,247,211,"MOBILINO in noce scolpito a patina chiara, decorato da colonnine e pilastri con scudetto. Sportello centrale. Bell'esemplare dell'arte fiorentina del XVI sec.",1425,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645498,248,212,"Un VASETTO D'ALTARE in ottone. Italia, XVlI secolo.",1435,100.0,False,none,,,,,
+BO0624_81921,645499,249,213,"COFANETTO in legno dipinto ornato da medaglioni a chiaroscuro (donna e bambini) sopra un fondo a scomparti rossi, blu e oro. Arte toscana del XVI secolo.",1439,100.0,False,none,,,SCOMPARTI,,Sec. XVI
+BO0624_81921,645500,250,214,Una BACINELLA in ottone sbalzato. Sec. XVI.,1443,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645501,251,215,CANDELIERE d'altare in ottone. Italia XV secolo.,1447,100.0,False,none,,,,,Sec. XV
+BO0624_81921,645502,252,216,"ANFORNIA (detta Rebecca) con apertura trilobata e manico a volute, in ottone lavorato. Arte toscana del XVll secolo.",1454,98.2,False,none,,,,,
+BO0624_81921,645503,253,217 a-b,"Cinque PIATTI in ottone sbalzato a rosoni e iscrizioni gotiche. Nord Italia, princ. del XV secolo.",1460,99.5,False,none,,,PIATTI,,Sec. XV
+BO0624_81921,645504,254,218,"Paio di ALARI in ferro battuto e lavorato con finali in ottone e piedi a volute. Italia, XVlI secolo.",1464,100.0,False,none,,,,,
+BO0624_81921,645505,255,219,"VASO IN RAME argentato e decorazione a sbalzo. Italia, XVII secolo.",1468,100.0,False,none,,,VASI,,Sec. XVII
+BO0624_81921,645506,256,220,"Un FERRO BATTUTO del sec. XV con disegno gotico, probabilmente decorazione di pozzo.",1472,99.4,False,none,,,,,Sec. XV
+BO0624_81921,645507,257,221,Un piccolo RELIQUIARIO gotico in bronzo dorato. Italia XVI sec.,1479,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645508,258,222,Bella PENTOLA in bronzo di forma sferica con 2 manici a corda. Modena XVI secolo.,1483,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645509,259,223,CULLA in legno scolpito e decorato da rosoni. Italia. Brescia. XVll sec.,1487,100.0,False,none,,,,,
+BO0624_81921,645510,260,224,BACILE in ottone sbalzato con sostegno in ferro battuto a grandi volute. Epoca Luigi XIV.,1491,100.0,False,none,,Periodo di Luigi XIV,,,
+BO0624_81921,645511,261,225,SAVONAROLA in noce scolpito a numerose stecche. Braccioli ricurvi e cuscino in velluto rosso. Arte bolognese del XVll secolo.,1495,100.0,False,none,,,,,
+BO0624_81921,645512,262,226,SAVONAROLA in noce scolpito a numerose stecche e dossello inciso. Italia XVI secolo.,1499,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645513,263,227,TAVOLO in noce a patina bruna con un tiretto e gambe a colonne su ciabatte scorniciate. Piano sporgente. Bologna fine del XVI secolo.,1503,100.0,False,none,,Scuola Bolognese,,,Sec. XVI
+BO0624_81921,645514,264,228,Due CARIATIDI in legno scolpito rappresentanti busti di donna. Brescia. XVI secolo.,1512,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645515,265,229 a-b,,1514,0.0,False,none,,,,,
+BO0624_81921,645516,266,230 a-b,Due PIATTI in ottone sbalzato e decorati con rosoni centrali. Italia Settentrionale. XV sec.,1520,100.0,False,none,,,PIATTI,,Sec. XV
+BO0624_81921,645517,267,231,"Un PIATTO in ottone sbalzato, ornato di un rosone al centro ed incisione gotica. XVI sec.",1524,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645518,268,232,Due PIATTI in ottone sbalzato a rosoni e iscrizioni gotiche. Italia sett. principio del XV sec.,1528,98.9,False,none,,,PIATTI,,Sec. XV
+BO0624_81921,645519,269,233 a-b,"Due MOBILINI con decorazioni simili in noce scolpito, ornati da colonne e da scudi gentilizi. Poggiano su zampe di leone ed hanno ciascuno un solo sportello. Italia XVll secolo. Gia Coll. Salvadori.",1532,100.0,False,none,,,SCUDI,,
+BO0624_81921,645520,270,234 a,Una grande POLTRONA detta a tamburo in noce scolpito con fiamme dorate ricoperta di velluto antico dell'epoca in seta di colore rosso rubino. Meravigliosa per la conservazione perfetta. Lavoro toscano della fine del XVI secolo.,1540,100.0,False,none,,,POLTRONE,,Sec. XVI
+BO0624_81921,645521,271,234 b,Una detta,1541,23.5,False,none,,,,,
+BO0624_81921,645522,272,234 c,Una detta,1543,75.0,False,none,,,,,
+BO0624_81921,645523,273,234 d,Una detta,1547,15.4,False,none,,,,,
+BO0624_81921,645524,274,235,"CALAMAIO in bronzo di forma triangolare ornato di fogliami e riposante su tre chimere a zampe di leone, e corpo di donna. Sul coperchio una figuretta di putto accovacciato col corno dell'abbondanza. Arte padovana della fine del XV secolo o principio del XVI.",1551,99.6,False,none,,,,,Sec. XV
+BO0624_81921,645525,275,236,Due CANDELIERI bronzo di arte Padovana finemente lavorati con piedi a sfinge e fusto a balaustro con testine. XVI secolo.,1557,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645526,276,237,"Un CALAMAlO in bronzo circolare sorretto da tre putti, con coperchio con putti, arte Padovana. XVlI sec.",1561,100.0,False,none,,,,,
+BO0624_81921,645527,277,238,TAVOLA da refettorio in noce scolpito a due tiretti. Gambe a balaustro. Bologna XV secolo. Gia Coll. Salvadori.,1565,100.0,False,none,,Scuola Bolognese,,,Sec. XV
+BO0624_81921,645528,278,239 a,Una POLTRONA in noce scolpito di tipo spagnuolo a larghi bracciuoli su balaustri. Traverse a decorazioni di rosette e volute (forme rare). Sono ricoperte di velluto antico bleu di varie scalature e frange della stessa epoca. Genova fine del XVI secolo.,1573,97.6,False,none,,,POLTRONE,,Sec. XVI
+BO0624_81921,645529,279,239 b,Una detta.,1575,75.0,False,none,,,,,
+BO0624_81921,645530,280,239 c,Una detta.,1577,14.3,False,none,,,,,
+BO0624_81921,645531,281,239 d,Una detta.,1579,28.6,False,none,,,,,
+BO0624_81921,645532,282,239 e,Una detta.,1581,15.4,False,none,,,,,
+BO0624_81921,645533,283,239 f,Una detta.,1583,0.0,False,none,,,,,
+BO0624_81921,645534,284,240 g,Una detta.,1585,14.3,False,none,,,,,
+BO0624_81921,645535,285,239 h,Una detta.,1587,0.0,False,none,,,,,
+BO0624_81921,645536,286,240,Bella grande PENTOLA in bronzo scuro di forma sferica a vaso con due manici. Sec.XVll.,1588,100.0,False,none,,,VASI,,
+BO0624_81921,645537,287,241,BACILE in ottone su piede in ferro battuto a volute. XVll sec.,1594,100.0,False,none,,,,,
+BO0624_81921,645538,288,242,SAVONAROLA in noce scolpito di leggiadra forma a numerose stecche. Dossello sagomato con scudetto inciso nel centro. Cuscino in velluto rosso. Gia Coll. Costantini. Arte Toscana del XVI sec.,1598,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645539,289,243,TAVOLO a un cassetto con piano rettangolare in noce scolpito. I piedi su ciabatte a traversa a guisa di vasi da fiori. Raro e finissimo lavoro d’arte toscana del XVI sec.,1602,97.4,False,none,,,VASI,,Sec. XVI
+BO0624_81921,645540,290,244,Due VASETTI D'ALTARE in ottone con manichi a voluta. Italia XVIl sec.,1612,100.0,False,none,,,,,
+BO0624_81921,645541,291,245,Due VASI da farmacia a rocchetto in maiolica decorati in blu su fondo bianco con volute e cartella con iscrizione gotica. Faenza XV sec. Gia Coll. Galliani di Bologna.,1616,100.0,False,none,,Scuola Bolognese,VASI DA FARMACIA,,Sec. XV
+BO0624_81921,645542,292,246,"MOBILE A CONSOLLE a due sportelli. Arte savoiarda sotto l'infuenza della scuola di Lione : fine del XVI sec. Gia Coll. Cattaneo, Milano.",1623,70.4,False,none,,Scuola di Lione,,,Sec. XVI
+BO0624_81921,645543,293,247,"Due PACI in legno dipinto, rappresentanti uno : la Vergine e il Bambino, e l'altro: la Pieta. Cornici in legno scolpito e dorato. Scuola fiorentina del XVll sec. Prov. Antica, coll. Sangiorgi.",1633,100.0,False,none,,Scuola Fiorentina,CORNICI,,
+BO0624_81921,645544,294,248 a-b,"Due ANGIOLI PORTA CANDELABRO: inginocchiati uno a destra, l'altro a sinistra. Lo stile fa pensare alle terrecotte di Andrea Della Robbia. Sculture fiorentine in legno policromato a vivaci colori della fine del XV sec",1637,91.6,False,none,DELLA ROBBIA ANDREA,Scuola di Giovanni Della Robbia,OGGETTI IN LEGNO,,Sec. XV
+BO0624_81921,645545,295,249,"MADONNA e BAMBINO. Bassorilievo inedito di scuola fiorentina: di maestro molto vicino al Verrocchio, in stucco policromo, forse Francesco di Simone Ferrucci, in un magnifico tabernacolo dell'epoca in legno dipinto e dorato, avente, nella parte inferiore uno stemma e l'iscrizione Ave Maria gratia pl.  Gia coll. Salvadori, Firenze.",1647,76.2,False,none,,Scuola Fiorentina,,,
+BO0624_81921,645546,296,250,Grande COPERTA a parecchi teli di velluto rosso della fine del XVI sec.,1651,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,645547,297,251,"CASSETTINA in noce scolpito da tutti i lati, all'esterno, e nell' interno i cassetti ivi esistenti.  E uno dei migliori esempi di questi piccoli mobili ai quali lavoravano si sovente i Barili e gli Ammannati. Gia coll. A. Barsanti, Roma. Arte italiana del XVI sec.",1654,75.9,False,none,,,,,Sec. XVI
+BO0624_81921,645548,298,252,"Paio di ALARI in bronzo lavorato in forma di vasi di fiori sopra uno zoccolo a volute. Bellissimi e rari esemplari. Arte veronese del XVI sec. Gia coll. Bertoldi, Verona.",1664,100.0,False,none,PAOLO VERONESE,,VASI,,Sec. XVI
+BO0624_81921,645549,299,253,GRAZIOSSIMA SCULTURINA in terracotta antica; smalto policromo meno che in alcune parti dove la terra e stata lasciata allo stato naturale. Scultura attribuita a Giovanni Della Robbia. Gia coll. Barsanti.,1670,66.9,False,none,DELLA ROBBIA ANDREA,Scuola di Giovanni Della Robbia,,,
+BO0624_81921,645550,300,254,CASSONE NUZIALE in noce scolpito con finissime decorazioni di piccoli archetti gotici e pannelli riccamente intagliati. Tracce di doratura. Bellissimo esemplare dell'ultimo gotico nell' Italia. XV sec. Gia coll. Barsanti.,1676,95.6,False,none,,,PANNELLI,,Sec. XV
+BO0624_81921,645551,301,255 a,"Una POLTRONA in noce scolpito ricoperta di magnifico velluto verde a galloni dorati. Brescia o Bologna, XVll sec.",1687,78.0,False,none,,Scuola Bolognese,POLTRONE,,
+BO0624_81921,645552,302,255 a,Una detta.,1689,75.0,False,none,,,,,
+BO0624_81921,645553,303,255 b,Una detta.,1691,0.0,False,none,,,,,
+BO0624_81921,645554,304,255 c,Una detta.,1693,0.0,False,none,,,,,
+BO0624_81921,645555,305,255 d,Una detta.,1695,15.4,False,none,,,,,
+BO0624_81921,645556,306,255 e,Una detta.,1697,15.4,False,none,,,,,
+BO0624_81921,645557,307,256,"ANGIOLO PORTA CANDELABRO in terracotta smaltata. Importantissimo lavoro della bottega di Giovanni Della Robbia. Originariamente nella famiglia Rosselli Del Turco, Firenze.",1703,60.7,False,none,DELLA ROBBIA ANDREA,Scuola di Giovanni Della Robbia,,,
+BO0624_81921,645558,308,257 a,"Una SEGGIOLA pieghevole. Spalliera inclinata in noce. Ricoperta di velluto in seta giallo oro e frangie dell'epoca. Italia, XVll sec.",1711,96.6,False,none,,,,,
+BO0624_81921,645559,309,257 b,Una detta.,1713,78.3,False,none,,,,,
+BO0624_81921,645560,310,257 c,Una detta.,1717,15.4,False,none,,,,,
+BO0624_81921,645561,311,257 d,Una detta.,1719,26.7,False,none,,,,,
+BO0624_81921,645562,312,258 a-b,"L'ANNUNCIAZIONE. Due magnifici bassorilievi in terracotta smaltata e policromata. Uno rappresenta la Vergine inginocchiata e l'altro I'Angiolo dell'Annunciazione. Lavoro pregevolissimo della Bottega di Giovanni Della Robbia. Gia nella coll. G. Bellini, Firenze.",1721,100.0,False,none,DELLA ROBBIA ANDREA,Scuola di Giovanni Della Robbia,BASSORILIEVI,,
+BO0624_81921,645563,313,259 a,"Una SEGGIOLINA con ricchi intagli sulla spalliera in noce scolpito, ricoperta di velluto rosso e frangie dello stesso colore. Rarissimi esemplari della fine del XVI sec. Firenze.",1728,97.2,False,none,,,,,Sec. XVI
+BO0624_81921,645564,314,259 b,Una detta.,1730,78.3,False,none,,,,,
+BO0624_81921,645565,315,259 c,Una detta.,1732,0.0,False,none,,,,,
+BO0624_81921,645566,316,260,Grande TAVOLA DA REFETTORIO in noce scolpito. I piedi sono riuniti tra loro da ferri battuti a volute e ornati di ricchi intagli a fogliami. Il piano intagliato nel bordo a foglioline. Gia collezione Cigerza. Arte ligure della fine del XVI sec.,1736,98.2,False,none,,,,COLLEZIONE CIGERZA,Sec. XVI
+BO0624_81921,645567,317,261,"SUPERBO TELO detto telo di S. Giovanni, in velluto controtagliato e laminato d'oro. Arte veneziana del XVI-XVll sec.",1746,52.7,False,none,,,,,
+BO0624_81921,645568,318,262 a,Un CANAPE con dossello e sedile sagomato. Gia Coll. Salvadori. Arte Italiana del XVll sec.,1757,57.7,False,none,,,,,
+BO0624_81921,645569,319,262 b,Uno detto.,1759,28.6,False,none,,,,,
+BO0624_81921,645570,320,263,Bellissima POLTRONA fiorentina del XVI sec. in noce scolpito.,1767,51.8,False,none,,,POLTRONE,,Sec. XVI
+BO0624_81921,645571,321,264,Bellissima POLTRONA del XVI sec. di tipo gotico in noce scolpito e decorata con piccoli mascheroni e grotteschi ; ricoperta di velluto blu dell'epoca.,1771,96.1,False,none,,,POLTRONE,,Sec. XVI
+BO0624_81921,645572,322,265,"Piccolo CASSONE NUZIALE in noce scolpito, di dimensioni e forma rarissima. Gia coll. Bardini, Firenze.",1776,64.3,False,none,,,,,
+BO0624_81921,645573,323,266 a,Una SEGGIOLINA detta da balia in noce scolpito ricoperta di velluto rosso e frangie dell'epoca. Dosselli a balaustri e traverse traforate. Firenze. Fine del XVI sec.,1787,91.6,False,none,,,,,Sec. XVI
+BO0624_81921,645574,324,266 b,Una detta.,1789,24.2,False,none,,,,,
+BO0624_81921,645575,325,266 c,Una detta.,1791,75.0,False,none,,,,,
+BO0624_81921,645576,326,267,"MOBILE CREDENZA in noce scolpito a tre cassette e due sportelli. E veramente uno dei piu belli esemplari della citta dove visse il celebre architetto e scultore Palladio. Conservazione perfetta. Gia coll. Bardini, Firenze.",1794,53.8,False,none,,,,,
+BO0624_81921,645577,327,268,"CASSETTINA italiana, del XVI sec., in noce scolpito. Gia coll. Barsanti, Roma.",1810,63.7,False,none,,,,,Sec. XVI
+BO0624_81921,645578,328,269,"PLACCA in stucco policromo, rappresentante in bassorilievo la Vergine e il Bambino: quasi di faccia leggermente voltata verso destra. La Vergine velata - a mezzo corpo- tiene il Bambino per la mano sinistra. Gia Coll. Salvadori. Tav.N. 9.",1814,56.2,False,none,,,,,
+BO0624_81921,645579,329,270,"Grande COPERTA in pelouche color bouton d'or, ornato di frangie in seta. Sicilia XVIl sec.",1819,94.6,False,none,,Scuola Siciliana,,,
+BO0624_81921,645580,330,271,"Magnifico grande MANTO DI VELLUTO IN SETA di un raro colore bleu acquamarina, composto di circa 10 metri lineari. Probabilmente lavoro veneziano, XVll sec.; esemplare raro.",1823,100.0,False,none,,,,,
+BO0624_81921,645581,331,272 a-b-c,"POLTRONA E DUE SEGGIOLE in noce, ricoperte di velluto antico verde a riflessi argentei. Superbo ternario d'arte italiana del XVI sec. Gia Coll. Salvadori.",1827,73.6,False,none,,,POLTRONE,,Sec. XVI
+BO0624_81921,645582,332,273,"CASSONE NUZIALE in noce scolpito. Superbo lavoro della Val d'Aosta del XV sec. sotto una doppia influenza francese e svizzera. Molto raro. Gia coll. Bacchi, Milano.",1831,65.8,False,none,,,,,Sec. XV
+BO0624_81921,645583,333,274,COPERTA di velluto rosso composto di parecchi teli. XVIl sec.,1837,88.1,False,none,,,,,
+BO0624_81921,645584,334,275,"COPERTA composta di parecchi teli, di velluto violetto, del XVII sec.",1841,100.0,False,none,,,,,Sec. XVII
+BO0624_81921,645585,335,276,TAVOLO A FORZIERE detto tavolo da notaro in noce modanato e scolpito (decorazione a rosette). Importante lavoro fiorentino della fine del XV sec. Molto raro. Gia collez. Barsanti.,1847,76.8,False,none,,,,,Sec. XV
+BO0624_81921,645586,336,277,"GRUPPO DI FONTANA IN MARMO, rappresentante due putti in piedi l'uno vicino all'altro. Sicuramente opera di uno scolaro di Michelangiolo, probabilmente Nicolo Pericoli detto il Tribolo (1485-1550). Proviene dalla Villa Torrigiani a Quinto, vicino Firenze; in seguito nella collez. A. Barsanti a Roma.",1866,58.8,False,none,,,,,Sec. XV
+BO0624_81921,750766,337,278,VASO di forma sferica in antica maiolica faentina smaltata e con decorazioni a fogliame blu su fondo bianco. Con coperchio robbiano e frutta. Fine sec.XVI.,1872,100.0,False,none,,,VASI,,
+BO0624_81921,750768,338,279,"MOBILE A DUE CORPI ciascuno a due sportelli, in noce scolpito. Esemplare interessantissimo dell'arte francese trasportata a Taggia in Liguria. Gia coll. Pini, Bologna.",1879,76.6,False,none,,Scuola Bolognese,,,
+BO0624_81921,750769,339,280,Grande CAPPA composta di parecchie striscie di velluto rosso con nappe.,1885,100.0,False,none,,,,,
+BO0624_81921,750771,340,281,Piccola ASCIA DA PARATA in ferro con ageminature in oro. Arte indo-persiana del XVII sec.,1891,55.2,False,none,,,,,Sec. XVII
+BO0624_81921,750772,341,282,"STIPI A BAMBOCCI in noce e radica di noce con parecchi cassetti e grande pannello a ribalta. Arte del nord d' Italia, sec. XVl. Gia coll. Todaro, Firenze.",1895,50.2,False,none,,,,,
+BO0624_81921,750774,342,283,"TAVOLINO, come sopra descritto, Bologna XVIl sec.",1901,100.0,False,none,,Scuola Bolognese,ARREDAMENTI,,
+BO0624_81921,750775,343,284,"La MADONNA DELL'ANNUNCIAZIONE, di Benedetto da Maiano (1442-1497). L'opera completa in marmo e nella chiesa di Monte Oliveto a Napoli (cappella Mastrogiudice). Questa terracotta proviene dalla Cappella Spinelli a Borgo San Sepolcro ed e passata nella collezione Oscar Bondy a Vienna. Essa e pubblicata da L. Von Dussler nella sua opera su B. da Maiano con questa annotazione: modello originale in terra cotta per l'altare dell'Annunciazione nella chiesa di Monte Oliveto a Napoli. In seguito coll. A. Barsanti, Roma.",1906,91.0,False,none,,,,,Sec. XV
+BO0624_81921,750776,344,284 a,"COPERTA DI VELLUTO di colore cremisi, composta di quattro teli larghi m. 0,55 e alti m. 2. Arte genovese del XVI sec.",1916,86.5,False,none,,,,,Sec. XVI
+BO0624_81921,750777,345,285,"BACILE in rame battuto, con ondulazioni, riposa su tre zampe di leone. Bella patina bruna. Arte veneziana del XVll sec.",1920,100.0,False,none,,,,,
+BO0624_81921,750781,346,286,"Due MORTAI in bronzo, XVI sec.",1922,25.6,False,none,,,,,Sec. XVI
+BO0624_81921,750782,347,287,"Due VASETTI D'ALTARE in ottone. Italia, XVIl sec.",1928,100.0,False,none,,,,,
+BO0624_81921,750783,348,288,"Un VASETTO DA ALTARE in ottone, XVIl sec.",1932,100.0,False,none,,,,,
+BO0624_81921,750784,349,289,Sei BOTTIGLIE vetro dell'800.,1939,35.5,False,none,,,BOTTIGLIE,,
+BO0624_81921,750785,350,290 a,Un PAIO CANDELIERI in noce finemente scolpito e lumeggiato d'oro. Arte Toscana del XVll sec.,1943,100.0,False,none,,,,,
+BO0624_81921,750786,351,290 b,Un paio detti.,1945,17.4,False,none,,,,,
+BO0624_81921,750787,352,290 c,Un paio detti.,1947,81.2,False,none,,,,,
+BO0624_81921,750788,353,291,Un BACILE in ottone con supporto in ferro battuto a tripode. XVI sec.,1953,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,750789,354,292,"MOBILINO in noce scolpito, con cassetta e due sportelli. Ai lati due colonnine e al centro rosette intagliate. Arte toscana del XVI sec.",1957,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,750791,355,293,"Grande PENTOLA in bronzo, di forma sferica a vaso con due manici. Bell'esemplare, sec. XVll. Bologna.",1961,100.0,False,none,,Scuola Bolognese,VASI,,
+BO0624_81921,750792,356,294,Due ALABARDE del XVI sec.,1963,0.0,False,none,,,,,Sec. XVI
+BO0624_81921,750793,357,295,"Due LANCIE del XVI sec., I'asta ricoperta di velluto e bulloni",1967,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,750794,358,296,"Due PORTA CERI in ferro battuto. Base a tre piedi e fusto a tortiglione che sostiene un triangolo a punte per i ceri. Sono ornati da nappe in seta rossa. Rari esemplari, Italia XVI sec.",1970,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,750795,359,297 a-b,"Due BACILI in ottone con i loro sostegni in ferro battuto a volute. Italia, XVII sec.",1976,100.0,False,none,,,,,Sec. XVII
+BO0624_81921,750796,360,298,"Due PIATTI in ottone sbalzato, ornato di rosoni e iscrizioni gotiche. Due PiATTI in ottone shalzato, ornato di rosoni e iscrizioni gotiche. XV sec.",1980,100.0,False,none,,,PIATTI,,Sec. XV
+BO0624_81921,750799,361,299 a-b,"Due VASETTI d'altare in ottone. Italia, XVll sec.",1984,100.0,False,none,,,,,
+BO0624_81921,750800,362,300,"ANFoRINA detta Rebecca con apertura a beccuccio, manico a volute, ottone. Arte nord Italia, XVI sec.",1988,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,750803,363,301,"Paio di CANDELIERI in ottone ad anelli di sapore gotico. Italia, XVI sec.",1992,98.6,False,none,,,,,Sec. XVI
+BO0624_81921,750807,364,302,"Due PIATTI in antica maiolica di Montelupo l'uno decorato da un Liocorno che galoppa, l'altro da due cervi che s'abbeverano. Italia.",1996,99.6,False,none,,,PIATTI,,
+BO0624_81921,750808,365,303,"Un paio ALARI ferro battuto toscani, con piede ad archetto e finale in bronzo,XVI sec.",2000,100.0,False,none,,,,,
+BO0624_81921,750809,366,304,Grande coPERTA di parecchi teti in velluto giallastro. Fine del XVll sec.,2004,100.0,False,none,,,,,
+BO0624_81921,750810,367,305,"BASSORILIEVO CIRCOLARE in stucco policromato con la Vergine vista a mezzo corpo che tiene tra le braccia il Bambino. Firenze, XVI sec.",2007,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,750811,368,306,Due PIATTI ottone sbalzato con rosone al centro ed iscrizione gotica. XVI sec.,2011,100.0,False,none,,,PIATTI,,Sec. XVI
+BO0624_81921,750812,369,307,"ALBERELLO da farmacia con la marca di fabbrica e lo stemma della Famiglia, ai lati le lettere G. F. su un nastro e scritto Noce Lonce. Maiolica italiana a smalto blu grigio del XVI sec.",2015,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,750994,370,308,"Un MORTAIO in bronzo da farmacia con armi gentilizie, sul retro in rilievo la Vergine col Bambino. Bell'esemplare arte lucchese. Fine del '500.",2021,99.3,False,none,,,,,
+BO0624_81921,750995,371,309,"VASO in maiolica a smalto verde, munito di due anse a forma di busti femminili. Montelupo, XVll sec.",2025,100.0,False,none,,,VASI,,
+BO0624_81921,750996,372,310,"Grande VASO (orcio) in maiolica smaltata e policromata con decorazione di fogliami su fondo bianco. Montelupo, XVll sec.",2031,100.0,False,none,,,VASI,,
+BO0624_81921,750997,373,311,"CARIATIDE di mobile in legno scolpito, dipinto e dorato: rappresenta mezzo corpo di donna, nella parte inferiore testa di cherubino. Arte veneziana del XVI sec.",2037,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,750998,374,312 a,"BANCO O STALLO a sedili pieghevoli in noce scolpito. Arte toscana (Lunigiana) della fine del XVI sec. Gia coll. Barsanti, Roma.",2038,38.8,False,none,,,,,Sec. XVI
+BO0624_81921,750999,375,312 b,PANNELLo rettangolare in velluto controtagliato del principio del XVI sec. con decorazioni a festoni bleu su trama giallo-oro.,2046,83.5,False,none,,,,,Sec. XVI
+BO0624_81921,751000,376,313,Due GRUPPI DI NAPPE in seta con argento. Lavoro spagnolo del XVII sec. (Ogni gruppo comporta 5 nappe con cordoni).,2052,100.0,False,none,,,,,Sec. XVII
+BO0624_81921,751003,377,314,Otto NAPPE IN SETA a colori di cui alcune appaiate. Epoca XVll e XVIll sec.,2056,100.0,False,none,,,,,
+BO0624_81921,751004,378,315,Dieci NAPPE IN SETA di vari colori e di varie dimensioni. Sec. XVIll.,2060,100.0,False,none,,,,,
+BO0624_81921,751006,379,316,Un LIBRETTO A MANO in pergamena. XVI sec.,2064,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,751007,380,317,"Due VASETTI d'altare in ottone. Italia, XVIl sec.",2068,100.0,False,none,,,,,
+BO0624_81921,751010,381,318,"Un VASETTO D'ALTARE in ottone. Italia, XVIll sec.",2069,100.0,False,none,,,,,
+BO0624_81921,751011,382,318 a,"Paio di ALARI bassi in ferro battuto con grosse palle in bronzo. Graziosi esemplari, arte veneta, fine XVI sec.",2073,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,751012,383,319,Grande CREDENZA in noce scolpita a patina chiara. Magnifico esemplare dell'arte toscana della fine del XVI sec. (restauri nell'interno).,2077,50.7,False,none,,,,,Sec. XVI
+BO0624_81921,751013,384,320,Una POLTRONA pieghevole in noce ricoperta di velluto giallo arancio. XVII sec.,2079,15.9,False,none,,,POLTRONE,,Sec. XVII
+BO0624_81921,751014,385,321,"Un grande BACILE in ottone, XVIll sec.",2091,100.0,False,none,,,,,
+BO0624_81921,751018,386,322 a,"Bellissimo PIATTO in ottone sbalzato: al centro, in rilievo, figura di San Giorgio che uccide il drago; intorno iscrizioni gotiche. Gia collez. Pedulli, Firenze. Nord Italia, XV sec.",2095,100.0,False,none,,,,,Sec. XV
+BO0624_81921,751019,387,322 b,PIATTO in ottone sbalzato e decorato con rosone gotico. Italia settentrionale del XIV sec.,2099,99.4,False,none,,,,,Sec. XIV
+BO0624_81921,751020,388,323,"BROCCA a decorazioni di volute e iscrizioni Mel rosato. Faenza, XVI sec.",2100,100.0,False,none,,Scuola Faentina,,,Sec. XVI
+BO0624_81921,751021,389,324,BROCCA in antica maiolica italiana del XVI sec. con beccuccio e manico piatto. Decorazione di volute e iscrizione De Epittamo. Dietro data: 1515.,2104,100.0,False,none,,,,,Sec. XVI
+BO0624_81921,751029,390,325,ALBERELLO da farmacia in antica maiolica italiana del XVI sec.,2108,90.4,False,none,,,,,Sec. XVI
+BO0624_81921,751030,391,326,ALBERELLo da farmacia in antica maiolica italiana del XVI sec. Dietro la data 1524.,2112,58.5,False,none,,,,,Sec. XVI
+BO0624_81921,751031,392,327,Piccolo TAvoLo da centro detto a banchina . Arte toscana del XVll sec.,2116,100.0,False,none,,,,,
+BO0624_81921,751032,393,328,"BOTTIGLIA in vetro soffiato a collo lungo. La pancia ornata di fili bianchi. Italia, XVIl sec.",2128,99.4,False,none,,,,,
+BO0624_81921,751033,394,329,BOCCIA DI VETRO a sifone con tappo a nappe in seta verde. Sec. XIX.,2132,100.0,False,none,,,,,Sec. XIX
+BO0624_81921,751034,395,330,Una BOCCIA IN VETRO verde esagonale del '700.,2138,100.0,False,none,,,,,
+BO0624_81921,751035,396,331,SCRIVANIA in noce a banchino con ribalta; nell' interno cassette variamente disposte. Lavoro toscano della fine del '700.,2141,84.1,False,none,,,,,
+BO0624_81921,751036,397,332,"Paio di ALARI in ferro battuto, copia da originale pregevolissimo posseduto anteriormente dal proprietario.",2151,100.0,False,none,,,,,
+BO0624_81921,751037,398,333,QUADRO moderno su tela: natura morta. Cornice noce ed oro.,2157,100.0,False,none,,,,,
+BO0624_81921,751038,399,334,"TAVOLO IN NOCE con quattro gambe tornite a balaustra, tamburo intagliato a foggia di nastro avvolto. Epoca XVII sec.",2161,73.4,False,none,,,,,Sec. XVII
+BO0624_81921,751039,400,335,Due MORTAI in bronzo. Uno patina scura ed uno chiara con piccole decorazioni. XVI sec.,2169,98.8,False,none,,,,,Sec. XVI
+BO0624_81921,751045,401,336,"POLTRONCINA in noce scolpito. Braccioli diritti, traverse con archettini e finali a mensola. Ricoperta con velluto roseo a frangie rosse. XVIII sec.",2173,100.0,False,none,,,,,Sec. XVIII
+BO0624_81921,751046,402,337,Piccolo PANNELLO velluto celeste del XVIll sec. con bordo argentato.,2178,100.0,False,none,,,,,
+BO0624_81921,751047,403,338,"Grande COPERTA composta di parecchi teli di damasco bleu chiaro con disegni di grandi volute a fogliame. Italia, XVll sec.",2184,94.8,False,none,,,,,
+BO0624_81921,751049,404,339,"Grande COPERTA di parecchi teli di damasco verde con disegni a grandi volute a fogliame. Italia, XVIl sec.",2188,93.6,False,none,,,,,
+BO0624_81921,751050,405,340,"Un TAPPET0 m. 3,70 × 3. (Persia moderno).",2192,100.0,False,none,,,,,
+BO0624_81921,751051,406,341,"Un TAPPETO m. 3,65x 2,80.(Persia moderno).",2196,100.0,False,none,,,,,
+BO0624_81921,751052,407,342,"Un TAPPET0 m. 3,65 x 2,70. (Persia moderno).",2200,100.0,False,none,,,,,
+BO0624_81921,751053,408,343,"Un TAPPET0 m. 5 x 1,10. (Persia moderno).",2204,100.0,False,none,,,,,
+BO0624_81921,751054,409,344,"Una PEDANA m. 2 x 1,25 (Persia, XVIll sec.).",2208,100.0,False,none,,,,,
+BO0624_81921,751055,410,345,"Un TAPPETo m. 2,35 x 1,50. (Persia XVIlI sec.).",2212,100.0,False,none,,,,,
+BO0624_81921,751078,411,346,Un TAPPETo m. 3 x 2. (Persia moderno).,2215,100.0,False,none,,,,,
+BO0624_81921,751079,412,347,"Una PEDANA m. 2 x 1,10. (Persia XVIlI sec.).",2219,100.0,False,none,,,,,
+BO0624_81921,751080,413,348,"Un TAPPET0 m. 3,30 x 1,60. (Persia XVIII sec.).",2223,100.0,False,none,,,,,
+BO0624_81921,751081,414,349,"Un TAPPETO m. 3 x*1,40. (Persia XVIII sec.).",2227,100.0,False,none,,,,,
+BO0624_81921,751101,415,350,"Un TAPPET0 m. 4,80 × 4,20. (Persia XVIII sec.).",2231,100.0,False,none,,,,,

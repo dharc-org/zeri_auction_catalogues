@@ -1,352 +1,387 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_50074,695928,1,1,"Portrait de Georges Prince de Galles, plus tard roi George IV d'Angleterre.",43,98.6,False,positional,SIR WILLIAM BEECHEY,,,,
-BO0624_50074,695929,2,2,Portrait d'un jeune Seigneur.,55,96.6,False,positional,JACOPO DA PONTE DIT LE BASSANO,,,,
-BO0624_50074,695930,3,4,Amours.,64,92.3,False,none,,,,,
-BO0624_50074,695931,4,5,Fete de village.,78,93.8,False,positional,PIETER BRUEGHEL,,,,
-BO0624_50074,695932,5,6,La Vierge en extase.,86,95.0,False,positional,ALONSO CANO,,,,
-BO0624_50074,695933,6,3,Combat de cavalerie.,98,95.0,False,positional,GERRIT CLAESZ BLEKER,,,,
-BO0624_50074,695934,7,8,Les attributs du fumeur.,121,95.8,False,positional,PIETER CLAESZ,,,,
-BO0624_50074,695935,8,9,Portrait d'une dame en robe de veuve.,133,97.3,False,positional,PHILIPPE DE CHAMPAIGNE,,,,
-BO0624_50074,695936,9,I0,Le jugement dernier.,143,92.7,False,positional,JEAN COUSIN,,,,
-BO0624_50074,695937,10,12,L'ange Gabriel.,156,90.3,False,positional,ANTOINE COYPEL,,,,
-BO0624_50074,695938,11,13,Boeuf et vache sur le bord d'une riviere.,172,96.4,False,positional,ALBERT CUYP,,,,
-BO0624_50074,695939,12,14,Vieux rabbin.,180,88.9,False,positional,BALTHASAR DENNER,,,,
-BO0624_50074,695940,13,15,L'annonciation.,191,90.3,False,positional,,ECOLE PRIMITIVE D'AVIGNON,,,
-BO0624_50074,695941,14,16,"Vue d'une large riviere animee de voiliers, au declin",203,97.2,False,positional,,ECOLE HOLLANDAISE,,,
-BO0624_50074,695942,15,17,Timocle devant Alexandre:,211,94.1,False,positional,,ECOLE DE VENISE,,,
-BO0624_50074,695943,16,18,L'amoureux timide.,221,91.9,False,positional,,ECOLE FRANCAISE,,,
-BO0624_50074,695944,17,19,Danae.,228,76.9,False,none,,,,,
-BO0624_50074,695945,18,20,"Tete d'homme a longs cheveux et a grande barbe,",234,96.8,False,none,,,,,
-BO0624_50074,695946,19,21,L'exaltation de Saint Antoine.,243,95.1,False,positional,FRANS FRANCKEN II,,,,
-BO0624_50074,695947,20,22,Les pelerins d'Emmaus.,253,93.3,False,positional,ADRIAEN GAEL,,,,
-BO0624_50074,695948,21,23,Portrait de Lady Eardly.,263,93.9,False,positional,THOMAS GAINSBOROUGH,,,,
-BO0624_50074,695949,22,24,Tete d'homme.,278,88.9,False,positional,FRANCISCO GOYA YLUCIENTES,,,,
-BO0624_50074,695950,23,25,Amusements d'hiver en Norvege: traineaux atteles de chevaux et patineurs sur une riviere encaissee par de hautes montagnes.,288,98.8,False,positional,ALEXANDER VAN HAECKEN,,,,
-BO0624_50074,695951,24,26,Oiseaux de basse-cour dans un parc.,298,95.8,False,positional,MELCHIOR D'HONDECOETER,,,,
-BO0624_50074,695952,25,27,"Portrait de Mlle J. C. Gaussin, cantatrice de la Comé-",306,97.1,False,positional,NICOLAS LANCRET,,,,
-BO0624_50074,695953,26,28,Portrait d'un seigneur Jameson.,322,95.2,False,positional,SIR THOMAS LAWRENCE,,,,
-BO0624_50074,695954,27,29,"Portrait du Duc de Kent, pere de la reine Victoria l est nu-tete et regarde le spectateur de ses yeux bleus.",339,69.9,False,positional,SIR THOMAS LAWRENCE,,,,
-BO0624_50074,695955,28,30,Glorification de Venus.,349,93.6,False,positional,FRANCOIS LEMOINE,,,,
-BO0624_50074,695956,29,31,Bethsabee au bain.,360,91.9,False,positional,JEAN BAPTISTE LE PRINCE,,,,
-BO0624_50074,695957,30,32,"Marchande de legumes, chasseurs, enfants et autres figures pres d'une fontaine dans un paysage en Italie.",370,98.6,False,positional,JOHANNES LINGELBACH,,,,
-BO0624_50074,695958,31,33,Port de la Mediterranée.,374,93.9,False,none,,,,,
-BO0624_50074,695959,32,34,Scene de la comedie italienne.,384,95.1,False,positional,PIETRO LONGHI,,,,
-BO0624_50074,695960,33,35,Vue de Port (dit le port de La Rochelle.),393,96.2,False,positional,CLAUDE GELEE DIT LE LORRAIN,,,,
-BO0624_50074,695961,34,36,Le Christ en croix.,403,92.3,False,none,,,,,
-BO0624_50074,695962,35,37,Portrait de Madame Giovanna Grimaldi et de sa fillette Maria. - et des renards.,413,87.0,False,none,,,,,
-BO0624_50074,695963,36,38,Portrait du Pape Benoit XIV.,429,94.7,False,none,,,,,
-BO0624_50074,695964,37,39,Portrait d'homme.,439,91.4,False,none,,,,,
-BO0624_50074,695965,38,40,"La fable du singe prechant, des oiseaux de basse-cour",453,97.2,False,none,,,,,
-BO0624_50074,695966,39,43,La Vierge et lEnfant.,479,93.0,False,none,,,,,
-BO0624_50074,695967,40,44,Géneral et son état-major au siege d'une ville flamande.,489,97.3,False,positional,ADAM FRANS VAN DER MEULEN,Scuola Fiamminga,,,
-BO0624_50074,695968,41,45,Tete de femme portant une coiffe et une fraise tuyautee en tulle blanche.,501,98.0,False,positional,MICHIEL JANSZ. MIEREVELD,,,,
-BO0624_50074,695969,42,46,Portrait d'une princesse.,509,94.1,False,positional,PIERRE MIGNARD,,,,
-BO0624_50074,695970,43,47,Portrait d'une jeune dame. roseaux.,515,82.0,False,none,,,,,
-BO0624_50074,695971,44,48,L'Homme des Douleurs.,526,93.0,False,positional,BARTELOMEO MONTAGNA,,,,
-BO0624_50074,695972,45,9,Paysage arcadique avec Syrinx poursuivie dans les,536,98.0,False,positional,FREDERIK DE MOUCHERON,,,,
-BO0624_50074,695973,46,5,o Vue a Tivoli pres de Rome; femmes faisant la lessive au premier plan au pied de la cascade.,540,99.5,False,none,,,,,
-BO0624_50074,695974,47,51,Les endiables.,548,89.7,False,positional,BARTOLOME ESTEBAN MURILLO,,,,
-BO0624_50074,695975,48,52,Bac traversant une riviere pres d'un moulin au clair de lune.,558,97.6,False,positional,AERT VAN DER NEER,,,,
-BO0624_50074,695976,49,53,Ruines antiques.Une paire de dessus de portes.,565,96.8,False,positional,GIOV.P.PANINI,,OGGETTI VARI,,
-BO0624_50074,695977,50,54,Fillette au chat.,575,91.4,False,positional,JEAN-BAPTISTE PERRONNEAU,,,,
-BO0624_50074,695978,51,55,Les pelerins d'Emmaus.,587,93.3,False,positional,NICOLAS POUSSIN,,,,
-BO0624_50074,695979,52,56,Jeune seigneur en bleu.,595,93.6,False,positional,ALLAN RAMSAY,,,,
-BO0624_50074,695980,53,I,"l est vu a mi-corps presque de profl a gauche. Habit bleu a boutons dores, cravate et manchettes de dentelles, courte perruque poudree. Il tient son tricorne sous le bras gauche.",597,99.7,False,none,,,OGGETTI VARI,,
-BO0624_50074,695981,54,59,## REMBRANDT,604,100.0,False,title_direct,REMBRANDT,Scuola di Rembrandt,,,
-BO0624_50074,695982,55,58,La Sainte Famille.,626,91.9,False,positional,GUIDO RENI,,,,
-BO0624_50074,695983,56,6,"o Le debarquement de Marie de Medicis a Marseille. Toile. —Hauteur 57.5, largeur 41.5 cent.",646,99.4,False,positional,PIERRE PAUL RUBENS,,,,
-BO0624_50074,695984,57,61,"Saint Isidore, éveque.",653,93.0,False,positional,LUCA SIGNORELLI,,,,
-BO0624_50074,695985,58,62,Oiseaux divers.,661,90.3,False,none,,,,,
-BO0624_50074,695986,59,63,Interieur de palais:vaste cour entoure de colonna-,671,97.0,False,positional,HENDRICK VAN STEENWIJCK II,,ARREDAMENTI,,
-BO0624_50074,695987,60,64,"Jeune berger gardant une vache, des chevres et des",682,97.0,False,positional,JACOB VAN STRIJ,,,,
-BO0624_50074,695988,61,66,"Jeune homme jouant dela cornemuse, traversant un",709,96.9,False,positional,DAVID TENIERS,,,,
-BO0624_50074,695989,62,67,Tete de jeune femme couronnee de roses.,718,96.2,False,positional,J.H. W. TISCHBEIN,,,,
-BO0624_50074,695990,63,70,Le sinistre.,733,88.0,False,positional,LE VALENTIN,,,,
-BO0624_50074,695991,64,69,L'enlevement d'Europe.,763,93.3,False,positional,NICOLAS VERKOLJE,,,,
-BO0624_50074,695992,65,73,Port de mer.,770,88.0,False,positional,CLAUDE JOSEPH VERNET,,,,
-BO0624_50074,695993,66,74,"Portrait d'une dame, nommée Lucia Thoma.",780,96.2,False,positional,JONAS WOLF,,,,
-BO0624_50074,695994,67,75,Avant-garde de cavalerie.,794,94.1,False,positional,PHILIPS WOUWERMANS,,,,
-BO0624_50074,695995,68,76,Chasseurs a pied et deux cavaliers passant dans un paysage montagneux.,802,97.9,False,positional,JAN WIJNANTS,,,,
-BO0624_50074,695996,69,77,Louis XIV dirigeant la bataille de Charleroi.,810,96.7,False,positional,JAN WIJCK,,,,
-BO0624_50074,695997,70,78,Portrait du poete F. Schiller.,825,94.9,False,positional,J.MELCHIOR J. WYRSCH,,,,
-BO0624_50074,695998,71,79,L'exaltation de Saint-Antoine.,837,95.1,False,positional,FRANCISCO DE ZURBARAN,,,,
-BO0624_50074,695999,72,8,o La Vierge en priere.,847,97.7,False,positional,FRANCISCO DE ZURBARAN,,,,
-BO0624_50074,696000,73,81,La révolution.,857,89.7,False,positional,NICOLAS TOUSSAINT CHARLET,,,,
-BO0624_50074,696001,74,82,Le diner a bord par une mauvaise mer.,866,96.0,False,positional,AUGUSTE BIARD,,,,
-BO0624_50074,696002,75,83,"La consultation. nterieur cossu du XVlIme siecle, ou une jeune femme vient consulter un",880,90.3,False,positional,VAN BREE,,,,
-BO0624_50074,696003,76,84,"Deux chevaux de charretier,combattant.",890,96.1,False,positional,J.L.A.THEOD.GERICAULT,,,,
-BO0624_50074,696004,77,85,"Portrait de la Comtesse de Montijo, mere de limperatrice Eugenie.",898,97.7,False,positional,F.X. WINTERHALTER,,,,
-BO0624_50074,696005,78,86,H. AVERCAMP (genre de).Scene d'hiver avec patineurs sur une riviere,903,97.7,False,none,,,,,
-BO0624_50074,696006,79,87,"N. BERCHEM (maniere de). Paysage en Italie anime de betail et de cavaliers. Toile.—Hauteur 76, largeur 95 cent.",908,98.6,False,none,BERCHEM NICOLAAS,,,,
-BO0624_50074,696007,80,88,G. TER BORCH (d'apres).-L'envoi du message: trompette attendant,909,97.5,False,none,TERBORCH GERARD,,,,
-BO0624_50074,696008,81,89,- H.BOULANGER (XIXe siecle).-Vue du grand canal a Gand et de la cathedrale.Animation de bateaux et quantite de figures.,915,100.0,False,none,CANALE ANTONIO,,,,
-BO0624_50074,696009,82,90,F. CASANOVA.—Combat de cavalerie.,919,95.2,False,none,,,,,
-BO0624_50074,696010,83,91,"J. B. S. CHARDIN (attribue a). - Portrait d'un artiste, la tete couverte d'une coiffe jaune.",923,98.2,False,none,CHARDIN J.B.S.,,,,
-BO0624_50074,696011,84,92,"K. DUJARDIN.- Troupeau de betail et cheval blanc charge, passant",927,97.6,False,none,DU JARDIN KAREL,,,,
-BO0624_50074,696012,85,93,A.VAN DIjk (d'apres).-Une paire de portaits en buste representant Sebastien Leers et sa seconde epouse.,932,98.5,False,none,,,,,
-BO0624_50074,696013,86,94,ECOLE FLAMANDE (XVIle siecle). -Amusements d’hiver sur la glace,938,97.5,False,none,,Scuola Fiamminga,,,
-BO0624_50074,696014,87,95,ECOLE FRANCAISE. - Tete de jeune fille portant un voile. Peinture a 1'huile entremelee de pastel.-Toile. -Hauteur 43.5 largeur 33.5 cent.,943,98.9,False,title_direct,,ECOLE FRANCAISE,,,
-BO0624_50074,696015,88,96,"ECOLE ESPAGNOLE. Femme assise pres de latre, filant son lin. Toile.Hauteur 48.5,largeur 31.5 cent.",944,98.4,False,none,,,,,
-BO0624_50074,696016,89,97,"- ECOLE HOLLANDAISE XVIle siecle).-Portrait en buste d'un seigneur a petite barbe grise et coiffe d'un haut chapeau noir. En haut a gauche ses armoiries, a droite: aetat 55 Anno 1603.",946,100.0,False,title_direct,,ECOLE HOLLANDAISE,,,Sec. XVII
-BO0624_50074,696017,90,98,"TH. GAINSBOROUGH (attribue a). —Paysage legerement boise ou passent un chasseur, un troupeau de brebis et un grand chariot.",950,98.7,False,title_direct,THOMAS GAINSBOROUGH,,,,
-BO0624_50074,696018,91,99,K. GIRODET. -Le deluge.,956,92.7,False,none,,,,,
-BO0624_50074,696019,92,10,o J. VAN GOYEN (genre de). - Barque traversant une riviere pres d'un vieux manoir.,957,98.7,False,none,GOYEN JAN VAN,,,,
-BO0624_50074,696020,93,101,F. GUARDI (attribue a). -Pecheurs d'anguilles au bord d'une riviere dans un pays montagneux.,961,97.7,False,none,GUARDI FRANCESCO,,,,
-BO0624_50074,696021,94,102,J. VAN DER HAGEN (Maniere de).-Vue de la ville d'Anvers et de l'Escaut.,965,97.1,False,none,,,,,
-BO0624_50074,696022,95,103,G. HONTHORST.—Jeune homme jouant du tambourin.,969,95.6,False,none,HONTHORST GERARD,,,,
-BO0624_50074,696023,96,104,"A. J. KLOMP.-Jeune berger endormi pres d'un troupeau de vaches. Toile.—Hauteur 35,largeur 55 cent.",973,97.9,False,none,,,,,
-BO0624_50074,696024,97,105,"B. E. MURILLO (ecole de).Saint Ignace de Loyola. Toile.— Hauteur 88, largeur 72.5 cent.",974,97.5,False,none,MURILLO BARTOLOME ESTEBAN,Scuola di Murillo,,,
-BO0624_50074,696025,98,106,"POULET (attribue a).- Scene de menage:grand-parents,jeune mere",975,96.7,False,none,,,,,
-BO0624_50074,696026,99,107,N. POUSSIN (attribue a).-Sacrifice a Pan.,980,94.7,False,none,POUSSIN NICOLAS,,,,
-BO0624_50074,696027,100,108,"G.POUSSIN.- Paysage avec lac entoure de verdure, homme et deux",984,96.7,False,none,POUSSIN NICOLAS,,,,
-BO0624_50074,696028,101,109,"et une femme a cheval, dans un endroit rocheux. Deux pecheurs au premier plan.",993,97.4,False,none,,,,,
-BO0624_50074,696029,102,1,Io SALVATOR ROSA.-Coin d’un champ de bataille.,994,98.9,False,none,ROSA SALVATOR,,,,
-BO0624_50074,696030,103,111,"F. X. WINTERHALTER.- Portrait d'une dame en costume rouge decollete, ornee de dentelles et de parures en or. Cadre sculpte.",998,98.3,False,title_direct,F.X. WINTERHALTER,,,,
-BO0624_50074,696031,104,112,Vaisseaux hollandais a l'ancre.,1011,93.8,False,positional,AERT VAN ANTUM,,,,
-BO0624_50074,696032,105,113,Une paire de portraits de jeunes filles.,1021,95.1,False,positional,JAN DE BAEN,,,,
-BO0624_50074,696033,106,114,Dogue et deux chiens de chasse sur un tertre.,1031,95.7,False,positional,JOHANNES BEELDEMAKER,,,,
-BO0624_50074,696034,107,115,Fregate hollandaise.,1038,90.5,False,positional,JACOB BELLEVOIS,,,,
-BO0624_50074,696035,108,116,Le bocal renverse.,1052,89.5,False,positional,PAULUS VAN DEN BOSCH,,,,
-BO0624_50074,696036,109,117,Sur le Merwede devant Dordrecht.,1070,93.9,False,positional,PIETER VAN DER CROOS,,,,
-BO0624_50074,696037,110,118,Soldats au repos.,1079,88.9,False,positional,BENJAMIN CUYP,,,,
-BO0624_50074,696038,111,I9,Vaisseau naufrage etautres navires en danger pres,1095,97.0,False,positional,ALLARD VAN EVERDINGEN,,,,
-BO0624_50074,696039,112,I20,"Les portes dites,,Oude Hoofdpoort”et,Wittepoort""",1105,95.8,False,positional,GERRIT GROENEWEGEN,,OGGETTI VARI,,
-BO0624_50074,696040,113,I21,"Portrait d'un seigneur van Zuylen van Nyevelt. En buste,habit noir,perruque poudree.",1116,97.6,False,none,,,,,
-BO0624_50074,696041,114,122,Portrait d'une dame.,1120,90.5,False,none,,,,,
-BO0624_50074,696042,115,123,Papillons et reptiles.,1131,91.3,False,positional,OTTO MARSEUS VAN SCHRIECK,,,,
-BO0624_50074,696043,116,124,L'estaminet du village.,1145,91.7,False,positional,THEOBALD MICHAU,,,,
-BO0624_50074,696044,117,125,Fumeur Femme tenant un verre de vin. - Deux,1157,95.2,False,none,,,,,
-BO0624_50074,696045,118,126,La parabole des Vierges sages et desVierges folles.,1167,96.2,False,positional,ANTONI MONTFOORT VAN BLOKLAND,,,,
-BO0624_50074,696046,119,I27,"Portrait d'un gentilhomme coiffe d'une toque et vetu de noir, represente a mi-corps pres d'une table ou repose un papier.",1180,98.3,False,positional,ANTONIO MORO,,,,
-BO0624_50074,696047,120,128,Paysage sous la neige.,1188,91.3,False,positional,AERT VAN DER NEER,,,,
-BO0624_50074,696048,121,I29,Etude de trois tetes de vaches,1208,93.8,False,positional,PAULUS POTTER,,,,
-BO0624_50074,696049,122,13,o Deux vues du chateau de Heemstede pres Harlem.,1216,97.9,False,positional,J..RACH,,,,
-BO0624_50074,696050,123,I3,l Route passant au pied d'une colline rocheuse ou,1225,98.0,False,positional,JAN GZ. SONJE,,,,
-BO0624_50074,696051,124,132,2 Vue de Spaarndam.,1234,90.0,False,positional,ABRAHAMDEVERWER,,,,
-BO0624_50074,696052,125,133,Mer mouvementee.,1244,88.2,False,positional,JUSTUS DE VERWER,,,,
-BO0624_50074,696053,126,134,Les moissonneurs.,1256,88.9,False,positional,SEBASTIAAN VRANCX,,,,
-BO0624_50074,696054,127,136,J.BELLEVOIS.Grand navire arme et trois barques a voiles sur une mer legerement mouvementee.,1286,97.8,False,positional,JAN CORNELIS VAN 'T WOUDT,,,,
-BO0624_50074,696055,128,137,A. BROUWER (maniere de). .—Interieur villageois ou trois hommes et une femme sont reunis autour d'une table.,1290,98.1,False,none,BROUWER ADRIAEN,,ARREDAMENTI,,
-BO0624_50074,696056,129,138,"AERT VAN DER NEER (maniere de).- Clair de lune sur une riviere. Toile.-Hauteur 24,largeur 33 cent.",1294,97.8,False,title_direct,AERT VAN DER NEER,,,,
-BO0624_50074,696057,130,139,D. Y. SOON. - Le marchand d'huitres.,1295,93.8,False,none,,,,,
-BO0624_50074,696058,131,140,JAN STEEN (maniere de). -Le maitre d'école endormi.,1299,95.8,False,none,STEEN JAN,,,,
-BO0624_50074,696059,132,I41,## TABLEAUX,1305,100.0,False,title_direct,,,TABLEAUX,,
-BO0624_50074,696060,133,142,La Vierge et lEnfant.,1315,90.9,False,positional,MARIOTTO ALBERTINELLI,,,,
-BO0624_50074,696061,134,143,Temps gris.,1322,83.3,False,none,,,,,
-BO0624_50074,696062,135,144,Interieur dun palais avec dame et seigneur en,1334,95.7,False,positional,BARTHOLOMEUS VAN BASSEN,,ARREDAMENTI,,
-BO0624_50074,696063,136,145,Chiens de chasse.,1345,88.9,False,positional,ADRIAEN CZ.BEELDEMAKER,,,,
-BO0624_50074,696064,137,146,Troupeau dans un paysage de l'Italie.,1357,94.7,False,positional,ABRAHAM BEGEIJN,,,,
-BO0624_50074,696065,138,148,Betail au bord de l'eau.,1384,92.0,False,positional,DIRCK VAN DEN BERGEN,,,,
-BO0624_50074,696066,139,149,Dans 1'office.,1398,86.7,False,positional,JOACHIM BEUCKELAER,,,,
-BO0624_50074,696067,140,150,Raisins.,1403,77.8,False,none,,,,,
-BO0624_50074,696068,141,151,"L'incendie de lHotel de ville a Amsterdam en 1652. Dans l'obscurite de la nuit, les fammes furieuses illuminent de leur eclat",1417,98.4,False,positional,CORNELIS DE BIE,,,,Sec. XVII
-BO0624_50074,696069,142,152,Son propre portrait. l s'est represente a micorps assis a une table ou repose un livre et un,1433,88.3,False,positional,CORNELIS BISSCHOP,,,,
-BO0624_50074,696070,143,153,Paysan et paysanne.-Deux pendants.,1444,94.1,False,positional,ABRAHAM BLOEMAERT,,,,
-BO0624_50074,696071,144,154,"Une partie de cartes. nternationale Kumstausstellung,Dusseldorf,1904. Collection Werner Dahl, Dusseldorf,1905. Voir la reproduction.",1468,91.5,False,positional,GERARD TER BORCH,,,,Sec. XX
-BO0624_50074,696072,145,155,Portrait de dame. L'incendie.,1470,68.1,False,none,,,,,
-BO0624_50074,696073,146,156,La peleuse de pommes.,1481,90.9,False,positional,GERARD TER BORCH,,,,
-BO0624_50074,696074,147,157,La Vierge et Saint Jean.,1491,92.0,False,positional,AMBROSIUS BOSSCHAERT,,,,
-BO0624_50074,696075,148,159,Pecheur nettoyant sa capture.,1511,93.3,False,positional,QUIRIJN BREKELENKAM,,,,
-BO0624_50074,696076,149,163,Calme plat.,1520,83.3,False,none,,,PIATTI,,
-BO0624_50074,696077,150,16,o Fumeur a l'auberge.,1528,95.2,False,positional,ADRIAAN BROUWER,,,,
-BO0624_50074,696078,151,161,"Grand bouquet de fleurs pose dans un verre dit ,roemer"".",1538,96.4,False,positional,ABRAHAM BRUEGHEL,,,,
-BO0624_50074,696079,152,162,Au déclin du jour.,1546,89.5,False,positional,RAPHAEL DIRKSZ. CAMPHUYSEN,,,,
-BO0624_50074,696080,153,164,Foire de village.,1563,88.9,False,positional,FRANCOIS CARRE,,,,
-BO0624_50074,696081,154,165,Fleurs et fruits.-Deux pendants.,1579,93.8,False,positional,PETER CASTEELS,,,,
-BO0624_50074,696082,155,166,Dejeuner sur la table.,1591,91.3,False,positional,PIETER CLAESZ,,,,
-BO0624_50074,696083,156,167,Dejeuner.,1596,80.0,False,none,,,,,
-BO0624_50074,696084,157,168,Vue de la ville de Cleves.,1606,92.6,False,positional,JAN TEN COMPE,,,,
-BO0624_50074,696085,158,169,Portrait d'une jeune fille representee dans un ovale avec son chien et tenant une guirlande de fleurs.,1624,98.1,False,positional,B. A.CONSTANTIN,,,,
-BO0624_50074,696086,159,17,o Raisins dans une niche.,1639,96.0,False,positional,LAURENS CRAEN,,,,
-BO0624_50074,696087,160,171,Les ruines du chateau de Brederode aux environs,1657,95.9,False,positional,JACOB VAN DER CROOS,,,,
-BO0624_50074,696088,161,172,Vue des villes de Flessingue et de Middelbourg.-,1669,95.8,False,positional,PIETER VAN DER CROOS,,,,
-BO0624_50074,696089,162,173,Betail au declin du jour.,1679,92.3,False,positional,ALBERT CUYP,,,,
-BO0624_50074,696090,163,174,Portrait d'un enfant.,1689,90.9,False,positional,ALBERT CUYP,,,,
-BO0624_50074,696091,164,175,Tete de vieillard.,1699,89.5,False,positional,BENJAMIN CUYP,,,,
-BO0624_50074,696092,165,176,Combat naval.,1709,85.7,False,positional,JERONIMUS VAN DIEST,,,,
-BO0624_50074,696093,166,177,L'approche de l'orage.,1720,91.3,False,positional,WILLEM VAN DIEST,,,,
-BO0624_50074,696094,167,178,Village terrorise par des soldats mercenaires.,1732,95.7,False,positional,JOOST CORNELISZ.DROOCHSLOOT,,,,
-BO0624_50074,696095,168,18,o St. Martin partageant son manteau avec les pauvres.,1757,98.1,False,positional,ANTHONIE VAN DIJCK,,,,
-BO0624_50074,696096,169,181,Mater Omnia.,1767,84.6,False,positional,,ECOLE FLORENTINE,,,
-BO0624_50074,696097,170,182,La Vierge tenant l'Enfant.,1779,92.6,False,positional,,ECOLE DE SIENNE,,,
-BO0624_50074,696098,171,183,Saint Sebastien.,1793,88.2,False,positional,,ECOLE DE VENISE,,,
-BO0624_50074,696099,172,184,"Marchande de legumes accostee par une menagere sur un des ponts traversant le canal dit ,Prinsen-",1804,97.9,False,positional,JAN EKELS LE JEUNE,,,,
-BO0624_50074,696100,173,185,Scierie en Norvege.,1818,90.0,False,positional,ALLARD VANEVERDINGEN,,,,
-BO0624_50074,696101,174,186,Coin de paysage hollandais avec maison de campagne au loin.,1832,96.7,False,positional,JAN VAN GOYEN,,,,
-BO0624_50074,696102,175,188,Tete de jeune fille.,1861,90.5,False,positional,JEAN BAPTISTE GREUZE,,,,
-BO0624_50074,696103,176,189,Festin au bois.,1871,87.5,False,positional,DIRK HALS,,OGGETTI IN LEGNO,,
-BO0624_50074,696104,177,191,Vanitas.,1886,77.8,False,none,,,,,
-BO0624_50074,696105,178,192,Interieur d'estaminet villageois.,1896,94.1,False,positional,EGBERT VAN HEEMSKERK,,ARREDAMENTI,,
-BO0624_50074,696106,179,193,Interieur de cabaret villageois avec plusieurs figures. o Les bons drilles.,1904,82.4,False,none,,,ARREDAMENTI,,
-BO0624_50074,696107,180,194,Portrait d'une dame. nteressant portrait rappelant les portraits execrutes par Holbein en Angleterre. Voir la reproduction.,1935,91.4,False,positional,HOLBEIN HANS IL GIOVANE,ECOLE DE HANS HOLBEIN,,,
-BO0624_50074,696108,181,195,Butin de chasse.,1941,88.2,False,positional,MELCHIOR D'HONDECOETER,,,,
-BO0624_50074,696109,182,196,L'Interieur du cordonnier.,1953,92.6,False,positional,JAN JOSEF HOREMANS,,ARREDAMENTI,,
-BO0624_50074,696110,183,197,Le bocal en vermeil.,1962,90.5,False,positional,WILLEM KALF,,,,
-BO0624_50074,696111,184,198,Une paire de paysages.,1974,91.3,False,positional,GOVERT KAMPER,,,,
-BO0624_50074,696112,185,I99,Portrait d'une jeune dame.,1990,92.6,False,positional,CORNELIS KETEL,,,,
-BO0624_50074,696113,186,20,o Vue de la Maison de Rijswijk pres de La Haye.,2001,97.9,False,positional,REINIER VAN DER LAECK,,,,
-BO0624_50074,696114,187,201,Chez l'operateur villageois.,2019,93.1,False,positional,GERRIT LUNDENS,,,,
-BO0624_50074,696115,188,202,"Portrait de Adrianus van Diemen, de Arkel.",2027,95.2,False,positional,ISAAC LUTTICHUYS,,,,
-BO0624_50074,696116,189,206,Portrait de Miss Polly Ryan et de Miss Sally Lyons.,2075,96.2,False,positional,ISAAC LUTTICHUYS,,,,
-BO0624_50074,696117,190,207,Triptyque.,2085,81.8,False,none,,,,,
-BO0624_50074,696118,191,208,Triptyque. nteressante peinture.,2102,82.4,False,none,,,,,
-BO0624_50074,696119,192,209,La Sainte Famille.,2110,89.5,False,none,,,,,
-BO0624_50074,696120,193,I,"ls sont occupes par les figures de saint Jacques et de saint JeanBaptiste.Le premier porte un long vetement vert avecmanteau de pourpre. Il se tient debout, lisant, et sappuyant sur son baton dans un paysage au fond duquel on apergoit un chateau. Saint Jean est vu revetu d'un manteau rouge portant un agneau sous le bras.",2128,99.8,False,none,,,,,
-BO0624_50074,696121,194,2,l1 Le Christ pleure par la sainte Vierge assistée de saint Jean et de sainte Madeleine.,2141,99.4,False,none,,,,,
-BO0624_50074,696122,195,212,"Homme tenant une bague. l est vu a mi-corps dans son costume vert avec col pourpre rabattu. Visage glabre aux yeux bleus regardant a gauche. De la main gauche relevee, il tient une bague. Fond de mur gris perce a gauche d'une fenetre a colonnette donnant sur un paysage avec chateau.",2151,95.5,False,none,,,,,
-BO0624_50074,696123,196,213,"Compagnie de dames et de jeunes s gens dans un paysage, faisant de la musique.",2159,97.4,False,none,,,,,
-BO0624_50074,696124,197,214,Tete de jeune femme.,2167,90.5,False,none,,,,,
-BO0624_50074,696125,198,215,Suzanne au bain.,2180,88.2,False,none,,,,,
-BO0624_50074,696126,199,216,Le Christ en croix; a ses pieds la Vierge et saint Jean.,2190,96.4,False,none,,,,,
-BO0624_50074,696127,200,217,"Portrait d'un jeune seigneur, dit de Mr de Joyeuse.",2198,96.1,False,none,,,,,
-BO0624_50074,696128,201,219,Tete de jeune femme.,2219,90.5,False,none,,,,,
-BO0624_50074,696129,202,220,Portrait d'une dame en costume noir avec fraise tuyautee et coiffe de dentelle.,2229,97.5,False,none,,,,,
-BO0624_50074,696130,203,221,Nature morte.,2239,85.7,False,none,,,,,
-BO0624_50074,696131,204,222,Singe renversant un pot en gres contenant des fraises.,2251,96.4,False,positional,CORNELIS DE MAN,,,,
-BO0624_50074,696132,205,223,Portrait d'un jeune physicien.,2260,93.5,False,positional,JACOB MAURER,,,,
-BO0624_50074,696133,206,224,Grande nature morte.,2272,90.5,False,positional,B(AREND) VAN DER MEER,,,,
-BO0624_50074,696134,207,225,Le passage du carrosse.,2286,91.7,False,positional,ADAM FRANS VAN DER MEULEN,,,,
-BO0624_50074,696135,208,226,Portrait d'une dame.,2301,90.5,False,positional,MICHIEL JANSZ. MIEREVELDT,,,,
-BO0624_50074,696136,209,227,"Portrait de ,Vrouwe Jacoba van der Vorst huis vrouw van d'heer Paulus Teding van Berckhout, van Holland en Westfriesland"".",2315,98.3,False,none,,,,,
-BO0624_50074,696137,210,228,La mise au tombeau.,2331,90.0,False,positional,CLAES CORNELISZ MOEYAERT,,,,
-BO0624_50074,696138,211,229,Vin rouge ou vin blanc?,2338,91.7,False,positional,JAN MIENSE MOLENAER,,,,
-BO0624_50074,696139,212,230,Hiver.,2348,71.4,False,none,,,,,
-BO0624_50074,696140,213,231,Habitations au bord de l'eau.,2356,93.3,False,none,,,,,
-BO0624_50074,696141,214,232,Ville situee dans une vaste baie entouree de hautes,2368,96.2,False,positional,JODOCUS DE MOMPER,,,,
-BO0624_50074,696142,215,233,Village en hiver.,2381,88.9,False,positional,JoDOCUS DE MOMPER,,,,
-BO0624_50074,696143,216,234,Paysage rocheux.-Village hollandais.-Deux pendants.,2391,96.0,False,none,,,,,
-BO0624_50074,696144,217,235,Portrait d'homme.,2409,88.9,False,positional,GIAMBATTISTA MORONI,,,,
-BO0624_50074,696145,218,I,"l porte un petit collet blanc a glands, rabattu sur le col rouge du pourpoint noir a rayures. Fond vert.",2413,99.5,False,none,,,,,
-BO0624_50074,696146,219,238,Marine.,2420,75.0,False,none,,,,,
-BO0624_50074,696147,220,239,"Venus assise sur un rocher; a ses pieds, un couple de colombes se becquetant et un carquois.",2436,97.8,False,positional,HENDRIK TEN OEVER,,,,
-BO0624_50074,696148,221,236,Orage pres d'une cote rocheuse.,2446,93.8,False,positional,PIETER MULIER,,,,
-BO0624_50074,696149,222,237,Portrait de dame.,2458,88.9,False,positional,MATTHIJS NAIVEU,,,,
-BO0624_50074,696150,223,240,"Charcutier au travail dans une grange, effet du soir.",2473,96.2,False,positional,ADRIAEN VAN OSTADE,,,,
-BO0624_50074,696151,224,244,Vue de camp.,2520,84.6,False,positional,PALAMEDES PALAMEDESZ,,,,
-BO0624_50074,696152,225,245,Vierge et Enfant.,2528,88.9,False,positional,LE PERUGIN,,,,
-BO0624_50074,696153,226,246,Chat et poisson.,2540,88.2,False,positional,CLARA PEETERS,,,,
-BO0624_50074,696154,227,I,"l est represente en buste de trois quarts a droite, coiffe d’un haut bonnet",2559,99.3,False,positional,HENDRIK GERRITSZ.POT,,,,
-BO0624_50074,696155,228,248,Nature morte.,2573,85.7,False,positional,PIETER POTTER,,,,
-BO0624_50074,696156,229,249,"Vaches et brebis s sur un tertre, une des vaches",2589,95.9,False,positional,PAUL POTTER,,,,
-BO0624_50074,696157,230,250,Taureau attaque par trois chiens.,2597,94.1,False,positional,PAUL POTTER,,,,
-BO0624_50074,696158,231,251,Venus et lAmour assis sur des nuages et pares de,2605,96.0,False,positional,PIERRE PRUD'HON,,,,
-BO0624_50074,696159,232,252,Marchand de poisson.,2614,90.5,False,positional,PIETER DE PUTTER,,,,
-BO0624_50074,696160,233,253,Bord de riviere hollandaise.,2626,93.1,False,positional,ADAM PIJNACKER,,,,
-BO0624_50074,696161,234,254,"Tete d'un jeune garcon a abondante chevelure chatain, portant des perles aux oreilles.",2638,97.7,False,positional,REMBRANDT HARMENSZ. VAN RIJN,,,,
-BO0624_50074,696162,235,255,Tete de jeune homme coiffe d'un bonnet de velours,2645,96.1,False,positional,REMBRANDT HARMENSZ.VAN RIJN,,,,
-BO0624_50074,696163,236,256,Site en Italie.,2654,87.5,False,positional,JOHANN HEINRICH ROOS,,,,
-BO0624_50074,696164,237,257,Orphee emmenant Eurydice des Enfers.,2666,94.6,False,positional,PIERRE PAUL RUBENS,,,,
-BO0624_50074,696165,238,258,Portrait presume d'Helene Fourment.,2677,94.4,False,positional,PIERRE PAUL RUBENS,,,,
-BO0624_50074,696166,239,259,Cerf attaque par des léopards.,2687,93.5,False,positional,CARL RUTHART,,,,
-BO0624_50074,696167,240,26,o Rose et artichaut.,2699,95.0,False,positional,RACHEL RUYSCH,,,,
-BO0624_50074,696168,241,262,La cascade.,2716,83.3,False,positional,JACOB VAN RUYSDAEL,,,,
-BO0624_50074,696169,242,263,Pré de village.,2730,87.5,False,positional,SALOMON VAN RUYSDAEL,,,,
-BO0624_50074,696170,243,264,Un coin du marche au soir.,2747,92.6,False,positional,GODFRIED SCHALCKEN,,,,
-BO0624_50074,696171,244,265,"Couronne de. fleurs encadrant une image de la Vierge avec lEnfant, adores par Saint-Benoit.",2757,97.8,False,positional,DANIEL SEGHERS,,,,
-BO0624_50074,696172,245,266,Etalage de fruits.,2765,89.5,False,positional,MICHIEL SIMONS,,,,
-BO0624_50074,696173,246,267,Une paire dinterieurs.,2775,91.3,False,positional,P.SPRUYT,,,,
-BO0624_50074,696174,247,270,Vue de port.,2804,84.6,False,positional,ABRAHAM STORCK,,,,
-BO0624_50074,696175,248,271,Colonne commemorative et grand edifice monumental sur un port de la Mediterranee ou est ancré un,2812,98.0,False,none,,,,,
-BO0624_50074,696176,249,272,Vue de la ville d'Enkhuizen et quelques vaisseaux devant sa rade.,2822,97.0,False,positional,A.STORCK,,,,
-BO0624_50074,696177,250,273,Nature morte.,2830,85.7,False,positional,JURRIAEN VAN STREECK,,,,
-BO0624_50074,696178,251,274,La joie au village.,2840,90.0,False,positional,ABRAHAM TENIERS,,,,
-BO0624_50074,696179,252,275,Paysage rocheux avec trois figures regardant un,2856,95.9,False,positional,DAVID TENIERS,,,,
-BO0624_50074,696180,253,276,Glorification de la Vierge.,2864,92.9,False,positional,GIOVANNI BATISTA TIEPOLO,,,,
-BO0624_50074,696181,254,277,Sujet de lhistoire ancienne: une jeune femme Paysage ou est represente le bon Samaritain pres,2883,69.0,False,positional,MOSES VAN UYTENBROECK,,,,
-BO0624_50074,696182,255,278,d'un grand chene.,2887,88.9,False,none,,,,,
-BO0624_50074,696183,256,279,Perches sur une huche pres d'une marmite en cuivre. Signe: I. v. veen.,2893,97.0,False,positional,I.VAN VEEN,,,,
-BO0624_50074,696184,257,28,"o Fregate lachant un coup de canon dans une baie calme; deux chaloupes s'en éloignent, autre vaisseau au loin, deux voiliers a droite.",2901,99.2,False,positional,WILLEM VAN DE VELDE,,,,
-BO0624_50074,696185,258,281,"Le prince Frédéric-Henri d'Orange a cheval. l existe ue gravure rare par Cr. van Queborn dapres A.van de Venne, qui represente le meme portrait avec quelques changements dans le fond. Voir la reproduction.",2914,87.7,False,positional,ADRIAEN PZ.VAN DE VENNE,,STAMPE E INCISIONI,,
-BO0624_50074,696186,259,282,Sur les eaux hollandaises.,2920,92.6,False,positional,SIMON DE VLIEGER,,,,
-BO0624_50074,696187,260,283,Volaille morte.,2932,87.5,False,positional,JOHANNES VONCK,,,,
-BO0624_50074,696188,261,284,Portrait en buste d'un seigneur aux cheveux grison-,2941,96.2,False,positional,CORNELIS DE VOS,,,,
-BO0624_50074,696189,262,285,Artiste dessinant parmi les ruines.,2950,94.4,False,positional,JAN BAPTIST WEENIX,,,,
-BO0624_50074,696190,263,286,"Grotte décoree de sculptures et de restes d'architecture romaines; on y voit un jeune Maure, un garcon et un chasseur turc.",2956,98.4,False,none,,Scuola Romana,,,
-BO0624_50074,696191,264,287,Portrait de famille.,2964,90.5,False,positional,ADRIAEN VAN DER WERFF,,,,
-BO0624_50074,696192,265,288,Portrait d'une jeune fille.,2973,92.9,False,positional,ROBERT DE WILNE,,,,
-BO0624_50074,696193,266,289,Homme age tenant sa pipe et un verre·de liqueur. Signe: M.Wulfraet.F.,2987,97.1,False,positional,M.WULFRAET,,,,
-BO0624_50074,696194,267,29,"o P. VAN ASCH. -Route ou sont deux hommes, traversant un pont en",2991,98.4,False,none,,,,,
-BO0624_50074,696195,268,291,"J. ASSELIJN (signe). -Grotte au bord de l'eau, animee de plusieurs figures.",2995,97.1,False,none,,,,,
-BO0624_50074,696196,269,292,J. BELLEVOIS. - Marine avec vaisseaux par un temps gris.,2999,96.2,False,none,,,,,
-BO0624_50074,696197,270,293,"DIRCK VAN DEN BERGEN.- Troupeau de brebis,vaches et taureaux",3003,96.7,False,title_direct,DIRCK VAN DEN BERGEN,,,,
-BO0624_50074,696198,271,294,N. BERGHEM (attribue a). - Paysage en Italie anime de troupeaux de betail. Ajoute la gravure du meme sujet.,3009,98.0,False,none,BERCHEM NICOLAAS,,STAMPE E INCISIONI,,
-BO0624_50074,696199,272,295,la musique d'un vielleur.,3010,92.3,False,none,,,,,
-BO0624_50074,696200,273,296,"J. B. VAN BOSCH (genre de David Teniers).-Interieur d'un medecinphilosophe. Nombreux accessoires, homme opere a la bouche dans le fond.",3016,98.4,False,none,TENIERS DAVID IL GIOVANE,,ARREDAMENTI,,
-BO0624_50074,696201,274,297,"JAN BOTH (d'apres).-Paysage en Italie avec haute cascade a droite. Toile.Hauteur 54,largeur 73 cent.",3022,97.9,False,none,BOTH JAN,,,,
-BO0624_50074,696202,275,298,"ESAIAS BOURSSE.-Fumeur assis. Bois.—Hauteur 33.5, largeur 26 cent.",3023,96.8,False,none,,,OGGETTI IN LEGNO,,
-BO0624_50074,696203,276,299,- Q. BREKELENKAM (attribue a).-Interieur de cuisine ou l'on voit une servante et deux enfants; quelques accessoires sur une table et sur le sol. Homme sortant par une porte au fond.,3025,100.0,False,none,BREKELENKAM QUIRIN,,ARREDAMENTI,,
-BO0624_50074,696204,277,30,"o PAUL BRIL (genre de).- Paysage avec moulin a eau, anime de quelques figures parmi lesquelles on remarque le jeune Tobie et l'Ange.",3029,99.2,False,none,BRIL PAUL,,,,
-BO0624_50074,696205,278,301,A. BROUWER (attribue a).— Interieur villageois avec femme endormie au premier plan.,3033,97.5,False,none,BROUWER ADRIAEN,,ARREDAMENTI,,
-BO0624_50074,696206,279,303,"H. G. TEN CATE.  Clair de lune sur les remparts d'une ville. Signe. Bois.-Hauteur 17.5,largeur 2I cent.",3040,97.9,False,none,,,OGGETTI IN LEGNO,,
-BO0624_50074,696207,280,304,"HANS CLERC.—— Mer houleuse animee de cinq trois-mats. Signe: H. C. Bois.—Hauteur 36,largeur 63 cent.",3041,97.8,False,none,,,OGGETTI IN LEGNO,,
-BO0624_50074,696208,281,305,"J. L. CORNET (maniere de). - Dame malade et docteur. Bois.——Hauteur 31, largeur 26 cent.",3042,97.4,False,none,,,OGGETTI IN LEGNO,,
-BO0624_50074,696209,282,307,"H. GOLTZIUS (d'apres). -- La visite des Rois Mages. Bois.—Hauteur 106, largeur 73 cent.",3045,97.4,False,none,GOLTZIUS HENDRIK,,OGGETTI IN LEGNO,,
-BO0624_50074,696210,283,308,"D. G(RAS?). - Alentours de village; au premier plan des vaches, des cochons et deux gargons de paysan.",3046,97.9,False,none,,,,,
-BO0624_50074,696211,284,309,JOH. HARI. -—Deux enfants jouant aux dames sous les regards de leur mere.,3048,97.1,False,none,,,,,
-BO0624_50074,696212,285,310,"EGBERT VAN HEEMSKERK.-Famille de paysans disant leur priere avant le repas. Bois.—Hauteur 41, largeur 47 cent.",3050,98.1,False,title_direct,EGBERT VAN HEEMSKERK,,OGGETTI IN LEGNO,,
-BO0624_50074,696213,286,311,"EGBERT VAN HEEMSKERK - Couple dansant dans une auberge de village. Toile.-Hauteur 59, largeur 8o cent.",3051,98.0,False,title_direct,EGBERT VAN HEEMSKERK,,,,
-BO0624_50074,696214,287,313,"W.DE HEUSCH. 一 Paysage en Italie avec un troupeau de betail pres d'une faque d'eau. Toile. Hauteur 38.5, largeur 30 cent.",3053,98.3,False,none,,,,,
-BO0624_50074,696215,288,314,"M. HOBBEMA (attribue a).Ferme avec meule de foin, a l'abri de quelques arbres au bord de l'eau.",3054,97.8,False,none,HOBBEMA MEINDERT,,,,
-BO0624_50074,696216,289,315,C. H. HODGES (maniere de). -Portrait de H. J. Du Moulin et d'un de ses parents.—2 pieces.,3058,97.5,False,none,,,,,
-BO0624_50074,696217,290,317,BAREND VAN KALRAET.- Cavaliers turcs et europeens combattant.-,3065,96.7,False,none,,,,,
-BO0624_50074,696218,291,318,L.E.KANNEMANS.-1 Embouchure de fleuve anime de barques de,3070,96.6,False,none,,,,,
-BO0624_50074,696219,292,319,"J.H.B.KOEKKOEK.Large embouchure de feuve par un temps calme,animee de diverses embarcations.",3077,97.8,False,none,KOEKKOEK B. C.,,OGGETTI VARI,,
-BO0624_50074,696220,293,32,o P. VAN LAER (maniere de). - Groupe de trois femmes s'entretenant,3083,98.4,False,none,,,,,
-BO0624_50074,696221,294,321,"J. LINGELBACH (maniere de).-Place d'une ville italienne au bord de la mer, animee d'un grand nombre de figures.",3088,98.1,False,none,LINGELBACH JOHANNES,,,,
-BO0624_50074,696222,295,324,"MAITRE FLAMAND (XVIle siecle). -Vue de village en hiver, animee de figures; pont au premier plan.",3099,97.8,False,none,,Scuola Fiamminga,,,
-BO0624_50074,696223,296,325,"MAITRE FLAMAND.-Village situe dans la verdure, deux cavaliers au premier plan.",3103,97.4,False,none,,Scuola Fiamminga,,,
-BO0624_50074,696224,297,327,"MAITRE HOLLANDAIS (XVIle siecle).Portrait de deux jeunes enfants de la famille Trip,representes en robes vertes tenant des houlettes et accompagnes de deux chevres. En haut, au milieu, leurs armoiries.",3111,99.0,False,none,,,,,
-BO0624_50074,696225,298,328,MAITRE HOLLANDAIS.- Portrait dune dame portant un voile noir. (Sans cadre).—Portrait-miniature d'un jeune homme.——2 pieces.,3115,98.3,False,none,,,MINIATURE,,
-BO0624_50074,696226,299,329,MAITRE HOLLANDAIS (XVIIle siecle). La peche au hareng. La peche a la baleine.-Deux pendants.,3116,97.7,False,none,,,,,
-BO0624_50074,696227,300,330,"G. METSU (d'apres). Marchand et marchande de volaille. —— 2 pendants. Executes sur porcelaine.—Hauteur 32,largeur 24.5 cent.",3118,98.3,False,none,METSU GABRIEL,,,,
-BO0624_50074,696228,301,331,"B. E. MURILLO (d'apres).-Saint Joseph tenant l'Enfant dans ses bras. Toile.—Hauteur 98.5, largeur 81 cent.",3119,98.0,False,none,MURILLO BARTOLOME ESTEBAN,,,,
-BO0624_50074,696229,302,332,B. E. MURILLO (attribue a).Saint Antoine tenant l'enfant Jesus dans ses bras.,3120,97.3,False,none,MURILLO BARTOLOME ESTEBAN,,,,
-BO0624_50074,696230,303,334,"tenant une perruche sur la main; cage vide devant elle,valet derriere.",3129,97.1,False,none,,,,,
-BO0624_50074,696231,304,335,"G. NETSCHER (dapres). — Portrait d'un seigneur a longue perruque, revetu d'une armure.",3133,97.5,False,none,NETSCHER CONSTANTIN,,,,
-BO0624_50074,696232,305,336,"B. P.OMMEGANCK (d'apres).-Une paire de paysages au declin du jour, animes de betail. Par van Lil 1859.",3137,97.9,False,none,,,,,Sec. XIX
-BO0624_50074,696233,306,337,J. OUWATER (genre de). - Trois vues dans la ville d’Amsterdam: la,3141,96.7,False,none,,,,,
-BO0624_50074,696234,307,339,PAUL POTTER (maniere de). - Vache et deux brebis sur un tertre.,3149,96.6,False,title_direct,PAUL POTTER,,,,
-BO0624_50074,696235,308,341,J. PYNAs. - Les pelerins sur la route d'Emmais.,3155,95.5,False,none,,,,,
-BO0624_50074,696236,309,342,"REMBRANDT (dapres).- Portrait du maitre lui-meme coiffe d'un grand bonnet. Toile.-Hauteur 75,largeur 62 cent.",3158,98.1,False,title_direct,REMBRANDT,,,,
-BO0624_50074,696237,310,344,"P. P. RUBENS (d'apres).-—La Descente de la Croix. Bois.—Hauteur 106,largeur 73 cent.",3161,97.4,False,none,RUBENS PETER PAUL,Scuola di Rubens,OGGETTI IN LEGNO,,
-BO0624_50074,696238,311,346,6JACOB VAN RUYSDAEL (dapres). -Riviere passant entre des rives boisees et formant cascade au premier plan.,3166,98.1,False,title_direct,JACOB VAN RUYSDAEL,,,,
-BO0624_50074,696239,312,347,E. SCHAEP. - Plage au declin du jour; hommes tirant une chaloupe au premier plan.,3170,97.4,False,none,,,,,
-BO0624_50074,696240,313,348,J. M. SCHWABEDA.Siege d'une forteresse a Pepoque de Frederic le Grand.,3176,97.1,False,none,,,,,
-BO0624_50074,696241,314,349,"A. STORCK (genre de).- Barques de pecheurs sur une eau calme pres d'une cote basse. Bois.—Hauteur 32.5,largeur 39 cent.",3180,98.2,False,title_direct,A.STORCK,,OGGETTI IN LEGNO,,
-BO0624_50074,696242,315,350,DAVID TENIERS (attribue a). Interieur de cuisine villageoise avec homme et femme devant l'atre et gargon protegeant un chat contre les poursuites d'un chien.,3181,98.7,False,title_direct,DAVID TENIERS,,ARREDAMENTI,,
-BO0624_50074,696243,316,351,"DAVID TENIERS (genre de).-Interieur villageois avec figures: femme lisant, femme tenant un verre de biere, fumeur,homme endormi, etc.",3184,98.4,False,title_direct,DAVID TENIERS,,ARREDAMENTI,,
-BO0624_50074,696244,317,352,"A.VAN DE VELDE (dapres). La mer du Nord, vue des dunes. d'Apres l'original a la galerie Six a Amsterdam.",3188,98.0,False,none,VAN DE VELDE ADRIAEN,,,,
-BO0624_50074,696245,318,353,A. VERHOESEN. — Betail au bord de l'eau.-— Deux pendants.,3192,96.1,False,none,,,,,
-BO0624_50074,696246,319,354,"H. VERSCHURING. - Charretier avec son cheval blanc, et trois gargons jouant aux cartes dans la cour d'une habitation.",3198,98.2,False,none,,,,,
-BO0624_50074,696247,320,355,"V. WILL... - Enee sauvant son pere et sa famille de Troie. Dans le fond, la ville en feu.",3202,97.6,False,none,,,,,
-BO0624_50074,696248,321,356,PHILIP WOUWERMANS (genre de). -Trois chevaux et leurs grooms dans la verdure.,3208,97.3,False,title_direct,PHILIPS WOUWERMANS,,,,
-BO0624_50074,696249,322,358,"Sous ce numero se vendront quelques tableaux anciens, la plupart dans des cadres de l'epoque.",3217,97.8,False,none,,,,,
-BO0624_50074,696250,323,359,"EL GRECO (Domenico Theotocopuli, appele le Greco"").La Vierge donnant le sein a lEnfant.",3226,97.6,False,positional,,,DESSINS,,
-BO0624_50074,696251,324,360,INGRES (attribue a).  Portraits d'hommes et d'une jeune fll.  Dessins a la mine-de-plomb.-8 dessins encadres.,3232,98.1,False,positional,INGRES,,DESSINS,,
-BO0624_50074,696252,325,361,"DAVID, BOILLY, PRUD'HON et autres maitres de lepoque empire. Sujets de l'histoire ancienne et moderne, sujets bibliques, portraits, etc. 12 dessins encadres.",3233,98.7,False,positional,BOILLY JULES,,DESSINS,,
-BO0624_50074,696253,326,362,"PROJETS DE PLAFONDS par des maitres tels que Tiepolo, Ricci,ouvenet et d'autres maitres francais et italiens. -- I5 dessins dans 1o cadres.",3234,98.5,False,positional,TIEPOLO GIOVANNI BATTISTA,,DESSINS,,
-BO0624_50074,696254,327,363,"ORNEMENT.Allgories et panneaux a figures symboliques, par des maitres francais et italiens. -31 dessins dans 16 cadres.",3235,98.3,False,positional,,,PANNELLI,,
-BO0624_50074,696255,328,364,"MAITRES FRANCAIS principalement du XVIllme siecle (attr. a Poussin, Fragonard,Huet,Lebrun,Boucher,Rigaud,Greuze et autres).31 dessins dans 29 cadres. Lot a diviser.",3236,98.8,False,positional,BOUCHER FRANCOIS,,DESSINS,,
-BO0624_50074,696256,329,365,"MAITRES HOLLANDAIS ET ALLEMANDS (attr.a Dusart,Van Dijck, Poter,Snijders,Fit,Haid).—Etudes d'animaux, sujets bibliques,pay sages.— 15 dessins encadres.",3237,98.6,False,positional,VAN DYCK ANTON,,DESSINS,,
-BO0624_50074,696257,330,366,d'amours et figures.—14 dessins dans 13 cadres.,3238,95.7,False,positional,,,DESSINS,,
-BO0624_50074,696258,331,367,"MAITRES ITALIENS (Paris Bordone, Caravaggio,le Romain,le Titien).— Tetes et etudes de figures, sujets bibliques, paysage,etc.15 dessins dans 13 cadres.",3239,98.6,False,positional,TIZIANO VECELLIO,,DESSINS,,
-BO0624_50074,696259,332,369,MAITRES ITALIENS. -Lot de 2o dessins encadres.,3241,95.6,False,positional,,,DESSINS,,
-BO0624_50074,696260,333,371,"C.L. DE RIBERA.—Lot d'etudes. Sujets historiques, portraits et autres.—— 14 dessins,en partie dans 3 cadres.",3243,98.0,False,positional,"DE RIBERA GIUSEPPE, SPAGNOLETTO",,DESSINS,,
-BO0624_50074,696261,334,372,"Lot de dessins, dans un portefeuille.—27 feuilles.",3244,95.9,False,positional,,,DESSINS,,
-BO0624_50074,696262,335,373,"J. T. PRESTEL. -- ,Desseins des meilleurs peintres du cabinet de M. Paul de Praun a Nuremberg"".A Nuremberg 178o.1 Vol. contenant des gravures d'apres des dessins. (Qq. feuilles manquent). — gr. in-fol.",3245,98.9,False,positional,,,STAMPE E INCISIONI,,
-BO0624_50074,696263,336,374,"WYBRAND DE GEEST. -Portrait d'une dame ,Maria Hessels', fait selon les informations autographes que le maitre donne luimeme au bas de ce dessin, sur le bateau entre Harlingen et Amsterdam.",3249,98.9,False,positional,,,AUTOGRAFI,,
-BO0624_50074,696264,337,375,S. A. KRAUSZ. — Tetes et paysages. —— 6 feuilles.,3255,95.1,False,positional,,,DESSINS,,
-BO0624_50074,696265,338,376,DIRK LANGENDIjK. - Scene de bataille: infanterie en position dans la lisiere d'un bois tirant sur la cavalerie passant par un tertre ou se dresse,3256,98.6,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_50074,696266,339,377,1. DE MOUCHERON. - Vues a Rome et vues de parc. Signees et,3263,96.4,False,positional,MOUCHERON FREDERIK,,DESSINS,,
-BO0624_50074,696267,340,379,"JACOB DE WIT. - Projet de plafond en couleurs, projet d’une grisaille,",3272,97.0,False,positional,,,DESSINS,,
-BO0624_50074,696268,341,38,o MAITRES DU XVIE SIECLE.— Sujets bibliques et études de figures. — 5 feuilles.,3274,98.6,False,positional,,,DESSINS,,
-BO0624_50074,696269,342,381,"- MAITRES HOLLANDAIS DU XVIIE SIECLE (Ostade,van de Velde,de Gheyn, de Vlieger, e. a.).—14 feuilles.",3276,100.0,False,positional,ADRIAEN VAN OSTADE,,DESSINS,,
-BO0624_50074,696270,343,2,"MAITRES HOLLANDAIS DU XVIIE SIECLE (Bramer, Vrancx, Quast, 382 Cozijn,Berghem,Wouwermans, Storck,Both,e.a.).Paysages,figures, animaux, sujet bilblique.— 24 feuilles.",3277,99.7,False,positional,WOUWERMAN PHILIPS,,DESSINS,,
-BO0624_50074,696271,344,384,"- DESSINS DEDIFICES ET TOPOGRAPHIQUES par Saenredam,Pronck, de Winter, e.a.-8 feuilles.",3280,100.0,False,title_direct,,,DESSINS,,
-BO0624_50074,696272,345,385,"maitres famands vers 16oo (projet d'une tapisserie, trois dessins par Saftleven？ symbolisant les juges d'Oldenbarneveldt, etc.).—— 1o feuilles.",3282,98.5,False,positional,,,DESSINS,,
-BO0624_50074,696273,346,386,Lot de dessins par des maitres de la fin du XVIlle siecle et du commen-,3283,97.2,False,positional,,,DESSINS,,
-BO0624_50074,696274,347,387,Lot de dessins divers.—I0 feuilles.,3285,94.3,False,positional,,,DESSINS,,
-BO0624_50074,696275,348,388,"Lot d’estampes diverses par Rembrandt, Ploos van Amstel,Holsteyn, Callot,",3286,97.2,False,positional,REMBRANDT VAN RIJN,,OGGETTI VARI,,
-BO0624_50074,696276,349,389,- 390 M.DE VOS.Saint Jerome. Signe et date:1583.HANS BOL.Ville au bord de l'eau dans un paysage montagneux. Signe et date:16i5.—,3293,100.0,False,positional,,,DESSINS,,Sec. XVI
-BO0624_50074,696277,350,2,Dessins encadres.,3294,94.1,False,positional,,,DESSINS,,
-BO0624_50074,696278,351,391,REMBRANDT. - Diane au bain. B. 2o1. -— Eau-forte encadrée.,3295,96.0,False,title_direct,REMBRANDT,,,,
+BO0624_50074,695928,1,1,"SIR WILLIAM BEECHEY. Portrait de Georges Prince de Galles, plus tard roi George IV d'Angleterre.",43,88.1,False,title_direct,SIR WILLIAM BEECHEY,,,,
+BO0624_50074,695929,2,2,JACOPO DA PONTE DIT LE BASSANO. Portrait d'un jeune Seigneur.,51,67.4,False,title_direct,JACOPO DA PONTE DIT LE BASSANO,,,,
+BO0624_50074,695930,3,3,GERRIT CLAESZ BLEKER. Combat de cavalerie.,61,40.0,False,title_direct,GERRIT CLAESZ BLEKER,,,,
+BO0624_50074,695931,4,4,FRANCOIS BOUCHER (attribue a). Amours.,74,41.9,False,title_direct,FRANCOIS BOUCHER,,,,
+BO0624_50074,695932,5,5,PIETER BRUEGHEL (attribuea). Fete de village.,78,55.2,False,title_direct,PIETER BRUEGHEL,,,,
+BO0624_50074,695933,6,6,ALONSO CANO. La Vierge en extase. Collection du marquis de Salamanca.,92,68.0,False,title_direct,ALONSO CANO,,,,
+BO0624_50074,695934,7,7,"JEAN-BAPT.S.CHARDIN (signe). Grande nature morte. Toile.—Hauteur 122.5, largeur 93.5 cent.",115,61.7,False,title_direct,JEAN-BAPT.S.CHARDIN,,,,
+BO0624_50074,695935,8,8,"PIETER CLAESZ. Burg-Steinfurt 1590-1661 Harlem. Les attributs du fumeur. Signe du monogramme et date: 1638. Toile.-Hauteur 49.5,largeur 69 cent.",127,39.8,False,title_direct,PIETER CLAESZ,,,,Sec. XVII
+BO0624_50074,695936,9,9,"PHILIPPE DE CHAMPAIGNE Brussel 1602-Paris 1674. Portrait d'une dame en robe de veuve. Toile ovale.- Hauteur 64,largeur 50 cent.",133,46.2,False,title_direct,PHILIPPE DE CHAMPAIGNE,,,,Sec. XVII
+BO0624_50074,695937,10,10,JEAN COUSIN (genre de). Le jugement dernier.,143,67.7,False,title_direct,JEAN COUSIN,,,,
+BO0624_50074,695938,11,11,ANTOINE COYPEL. Paris 1661—1722. Hercule et Omphale.,150,60.0,False,title_direct,ANTOINE COYPEL,,,,Sec. XVII
+BO0624_50074,695939,12,12,"LORENZO DI CREDI (maniere de). L'ange Gabriel. Bois.—Hauteur 41.5, largeur 31 cent.",166,60.6,False,title_direct,LORENZO DI CREDI,,OGGETTI IN LEGNO,,
+BO0624_50074,695940,13,13,"ALBERT CUYP (école de). Boeuf et vache sur le bord d'une riviere. Bois.—Hauteur 46,largeur 61.5 cent.",172,59.4,False,title_direct,ALBERT CUYP,,OGGETTI IN LEGNO,,
+BO0624_50074,695941,14,14,"BALTHASAR DENNER. Hambourg-Altona 1685-Rostock 1749. Vieux rabbin. Toile.— Hauteur 64, largeur 51 cent.",186,50.0,False,title_direct,BALTHASAR DENNER,,,,Sec. XVII
+BO0624_50074,695942,15,15,"ECOLE PRIMITIVE D'AVIGNON XVe siecle. L'annonciation. Bois. —Hauteur 85.5, largeur 76 cent.",197,55.9,False,title_direct,,ECOLE PRIMITIVE D'AVIGNON,OGGETTI IN LEGNO,,Sec. XV
+BO0624_50074,695943,16,16,"ECOLE HOLLANDAISE (genre de van Goyen). Vue d'une large riviere animee de voiliers, au declin. Toile.— Hauteur 72.5,largeur 93 cent.",203,59.2,False,title_direct,GOYEN JAN VAN,ECOLE HOLLANDAISE,,,
+BO0624_50074,695944,17,17,"ECOLE DE VENISE vers1600. Timocle devant Alexandre: Le roi est assis a gauche sur des debris d'architecture, entoure de guerriers, ecoutant les paroles qui lui adresse la femme qui se presente devant lui avec ses deux enfants. Toile.Hauteur 110,largeur 179 cent.",213,80.1,False,title_direct,,ECOLE DE VENISE,,,
+BO0624_50074,695945,18,18,"ECOLE FRANCAISE (genre de J.B.Pater). L'amoureux timide. Toile.—Hauteur 39.5,largeur 29 cent.",227,56.2,False,title_direct,,ECOLE FRANCAISE,,,
+BO0624_50074,695946,19,19,"JEAN-HONORE FRAGONARD (Attribue a). Danae. Toile.—Hauteur 58,largeur 67 cent.",232,62.1,False,title_direct,JEANHONORE FRAGONARD,,,,
+BO0624_50074,695947,20,20,"Tete d'homme a longs cheveux et a grande barbe, les regards diriges en bas. Toile.Hauteur 41.5, largeur 35 cent.",234,58.6,False,none,,,,,
+BO0624_50074,695948,21,21,FRANS FRANCKEN II. Anvers 1581-1642. L'exaltation de Saint Antoine.,243,64.6,False,title_direct,FRANS FRANCKEN II,Famiglia Francken,,,Sec. XVII
+BO0624_50074,695949,22,22,"ADRIAEN GAEL. Harlem,XVIle siecle. Les pelerins d'Emmaus. Signe: A. Gael.",253,48.4,False,title_direct,ADRIAEN GAEL,,,,
+BO0624_50074,695950,23,23,"THOMAS GAINSBOROUGH. Sudbury 1727--1788 Londres. Portrait de Lady Eardly. Toile.-Hauteur 62.5, largeur 44.5 cent.",269,50.7,False,title_direct,THOMAS GAINSBOROUGH,,,,Sec. XVIII
+BO0624_50074,695951,24,24,"FRANCISCO GOYA YLUCIENTES. Fuendetodos, Aragon 1746-1828 Burdeos. Tete d'homme.",276,64.9,False,title_direct,FRANCISCO GOYA YLUCIENTES,,,,Sec. XVIII
+BO0624_50074,695952,25,25,ALEXANDER VAN HAECKEN. Hollande vers 1701-1748 Angleterre. Amusements d'hiver en Norvege: traineaux atteles de chevaux et patineurs sur une riviere encaissee par de hautes montagnes. Signe:Ar Vanhaecken.f.,288,75.3,False,title_direct,ALEXANDER VAN HAECKEN,,,,Sec. XVIII
+BO0624_50074,695953,26,26,"MELCHIOR D'HONDECOETER (genre de) Oiseaux de basse-cour dans un parc. Toile.——Hauteur 63.5, largeur 76 cent.",298,50.7,False,title_direct,MELCHIOR D'HONDECOETER,,,,
+BO0624_50074,695954,27,27,"NICOLAS LANCRET (attribuea). Portrait de Mlle J. C. Gaussin, cantatrice de la Comédie-Francaise.",306,71.8,False,title_direct,NICOLAS LANCRET,,,,
+BO0624_50074,695955,28,28,SIR THOMAS LAWRENCE. Bristol 1769-1830 Londres. Portrait d'un seigneur Jameson.,322,58.7,False,title_direct,SIR THOMAS LAWRENCE,,,,Sec. XVIII
+BO0624_50074,695956,29,29,"SIR THOMAS LAWRENCE (attribue a). Portrait du Duc de Kent, pere de la reine Victoria l est nu-tete et regarde le spectateur de ses yeux bleus.",339,58.8,False,title_direct,SIR THOMAS LAWRENCE,,,,
+BO0624_50074,695957,30,30,FRANCOIS LEMOINE Paris 1688-1737. Glorification de Venus.,349,60.0,False,title_direct,FRANCOIS LEMOINE,,,,Sec. XVIII
+BO0624_50074,695958,31,31,JEAN BAPTISTE LE PRINCE (attribue a). Bethsabee au bain.,356,61.3,False,title_direct,JEAN BAPTISTE LE PRINCE,,,,
+BO0624_50074,695959,32,32,"JOHANNES LINGELBACH Franckfort S.l.M.1622-1674 Amsterdam. Marchande de legumes, chasseurs, enfants et autres figures pres d'une fontaine dans un paysage en Italie.",370,78.8,False,title_direct,JOHANNES LINGELBACH,,,,Sec. XVII
+BO0624_50074,695960,33,33,JOHANNES LINGELBACH. Port de la Mediterranée.,374,69.6,False,title_direct,JOHANNES LINGELBACH,,,,
+BO0624_50074,695961,34,34,"PIETRO LONGHI Venise 1702-1785. Scene de la comedie italienne. Toile.-Hauteur 61.5,largeur 130.5 cent.",386,54.8,False,title_direct,PIETRO LONGHI,,,,Sec. XVIII
+BO0624_50074,695962,35,35,CLAUDE GELEE DIT LE LORRAIN pres Toul 1600-1682 Rome. Vue de Port (dit le port de La Rochelle.),393,59.1,False,title_direct,CLAUDE GELEE DIT LE LORRAIN,,,,Sec. XVII
+BO0624_50074,695963,36,36,"MAITRE PRIMITIF ecole du Tyrol, XVme siecle. Le Christ en croix.",401,59.8,False,none,,,,,Sec. XV
+BO0624_50074,695964,37,37,MAITRE ANONYME XVIle siecle. Portrait de Madame Giovanna Grimaldi et de sa fillette Maria. - et des renards.,413,73.5,False,none,,,,,
+BO0624_50074,695965,38,38,MAITRE ANONYME (XVIIIe siecle). Portrait du Pape Benoit XIV.,429,65.1,False,none,,,,,
+BO0624_50074,695966,39,39,"MAITRE ALLEMAND (XVIe siecle). Portrait d'homme. Annote: Aetat 42 A° 1562. Toile.-Hauteur 104, largeur 80.5 cent.",447,49.3,False,none,,,,,Sec. XVI
+BO0624_50074,695967,40,40,"MAITRE FRANCAIS (XVIIIe siecle). La fable du singe prechant, des oiseaux de basse-cour et des renards.",453,69.7,False,none,,,,,
+BO0624_50074,695968,41,41,"MAITRE FRANCAIS vers 1800. Jeune fille s'accoudant sur un piedestal et tenant a la main gauche un petit oiseau attache a une ficelle. Pastel.—Hauteur 76, largeur 63 cent.",463,48.2,False,none,,,,,Sec. XIX
+BO0624_50074,695969,42,42,"MAITRE HOLLANDAIS (XVIIle siecle). Grand bouf debout dans un paysage; deux hommes en conversation a droite. Toile.-Hauteur 61, largeur 69.5 cent.",472,67.6,False,none,,,,,
+BO0624_50074,695970,43,43,"MAITRE ITALIEN (XVIe siecle). La Vierge et l'Enfant. Cuivre.-Hauteur 29.5,largeur 23 cent.",483,58.8,False,none,,,,,
+BO0624_50074,695971,44,44,DAM FRANS VAN DER MEULEN Bruxelles 1632-1690 Paris. Géneral et son état-major au siege d'une ville flamande.,489,68.3,False,title_direct,ADAM FRANS VAN DER MEULEN,Scuola Fiamminga,,,Sec. XVII
+BO0624_50074,695972,45,45,"MICHIEL JANSZ. MIEREVELD (genre de). Tete de femme portant une coiffe et une fraise tuyautee en tulle blanche. Bois.—Hauteur 48,largeur 41 cent.",501,68.9,False,title_direct,MICHIEL JANSZ. MIEREVELD,,OGGETTI IN LEGNO,,
+BO0624_50074,695973,46,46,"PIERRE MIGNARD (attribue a). Portrait d'une princesse. Toile ovale.—Hauteur 81.5,largeur 65 cent.",513,61.1,False,title_direct,PIERRE MIGNARD,,,,
+BO0624_50074,695974,47,47,"PIERRE MIGNARD (attribue a). Portrait d'une jeune dame. Toile.—Encadre en ovale.—Hauteur 78.5,largeur 63 cent.",519,66.2,False,title_direct,PIERRE MIGNARD,,,,
+BO0624_50074,695975,48,48,"BARTELOMEO MONTAGNA Vicence 1489-1522. L'Homme des Douleurs. Bois.— Hauteur 61,largeur 44 cent.",530,51.2,False,title_direct,BARTELOMEO MONTAGNA,,OGGETTI IN LEGNO,,Sec. XV
+BO0624_50074,695976,49,49,FREDERIK DE MOUCHERON. Embden 1633-1686 Amsterdam. Paysage arcadique avec Syrinx poursuivie dans les roseaux.,536,63.7,False,title_direct,FREDERIK DE MOUCHERON,,,,Sec. XVII
+BO0624_50074,695977,50,50,"FREDERIK DE MOUCHERON. Vue a Tivoli pres de Rome; femmes faisant la lessive au premier plan au pied de la cascade. Toile. Hauteur 63,largeur 76 cent.",540,77.1,False,title_direct,FREDERIK DE MOUCHERON,,,,
+BO0624_50074,695978,51,51,BARTOLOME ESTEBAN MURILLO Seville 1618-1682. Les endiables.,544,61.0,False,title_direct,BARTOLOME ESTEBAN MURILLO,,,,Sec. XVII
+BO0624_50074,695979,52,52,AERT VAN DER NEER (genre de). Bac traversant une riviere pres d'un moulin au clair de lune.,558,81.3,False,title_direct,AERT VAN DER NEER,,,,
+BO0624_50074,695980,53,53,GIOV.P.PANINI (genre de). Ruines antiques.Une paire de dessus de portes.,565,79.3,False,title_direct,GIOV.P.PANINI,,OGGETTI VARI,,
+BO0624_50074,695981,54,54,"JEAN-BAPTISTE PERRONNEAU (genre de). Fillette au chat. Pastel, encadre.—Hauteur 72, largeur 60 cent.",581,60.2,False,title_direct,JEAN-BAPTISTE PERRONNEAU,,,,
+BO0624_50074,695982,55,55,"NICOLAS POUSSIN Les Andelys 1594-1665 Rome. Les pelerins d'Emmaus. Toile.-Hauteur 91.5,largeur 68.5 cent.",589,52.6,False,title_direct,NICOLAS POUSSIN,,,,Sec. XVII
+BO0624_50074,695983,56,56,"ALLAN RAMSAY Edinburg 1713-1784 Dover. Jeune seigneur en bleu. Il est vu a mi-corps presque de profl a gauche. Habit bleu a boutons dores, cravate et manchettes de dentelles, courte perruque poudree. Il tient son tricorne sous le bras gauche.",597,85.1,False,title_direct,ALLAN RAMSAY,,OGGETTI VARI,,Sec. XVIII
+BO0624_50074,695984,57,57,"REMBRANDT ou son atelier. Portrait du maitre lui-meme. Ce portrait est accompagne d’un certificat du docteur C.Hofstede de Groot. Bois.—Hauteur 61.5,largeur 5I cent.",616,62.7,False,title_direct,REMBRANDT,,OGGETTI IN LEGNO,,
+BO0624_50074,695985,58,58,GUIDO RENI (Attribue a). La Sainte Famille.,626,61.0,False,title_direct,GUIDO RENI,,,,
+BO0624_50074,695986,59,59,JOSE RIBERA. Valencia 1588-1656 Naples. Un evangeliste. Le vieillard a barbe grise est vu de face tenant un grand livre ou il parait montrer quelque passage.,638,79.1,False,title_direct,JOSE RIBERA,,,,Sec. XVII
+BO0624_50074,695987,60,60,"PIERRE PAUL RUBENS (d'apres). Le debarquement de Marie de Medicis a Marseille. Toile. —Hauteur 57.5, largeur 41.5 cent.",646,85.9,False,title_direct,PIERRE PAUL RUBENS,Scuola di Rubens,,,
+BO0624_50074,695988,61,61,"LUCA SIGNORELLI Cortona 1441-apres1523. Saint Isidore, éveque.",651,54.3,False,title_direct,LUCA SIGNORELLI,,,,Sec. XV
+BO0624_50074,695989,62,62,"FRANS SNIJDERS Anvers 1579-1637. Oiseaux divers. Toile.-Hauteur 150, largeur 156 cent.",665,57.4,False,title_direct,FRANS SNIJDERS,,,,Sec. XVII
+BO0624_50074,695990,63,63,HENDRICK VAN STEENWIJCK II Frankfort s.l.M.1580-1649 Londres. Interieur de palais:vaste cour entoure de colonnades et animee de figures d'hommes.,671,52.3,False,title_direct,HENDRICK VAN STEENWIJCK II,,ARREDAMENTI,,Sec. XVI
+BO0624_50074,695991,64,64,"JACOB VAN STRIJ Dordrecht 1756-1815. Jeune berger gardant une vache, des chevres et des brebis.",682,70.8,False,title_direct,JACOB VAN STRIJ,,,,Sec. XVIII
+BO0624_50074,695992,65,65,DAVID TENIERS Anvers 1610-1690 Bruxelles. Fumeur et buveur. Signe: D.Teniers F.,693,49.5,False,title_direct,DAVID TENIERS,,,,Sec. XVII
+BO0624_50074,695993,66,66,"DAVID TENIERS (attribuea). Jeune homme jouant dela cornemuse, traversant un paysage accompagne de son chien; village au loin.",709,56.8,False,title_direct,DAVID TENIERS,,,,
+BO0624_50074,695994,67,67,J.H. W. TISCHBEIN (genre de). Tete de jeune femme couronnee de roses.,718,75.0,False,title_direct,J.H. W. TISCHBEIN,,,,
+BO0624_50074,695995,68,68,"LE VALENTIN Jean de Boulogne, dit le Valentin, Coulommiers 1591-1634 Rome. Famille italienne a table.",724,75.6,False,title_direct,LE VALENTIN,,,,Sec. XVI
+BO0624_50074,695996,69,69,"NICOLAS VERKOLJE Delft 1673-—1746. L'enlevement d'Europe. Toile.—Hauteur 63.5, largeur 75 cent.",732,45.5,False,title_direct,NICOLAS VERKOLJE,,,,Sec. XVII
+BO0624_50074,695997,70,70,CLAUDE JOSEPH VERNET Avignon 1714-1789 Paris. Le sinistre.,733,37.1,False,title_direct,CLAUDE JOSEPH VERNET,,,,Sec. XVIII
+BO0624_50074,695998,71,71,CLAUDE JOSEPH VERNET. Le Vesuve en éruption.,741,66.7,False,title_direct,CLAUDE JOSEPH VERNET,,,,
+BO0624_50074,695999,72,72,CLAUDE JOSEPH VERNET. Port de mer au soir.,767,66.7,False,title_direct,CLAUDE JOSEPH VERNET,,,,
+BO0624_50074,696000,73,73,CORNELIS DE WAEL Anvers 1592-1662 Genes. Port de mer.,774,42.9,False,title_direct,CORNELIS DE WAEL,,,,Sec. XVI
+BO0624_50074,696001,74,74,"JONAS WOLF Vienne commt du XVIle siecle-1680 Munich. Portrait d'une dame, nommée Lucia Thoma.",778,60.0,False,title_direct,JONAS WOLF,,,,Sec. XVII
+BO0624_50074,696002,75,75,PHILIPS WOUWERMANS (attribue a). Avant-garde de cavalerie.,794,61.7,False,title_direct,PHILIPS WOUWERMANS,,,,
+BO0624_50074,696003,76,76,JAN WIJNANTS (attribuea). Chasseurs a pied et deux cavaliers passant dans un paysage montagneux.,802,85.4,False,title_direct,JAN WIJNANTS,,,,
+BO0624_50074,696004,77,77,JAN WIJCK. vers 1700. Louis XIV dirigeant la bataille de Charleroi.,810,82.9,False,title_direct,JAN WIJCK,,,,Sec. XVIII
+BO0624_50074,696005,78,78,J.MELCHIOR J. WYRSCH. Buochs 1752-1798. Portrait du poete F. Schiller. Signe: M.Wyrsch.,825,55.9,False,title_direct,J.MELCHIOR J. WYRSCH,,,,Sec. XVIII
+BO0624_50074,696006,79,79,FRANCISCO DE ZURBARAN Extremadura 1598-1662 Madrid. L'exaltation de Saint-Antoine.,837,55.4,False,title_direct,FRANCISCO DE ZURBARAN,,,,Sec. XVII
+BO0624_50074,696007,80,80,"FRANCISCO DE ZURBARAN (attribuea). La Vierge en priere. Toile,-Hauteur 74.5,largeur 58 cent.",851,56.7,False,title_direct,FRANCISCO DE ZURBARAN,,,,
+BO0624_50074,696008,81,81,"NICOLAS TOUSSAINT CHARLET Paris 1792-1845. La révolution. Toile.—Hauteur 144,largeur 96 cent.",861,54.1,False,title_direct,NICOLAS TOUSSAINT CHARLET,,,,Sec. XIX
+BO0624_50074,696009,82,82,"AUGUSTE BIARD Lyon 1798-1882. Le diner a bord par une mauvaise mer. Signe. Toile.-Hauteur 81, largeur 99.5 cent.",866,53.8,False,title_direct,AUGUSTE BIARD,,,,Sec. XVIII
+BO0624_50074,696010,83,83,"VAN BREE Maitre belge, commt du XIXe siecle. La consultation. nterieur cossu du XVlIme siecle, ou une jeune femme vient consulter un oculiste age.",880,66.4,False,title_direct,VAN BREE,,,,Sec. XIX
+BO0624_50074,696011,84,84,"J.L.A.THEOD.GERICAULT Rouen 1791-1824 Paris. Deux chevaux de charretier, combattant. Papier, colle sur toile.-Hauteur 76,largeur 100 cent.",892,52.7,False,title_direct,J.L.A.THEOD.GERICAULT,,,,Sec. XIX
+BO0624_50074,696012,85,85,"F.X. WINTERHALTER (attribue a). Portrait de la Comtesse de Montijo, mere de limperatrice Eugenie. Toile.Hauteur 142.5, largeur 112 cent.",898,66.0,False,title_direct,F.X. WINTERHALTER,,,,
+BO0624_50074,696013,86,86,"H. AVERCAMP (genre de). Scene d'hiver avec patineurs sur une riviere traversant un paysage. Toile.—Hauteur 49,largeur S8.5 cent.",903,68.1,False,none,,,,,
+BO0624_50074,696014,87,87,"N. BERCHEM (maniere de). Paysage en Italie anime de betail et de cavaliers. Toile.—Hauteur 76, largeur 95 cent.",908,98.6,False,none,BERCHEM NICOLAAS,,,,
+BO0624_50074,696015,88,88,G. TER BORCH (d'apres).-L'envoi du message: trompette attendant pres d’une table ou un officier écrit une lettre.,909,69.0,False,none,TERBORCH GERARD,,,,
+BO0624_50074,696016,89,89,"H.BOULANGER (XIXe siecle).-Vue du grand canal a Gand et de la cathedrale.Animation de bateaux et quantite de figures. Toile.-.Hauteur 95,largeur 121.5 cent.",915,86.3,False,none,CANALE ANTONIO,,,,
+BO0624_50074,696017,90,90,"F. CASANOVA.—Combat de cavalerie. Toile.—Hauteur 42.5,largeur 58 cent.",921,68.7,False,none,,,,,
+BO0624_50074,696018,91,91,"J. B. S. CHARDIN (attribue a). - Portrait d'un artiste, la tete couverte d'une coiffe jaune. Bois.-Hauteur 53,largeur 42.5 cent.",923,81.6,False,none,CHARDIN J.B.S.,,OGGETTI IN LEGNO,,
+BO0624_50074,696019,92,92,"K. DUJARDIN.- Troupeau de betail et cheval blanc charge, passant au pied d’une montagne. Toile.—Hauteur 58,largeur 46 cent.",927,67.0,False,none,DU JARDIN KAREL,,,,
+BO0624_50074,696020,93,93,"A.VAN DIjk (d'apres). Une paire de portaits en buste representant Sebastien Leers et sa seconde epouse. Toile.—Hauteur 58,largeur 46 cent.",932,84.6,False,none,,,,,
+BO0624_50074,696021,94,94,"ECOLE FLAMANDE (XVIle siecle). -Amusements d’hiver sur la glace au dehors d’une grande ville. Toile.—Hauteur 21, largeur 37.5 cent.",938,63.8,False,none,,Scuola Fiamminga,,,
+BO0624_50074,696022,95,95,ECOLE FRANCAISE. Tete de jeune fille portant un voile. Peinture a 1'huile entremelee de pastel.-Toile. -Hauteur 43.5 largeur 33.5 cent.,943,98.9,False,title_direct,,ECOLE FRANCAISE,,,
+BO0624_50074,696023,96,96,"ECOLE ESPAGNOLE. Femme assise pres de latre, filant son lin. Toile.Hauteur 48.5,largeur 31.5 cent.",944,98.4,False,none,,,,,
+BO0624_50074,696024,97,97,"ECOLE HOLLANDAISE XVIle siecle. Portrait en buste d'un seigneur a petite barbe grise et coiffe d'un haut chapeau noir. En haut a gauche ses armoiries, a droite: aetat 55 Anno 1603.",946,100.0,False,title_direct,,ECOLE HOLLANDAISE,,,Sec. XVII
+BO0624_50074,696025,98,98,"TH. GAINSBOROUGH (attribue a). Paysage legerement boise ou passent un chasseur, un troupeau de brebis et un grand chariot.",950,98.7,False,title_direct,THOMAS GAINSBOROUGH,,,,
+BO0624_50074,696026,99,99,K. GIRODET. Le deluge.,956,92.7,False,none,,,,,
+BO0624_50074,696027,100,100,"J. VAN GOYEN (genre de). - Barque traversant une riviere pres d'un vieux manoir. Bois. - Hauteur 20, largeur 29 cent.",957,80.2,False,title_direct,JAN VAN GOYEN,,OGGETTI IN LEGNO,,
+BO0624_50074,696028,101,101,"F. GUARDI (attribue a). Pecheurs d'anguilles au bord d'une riviere dans un pays montagneux. Toile.—Hauteur 79, largeur 68 cent.",961,82.3,False,none,GUARDI FRANCESCO,,,,
+BO0624_50074,696029,102,102,"J. VAN DER HAGEN (Maniere de).-Vue de la ville d'Anvers et de l'Escaut. Toile.—Hauteur 82,largeur 104.5 cent.",965,76.7,False,none,,,,,
+BO0624_50074,696030,103,103,"G. HONTHORST.—Jeune homme jouant du tambourin. Toile.—Hauteur 57,largeur 47 cent.",969,69.9,False,none,HONTHORST GERARD,,,,
+BO0624_50074,696031,104,104,"A. J. KLOMP.-Jeune berger endormi pres d'un troupeau de vaches. Toile.—Hauteur 35,largeur 55 cent.",973,97.9,False,none,,,,,
+BO0624_50074,696032,105,105,"B. E. MURILLO (ecole de).Saint Ignace de Loyola. Toile.— Hauteur 88, largeur 72.5 cent.",974,97.5,False,none,MURILLO BARTOLOME ESTEBAN,Scuola di Murillo,,,
+BO0624_50074,696033,106,106,"POULET (attribue a). Scene de menage: grand-parents,jeune mere avec son bebe et jeune fille, reunis devant le foyer.",975,67.4,False,none,,,,,
+BO0624_50074,696034,107,107,"N. POUSSIN (attribue a).-Sacrifice a Pan. Toile.-Hauteur 7o,largeur 62.5 cent.",980,64.9,False,none,POUSSIN NICOLAS,,,,
+BO0624_50074,696035,108,108,"G.POUSSIN.- Paysage avec lac entoure de verdure, homme et deux femmes au premier plan. Toile.-Hauteur 75.5,largeur 68 cent.",984,65.6,False,none,POUSSIN NICOLAS,,,,
+BO0624_50074,696036,109,109,"HUBERT ROBERT (attribue a).- Pont en briques ou passent un homme et une femme a cheval, dans un endroit rocheux. Deux pecheurs au premier plan. Toile.-Hauteur 57,largeur 43.5 cent.",993,60.8,False,none,ROBERT HUBERT,,,,
+BO0624_50074,696037,110,110,"SALVATOR ROSA. Coin d’un champ de bataille. Toile.-Hauteur 43.5, largeur 69 cent.",994,67.8,False,none,ROSA SALVATOR,,,,
+BO0624_50074,696038,111,111,"F. X. WINTERHALTER.- Portrait d'une dame en costume rouge decollete, ornee de dentelles et de parures en or. Cadre sculpte. Toile.—Hauteur 77.5,largeur 64 cent.",998,85.6,False,title_direct,F.X. WINTERHALTER,,,,
+BO0624_50074,696039,112,112,"AERT VAN ANTUM Anvers 1579-1620 Amsterdam. Vaisseaux hollandais a l'ancre. Bois.—Hauteur 32.5,largeur 42.5 cent.",1015,49.0,False,title_direct,AERT VAN ANTUM,,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_50074,696040,113,113,"JAN DE BAEN. Harlem 1633-1702 La Haye. Une paire de portraits de jeunes filles. Toile ovale.-Hauteur 84, largeur 66 cent.",1021,53.2,False,title_direct,JAN DE BAEN,,,,Sec. XVII
+BO0624_50074,696041,114,114,JOHANNES BEELDEMAKER. La Haye 1630-apres 1710. Dogue et deux chiens de chasse sur un tertre.,1031,68.6,False,title_direct,JOHANNES BEELDEMAKER,,,,Sec. XVII
+BO0624_50074,696042,115,115,"JACOB BELLEVOIS. Rotterdam 1621-1676. Fregate hollandaise. Bois.—Hauteur 75.5,largeur 51.5 cent.",1044,55.6,False,title_direct,JACOB BELLEVOIS,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696043,116,116,"PAULUS VAN DEN BOSCH Amsterdam vers 1615-apres 1655. Le bocal renverse. Signe:P.v.Bosch.f.1655. Toile.—Hauteur 64,largeur 56 cent.",1058,40.8,False,title_direct,PAULUS VAN DEN BOSCH,,,,Sec. XVII
+BO0624_50074,696044,117,117,"PIETER VAN DER CROOS moitie du XVlle siecle,La Haye et Alkmaar. Sur le Merwede devant Dordrecht. Bois. — Hauteur 58, largeur 82 cent.",1068,49.1,False,title_direct,PIETER VAN DER CROOS,,OGGETTI IN LEGNO,,
+BO0624_50074,696045,118,118,BENJAMIN CUYP Dordrecht 1612-1652. Soldats au repos. Bois rond.-Diam. 40.5 cent.,1089,48.5,False,title_direct,BENJAMIN CUYP,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696046,119,119,"ALLARD VAN EVERDINGEN (maniere de). Vaisseau naufrage etautres navires en danger pres d'un rocher abrupt au haut duquel se dresse une forteresse. Toile.-Hauteur 49, largeur 65 cent.",1099,50.0,False,title_direct,ALLARD VAN EVERDINGEN,,,,
+BO0624_50074,696047,120,120,"GERRIT GROENEWEGEN Rotterdam 1754-1826. Les portes dites,,Oude Hoofdpoort” et ,Wittepoort"" a Rotterdam, demolies a la moitié du XIXe siecle. Une paire de jolis tableaux, signes et dates 1781.",1105,42.2,False,title_direct,GERRIT GROENEWEGEN,,OGGETTI VARI,,Sec. XIX
+BO0624_50074,696048,121,121,"MAITRE ANONYME fin du XVIlle siecle. Portrait d'un seigneur van Zuylen van Nyevelt. En buste,habit noir, perruque poudree. Bois. Hauteur 38, largeur 31 cent.",1116,71.2,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696049,122,122,"MAITRE ANONYME fin du XVIlle siecle. Portrait d'une dame. Representee dans un ovale, elle porte un corsage vert,un collier de perles et une haute coiffure poudree avec bonnet de tulle. Toile.—Hauteur 48,largeur 57 cent.",1122,73.6,False,none,,,,,
+BO0624_50074,696050,123,123,OTTO MARSEUS VAN SCHRIECK Nimegue vers 1619-1678 Amsterdam. Papillons et reptiles.,1129,57.1,False,title_direct,OTTO MARSEUS VAN SCHRIECK,,,,Sec. XVII
+BO0624_50074,696051,124,124,"THEOBALD MICHAU Tournai 1676--1765 Anvers. L'estaminet du village. Bois.—Hauteur 23, largeur 49.5 cent.",1149,50.8,False,title_direct,THEOBALD MICHAU,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696052,125,125,"MONOGRAMMISTE H. T. vers 1700. Fumeur Femme tenant un verre de vin. - Deux Figures a mi-corps. Bois,ovales.—Hauteur 17, largeur 14 cent.",1157,49.4,False,none,,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_50074,696053,126,126,"ANTONI MONTFOORT VAN BLOKLAND (maniere de). La parabole des Vierges sages et des Vierges folles. Signe: Ano 1592. Bois.-Hauteur 74, largeur 83 cent.",1167,52.8,False,title_direct,ANTONI MONTFOORT VAN BLOKLAND,,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_50074,696054,127,127,"ANTONIO MORO (maniere de). Portrait d'un gentilhomme coiffe d'une toque et vetu de noir, represente a mi-corps pres d'une table ou repose un papier.",1180,91.0,False,title_direct,ANTONIO MORO,,,,
+BO0624_50074,696055,128,128,"AERT VAN DER NEER Gorinchem 1603-1677 Amsterdam. Paysage sous la neige. Signe du monogramme en bas a gauche. Bois.-Hauteur 33, largeur 51.5 cent.",1202,41.7,False,title_direct,AERT VAN DER NEER,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696056,129,129,"PAULUS POTTER (attribuea). Etude de trois tetes de vaches. Toile.—Hauteur 19.5,largeur 30 cent.",1210,55.3,False,title_direct,PAULUS POTTER,,,,
+BO0624_50074,696057,130,130,"J. RACH XVIIe siecle. Deux vues du chateau de Heemstede pres Harlem. Signes: Rach Pinxit 1763. Toile.--Hauteur 32,largeur 42 cent.",1216,53.8,False,title_direct,J..RACH,,,,Sec. XVII
+BO0624_50074,696058,131,131,"JAN GZ. SONJE Delft vers 1625-1707 Rotterdam. Route passant au pied d'une colline rocheuse ou se dressent des batisses. Bois.—Hauteur 49, largeur 40 cent.",1225,49.2,False,title_direct,JAN GZ. SONJE,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696059,132,132,"ABRAHAM DE VERWER Amsterdam vers 1600-1650. Vue de Spaarndam. Bois.—Hauteur 49,largeur 95 cent.",1238,50.8,False,title_direct,ABRAHAMDEVERWER,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696060,133,133,JUSTUS DE VERWER fils du precedent. Mer mouvementee.,1242,50.7,False,title_direct,JUSTUS DE VERWER,,,,
+BO0624_50074,696061,134,134,"SEBASTIAAN VRANCX. Anvers 1573-1647. Les moissonneurs. Bois.—Hauteur 30, largeur 42 cent.",1260,54.4,False,title_direct,SEBASTIAAN VRANCX,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696062,135,135,"JAN CORNELIS VAN 'T WOUDT. naquit probablement aux environs de Delft (village 't Woudt), tavaillait a Leyde a dater de 1594 ou il deceda en 1615. La reddition de la ville de Weinsberg en 1140.",1263,77.7,False,title_direct,JAN CORNELIS VAN 'T WOUDT,,,,Sec. XVI
+BO0624_50074,696063,136,136,"J.BELLEVOIS.Grand navire arme et trois barques a voiles sur une mer legerement mouvementee. Bois.——Hauteur 37.5, largeur 48.5 cent.",1286,81.8,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696064,137,137,A. BROUWER (maniere de). .—Interieur villageois ou trois hommes et une femme sont reunis autour d'une table.,1290,98.1,False,none,BROUWER ADRIAEN,,ARREDAMENTI,,
+BO0624_50074,696065,138,138,"AERT VAN DER NEER (maniere de).- Clair de lune sur une riviere. Toile.-Hauteur 24,largeur 33 cent.",1294,97.8,False,title_direct,AERT VAN DER NEER,,,,
+BO0624_50074,696066,139,139,"D. Y. SOON. - Le marchand d'huitres. Maroufle.—Hauteur 32.5, largeur 27 cent.",1297,70.5,False,none,,,,,
+BO0624_50074,696067,140,140,"JAN STEEN (maniere de). -Le maitre d'école endormi. Papier.—Hauteur 18,largeur 23 cent.",1299,70.8,False,none,STEEN JAN,,,,
+BO0624_50074,696068,141,141,"MAITRES ANONYMES.-Portrait d'un prince.-Combat de cavalerie. —2 Pieces, sans cadres.",1303,100.0,False,none,,,,,
+BO0624_50074,696069,142,142,"MARIOTTO ALBERTINELLI Rosselli 1475-1520 Florence? La Vierge et l'Enfant. Bois.—Hauteur 79, largeur 58 cent.",1319,46.3,False,title_direct,MARIOTTO ALBERTINELLI,,OGGETTI IN LEGNO,,Sec. XV
+BO0624_50074,696070,143,143,"LUDOLF BAKHUYZEN Embden 1631-1706 Amsterdam. Temps gris. Signe des initiales:L. B. Toile.—Hauteur 40.5,largeur 58 cent.",1328,46.3,False,title_direct,LUDOLF BAKHUYZEN,,,,Sec. XVII
+BO0624_50074,696071,144,144,BARTHOLOMEUS VAN BASSEN. La Haye vers 1590-1652. Interieur dun palais avec dame et seigneur en conversation au premier plan. Signe: V. Bassen 1639.,1334,49.5,False,title_direct,BARTHOLOMEUS VAN BASSEN,,ARREDAMENTI,,Sec. XVII
+BO0624_50074,696072,145,145,ADRIAEN CZ.BEELDEMAKER Rotterdam 1625-1701 La Haye. Chiens de chasse. Signe:A. Beeldemaker f 1684.,1343,44.6,False,title_direct,ADRIAEN CZ.BEELDEMAKER,,,,Sec. XVII
+BO0624_50074,696073,146,146,ABRAHAM BEGEIJN Leyde 1638-1697Berlin. Troupeau dans un paysage de l'Italie. Signe: A.Begeyn f.1664,1357,57.4,False,title_direct,ABRAHAM BEGEIJN,,,,Sec. XVII
+BO0624_50074,696074,147,147,GERRIT AZ. BERCKHEYDE (attribue a). La grande place a Harlem.,1372,59.5,False,title_direct,GERRIT AZ. BERCKHEYDE,,,,
+BO0624_50074,696075,148,148,"DIRCK VAN DEN BERGEN Harlem vers 1640-apres 1690. Betail au bord de l'eau. Toile.-Hauteur 38,largeur 48.cent.",1392,46.7,False,title_direct,DIRCK VAN DEN BERGEN,,,,Sec. XVII
+BO0624_50074,696076,149,149,"JOACHIM BEUCKELAER (maniere de). Dans l'office. Toile.—Hauteur 100,largeur 120 cent.",1402,60.7,False,title_direct,JOACHIM BEUCKELAER,,,,
+BO0624_50074,696077,150,150,"ABRAHAM VAN BEYEREN La Haye 1620 ou1621-1675 Alkmaar. Raisins. Bois.—Hauteur 33.5,largeur 46 cent.",1411,52.0,False,title_direct,ABRAHAM VAN BEYEREN,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696078,151,151,"CORNELIS DE BIE Amsterdam 1621-1664. L'incendie de l'Hotel de ville a Amsterdam en 1652. Dans l'obscurite de la nuit, les fammes furieuses illuminent de leur eclat roussatre le pittoresque batiment qui va s'ecrouler. Signe: C. De.bie.A 1653.",1417,69.8,False,title_direct,CORNELIS DE BIE,,,,Sec. XVII
+BO0624_50074,696079,152,152,"CORNELIS BISSCHOP Dordrecht 1630-1674. Son propre portrait.  Toile.—Hauteur 92,largeur 75 cent.",1435,52.5,False,title_direct,CORNELIS BISSCHOP,,,,Sec. XVII
+BO0624_50074,696080,153,153,ABRAHAM BLOEMAERT Gorkum 1564-1651 Utrecht. Paysan et paysanne.-Deux pendants.,1444,63.1,False,title_direct,ABRAHAM BLOEMAERT,,,,Sec. XVI
+BO0624_50074,696081,154,154,"GERARD TER BORCH Zwolle 1617—1681 Deventer. Une partie de cartes. nternationale Kumstausstellung,Dusseldorf,1904. Collection Werner Dahl, Dusseldorf,1905.",1468,67.2,False,title_direct,GERARD TER BORCH,,,,Sec. XVII
+BO0624_50074,696082,155,155,"GERARD TER BORCH. Portrait de dame. Bois.- Hauteur 22, largeur 15 cent.",1474,64.6,False,title_direct,GERARD TER BORCH,,OGGETTI IN LEGNO,,
+BO0624_50074,696083,156,156,GERARD TER BORCH (attribue a). La peleuse de pommes.,1481,58.3,False,title_direct,GERARD TER BORCH,,,,
+BO0624_50074,696084,157,157,"AMBROSIUS BOSSCHAERT Anvers 1570-1645. La Vierge et Saint Jean. Toile.—Hauteur 137,largeur 100 cent.",1495,49.2,False,title_direct,AMBROSIUS BOSSCHAERT,,,,Sec. XVI
+BO0624_50074,696085,158,158,"PIETER BOUT Bruxelles 1658-1702. L'incendie. Bois.—Hauteur 17.5,largeur 21.5 cent.",1505,61.9,False,title_direct,PIETER BOUT,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696086,159,159,QUIRIJN BREKELENKAM. Swammerdam apres 1620-1668 Leyde. Pecheur nettoyant sa capture. Signe: Quierijn 1665.,1509,48.1,False,title_direct,QUIRIJN BREKELENKAM,,,,Sec. XVII
+BO0624_50074,696087,160,160,"ADRIAAN BROUWER Audenarde 1605-1638 Anvers. Fumeur a l'auberge. Bois.—Hauteur 26, largeur 21 cent.",1532,50.0,False,title_direct,ADRIAAN BROUWER,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696088,161,161,"ABRAHAM BRUEGHEL (genre de). Grand bouquet de fleurs pose dans un verre dit ,roemer"". Bois.—Hauteur 66,largeur 50 cent.",1538,64.3,False,title_direct,ABRAHAM BRUEGHEL,,OGGETTI IN LEGNO,,
+BO0624_50074,696089,162,162,RAPHAEL DIRKSZ. CAMPHUYSEN. Gorkum 1598-1657 Amsterdam. Au déclin du jour.,1544,54.2,False,title_direct,RAPHAEL DIRKSZ. CAMPHUYSEN,,,,Sec. XVI
+BO0624_50074,696090,163,163,JAN VAN DE CAPPELLE (maniere de). Calme plat.,1554,63.3,False,title_direct,JAN VAN DE CAPPELLE,,PIATTI,,
+BO0624_50074,696091,164,164,"FRANCOIS CARRE. Foire de village. Signe: F.carri.A1664. Toile.—Hauteur 100, largeur 145.5 cent.",1569,53.2,False,title_direct,FRANCOIS CARRE,,,,
+BO0624_50074,696092,165,165,"PETER CASTEELS. Anvers1684-1749 Richmond. Fleurs et fruits.-Deux pendants. Toile.-Hauteur 31, largeur 37 cent.",1579,48.2,False,title_direct,PETER CASTEELS,,,,Sec. XVIII
+BO0624_50074,696093,166,166,"PIETER CLAESZ (maniere de). Dejeuner sur la table. Toile.—Hauteur 47.5, largeur 70 cent.",1595,59.1,False,title_direct,PIETER CLAESZ,,,,
+BO0624_50074,696094,167,167,"PIETER CLAESZ (maniere de). Dejeuner. Bois.— Hauteur 52.5,largeur 63.5 cent.",1600,67.3,False,title_direct,PIETER CLAESZ,,OGGETTI IN LEGNO,,
+BO0624_50074,696095,168,168,"JAN TEN COMPE Amsterdam 1713-1761. Vue de la ville de Cleves. Signe:F: Ten Compe. F. 1752. Bois.—Hauteur 62,largeur 84 cent.",1614,42.2,False,title_direct,JAN TEN COMPE,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_50074,696096,169,169,B. A.CONSTANTIN commencement du XVIlle siecle. Portrait d'une jeune fille representee dans un ovale avec son chien et tenant une guirlande de fleurs.,1624,81.3,False,title_direct,B. A.CONSTANTIN,,,,
+BO0624_50074,696097,170,170,"LAURENS CRAEN. Raisins dans une niche. Bois.—Hauteur 52, largeur 64 cent.",1647,62.6,False,title_direct,LAURENS CRAEN,,OGGETTI IN LEGNO,,
+BO0624_50074,696098,171,171,JACOB VAN DER CROOS. moitie du XVIIe siecle. Les ruines du chateau de Brederode aux environs,1657,68.1,False,title_direct,JACOB VAN DER CROOS,,,,Sec. XVII
+BO0624_50074,696099,172,172,"PIETER VAN DER CROOS. moitie du XVlle siecle, La Haye et Alkmaar. Vue des villes de Flessingue et de Middelbourg.- Deux pendants.",1669,54.3,False,title_direct,PIETER VAN DER CROOS,,,,
+BO0624_50074,696100,173,173,"ALBERT CUYP (signe). Betail au declin du jour. Bois.—Hauteur 27.5,largeur 34.5 cent.",1683,61.9,False,title_direct,ALBERT CUYP,,OGGETTI IN LEGNO,,
+BO0624_50074,696101,174,174,"ALBERT CUYP (maniere de). Portrait d'un enfant. Bois.— Hauteur 53.5,largeur 42.5 cent.",1693,61.4,False,title_direct,ALBERT CUYP,,OGGETTI IN LEGNO,,
+BO0624_50074,696102,175,175,"BENJAMIN CUYP. Dordrecht 1612-1652. Tete de vieillard. Bois.—Hauteur 62.5,largeur 52 cent.",1703,55.9,False,title_direct,BENJAMIN CUYP,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696103,176,176,"JERONIMUS VAN DIEST La Haye-1673. Combat naval. Toile.-Hauteur 88, largeur 148.5 cent.",1715,60.3,False,title_direct,JERONIMUS VAN DIEST,,,,Sec. XVII
+BO0624_50074,696104,177,177,WILLEM VAN DIEST. La Haye 1610-1663. L'approche de l'orage.,1720,56.8,False,title_direct,WILLEM VAN DIEST,,,,Sec. XVII
+BO0624_50074,696105,178,178,JOOST CORNELISZ. DROOCHSLOOT Utrecht 1586-1666. Village terrorise par des soldats mercenaires.,1732,68.6,False,title_direct,JOOST CORNELISZ.DROOCHSLOOT,,,,Sec. XVII
+BO0624_50074,696106,179,180,"CORNELIS DUSART Harlem 1660-1704. St. Martin partageant son manteau avec les pauvres. Toile.—Hauteur 17o,largeur 175 cent.",1757,60.0,False,title_direct,CORNELIS DUSART,,,,Sec. XVII
+BO0624_50074,696107,180,181,"ECOLE FLORENTINE XVe siecle. Mater Omnia. Bois —Hauteur 22.5,largeur 45 cent.",1773,62.3,False,title_direct,,ECOLE FLORENTINE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_50074,696108,181,182,"ECOLE DE SIENNE. XVe siecle. La Vierge tenant l'Enfant. Bois.—Hauteur 62,largeur 44 cent. Fond d'or.",1783,49.6,False,title_direct,,ECOLE DE SIENNE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_50074,696109,182,183,"ECOLE DE VENISE XVme siecle. Saint Sebastien. Bois.—Hauteur 64,largeur 54.5 cent.",1797,60.0,False,title_direct,,ECOLE DE VENISE,OGGETTI IN LEGNO,,Sec. XV
+BO0624_50074,696110,183,184,"JAN EKELS LE JEUNE Amsterdam 1759-1793. Marchande de legumes accostee par une menagere sur un des ponts traversant le canal dit ,Prinsen- Bois.—Hauteur 39.5,largeur 34 cent.",1804,72.7,False,title_direct,JAN EKELS LE JEUNE,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_50074,696111,184,185,"ALLARD VANEVERDINGEN Alkmaar 1621-1675 Amsterdam. Scierie en Norvege. Toile.—Hauteur 53, largeur 64.5 cent.",1826,50.0,False,title_direct,ALLARD VANEVERDINGEN,,,,Sec. XVII
+BO0624_50074,696112,185,186,JAN VAN GOYEN Leyde1596-1656 La Haye. Coin de paysage hollandais avec maison de campagne au loin.,1832,77.7,False,title_direct,JAN VAN GOYEN,,,,Sec. XVII
+BO0624_50074,696113,186,187,JAN VAN GOYEN (suite) Vieille construction au bord de leau. Ce tableau a ete execute en grisaille.,1845,56.5,False,title_direct,JAN VAN GOYEN,,,,
+BO0624_50074,696114,187,188,"JEAN BAPTISTE GREUZE (attribue a). Tete de jeune fille. Bois.—Hauteur 39.5, largeur 33 cent.",1865,55.9,False,title_direct,JEAN BAPTISTE GREUZE,,OGGETTI IN LEGNO,,
+BO0624_50074,696115,188,189,"DIRK HALS Harlem 1591-1656. Festin au bois. Bois.—Hauteur 50,largeur 70 cent.",1885,57.7,False,title_direct,DIRK HALS,,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_50074,696116,189,190,DIRK HALS Harlem 1591-1656. Le bois drilles.,1894,51.5,False,title_direct,DIRK HALS,,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_50074,696117,190,191,JAN DAVIDSZ DE HEEM. Utrecht 1606-1684 Anvers. Vanitas.,1896,36.4,False,title_direct,JAN DAVIDSZ. DE HEEM,,,,Sec. XVII
+BO0624_50074,696118,191,192,"EGBERT VAN HEEMSKERK Harlem 1634-1704? Londres. Interieur d'estaminet villageois. Bois.-—Hauteur 43.5,largeur 61 cent.",1902,45.5,False,title_direct,EGBERT VAN HEEMSKERK,,ARREDAMENTI,,Sec. XVII
+BO0624_50074,696119,192,193,EGBERT VAN HEEMSKERK. Interieur de cabaret villageois avec plusieurs figures. o Les bons drilles. Signe:E.H Kerk 1680.,1904,64.0,False,title_direct,EGBERT VAN HEEMSKERK,,ARREDAMENTI,,Sec. XVII
+BO0624_50074,696120,193,194,"ECOLE DE HANS HOLBEIN Angleterre, commencement du XVIme siecle. Portrait d'une dame. Bois.-Hauteur 42,largeur 31.5 cent.",1927,50.6,False,title_direct,HOLBEIN HANS IL GIOVANE,ECOLE DE HANS HOLBEIN,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_50074,696121,194,195,"MELCHIOR D'HONDECOETER Utrecht 1636-1695 Amsterdam. Butin de chasse. Toile.-Hauteur 96,largeur 75 cent.",1947,48.9,False,title_direct,MELCHIOR D'HONDECOETER,,,,Sec. XVII
+BO0624_50074,696122,195,196,JAN JOSEF HOREMANS Anvers 1714-1790. L'Interieur du cordonnier.,1953,62.2,False,title_direct,JAN JOSEF HOREMANS,,ARREDAMENTI,,Sec. XVIII
+BO0624_50074,696123,196,197,WILLEM KALF (attribue a). Le bocal en vermeil.,1962,61.5,False,title_direct,WILLEM KALF,,,,
+BO0624_50074,696124,197,198,GOVERT KAMPER vers 1700. Une paire de paysages.,1974,65.7,False,title_direct,GOVERT KAMPER,,,,Sec. XVIII
+BO0624_50074,696125,198,199,"CORNELIS KETEL. Gouda 1548 - 1616 Amsterdam. Portrait d'une jeune dame. Date:Aetatis 28 An°15.97. Bois.—Hauteur 52,largeur 42 cent.",1976,41.4,False,title_direct,CORNELIS KETEL,,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_50074,696126,199,200,REINIER VAN DER LAECK. La Haye 1637-1658. Vue de la Maison de Rijswijk pres de La Haye. Signe:v.Laeck 1644.,2001,59.6,False,title_direct,REINIER VAN DER LAECK,,,,Sec. XVII
+BO0624_50074,696127,200,201,"GERRIT LUNDENS (maniere de). Chez l'operateur villageois. Bois.- Hauteur 38.5,largeur 54 cent.",2021,55.0,False,title_direct,GERRIT LUNDENS,,OGGETTI IN LEGNO,,
+BO0624_50074,696128,201,202,"ISAAC LUTTICHUYS. Londres 1616-1673 Amsterdam. Portrait de Adrianus van Diemen, de Arkel. Signe: I. Luttichuys Fec. Anno 1657.
+Toile.-Hauteur 127,largeur 101 cent.",2027,41.6,False,title_direct,ISAAC LUTTICHUYS,,,,Sec. XVII
+BO0624_50074,696129,202,203,"ISAAC LUTTICHUYS (suite). Portrait de Sophie, épouse du précedent. Pendant du tableau precedent. Toile.—Hauteur 128, largeur 102.5 cent.",2044,46.2,False,title_direct,ISAAC LUTTICHUYS,,,,
+BO0624_50074,696130,203,204,"ISAAC LUTTICHUYS (suite). Portrait d'un seigneur van Diemen, de Arkel.",2052,77.5,False,title_direct,ISAAC LUTTICHUYS,,,,
+BO0624_50074,696131,204,205,MAITRE ANONYME commencement du XVlIme siecle. Portrait d'un maréchal.,2064,60.4,False,none,,,,,
+BO0624_50074,696132,205,206,Portrait de Miss Polly Ryan et de Miss Sally Lyons.,2075,96.2,False,none,,,,,
+BO0624_50074,696133,206,207,"MAITRE PRIMITIF D'UTRECHT vers 1450. Triptyque. Hauteur totale 96.5,longueur totale 329 cent. Pernture extremement remarquable, provenant de la collectron de feu Monseigneur G.W.van Heukelum a futfaas.",2093,41.3,False,none,,,,,Sec. XV
+BO0624_50074,696134,207,208,"MAITRE PRIMITIF vers 1500. Triptyque. Le panneau du centre represente la Vierge pleurant le corps du Christ. Elle est assise au pied de la croix tenant le corps raide du Seigneur sur ses genoux. A ses cotes on voit saint Jean au manteau vert et la Madeleine baisant la main meurtrie du Christ. Les deux autres panneaux offrent chacun la figure entiere d'un saint, representes en pieds sur des sols dalles devant des murs bas. 
+Bois. Longueur totale avec le cadre 151, hauteur idem g1 cent. Interessante peinture.",2098,86.6,False,none,,,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_50074,696135,208,209,"LE MAITRE DE LA CENE Ecole primitive flamande, commencement du XvIme siecle. La Sainte Famille. Bois.—Hauteur 47,largeur 34 cent.",2108,59.1,False,none,,Scuola Fiamminga,OGGETTI IN LEGNO,,
+BO0624_50074,696136,209,210,"MAITRE PRIMITIF FLAMAND commencement du XVIme siecle. Une paire de volets de triptyque. Ils sont occupes par les figures de saint Jacques et de saint JeanBaptiste.Le premier porte un long vetement vert avecmanteau de pourpre. Il se tient debout, lisant, et sappuyant sur son baton dans un paysage au fond duquel on apergoit un chateau. Saint Jean est vu revetu d'un manteau rouge portant un agneau sous le bras. Bois, de forme contournee vers le haut. Cadres originaux. Hauteur totale 128,largeur totale 45 cent.",2128,77.7,False,none,,Scuola Fiamminga,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_50074,696137,210,211,"MAITRE PRIMITIF. Le Christ pleure par la sainte Vierge assistée de saint Jean et de sainte Madeleine. Bois.—Hauteur 45,largeur 33 cent.",2141,77.1,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696138,211,212,"MAITRE INCONNU (genre de Hugo van der Goes). Homme tenant une bague. l est vu a mi-corps dans son costume vert avec col pourpre rabattu. Visage glabre aux yeux bleus regardant a gauche. De la main gauche relevee, il tient une bague. Fond de mur gris perce a gauche d'une fenetre a colonnette donnant sur un paysage avec chateau.",2151,88.9,False,none,,,,,
+BO0624_50074,696139,212,213,"MAITRE ESPAGNOL XVIle siecle. Compagnie de dames et de jeunes s gens dans un paysage, faisant de la musique. Toile.—Hauteur 41.5,largeur 30.5 cent.",2159,69.4,False,none,,,,,
+BO0624_50074,696140,213,214,"MAITRE FLAMAND vers 1600. Tete de jeune femme. Bois.—Hauteur 36,largeur 31 cent. Charmant portrait quon serait tente de rapprocher de la premiere periode de Rubens.",2173,68.0,False,none,RUBENS PETER PAUL,Scuola di Rubens,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696141,214,215,"MAITRE FLAMAND école de Rubens, XVIle siecle. Suzanne au bain. Toile.--Hauteur 168,largeur 183 cent.",2184,53.1,False,none,RUBENS PETER PAUL,Scuola di Rubens,,,
+BO0624_50074,696142,215,216,"MAITRE FLAMAND XVIIe siecle. Le Christ en croix; a ses pieds la Vierge et saint Jean. Toile.-Hauteur 159,largeur 102 cent.",2190,62.9,False,none,,Scuola Fiamminga,,,Sec. XVII
+BO0624_50074,696143,216,217,"MAITRE FRANCAIS XVIe siecle, genre de P.Dumonstier. Portrait d'un jeune seigneur, dit de Mr de Joyeuse. Bois.-Hauteur 26.5,largeur 21 cent.",2198,53.8,False,none,,,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_50074,696144,217,218,"MAITRE FRANCAIS genre de J. B. S. Chardin. Portrait d'un jeune dessinateur. Toile.—Hauteur 76,largeur 64 cent.",2214,47.4,False,none,CHARDIN J.B.S.,,,,
+BO0624_50074,696145,218,219,MAITRE FRANCAIS genre de David. Tete de jeune femme.,2219,54.8,False,none,,,,,
+BO0624_50074,696146,219,220,"MAITRE HOLLANDAIS fin du XVIme siecle. Portrait d'une dame en costume noir avec fraise tuyautee et coiffe de dentelle. Date:1598.Aetatis. Suae.32. En haut, quatre differentes armoiries.",2229,60.5,False,none,,,,,Sec. XVI
+BO0624_50074,696147,220,221,MAITRE HOLLANDAIS. XVIIe siecle. Nature morte. Signature illisible et date de 1689.,2243,61.4,False,none,,,,,Sec. XVII
+BO0624_50074,696148,221,222,CORNELIS DE MAN. Delft 1621-1706. Singe renversant un pot en gres contenant des fraises. Signe: .... man. fec. et date au revers: 1681.,2251,61.5,False,title_direct,CORNELIS DE MAN,,,,Sec. XVII
+BO0624_50074,696149,222,223,JACOB MAURER. Schaffhausen 1732-1780. Utrecht. Portrait d'un jeune physicien.,2260,58.5,False,title_direct,JACOB MAURER,,,,Sec. XVIII
+BO0624_50074,696150,223,224,"B(AREND) VAN DER MEER. Harlem, XVIle siecle. Grande nature morte. Signe sur le bord d’un plat: B.van der Meer 1666. Toile.-Hauteur 137,largeur 114 cent.",2276,49.5,False,title_direct,B(AREND) VAN DER MEER,,PIATTI,,Sec. XVII
+BO0624_50074,696151,224,225,"ADAM FRANS VAN DER MEULEN. Bruxelles 1632-1690 Paris. Le passage du carrosse. Signe du monogramme, compose des initiales:A.F. M.",2290,55.6,False,title_direct,ADAM FRANS VAN DER MEULEN,,,,Sec. XVII
+BO0624_50074,696152,225,226,MICHIEL JANSZ. MIEREVELDT. Delft 1567-1641. Portrait d'une dame. Signe: Aetatis 36.A1638.M.Miereveldt.,2307,53.4,False,title_direct,MICHIEL JANSZ. MIEREVELD,,,,Sec. XVI
+BO0624_50074,696153,226,227,"MICHIEL JANSZ. MIEREVELDT. Portrait de ,Vrouwe Jacoba van der Vorst huis vrouw van d'heer Paulus Teding van Berckhout, van Holland en Westfriesland"".",2315,89.8,False,title_direct,MICHIEL JANSZ. MIEREVELD,,,,
+BO0624_50074,696154,227,228,"CLAES CORNELISZ MOEYAERT. Amsterdam avant 1600-1669. La mise au tombeau. Bois.- Hauteur 106.5,largeur 81 cent.",2333,46.4,False,title_direct,CLAES CORNELISZ MOEYAERT,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696155,228,229,JAN MIENSE MOLENAER. Harlem apres 1605-1668. Vin rouge ou vin blanc? Signe sur la nappe.,2338,41.8,False,title_direct,JAN MIENSE MOLENAER,,,,Sec. XVII
+BO0624_50074,696156,229,230,"KLAES MOLENAER. Harlem avant 1630-1676. Hiver. Signe:K. Molenaer. Toile.-Hauteur 72.5, largeur 62 cent",2354,52.7,False,title_direct,KLAES MOLENAER,,,,Sec. XVII
+BO0624_50074,696157,230,231,"KLAES MOLENAER. Habitations au bord de l'eau. Signe:K. Molenaer. Bois.—Hauteur 56.5,largeur 43 cent.",2362,52.0,False,title_direct,KLAES MOLENAER,,OGGETTI IN LEGNO,,
+BO0624_50074,696158,231,232,"JODOCUS DE MOMPER (suite). Ville situee dans une vaste baie entouree de hautes montagnes. Au premier plan, des soldats et autres figures au pied d'une forteresse. Bois.-Hauteur 23, largeur 20 cent.",2372,59.7,False,title_direct,JODOCUS DE MOMPER,,OGGETTI IN LEGNO,,
+BO0624_50074,696159,232,233,"JODOCUS DE MOMPER (suite). Village en hiver. Toile.- Hauteur 110, largeur 162 cent.",2385,62.4,False,title_direct,JODOCUS DE MOMPER,,,,
+BO0624_50074,696160,233,234,"MONOGRAMMISTE J. G.C. ecole hollandaise,commencement du XVlle siecle. Paysage rocheux.-Village hollandais.-Deux pendants.",2391,58.7,False,none,,,,,
+BO0624_50074,696161,234,235,"GIAMBATTISTA MORONI. Bondio vers 1525-Bergame 1578 Portrait d'homme. Portrait en buste d'un homme dans la force de l'age, vu de face, les regards tournes a droite. Ses yeux luisants sont resolus. Le nez est droit, legerement épate, fines moustaches blondes retombantes, barbe en pointe. Chevelure courte blond fonce. Il porte un petit collet blanc a glands, rabattu sur le col rouge du pourpoint noir a rayures. Fond vert. Toile.— Hauteur 59, largeur 51 cent.",2411,70.1,False,title_direct,GIAMBATTISTA MORONI,,,,Sec. XVI
+BO0624_50074,696162,235,236,"PIETER MULIER. Harlem avant 1640-1670. Orage pres d'une cote rocheuse. Signe de l'initiale sur une epave. Bois.—Hauteur 52,largeur 83.5 cent.",2413,42.2,False,title_direct,PIETER MULIER,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696163,236,237,MATTHIJS NAIVEU. Leyde 1647-1721 Amsterdam. Portrait de dame. Deux fois signe et date: 1677.,2417,30.3,False,title_direct,MATTHIJS NAIVEU,,,,Sec. XVII
+BO0624_50074,696164,237,238,"RENIER NOOMS DIT ZEEMAN. Amsterdam 1623-1668. Marine. Signe: R.Zeeman A° 1657. Toile.—Hauteur 46,largeur 6o cent.",2426,46.7,False,title_direct,REINIER NOOMS DIT ZEEMAN,,,,Sec. XVII
+BO0624_50074,696165,238,239,"HENDRIK TEN OEVER. Amsterdam et Zwolle, seconde moitie du XVlle siecleVenus assise sur un rocher; a ses pieds, un couple de colombes se becquetant et un carquois.",2436,72.0,False,title_direct,HENDRIK TEN OEVER,,,,
+BO0624_50074,696166,239,240,"ADRIAEN VAN OSTADE (attribue a). Charcutier au travail dans une grange, effet du soir. Bois.—Hauteur 2I,largeur 18 cent.",2473,61.9,False,title_direct,ADRIAEN VAN OSTADE,,OGGETTI IN LEGNO,,
+BO0624_50074,696167,240,241,"ANTHONIE PALAMEDESZ. Delft 1601-1673 Amsterdam. Portrait d'une dame. Signe:Aet:52A°1658. A Palamedes pinxit. Beau specimen de ce maitre, en excellent etat.",2487,45.8,False,title_direct,ANTHONIE PALAMEDESZ,,,,Sec. XVII
+BO0624_50074,696168,241,242,ANTHONIE PALAMEDESZ. Intérieur avec compagnie élegante. Signe a droite: A.Palamedes.,2491,58.1,False,title_direct,ANTHONIE PALAMEDESZ,,,,
+BO0624_50074,696169,242,243,"ANTHONIE PALAMEDESZ (attribues a). Reunion joyeuse. Toile.——Hauteur 91.5,largeur 136 cent.",2509,59.3,False,title_direct,ANTHONIE PALAMEDESZ,,,,
+BO0624_50074,696170,243,244,"PALAMEDES PALAMEDESZ. Londres? 1607-1638 Delft. Vue de camp. Bois ovale.—Hauteur 47,largeur 69 cent.",2518,56.5,False,title_direct,PALAMEDES PALAMEDESZ,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696171,244,245,"LE PERUGIN. Pietro Vannucci, dit le Perugin, Citta della Pieve 1446-1524 Fontignano. Vierge et Enfant. Bois.—Hauteur 32,largeur 23.5 cent.",2526,67.3,False,title_direct,LE PERUGIN,,OGGETTI IN LEGNO,,Sec. XV
+BO0624_50074,696172,245,246,"CLARA PEETERS. école famande, nee vers 1590. Chat et poisson.",2538,60.2,False,title_direct,CLARA PEETERS,,,,Sec. XVI
+BO0624_50074,696173,246,247,"HENDRIK GERRITSZ.POT. Harlem vers 1585-1657 Amsterdam. Portrait d'un Kourde. Il est represente en buste de trois quarts a droite, coiffe d’un haut bonnet",2559,67.0,False,title_direct,HENDRIK GERRITSZ.POT,,,,Sec. XVI
+BO0624_50074,696174,247,248,"PIETER POTTER. Enkhuizen 1600-1652 Amsterdam. Nature morte. Exposition de tableaux anciens, Dusseldorf 1886. Collection Werner Dahl,1905.",2581,52.0,False,title_direct,PIETER POTTER,,,,Sec. XVII
+BO0624_50074,696175,248,249,"PAUL POTTER (genre de). Vaches et brebis s sur un tertre, une des vaches",2589,80.7,False,title_direct,PAUL POTTER,,,,
+BO0624_50074,696176,249,250,Taureau attaque par trois chiens.,2597,94.1,False,positional,PAUL POTTER,,,,
+BO0624_50074,696177,250,251,Venus et lAmour assis sur des nuages et pares de,2605,96.0,False,positional,PIERRE PRUD'HON,,,,
+BO0624_50074,696178,251,252,Marchand de poisson.,2614,90.5,False,positional,PIETER DE PUTTER,,,,
+BO0624_50074,696179,252,253,Bord de riviere hollandaise.,2626,93.1,False,positional,ADAM PIJNACKER,,,,
+BO0624_50074,696180,253,254,"Tete d'un jeune garcon a abondante chevelure chatain, portant des perles aux oreilles.",2638,97.7,False,positional,REMBRANDT HARMENSZ. VAN RIJN,,,,
+BO0624_50074,696181,254,255,Tete de jeune homme coiffe d'un bonnet de velours,2645,96.1,False,positional,REMBRANDT HARMENSZ.VAN RIJN,,,,
+BO0624_50074,696182,255,256,Site en Italie.,2654,87.5,False,positional,JOHANN HEINRICH ROOS,,,,
+BO0624_50074,696183,256,257,Orphee emmenant Eurydice des Enfers.,2666,94.6,False,positional,PIERRE PAUL RUBENS,,,,
+BO0624_50074,696184,257,258,Portrait presume d'Helene Fourment.,2677,94.4,False,positional,PIERRE PAUL RUBENS,,,,
+BO0624_50074,696185,258,259,Cerf attaque par des léopards.,2687,93.5,False,positional,CARL RUTHART,,,,
+BO0624_50074,696186,259,26,o Rose et artichaut.,2699,95.0,False,positional,RACHEL RUYSCH,,,,
+BO0624_50074,696187,260,262,La cascade.,2716,83.3,False,positional,JACOB VAN RUYSDAEL,,,,
+BO0624_50074,696188,261,263,Pré de village.,2730,87.5,False,positional,SALOMON VAN RUYSDAEL,,,,
+BO0624_50074,696189,262,264,Un coin du marche au soir.,2747,92.6,False,positional,GODFRIED SCHALCKEN,,,,
+BO0624_50074,696190,263,265,"Couronne de. fleurs encadrant une image de la Vierge avec lEnfant, adores par Saint-Benoit.",2757,97.8,False,positional,DANIEL SEGHERS,,,,
+BO0624_50074,696191,264,266,Etalage de fruits.,2765,89.5,False,positional,MICHIEL SIMONS,,,,
+BO0624_50074,696192,265,267,Une paire dinterieurs.,2775,91.3,False,positional,P.SPRUYT,,,,
+BO0624_50074,696193,266,270,Vue de port.,2804,84.6,False,positional,ABRAHAM STORCK,,,,
+BO0624_50074,696194,267,271,Colonne commemorative et grand edifice monumental sur un port de la Mediterranee ou est ancré un,2812,98.0,False,none,,,,,
+BO0624_50074,696195,268,272,Vue de la ville d'Enkhuizen et quelques vaisseaux devant sa rade.,2822,97.0,False,positional,A.STORCK,,,,
+BO0624_50074,696196,269,273,Nature morte.,2830,85.7,False,positional,JURRIAEN VAN STREECK,,,,
+BO0624_50074,696197,270,274,"ABRAHAM TENIERS. Anvers 1629-1670. La joie au village. Signe: A.Teniers.F.et date:1664. Bois.-Hauteur 27.5, largeur 37 cent.",2846,44.3,False,title_direct,ABRAHAM TENIERS,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696198,271,275,DAVID TENIERS. Anvers 1582-1649. Paysage rocheux avec trois figures regardant un  filet de cascade; chateau au loin.,2856,60.5,False,title_direct,DAVID TENIERS,,,,Sec. XVII
+BO0624_50074,696199,272,276,GIOVANNI BATISTA TIEPOLO. Venise 1696-1770 Madrid. Glorification de la Vierge.,2864,53.3,False,title_direct,GIOVANNI BATISTA TIEPOLO,,,,Sec. XVIII
+BO0624_50074,696200,273,277,"GIOVANNI BATISTA TIEPOLO (maniere de). Sujet de l'histoire ancienne: une jeune femme se donnant la mort en vidant un calice empoisonne. Toile.—Hauteur 137.5,largeur 104 cent.",2875,46.1,False,title_direct,GIOVANNI BATISTA TIEPOLO,,,,
+BO0624_50074,696201,274,278,MOSES VAN UYTENBROECK. avant 1590-1648 La Haye. Paysage ou est represente le bon Samaritain presd'un grand chene.,2883,62.5,False,title_direct,MOSES VAN UYTENBROECK,,,,Sec. XVI
+BO0624_50074,696202,275,279,"I.VAN VEEN. ecole hollandaise, XVlle siecle. Perches sur une huche pres d'une marmite en cuivre. Signe: I. v. veen.",2893,75.0,False,title_direct,I.VAN VEEN,,,,
+BO0624_50074,696203,276,280,"WILLEM VAN DE VELDE (attribuea). Fregate lachant un coup de canon dans une baie calme; deux chaloupes s'en éloignent, autre vaisseau au loin, deux voiliers a droite.",2901,89.0,False,title_direct,WILLEM VAN DE VELDE,,,,
+BO0624_50074,696204,277,281,"ADRIAEN PZ.VAN DE VENNE. Delft 1589--1662 La Haye. Le prince Frédéric-Henri d'Orange a cheval. Il existe ue gravure rare par Cr. van Queborn dapres A.van de Venne, qui represente le meme portrait avec quelques changements dans le fond. Voir la reproduction.",2914,77.6,False,title_direct,ADRIAEN PZ.VAN DE VENNE,,STAMPE E INCISIONI,,Sec. XVI
+BO0624_50074,696205,278,282,SIMON DE VLIEGER. Rotterdam 1601-1653 Weesp. Sur les eaux hollandaises. Cadre Louis XVI en bois sculpte.,2924,47.3,False,title_direct,SIMON DE VLIEGER,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696206,279,283,"JOHANNES VONCK. Amsterdam vers 1630. Volaille morte. Un canard sauvage est suspendu a une branche au pied d'un arbre. Son plumage blanc contraste avec les tons rouge, jaune et bleu, que presentent quelques petits oiseaux etales pres de la. Toile.—Hauteur 55.5,largeur 75 cent",2934,81.1,False,title_direct,JOHANNES VONCK,,,,Sec. XVII
+BO0624_50074,696207,280,284,CORNELIS DE VOS (maniere de). Portrait en buste d'un seigneur aux cheveux grisonnants et portant une fraise tuyautee.,2941,61.1,False,title_direct,CORNELIS DE VOS,,,,
+BO0624_50074,696208,281,285,"JAN BAPTIST WEENIX (attribuea). Artiste dessinant parmi les ruines. Curieux tableau representant un jeune homme, sans doute un membre de la colonie des peintres hollandais a Rome, dessinant, sur une grande feuille de papier, un medaillon sculpte place dans un mur delabre.",2952,86.1,False,title_direct,JAN BAPTIST WEENIX,,,,
+BO0624_50074,696209,282,286,"Grotte décoree de sculptures et de restes d'architecture romaines; on y voit un jeune Maure, un garcon et un chasseur turc.",2956,98.4,False,none,,Scuola Romana,,,
+BO0624_50074,696210,283,287,ADRIAEN VAN DER WERFF. Rotterdam 1659-1722. Portrait de famille. Signe: A.V. Werff Fe. 1682.,2968,42.6,False,title_direct,ADRIAEN VAN DER WERFF,,,,Sec. XVII
+BO0624_50074,696211,284,288,"ROBERT DE WILNE. maitre hollandais, moitie du XVlle siecle. Portrait d'une jeune fille. Elle est representee a mi-corps de trois quarts a gauche, dans un costume jaune orne de dentelles. Elle tient une corbeille de fruits sous le bras. Des feurs lui ornent la chevelure. Signe: Robbertis de Wilne fecit Anno 1647.",2975,74.0,False,title_direct,ROBERT DE WILNE,,,,Sec. XVII
+BO0624_50074,696212,285,289,Homme age tenant sa pipe et un verre·de liqueur. Signe: M.Wulfraet.F.,2987,97.1,False,positional,M.WULFRAET,,,,
+BO0624_50074,696213,286,290,"P. VAN ASCH. -Route ou sont deux hommes, traversant un pont en  bois menant vers un ferme. Bois.—Hauteur 24, largeur 35 cent.",2991,65.2,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696214,287,291,"J. ASSELIJN (signe). -Grotte au bord de l'eau, animee de plusieurs figures.",2995,97.1,False,none,,,,,
+BO0624_50074,696215,288,292,"J. BELLEVOIS. - Marine avec vaisseaux par un temps gris. Maroufe.—Hauteur 23,largeur 32 cent.",2999,72.3,False,none,,,,,
+BO0624_50074,696216,289,293,"DIRCK VAN DEN BERGEN.- Troupeau de brebis,vaches et taureaux  a l'abri d'un grand arbre devant une cabane dans un coin de paysage en Italie. Toile.-Hauteur 81,largeur Io2 cent.",3004,62.3,False,title_direct,DIRCK VAN DEN BERGEN,,,,
+BO0624_50074,696217,290,294,N. BERGHEM (attribue a). - Paysage en Italie anime de troupeaux de betail. Ajoute la gravure du meme sujet.,3009,98.0,False,none,BERCHEM NICOLAAS,,STAMPE E INCISIONI,,
+BO0624_50074,696218,291,295,"PIETER DE BLOOT. Villageois attables devant leur maison, ecoutant la musique d'un vielleur. Bois.-Hauteur 36,largeur 49 cent.",3014,41.1,False,none,DE BLOOT PIETER,,OGGETTI IN LEGNO,,
+BO0624_50074,696219,292,296,"J. B. VAN BOSCH (genre de David Teniers).-Interieur d'un medecinphilosophe. Nombreux accessoires, homme opere a la bouche dans le fond. Signe: B.wan Bosch F.",3016,91.4,False,none,TENIERS DAVID IL GIOVANE,,ARREDAMENTI,,
+BO0624_50074,696220,293,297,"JAN BOTH (d'apres).-Paysage en Italie avec haute cascade a droite. Toile.Hauteur 54,largeur 73 cent.",3022,97.9,False,none,BOTH JAN,,,,
+BO0624_50074,696221,294,298,"ESAIAS BOURSSE.-Fumeur assis. Bois.—Hauteur 33.5, largeur 26 cent.",3023,96.8,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696222,295,299,Q. BREKELENKAM (attribue a).-Interieur de cuisine ou l'on voit une servante et deux enfants; quelques accessoires sur une table et sur le sol. Homme sortant par une porte au fond.,3025,100.0,False,none,BREKELENKAM QUIRIN,,ARREDAMENTI,,
+BO0624_50074,696223,296,300,"PAUL BRIL (genre de).- Paysage avec moulin a eau, anime de quelques figures parmi lesquelles on remarque le jeune Tobie et l'Ange.",3029,98.4,False,none,BRIL PAUL,,,,
+BO0624_50074,696224,297,301,"A. BROUWER (attribue a).— Interieur villageois avec femme endormie au premier plan. Toile.—Hauteur 56.5,largeur 45 cent.",3033,79.8,False,none,BROUWER ADRIAEN,,ARREDAMENTI,,
+BO0624_50074,696225,298,302,"H. CARRE. Interieur de cabaret avec gros buveur au premier plan. Signe. Cuivre.-Hauteur 13,largeur 18 cent.",3038,49.3,False,none,,,ARREDAMENTI,,
+BO0624_50074,696226,299,303,"H. G. TEN CATE.  Clair de lune sur les remparts d'une ville. Signe. Bois.-Hauteur 17.5,largeur 21 cent.",3040,96.9,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696227,300,304,"HANS CLERC.—— Mer houleuse animee de cinq trois-mats. Signe: H. C. Bois.—Hauteur 36,largeur 63 cent.",3041,97.8,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696228,301,305,"J. L. CORNET (maniere de). - Dame malade et docteur. Bois.——Hauteur 31, largeur 26 cent.",3042,97.4,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696229,302,306,"GERARD DOU (ecole de).-- Vieille femme assise dans une embrasure de fenetre devidant du fil. Bois.-Hauteur 38.5,largeur 295 cent.",3044,67.0,False,none,DOU GERARD,,OGGETTI IN LEGNO,,
+BO0624_50074,696230,303,307,"H. GOLTZIUS (d'apres). -- La visite des Rois Mages. Bois.—Hauteur 106, largeur 73 cent.",3045,97.4,False,none,GOLTZIUS HENDRIK,,OGGETTI IN LEGNO,,
+BO0624_50074,696231,304,308,"D. G(RAS?). - Alentours de village; au premier plan des vaches, des cochons et deux gargons de paysan. Signé:1662.D G. Bois.—Hauteur 46,largeur 62 cent.",3046,78.5,False,none,,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_50074,696232,305,309,"JOH. HARI. -—Deux enfants jouant aux dames sous les regards de leur mere. Signe. Bois.—Hauteur 45.5,largeur 38 cent.",3048,75.6,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696233,306,310,"EGBERT VAN HEEMSKERK.-Famille de paysans disant leur priere avant le repas. Bois.—Hauteur 41, largeur 47 cent.",3050,98.1,False,title_direct,EGBERT VAN HEEMSKERK,,OGGETTI IN LEGNO,,
+BO0624_50074,696234,307,311,"EGBERT VAN HEEMSKERK - Couple dansant dans une auberge de village. Toile.-Hauteur 59, largeur 80 cent.",3051,96.9,False,title_direct,EGBERT VAN HEEMSKERK,,,,
+BO0624_50074,696235,308,312,"EGBERT VAN HEEMSKERK.-Le docteur du village. Bois.-Hauteur 41.5, largeur 32 cent.",3052,97.4,False,title_direct,EGBERT VAN HEEMSKERK,,OGGETTI IN LEGNO,,
+BO0624_50074,696236,309,313,"W.DE HEUSCH. 一 Paysage en Italie avec un troupeau de betail pres d'une faque d'eau. Toile. Hauteur 38.5, largeur 30 cent.",3053,98.3,False,none,,,,,
+BO0624_50074,696237,310,314,"M. HOBBEMA (attribue a).Ferme avec meule de foin, a l'abri de quelques arbres au bord de l'eau.",3054,97.8,False,none,HOBBEMA MEINDERT,,,,
+BO0624_50074,696238,311,315,C. H. HODGES (maniere de). -Portrait de H. J. Du Moulin et d'un de ses parents.—2 pieces.,3058,97.5,False,none,,,,,
+BO0624_50074,696239,312,316,"B.J. VAN HOVE. Vue sur le cana dit Spui a La Haye. Singe et date '20. Bois.-Hauteur 34.5,largeur 42 cent.",3063,50.4,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696240,313,317,BAREND VAN KALRAET.- Cavaliers turcs et europeens combattant.-Deux pendants.,3065,86.6,False,none,,,,,
+BO0624_50074,696241,314,318,L.E.KANNEMANS.-1 Embouchure de fleuve anime de barques de pecheur. Village dans le fond. Signe et date:1853.,3070,68.3,False,none,,,,,Sec. XIX
+BO0624_50074,696242,315,319,"J.H.B.KOEKKOEK.Large embouchure de feuve par un temps calme,animee de diverses embarcations. Signe et date:'58. Bois.- Hauteur 42, largeur 61.5 cent.",3077,76.8,False,none,KOEKKOEK B. C.,,OGGETTI IN LEGNO,,
+BO0624_50074,696243,316,320,"P. VAN LAER (maniere de). - Groupe de trois femmes s'entretenant sous des ruines; gargon avec bourriquet recalcitrant a droite. Bois.- Hauteur 57,largeur 42.5 cent.",3084,56.3,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696244,317,321,"J. LINGELBACH (maniere de).-Place d'une ville italienne au bord de la mer, animee d'un grand nombre de figures. Toile.— Hauteur 65,largeur 81 cent.",3088,85.0,False,none,LINGELBACH JOHANNES,,,,
+BO0624_50074,696245,318,324,"MAITRE FLAMAND (XVIle siecle). -Vue de village en hiver, animee de figures; pont au premier plan.",3099,97.8,False,none,,Scuola Fiamminga,,,
+BO0624_50074,696246,319,325,"MAITRE FLAMAND.-Village situe dans la verdure, deux cavaliers au premier plan.",3103,97.4,False,none,,Scuola Fiamminga,,,
+BO0624_50074,696247,320,326,"MAITRE HOLLANDAIS (XVIIe siecle). Poaysage boise entrecoupe d'une riviere et anime de betail avec berger et bergere au premier plan. Traces de signature. Bois.—Hauteur 6o,largeur 84 cent.",3107,64.2,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696248,321,327,"MAITRE HOLLANDAIS (XVIle siecle). Portrait de deux jeunes enfants de la famille Trip,representes en robes vertes tenant des houlettes et accompagnes de deux chevres. En haut, au milieu, leurs armoiries.",3111,99.0,False,none,,,,,
+BO0624_50074,696249,322,328,MAITRE HOLLANDAIS.- Portrait dune dame portant un voile noir. (Sans cadre).—Portrait-miniature d'un jeune homme.——2 pieces.,3115,98.3,False,none,,,MINIATURE,,
+BO0624_50074,696250,323,329,MAITRE HOLLANDAIS (XVIIle siecle). La peche au hareng. La peche a la baleine.-Deux pendants.,3116,97.7,False,none,,,,,
+BO0624_50074,696251,324,330,"G. METSU (d'apres). Marchand et marchande de volaille. —— 2 pendants. Executes sur porcelaine.—Hauteur 32,largeur 24.5 cent.",3118,98.3,False,none,METSU GABRIEL,,,,
+BO0624_50074,696252,325,331,"B. E. MURILLO (d'apres).-Saint Joseph tenant l'Enfant dans ses bras. Toile.—Hauteur 98.5, largeur 81 cent.",3119,98.0,False,none,MURILLO BARTOLOME ESTEBAN,,,,
+BO0624_50074,696253,326,332,"B. E. MURILLO (attribue a).Saint Antoine tenant l'enfant Jesus dans ses bras. Cuivre.-Hauteur 34.5,largeur 24.5 cent.",3120,77.4,False,none,MURILLO BARTOLOME ESTEBAN,,,,
+BO0624_50074,696254,327,333,"A. VAN DER NEER (Attribue a). Paysage d'hiver avec riviere anime de nombreuses figures passant sous un pont d’une seule arche. Bois.—Hauteur 40,largeur 53 cent.",3124,56.3,False,title_direct,AERT VAN DER NEER,,OGGETTI IN LEGNO,,
+BO0624_50074,696255,328,334,"G.NETSCHER (d’apres).— Jeune fille dans une embrasure de fenetre, tenant une perruche sur la main; cage vide devant elle, valet derriere. Bois.- Hauteur 38,largeur 31 cent.",3129,59.2,False,none,NETSCHER CONSTANTIN,,OGGETTI IN LEGNO,,
+BO0624_50074,696256,329,335,"G. NETSCHER (dapres). — Portrait d'un seigneur a longue perruque, revetu d'une armure.",3133,97.5,False,none,NETSCHER CONSTANTIN,,,,
+BO0624_50074,696257,330,336,"B. P.OMMEGANCK (d'apres).-Une paire de paysages au declin du jour, animes de betail. Par van Lil 1859.",3137,97.9,False,none,,,,,Sec. XIX
+BO0624_50074,696258,331,337,"J. OUWATER (genre de). - Trois vues dans la ville d’Amsterdam: la vieille eglise, le ,Botermarkt” et le Poids sur la place dite ,Dam. Bois et toile.—Hauteur 29, largeur 38 cent.",3142,55.4,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696259,332,338,"P. PEUTEMAN. Vanitas; montre, rose, livre, crane et autre attributs dans une niche. Bois.—Hauteur 46.5, largeur 35 cent.",3146,46.2,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696260,333,339,"PAUL POTTER (maniere de). - Vache et deux brebis sur un tertre. Maroufle.-Hauteur 20,largeur 18 cent.",3149,74.0,False,title_direct,PAUL POTTER,,,,
+BO0624_50074,696261,334,340,"PIETER FE PUTTER. Poissons, tranche de saumon et ecrevisse sur une table devant un filet de pecheur. Toile.--Hauteur 6o, largeur 70 cent.",3151,43.4,False,title_direct,PIETER DE PUTTER,,,,
+BO0624_50074,696262,335,341,"J. PYNAS. - Les pelerins sur la route d'Emmais. Bois.-Hauteur 7o,largeur 54.5 cent.",3155,68.9,False,none,,,OGGETTI IN LEGNO,,
+BO0624_50074,696263,336,342,"REMBRANDT (dapres).- Portrait du maitre lui-meme coiffe d'un grand bonnet. Toile.-Hauteur 75,largeur 62 cent.",3158,98.1,False,title_direct,REMBRANDT,,,,
+BO0624_50074,696264,337,343,"P.P. RUBENS (d'apres). -Fantassins et famille de paysans reunis en  dehors d'une habitation. Toile.-Hauteur 103, largeur 142 cent.",3159,69.2,False,none,RUBENS PETER PAUL,Scuola di Rubens,,,
+BO0624_50074,696265,338,344,"P. P. RUBENS (d'apres).-—La Descente de la Croix. Bois.—Hauteur 106, largeur 73 cent.",3161,97.4,False,none,RUBENS PETER PAUL,Scuola di Rubens,OGGETTI IN LEGNO,,
+BO0624_50074,696266,339,345,"SALVATOR ROSA (maniere de). Trois hommes au pied d'un rocher ou se dressent deux troncs de vieux arbres. Cadre en bois sculpte. Toile.-Hauteur 77,largeur 64 cent.",3162,58.4,False,none,ROSA SALVATOR,,OGGETTI IN LEGNO,,
+BO0624_50074,696267,340,346,"JACOB VAN RUYSDAEL (dapres). -Riviere passant entre des rives boisees et formant cascade au premier plan. Toile.—Hauteur 89, largeur 117 cent.",3166,83.7,False,title_direct,JACOB VAN RUYSDAEL,,,,
+BO0624_50074,696268,341,347,E. SCHAEP. - Plage au declin du jour; hommes tirant une chaloupe au premier plan.,3170,97.4,False,none,,,,,
+BO0624_50074,696269,342,348,J. M. SCHWABEDA.Siege d'une forteresse a Pepoque de Frederic le Grand.,3176,97.1,False,none,,,,,
+BO0624_50074,696270,343,349,"A. STORCK (genre de).- Barques de pecheurs sur une eau calme pres d'une cote basse. Bois.—Hauteur 32.5,largeur 39 cent.",3180,98.2,False,title_direct,A.STORCK,,OGGETTI IN LEGNO,,
+BO0624_50074,696271,344,350,DAVID TENIERS (attribue a). Interieur de cuisine villageoise avec homme et femme devant l'atre et gargon protegeant un chat contre les poursuites d'un chien.,3181,98.7,False,title_direct,DAVID TENIERS,,ARREDAMENTI,,
+BO0624_50074,696272,345,351,"DAVID TENIERS (genre de).-Interieur villageois avec figures: femme lisant, femme tenant un verre de biere, fumeur,homme endormi, etc.",3184,98.4,False,title_direct,DAVID TENIERS,,ARREDAMENTI,,
+BO0624_50074,696273,346,352,"A.VAN DE VELDE (dapres). La mer du Nord, vue des dunes. d'Apres l'original a la galerie Six a Amsterdam.",3188,98.0,False,none,VAN DE VELDE ADRIAEN,,,,
+BO0624_50074,696274,347,353,A. VERHOESEN. — Betail au bord de l'eau.-— Deux pendants.,3192,96.1,False,none,,,,,
+BO0624_50074,696275,348,354,"H. VERSCHURING. - Charretier avec son cheval blanc, et trois gargons jouant aux cartes dans la cour d'une habitation.",3198,98.2,False,none,,,,,
+BO0624_50074,696276,349,355,"V. WILL... - Enee sauvant son pere et sa famille de Troie. Dans le fond, la ville en feu.",3202,97.6,False,none,,,,,
+BO0624_50074,696277,350,356,PHILIP WOUWERMANS (genre de). -Trois chevaux et leurs grooms dans la verdure.,3208,97.3,False,title_direct,PHILIPS WOUWERMANS,,,,
+BO0624_50074,696278,351,358,"Sous ce numero se vendront quelques tableaux anciens, la plupart dans des cadres de l'epoque.",3217,97.8,False,none,,,,,
+BO0624_50074,741773,352,359,"EL GRECO (Domenico Theotocopuli, appele le Greco"").La Vierge donnant le sein a lEnfant.",3226,97.6,False,positional,,,DESSINS,,
+BO0624_50074,741774,353,360,INGRES (attribue a).  Portraits d'hommes et d'une jeune fll.  Dessins a la mine-de-plomb.-8 dessins encadres.,3232,98.1,False,positional,INGRES,,DESSINS,,
+BO0624_50074,741775,354,361,"DAVID, BOILLY, PRUD'HON et autres maitres de lepoque empire. Sujets de l'histoire ancienne et moderne, sujets bibliques, portraits, etc. 12 dessins encadres.",3233,98.7,False,positional,BOILLY JULES,,DESSINS,,
+BO0624_50074,741776,355,362,"PROJETS DE PLAFONDS par des maitres tels que Tiepolo, Ricci,ouvenet et d'autres maitres francais et italiens. -- I5 dessins dans 1o cadres.",3234,98.5,False,positional,TIEPOLO GIOVANNI BATTISTA,,DESSINS,,
+BO0624_50074,741777,356,363,"ORNEMENT.Allgories et panneaux a figures symboliques, par des maitres francais et italiens. -31 dessins dans 16 cadres.",3235,98.3,False,positional,,,PANNELLI,,
+BO0624_50074,741778,357,364,"MAITRES FRANCAIS principalement du XVIllme siecle (attr. a Poussin, Fragonard,Huet,Lebrun,Boucher,Rigaud,Greuze et autres).31 dessins dans 29 cadres. Lot a diviser.",3236,98.8,False,positional,BOUCHER FRANCOIS,,DESSINS,,
+BO0624_50074,741779,358,365,"MAITRES HOLLANDAIS ET ALLEMANDS (attr.a Dusart,Van Dijck, Poter,Snijders,Fit,Haid).—Etudes d'animaux, sujets bibliques,pay sages.— 15 dessins encadres.",3237,98.6,False,positional,VAN DYCK ANTON,,DESSINS,,
+BO0624_50074,741780,359,366,d'amours et figures.—14 dessins dans 13 cadres.,3238,95.7,False,positional,,,DESSINS,,
+BO0624_50074,741781,360,367,"MAITRES ITALIENS (Paris Bordone, Caravaggio, le Romain, le Titien).— Tetes et etudes de figures, sujets bibliques, paysage,etc.15 dessins dans 13 cadres.",3239,98.6,False,positional,TIZIANO VECELLIO,,DESSINS,,
+BO0624_50074,741782,361,368,"MAITRES ITALIENS (le Guerchin, Bassano, Romanelli, Casanova, Giordano, Rosa, Barbarelli, Vasari, Maratti).—27 dessins dans 26 cadres.",3240,98.0,False,positional,BASSANO GIACOMO,,DESSINS,,
+BO0624_50074,741783,362,369,MAITRES ITALIENS. -Lot de 2o dessins encadres.,3241,95.6,False,positional,,,DESSINS,,
+BO0624_50074,741784,363,370,"MAITRES MODERNES （attr.a Fortuny, Harpignies, Gavarni, Domingo, Milet, Rosa Bonheur, Alfred Steuens, Lucas et autres) Paysages, portrait, etudes de figures, au crayon en aquarelle et a la plume. - 38 dessins dans 18 cadres.",3242,98.3,False,positional,HARPIGNIES HENRI,,OGGETTI VARI,,
+BO0624_50074,741785,364,371,"C.L. DE RIBERA.—Lot d'etudes. Sujets historiques, portraits et autres.—— 14 dessins,en partie dans 3 cadres.",3243,98.0,False,positional,"DE RIBERA GIUSEPPE, SPAGNOLETTO",,DESSINS,,
+BO0624_50074,741786,365,372,"Lot de dessins, dans un portefeuille.—27 feuilles.",3244,95.9,False,positional,,,DESSINS,,
+BO0624_50074,741787,366,373,"J. T. PRESTEL. -- ,Desseins des meilleurs peintres du cabinet de M. Paul de Praun a Nuremberg"".A Nuremberg 178o.1 Vol. contenant des gravures d'apres des dessins. (Qq. feuilles manquent). — gr. in-fol.",3245,98.9,False,positional,,,STAMPE E INCISIONI,,
+BO0624_50074,741788,367,374,"WYBRAND DE GEEST. -Portrait d'une dame ,Maria Hessels', fait selon les informations autographes que le maitre donne luimeme au bas de ce dessin, sur le bateau entre Harlingen et Amsterdam.",3249,98.9,False,positional,,,AUTOGRAFI,,
+BO0624_50074,741789,368,375,S. A. KRAUSZ. — Tetes et paysages. —— 6 feuilles.,3255,95.1,False,positional,,,DESSINS,,
+BO0624_50074,741791,369,376,DIRK LANGENDIJK. - Scene de bataille: infanterie en position dans la lisiere d'un bois tirant sur la cavalerie passant par un tertre ou se dresse un moulin. Signe et date 1785.,3256,89.5,False,positional,,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_50074,741792,370,377,"I. DE MOUCHERON. - Vues a Rome et vues de parc. Signees et datees 1742 et 1743. —— 4 dessins, dont deux encadres. Plume et lavis.",3263,59.8,False,positional,MOUCHERON FREDERIK,,DESSINS,,Sec. XVIII
+BO0624_50074,741793,371,378,"REMBRANDT (Attribue a). Paysege avec grande ferme du bord d'un fosse. Ajoute un dessin representant une femme s'evanouissant. Plume et lavis. - Hauteur 10.5, largeur 17.5 cent.",3268,49.1,False,title_direct,REMBRANDT,,,,
+BO0624_50074,741794,372,379,"JACOB DE WIT. - Projet de plafond en couleurs, projet d’une grisaille, composition d'apres Rubens, etc.—4 feuilles dont un encadre.",3272,67.7,False,positional,RUBENS PETER PAUL,Scuola di Rubens,DESSINS,,
+BO0624_50074,741795,373,380,MAITRES DU XVIE SIECLE.— Sujets bibliques et études de figures. — 5 feuilles.,3274,97.3,False,positional,,,DESSINS,,
+BO0624_50074,741796,374,381,"MAITRES HOLLANDAIS DU XVIIE SIECLE (Ostade, van de Velde, de Gheyn, de Vlieger, e. a.).—14 feuilles.",3276,100.0,False,positional,ADRIAEN VAN OSTADE,,DESSINS,,
+BO0624_50074,741798,375,382,"MAITRES HOLLANDAIS DU XVIIE SIECLE (Bramer, Vrancx, Quast, Cozijn, Berghem, Wouwermans, Storck,Both,e.a.). Paysages, figures, animaux, sujet bilblique.— 24 feuilles.",3277,98.3,False,positional,WOUWERMAN PHILIPS,,DESSINS,,
+BO0624_50074,741799,376,383,"MAITRES DU XVIIE SIECLE (van Mieris, Troost, Hogler, van Strij, e a.  6 feulles.",3278,97.3,False,positional,FRANS VAN MIERIS,,DESSINS,,
+BO0624_50074,741800,377,384,"DESSINS DEDIFICES ET TOPOGRAPHIQUES par Saenredam,Pronck, de Winter, e.a.-8 feuilles.",3280,100.0,False,title_direct,,,DESSINS,,
+BO0624_50074,741801,378,385,"COMPOSITIONS ALLEGORIQUES et symboliques principalement par des maitres famands vers 16oo (projet d'une tapisserie, trois dessins par Saftleven？ symbolisant les juges d'Oldenbarneveldt, etc.).—— 10 feuilles.",3282,79.6,False,positional,,,DESSINS,,
+BO0624_50074,741802,379,386,"Lot de dessins par des maitres de la fin du XVIlle siecle et du commencement du XIXe siecle. (Paysages, scene de course, portrait, figure, marine).-—17 feuilles.",3284,69.8,False,positional,,,DESSINS,,Sec. XIX
+BO0624_50074,741803,380,387,Lot de dessins divers.—10 feuilles.,3285,91.4,False,positional,,,DESSINS,,
+BO0624_50074,741804,381,388,"Lot d’estampes diverses par Rembrandt, Ploos van Amstel, Holsteyn, Callot, e.a.-25 feuilles.",3286,87.5,False,positional,REMBRANDT VAN RIJN,,OGGETTI VARI,,
+BO0624_50074,741805,382,389,PATER (genre de). Gargons et jeunes filles dansant une ronde autour d'une statue symbolisant la peinture.- Dessin encadre.,3291,100.0,False,positional,,,DESSINS,,
+BO0624_50074,741806,383,390,M.DE VOS. Saint Jerome. Signe et date:1583. HANS BOL. Ville au bord de l'eau dans un paysage montagneux. Signe et date: 1615.—2 Dessins encadres.,3293,90.3,False,positional,,,DESSINS,,Sec. XVI
+BO0624_50074,741807,384,391,REMBRANDT. - Diane au bain. B. 2o1. -— Eau-forte encadrée.,3295,96.0,False,title_direct,REMBRANDT,,,,

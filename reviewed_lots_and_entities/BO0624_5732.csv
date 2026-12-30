@@ -1,93 +1,97 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_5732,639548,1,1,Saint Sebastien.,13,93.8,False,positional,ANTONELLO DE MESSINE,,,,
-BO0624_5732,639549,2,2,## La Vierge a la ferronniere.,40,100.0,False,positional,BACCHIACCA,,,,
-BO0624_5732,639550,3,3,## L'Adoration des Mages.,65,100.0,False,positional,BACCHIACCA,,,,
-BO0624_5732,639551,4,5,"## La Vierge avec l'Enfant,",110,100.0,False,positional,BARTOLOMMEO VENETO,,,,
-BO0624_5732,639552,5,6,"## Vierge a l'Enfant,entre saint Sebastien et une sainte martyre.",142,100.0,False,positional,BASAiTI,,,,
-BO0624_5732,639553,6,7,La Vierge a l'oiseau.,174,95.2,False,positional,BOCCACINO,,,,
-BO0624_5732,639554,7,8,## La Vierge au turban.,201,100.0,False,positional,BOCCACINO,,,,
-BO0624_5732,639555,8,9,La Vierge au liore.,220,94.7,False,positional,BOLTRAFFIO,,,,
-BO0624_5732,639556,9,10,## Un Berger et une Nymphe couronnes par un amour.,251,100.0,False,positional,BORDONE,,,,
-BO0624_5732,639557,10,11,La Nativite.,278,88.0,False,positional,BORGOGNONE,,,,
-BO0624_5732,639558,11,12,## La Fuite en Egypte.,305,100.0,False,positional,CAMPI,,,,
-BO0624_5732,639559,12,13,## Saint Jerome.,336,100.0,False,positional,CAMPI,,,,
-BO0624_5732,639560,13,14,Sainte Famille.,351,90.3,False,positional,CAROTO,,,,
-BO0624_5732,639561,14,15,"Portrait presume d'un luthier. l est represente a mi-corps, debout dans un interieur, le corps presque de face et la tete tournee de trois-quarts a droite. Son visage completement rase, éclaire de grands yeux noirs, est encadre d'une abondante chevelure noire, qui descend sur les epaules et que coiffe une toque rouge,froncee au sommet et retroussee par derriere. Il porte un manteau rouge,dont le petit col noir est ferme par une cordeliere noire a glands de meme couleur;une cordeliere analogue orne le haut de la manche droite,la seule visible; d'autres tombent derriere Iepaule. Aux emmanchures, le manteau est échancre sur un dessous de batiste plisse; sa manche droite,largement retroussee et doublee de fourrure,laisse voir la manche d'un pourpoint brun. Le bras droit est ramene sur le devant du corps, et la main, dont lannulaire porte une bague dor enrichie d'une pierre, tient une lettre depliee et le manche d'un luth.",384,98.4,False,positional,CONTI,,ARREDAMENTI,,
-BO0624_5732,639562,15,16,## La Vierge allaitant l'Enfant.,409,100.0,False,positional,CONTI,,,,
-BO0624_5732,639563,16,17,(Mater amabilis y.,450,91.4,False,positional,CORREGE,,,,
-BO0624_5732,639564,17,18,"## Portrait d'un seigneur. l est vu en buste, de face. Le visage, au teint colore,a la barbe et aux moustaches grises, est legerement tourne de trois-quarts vers la droite,les yeux regardant le spectateur. Son vetement noir est borde au col d'une petite fraise blanche tuyautee, et sa tete coiffee d'une toque plate de couleur noire.",467,96.5,False,positional,DOSSO,,,,
-BO0624_5732,639565,18,19,## Pieta.,490,100.0,False,positional,FERRARI,,,,
-BO0624_5732,639566,19,20,## La Vierge au coussin bleu.,526,100.0,False,positional,FERRARI,,,,
-BO0624_5732,639567,20,21,"## Vierge a l' Enfant, tenant un liore.",559,100.0,False,positional,FOPPA,,,,
-BO0624_5732,639568,21,22,## Sainte Barbe.,590,100.0,False,positional,FRANCIA,,,,
-BO0624_5732,639569,22,23,## Vierge couronnee et saints personnages.,621,100.0,False,positional,FRANCIA,,,,
-BO0624_5732,639570,23,24,Triptyque:,642,85.7,False,positional,GHIRLANDAJO,,,,
-BO0624_5732,639571,24,25,## La Vierge a la grenade.,669,100.0,False,positional,GIANPIETRINO,,,,
-BO0624_5732,639572,25,26,## La Vierge avec l'Enfant Jesus et le petit saint Jean.,692,100.0,False,positional,GIANPIETRINO,,,,
-BO0624_5732,639573,26,I,MOLA,715,88.9,False,title_direct,IMOLA,,,,
-BO0624_5732,639574,27,I,"mola,vers 1494  Bologne,vers 1550.",719,98.5,False,none,,,,,Sec. XV
-BO0624_5732,639575,28,27,## Sainte Conversation.,723,100.0,False,none,,,,,
-BO0624_5732,639576,29,28,## La Calomnie d'Apelle.,744,100.0,False,positional,LEONBRUNO,,,,
-BO0624_5732,639577,30,29,## Vierge adorant l' Enfant.,782,100.0,False,positional,LIBERALE DA VERONA,,,,
-BO0624_5732,639578,31,30,## La Vierge et l'Enfant,795,100.0,False,positional,LORENZO MONACO,,,,
-BO0624_5732,639579,32,31,## Sainte Famille.,824,100.0,False,positional,LOTTO,,,,
-BO0624_5732,639580,33,32,"## Portrait de Niccola Leoniceno, l est vu de face, en buste. Son visage glabre, au nez fin et pointu, a la bouche plissee, a quelque chose de grave et d'ascetique. Ses cheveux bruns sont coiffes d'un large chaperon noir. ll porte un manteau gris, orne d'une bande noire sur la poitrine.",847,94.4,False,positional,LOTTO,,,,
-BO0624_5732,639581,34,33,## Saint Jerome.,874,100.0,False,positional,LUINI,,,,
-BO0624_5732,639582,35,35,"## Le Christ en croix, entoure de saints personnages.",912,100.0,False,positional,LUINI,,,,
-BO0624_5732,639583,36,36,## La Purification.,937,100.0,False,positional,LUINI,,,,
-BO0624_5732,639584,37,37,Le Couronnement de la Vierge.,958,94.9,False,positional,MANSUETI,,LAMPADE,,
-BO0624_5732,639585,38,38,"## Deposition de la croix,",987,100.0,False,positional,MARZIALE,,,,
-BO0624_5732,639586,39,39,## La Resurrection de Lazare.,1019,100.0,False,positional,MAZZOLINO,,,,
-BO0624_5732,639587,40,40,## La Madone Crespi.,1050,100.0,False,positional,MICHEL-ANGE,,,,
-BO0624_5732,639588,41,41,"## La Vierge a l'Enfant, avec une sainte religieuse et un chartreux.",1075,100.0,False,positional,MORETTIS,,,,
-BO0624_5732,639589,42,42,## La Visitation.,1104,100.0,False,positional,MORETTO DE BRESCIA,,,,
-BO0624_5732,639590,43,43,"## Triptyque: LaVierge a l'Enfant,avecdeux donateurs et leurs saints patrons.",1131,100.0,False,positional,OGGIONNO,,,,
-BO0624_5732,639591,44,45,"## Saint Etienne. l est debout, vu en pied, le corps tourne de trois-quarts vers la droite,le visage imberbe de face et legerement incline a droite, les yeux regardant du cote oppose. Sur son aube, il porte une dalmatique verte a large col rabattu rouge vif, bordee d'une bande de soie rose et ornee, sur la poitrine et a la partie inferieure, des deux ( parements ） de meme etoffe. Les larges manches de la dalmatique laissent voir celles de laube,a bordure rouge vif. L'étole de meme couleur, brodee de croix blanches,est passee en sautoir sur l'épaule gauche,et le manipule sur le bras gauche. Deux pierres,l'une sur l'épaule droite et Iautre sur le derriere de la tete tonsuree,rappellent son martyre.",1216,99.0,False,positional,OGGIONNO,,,,
-BO0624_5732,639592,45,46,## Saint Bonaventure.,1245,100.0,False,positional,OGGIONNO,,,,
-BO0624_5732,639593,46,47,"## Le Christ ressuscité. l est debout,vu en pied et de face; il a le corps nu,entoure d'une écharpe blanche,nouee sur le devantet fottant vers la droite, et le visage,encadre de longs cheveux chatains, tourne de trois-quarts a droite et leve vers le ciel. Le bras gauche est leve, et le bras droit ramene sur le haut de la cuisse, la main tenant la hampe rouge et blanche d'une oriflamme blanche a croix rouge.",1280,97.4,False,positional,PALMA VECCHIO,,,,
-BO0624_5732,639594,47,48,## Triptyque a saints personnages.,1307,100.0,False,positional,PIAZZA,,,,
-BO0624_5732,639595,48,49,## Diptyque:L'Annonciation.,1341,100.0,False,positional,PIAZZA,,,,
-BO0624_5732,639596,49,50,"## La Sainte Famille, avec saint Antoine de Padoue.",1373,100.0,False,positional,PORDENONE,,,,
-BO0624_5732,639597,50,51,## La Vierge avec l'Enfant,1403,100.0,False,positional,PORDENONE,,,,
-BO0624_5732,639598,51,52,## Le Christ portant la croix.,1432,100.0,False,positional,ROMANINO,,,,
-BO0624_5732,639599,52,53,## Saint Paul et saint Jacques le Majeur.,1457,100.0,False,positional,SANTA CROCE,,,,
-BO0624_5732,639600,53,54,"## Saint Sebastien et saint Matthieu. ls sont tous deux debout, en pied.",1484,66.7,False,positional,SANTA CROCE,,,,
-BO0624_5732,639601,54,55,## La Natioite.,1513,100.0,False,positional,SAVOLDO,,,,
-BO0624_5732,639602,55,56,## Sainte Famille.,1530,100.0,False,positional,SODOMA,,,,
-BO0624_5732,639603,56,58,"## 《 L'Addolorata 》. l existe, dans la galerie Borghese,a Rome,une copie ancienne de ce tableau, peinte en 1543 par Symon Mailly ou Simon de Chalons (reproduite dans A. VENTURI,op.cit.,P.235).",1596,95.9,False,positional,SOLARIO,,,,Sec. XVI
-BO0624_5732,639604,57,59,## (Ecce Homo 》.,1605,100.0,False,positional,SOLARIO,,,,
-BO0624_5732,639605,58,60,## Christ benissant.,1628,100.0,False,positional,SOLARIO,,,,
-BO0624_5732,639606,59,61,## Deposition de croix.,1651,100.0,False,positional,VERONESE,,,,
-BO0624_5732,639607,60,62,## La Vierge de I'u Ave Maria ).,1670,100.0,False,positional,VINCI,,,,
-BO0624_5732,639608,61,63,"## Le Christ au tombeau,",1707,100.0,False,positional,VIVARINI,,,,
-BO0624_5732,639609,62,64,## Venise : le Grand Canal,1750,100.0,False,positional,CANALETTO,,,,
-BO0624_5732,639610,63,65,## Venise:,1769,100.0,False,positional,CANALETTO,Scuola Padovana,,,
-BO0624_5732,639611,64,66,"## Venise : le Grand Canal, en face de la Croce di Venezia.",1788,100.0,False,positional,CANALETTO,,,,
-BO0624_5732,639612,65,68,## Bacchanale.,1844,100.0,False,positional,CARPIONI,,,,
-BO0624_5732,639613,66,69,## La Flagellation.,1867,100.0,False,positional,CRESPI,,,,
-BO0624_5732,639614,67,70,"## Portrait de l'artiste. l s'est represente en buste, tourne de trois-quarts vers la droite, les regards diriges de ce cote. Sur le visage entierement rase,un éclairage vigoureux accentue la profondeur des yeux et souligne d'ombres la bouche et le menton. Il est coiffe d'un bonnet noir, retombant derriere la tete,et porte un manteau tabac, a collet rabattu,laissant voir un vetement sombre et une chemise blanche ouverte sur la poitrine.",1888,97.5,False,positional,CRESPI,,,,
-BO0624_5732,639615,68,71,Scene de genre.,1907,90.3,False,positional,CRESPI,,,,
-BO0624_5732,639616,69,72,## Portrait de jeune gentilhomme.,1936,100.0,False,positional,GHISLANDI,,,,
-BO0624_5732,639617,70,73,"Paysage anime. juin 1897,no21).",1963,66.7,False,positional,GUARDI,,,,Sec. XIX
-BO0624_5732,639618,71,74,Paysage anime.,1969,89.7,False,positional,GUARDI,,,,
-BO0624_5732,639619,72,75,## (Amorino 》.,1990,100.0,False,positional,GUIDE,,,,
-BO0624_5732,639620,73,76,## Quatre scenes de,2003,100.0,False,positional,GUIDE,,,,
-BO0624_5732,639621,74,77,## Quatre scenes de I'histoire de la Vierge et de la vie de Jesus.,2022,100.0,False,positional,GUIDE,,,,
-BO0624_5732,639622,75,78,## Quatre scenes de 'histoire de la Viergeet de la vie de Jesus.,2036,83.5,False,positional,GUIDE,,,,
-BO0624_5732,639623,76,79,## Quatre scenes de,2049,100.0,False,positional,GUIDE,,,,
-BO0624_5732,639624,77,80,## Saint Jerome.,2070,100.0,False,positional,RIBERA,,,,
-BO0624_5732,639625,78,81,## Une Villa de la Venetie.,2097,100.0,False,positional,RICCI,,,,
-BO0624_5732,639626,79,82,"## Une Ville au bord d’un fleuve,",2112,100.0,False,positional,RICCI,,,,
-BO0624_5732,639627,80,83,## La Communion de sainte Lucie.,2137,100.0,False,positional,RICCI,,,,
-BO0624_5732,639628,81,84,## La Vision de sainte Anne.,2164,100.0,False,positional,TIEPOLO,,,,
-BO0624_5732,639629,82,85,## La Vision de sainte Anne.,2208,100.0,False,positional,TIEPOLO,,,,
-BO0624_5732,639630,83,86,## La (Beata Ludoina 》.,2235,100.0,False,positional,TIEPOLO,,,,
-BO0624_5732,639631,84,88,"## Le Palais Farnese,a Caprarola.",2280,100.0,False,positional,VANVITELLI,,,,
-BO0624_5732,639632,85,89,"## Pastorale. ,n026).",2303,78.3,False,positional,ZUCCARELLI,,,,
-BO0624_5732,639633,86,90,"## Pastorale. ,n26).",2326,81.8,False,positional,ZUCCARELLI,,,,
-BO0624_5732,639634,87,91,"## Portrait du theologien Antoine de Wale, l est represente a mi-corps, tourne de trois-quarts vers la droite, l'air grave, les yeux fixes sur le spectateur. Coiffe d'une calotte noire, qui laisse voir, au-dessus de l'oreille, un peu des cheveux blancs, il porte une moustache grise et une barbiche de meme couleur, etroite et carree, recouvrant la haute fraise tuyautee qui lui entoure le cou. Son costume de drap noir se compose d'une simarre, fermee par de nombreux boutons, sur laquelle est passee une houppelande a demi-manches, aux larges revers de soie noire. Le bras droit est ramene sur le devant du",2361,96.7,False,positional,BAILLY,,,,
-BO0624_5732,639635,88,92,## L'Escamoteur.,2389,100.0,False,positional,BOSCH,,,,
-BO0624_5732,639636,89,93,"## Portrait d’un jeune seigneur. l est vu en buste, legerement tourne de trois-quarts vers la droite et appuye a une tablette. Le visage, entierement rase, est jeune, avec des yeux profonds,regardant fixement le spectateur,une bouche aux commissures tombantes, et un menton rond, creuse d'une fossette. Sur ses cheveux bruns,il porte une toque plate, de couleur noire. Par louverture d'un manteau noir, dont les revers du col laissent voir la doublure fauve, on apercoit la chemise de batiste brodee. Les manches du manteau, retroussees, decouvrent celles d'un pourpoint rouge. La main gauche, qui tient un petit livre a reliure rouge et a tranches dorees et gaufrees, est appuyee sur le bras droit etendu sur la tablette. A l'index de cette main, une bague d'or, au chaton armorie.",2427,98.1,False,positional,BRUYN,,,,
-BO0624_5732,639637,90,94,## Tete de Vierge.,2442,100.0,False,positional,CRANACH LE VIEUX,,,,
-BO0624_5732,639638,91,95,## Pieta.,2459,100.0,False,positional,METSYS,,,,
-BO0624_5732,639639,92,96,"## Vierge a l'Enfant,avec saint Joseph, saint Paul et un donateur.",2484,100.0,False,positional,WEYDEN,,,,
+BO0624_5732,639548,1,1,Antonello de Messine (Ecole d'). Saint Sebastien.,7,62.5,False,positional,ANTONELLO DE MESSINE,,,,
+BO0624_5732,639549,2,2,BACCHIACCA. La Vierge a la ferronniere.,40,82.5,False,title_direct,BACCHIACCA,,,,
+BO0624_5732,639550,3,3,BACCHIACCA. L'Adoration des Mages.,65,79.2,False,title_direct,BACCHIACCA,,,,
+BO0624_5732,639551,4,4,"BALDUCCI (MATTEO). Ecole siennoise, debut du XV siecle. Sainte Catherine de Sienne.",93,61.3,False,title_direct,BALDUCCI,Scuola Senese,,,Sec. XV
+BO0624_5732,639552,5,5,BARTOLOMMEO VENETO. La Vierge avec l'Enfant dans un paysage.,110,56.8,False,title_direct,BARTOLOMMEO VENETO,,,,
+BO0624_5732,639553,6,6,"BASAITI (MARCO). Ecole venitienne,fin du xv-debut du XVI siecle. Vierge a l'Enfant,entre saint Sebastien et une sainte martyre.",142,66.7,False,title_direct,BASAiTI,Scuola Veneziana,,,Sec. XVI
+BO0624_5732,639554,7,7,"BOCCACINO (BOCCACIO). Ecole de Cremone, fin du XV-debut du XVI siecle. La Vierge a l'oiseau.",172,68.2,False,title_direct,BOCCACINO,,,,Sec. XVI
+BO0624_5732,639555,8,8,"BOCCACINO (BOCCACIO). Ecole de Cremone, fin du XV-debut du XVI siecle. La Vierge au turban.",197,46.7,False,title_direct,BOCCACINO,,,,Sec. XVI
+BO0624_5732,639556,9,9,"BOLTRAFFIO (GIOVANNI ANTONIO) Milan,1467+Milan,1516. La Vierge au livre.",218,71.7,False,title_direct,BOLTRAFFIO,,,,Sec. XV
+BO0624_5732,639557,10,10,"BOLTRAFFIO Trevise,150=+Venise,1571. Un Berger et une Nymphe couronnes par un amour.",251,72.4,False,title_direct,BOLTRAFFIO,,,,Sec. XVI
+BO0624_5732,639558,11,11,"BORGOGNONE (AMBROGIO DA FOSSANO,ditLE) Milan, vers 1450 Milan,1523. La Nativite.",274,50.0,False,title_direct,BORGOGNONE,,,,Sec. XV
+BO0624_5732,639559,12,12,"CAMPI (GIULIO) Cremone,1500+Cremone,1572.La Fuite en Egypte.",301,56.1,False,title_direct,CAMPI,,,,Sec. XVI
+BO0624_5732,639560,13,13,CAMPI (Attribue a GIULlO). Saint Jerome.,332,60.4,False,title_direct,CAMPI,,,,
+BO0624_5732,639561,14,14,"CAROTO (FRANCESCO) Verone,1470 +Verone, 1546. Sainte Famille.",349,72.7,False,title_direct,CAROTO,,,,Sec. XV
+BO0624_5732,639562,15,15,CONTI (BERNARDINO DE') Nea Pavie. Fin du XV-debut du XVI siecle. Portrait presume d'un luthier. 1497,380,57.1,False,title_direct,CONTI,,,,Sec. XVI
+BO0624_5732,639563,16,16,CONTI (BERNARDINO DE'). La Vierge allaitant l'Enfant.,409,73.7,False,title_direct,CONTI,,,,
+BO0624_5732,639564,17,17,"CORREGE (ANTONIO ALLEGRI,dit LE) Correggio, vers 1494 Correggio,1534.La Vierge allaitant l'Enfant. Mater amabilis.",448,46.5,False,title_direct,CORREGE,,,,Sec. XV
+BO0624_5732,639565,18,18,"DOSSO (BATTISTA DEL) Ecole ferraraise. Premiere moitie du XVI siecle. Portrait d'un seigneur. l est vu en buste, de face. Le visage, au teint colore,a la barbe et aux moustaches grises, est legerement tourne de trois-quarts vers la droite,les yeux regardant le spectateur. Son vetement noir est borde au col d'une petite fraise blanche tuyautee, et sa tete coiffee d'une toque plate de couleur noire.",467,87.2,False,title_direct,DOSSO,Scuola Ferrarese,,,Sec. XVI
+BO0624_5732,639566,19,19,"FERRARI (GAUDENZIO). Valduggia, vers 1471 Milan,1546. Pieta.",486,69.9,False,title_direct,FERRARI,,,,Sec. XV
+BO0624_5732,639567,20,20,FERRARI (GAUDENZIO). La Vierge au coussin bleu.,526,73.5,False,title_direct,FERRARI,,,,
+BO0624_5732,639568,21,21,"FOPPA (VINCENZO). Vierge a l' Enfant, tenant un livre. Foppa,vers 1427+?,apres 1502.Vierge a l'Enfant, tenant un livre.",559,46.5,False,title_direct,FOPPA,,,,Sec. XV
+BO0624_5732,639569,22,22,"FRANCIA (FRANCESCO RAIBOLINI,dit LE) Bologne,1450. Bologne,1518.## Sainte Barbe.",584,51.0,False,title_direct,FRANCIA,,,,Sec. XV
+BO0624_5732,639570,23,23,"FRANCIA (GIACOMO RAIBOLINI, dit LE) Bologne,1486 + Bologne, 1557. ET FRANCIA (GIULIO RAIBOLINI,dit LE) Bologne,1487+Bologne, apres 1543.Vierge couronnee et saints personnages.",623,42.4,False,title_direct,FRANCIA,,,,Sec. XV
+BO0624_5732,639571,24,24,"GHIRLANDAJO (RIDOLFO BIGORDI,dit) Florence,1483Florence,1561.Triptyque: La Nativite et des saints personnages.",644,51.7,False,title_direct,GHIRLANDAJO,,,,Sec. XVI
+BO0624_5732,639572,25,25,"GIANPIETRINO (PIETRO RICCI,dit) Ecole milanaise, premiere moitie du XVI siecle. La Vierge a la grenade.",665,62.9,False,title_direct,GIANPIETRINO,Scuola Milanese,,,Sec. XVI
+BO0624_5732,639573,26,26,"GIANPIETRINO. (PIETRO RICCI,dit). La Vierge avec l'Enfant Jesus et le petit saint Jean.",692,77.6,False,title_direct,GIANPIETRINO,,,,
+BO0624_5732,639574,27,27,"IMOLA (INNOCENZO FRANCUCCI, dit DA) Sainte Conversation.",717,66.7,False,title_direct,IMOLA,,,,
+BO0624_5732,639575,28,28,"LEONBRUNO (LORENZO) Mantoue,1489 Mantoue (?), vers 1537. La Calomnie d'Apelle.",740,58.6,False,title_direct,LEONBRUNO,,,,Sec. XV
+BO0624_5732,639576,29,29,"LIBERALE DA VERONA. Verone,1451 + Verone,1536. Vierge adorant l' Enfant.",778,51.7,False,title_direct,LIBERALE DA VERONA,,,,Sec. XV
+BO0624_5732,639577,30,30,"LORENZO MONACO (DON LORENZO, dit) Ecole florentine. Fin du XV- debut du XVI siecle. La Vierge et l'Enfant adores par des saints personnages.",791,62.6,False,title_direct,LORENZO MONACO,Scuola Fiorentina,,,Sec. XVI
+BO0624_5732,639578,31,31,"LOTTO (LORENZO). Venise,1480 Lorette,1556. Sainte Famille.",820,57.9,False,title_direct,LOTTO,,,,Sec. XV
+BO0624_5732,639579,32,32,"LOTTO (LORENZO). Portrait de Niccola Leoniceno, celebre medecin de Ferrare. l est vu de face, en buste. Son visage glabre, au nez fin et pointu, a la bouche plissee, a quelque chose de grave et d'ascetique. Ses cheveux bruns sont coiffes d'un large chaperon noir. ll porte un manteau gris, orne d'une bande noire sur la poitrine.",847,87.5,False,title_direct,LOTTO,,,,
+BO0624_5732,639580,33,33,"LUINI (BERNARDINO) Luino, vers 1475+?,vers 1532.Saint Jerome.",870,79.1,False,title_direct,LUINI,,,,Sec. XV
+BO0624_5732,639581,34,34,LUINI (BERNARDINO). Le Redempteur.,895,60.5,False,title_direct,LUINI,,,,
+BO0624_5732,639582,35,35,"Luini (ecole de Bernardino). Le Christ en croix, entoure de saints personnages.",912,78.7,False,positional,LUINI,Scuola di Bernardino Luini,,,
+BO0624_5732,639583,36,36,LUINI (Ecole de BERNARDINO). La Purification.,933,63.3,False,title_direct,LUINI,Scuola di Bernardino Luini,,,
+BO0624_5732,639584,37,37,MANSUETI (GIOVANNI) Ecole venitienne. Deuxieme moitie du XV siecle.Le Couronnement de la Vierge.,956,65.7,False,title_direct,MANSUETI,Scuola Veneziana,LAMPADE,,Sec. XV
+BO0624_5732,639585,38,38,"MARZIALE (MARCO). Ne a Venise. Debut du XVI siecle. Deposition de la croix, avec les portraits des donateurs.",989,47.8,False,title_direct,MARZIALE,,,,Sec. XVI
+BO0624_5732,639586,39,39,"MAZZOLINO (LUDOVICO MAZZOLI, dit) Ferrare, vers 1478 Ferrare,1528.La Resurrection de Lazare.",1015,50.0,False,title_direct,MAZZOLINO,,,,Sec. XV
+BO0624_5732,639587,40,40,"MICHEL-ANGE (Attribue a MICHELANGELO BUONAROTTI, dit). Castel Caprese,1475 Rome,1564. La Madone Crespi.",1044,56.3,False,title_direct,MICHEL-ANGE,,,,Sec. XV
+BO0624_5732,639588,41,41,"MORETTIS (CRISTOFORO DE' MORETTI, ou). Ecole lombarde,milieu du xv siecle. La Vierge a l'Enfant, avec une sainte religieuse et un chartreux.",1075,64.6,False,title_direct,MORETTIS,Scuola Lombarda,,,
+BO0624_5732,639589,42,42,"MORETTO DE BRESCIA. (ALESSANDRO BONVICINO,dit LE) Brescia, vers 1498Brescia,1554. La Visitation.",1100,48.7,False,title_direct,MORETTO DE BRESCIA,,,,Sec. XVI
+BO0624_5732,639590,43,43,"OGGIONNO (MARCOD') Oggionno,vers 1470 Milan,vers 1530.Triptyque: LaVierge a l'Enfant, avec deux donateurs et leurs saints patrons.",1131,73.5,False,title_direct,OGGIONNO,,,,Sec. XV
+BO0624_5732,639591,44,44,"OGGIONNO (MARCOD'). Triptyque: Un saint eveque,entre saint Gualbert et sainte Claire.",1178,62.6,False,title_direct,OGGIONNO,,,,
+BO0624_5732,639592,45,45,OGGIONNO (MARCOD'). Saint Etienne.,1214,61.9,False,title_direct,OGGIONNO,,,,
+BO0624_5732,639593,46,46,OGGIONNO (MARCOD'). Saint Bonaventure.,1245,68.0,False,title_direct,OGGIONNO,,,,
+BO0624_5732,639594,47,47,"PALMA VECCHIO. (GIACOMO D'ANTONIO DE NEGRETI, dit) Seniralta,1480+Venise,1528. Le Christ ressuscité.",1272,50.8,False,title_direct,PALMA VECCHIO,,,,Sec. XV
+BO0624_5732,639595,48,48,"PIAZZA (ALBERTINO et MARTINO) Lodi, fin du XV-debut du XVI siecle. Triptyque a saints personnages.",1303,52.0,False,title_direct,PIAZZA,,,,Sec. XVI
+BO0624_5732,639596,49,49,PIAZZA (ALBERTINO et MARTINO). Diptyque: L'Annonciation.,1341,62.2,False,title_direct,PIAZZA,,,,
+BO0624_5732,639597,50,50,"PORDENONE (BERNARDO LICINIO,dit LE) Ecole venitienne, premiere moitie du xv siecle. La Sainte Famille, avec saint Antoine de Padoue.",1373,53.5,False,title_direct,PORDENONE,Scuola Padovana,,,
+BO0624_5732,639598,51,51,"PORDENONE (BERNARDO LICINIO,dit LE). La Vierge avec l'Enfant et le petit saint Jean.",1386,45.9,False,title_direct,PORDENONE,,,,
+BO0624_5732,639599,52,52,"ROMANINO (GIROLAMO ROMANO,dit). Le Christ portant la croix.",1432,64.2,False,title_direct,ROMANINO,,,,
+BO0624_5732,639600,53,53,"SANTA CROCE. (GIROLAMO DA). Santa Croce,？Venise,1556. Saint Paul et saint Jacques le Majeur.",1457,60.7,False,title_direct,SANTA CROCE,,,,Sec. XVI
+BO0624_5732,639601,54,54,"## SAVOLDO (GIOVANNI GIROLAMO). Brescia, vers 1480？,1548. Saint Sebastien et saint Matthieu. ls sont tous deux debout, en pied.",1484,44.6,False,title_direct,SAVOLDO,,,,Sec. XV
+BO0624_5732,639602,55,55,"SAVOLDO (GIOVANNI GIROLAMO) Brescia, vers 1480,1548. La Nativite.",1509,51.2,False,title_direct,SAVOLDO,,,,Sec. XV
+BO0624_5732,639603,56,56,"SODOMA (GIOVANNI ANTONIO BAZZI,dit LE) Verceil,1477+Sienne,1549.Sainte Famille.",1524,55.2,False,title_direct,SODOMA,,,,Sec. XV
+BO0624_5732,639604,57,57,"SOLARIO (ANDREA) Milan, vers 1465 Milan,apres 1515. La Madone Pitti.",1549,66.0,False,title_direct,SOLARIO,,,,Sec. XV
+BO0624_5732,639605,58,58,"SOLARIO (ANDREA)《 L'Addolorata 》. l existe, dans la galerie Borghese,a Rome,une copie ancienne de ce tableau, peinte en 1543 par Symon Mailly ou Simon de Chalons (reproduite dans A. VENTURI,op.cit.,P.235).",1596,92.4,False,title_direct,SOLARIO,,,,Sec. XVI
+BO0624_5732,639606,59,59,SOLARIO (ANDREA). Ecce Homo.,1605,54.5,False,title_direct,SOLARIO,,,,
+BO0624_5732,639607,60,60,SOLARIO (ANDREA). Christ benissant.,1628,68.1,False,title_direct,SOLARIO,,,,
+BO0624_5732,639608,61,61,"VERONESE. (Ecole de PAOLO CALIARI,dit PAUL). Verone,1528+Venise,1588. Deposition de croix.",1645,53.9,False,title_direct,VERONESE,Scuola di Paolo Veronese,,,Sec. XVI
+BO0624_5732,639609,62,62,"VINCI (Atelier de LEONARDO DA VINCI, ou LEONARD DE) Vinci,1452+Cloux,1519. La Vierge de I'u Ave Maria ).",1666,79.5,False,title_direct,VINCI,,,,Sec. XV
+BO0624_5732,639610,63,63,VIVARINI (BARTOLOMMEO). Né a Murano.Deuxieme moitie du XV siecle.Le Christ au tombeau.,1703,64.5,False,title_direct,VIVARINI,Scuola di Murano,,,Sec. XV
+BO0624_5732,639611,64,64,"CANALETTO. (ANTONIO CANAL,dit) Venise,1697 Venise.1768. Venise: le Grand Canal et l'entree du Cannaregio.",1762,43.8,False,title_direct,CANALETTO,,,,Sec. XVII
+BO0624_5732,639612,65,65,"CANALETTO (ANTONIO CANAL,dit) Venise: le Grand Canal,entre le palais Moro-Lin et le palais Foscari.",1771,77.4,False,title_direct,CANALETTO,,,,
+BO0624_5732,639613,66,66,"CANALETTO (ANTONIO CANAL, dit). Venise: le Grand Canal, en face de la Croce di Venezia.",1788,78.8,False,title_direct,CANALETTO,,,,
+BO0624_5732,639614,67,67,"CANALETTO (ANTONIO CANAL, dit). Venise: le Grand Canal, devant S. Stae.",1815,71.4,False,title_direct,CANALETTO,,,,
+BO0624_5732,639615,68,68,"CARPIONI (GIULIO) Venise,1611 Verone,1674. Bacchanale.",1840,63.0,False,title_direct,CARPIONI,,,,Sec. XVII
+BO0624_5732,639616,69,69,"CRESPI (DANIELE) Busto Arsizio, 1590 Milan,1630.La Flagellation.",1863,59.1,False,title_direct,CRESPI,,,,Sec. XVI
+BO0624_5732,639617,70,70,"## Portrait de l'artiste. ll s'est represente en buste, tourne de trois-quarts vers la droite, les regards diriges de ce cote. Sur le visage entierement rase,un éclairage vigoureux accentue la profondeur des yeux et souligne d'ombres la bouche et le menton. Il est coiffe d'un bonnet noir, retombant derriere la tete,et porte un manteau tabac, a collet rabattu,laissant voir un vetement sombre et une chemise blanche ouverte sur la poitrine.",1888,97.4,False,positional,CRESPI,,,,
+BO0624_5732,639618,71,71,"CRESPI (GIUSEPPE MARIA), dit L'ESPAGNOL. Scene de genre.",1905,72.5,False,title_direct,CRESPI,,,,
+BO0624_5732,639619,72,72,"GHISLANDI (FRA VITTORE) San Leonardo,1655 Venise,1743. Portrait de jeune gentilhomme.",1936,52.7,False,title_direct,GHISLANDI,,,,Sec. XVII
+BO0624_5732,639620,73,73,"GUARDI (FRANCESCO) Venise,1712 Venise,1793.Paysage anime.",1949,59.7,False,title_direct,GUARDI,,,,Sec. XVIII
+BO0624_5732,639621,74,74,GUARDI (FRANCESCO). Paysage anime.,1951,60.9,False,title_direct,GUARDI,,,,
+BO0624_5732,639622,75,75,"GUIDE (GUIDO RENI,dit LE) Calvenzano,1575 Bologne,1642. Calvenzano,1575 Bologne,1642. Amorino",1986,46.6,False,title_direct,GUIDE,,,,Sec. XVI
+BO0624_5732,639623,76,76,"GUIDE (GUIDO RENI,dit LE). Quatre scenes de l'histoire de la Vierge et de lavie de Jesus.",2005,68.2,False,title_direct,GUIDE,,,,
+BO0624_5732,639624,77,77,"GUIDE (GUIDO RENI,dit LE). Quatre scenes de I'histoire de la Vierge et de la vie de Jesus.",2022,83.8,False,title_direct,GUIDE,,,,
+BO0624_5732,639625,78,78,"GUIDE (GUIDO RENI, dit LE) Quatre scenes de 'histoire de la Vierge et de la vie de Jesus?.",2036,68.8,False,title_direct,GUIDE,,,,
+BO0624_5732,639626,79,79,"GUIDE (GUIDO RENI,dit LE) Quatre scenes de l'histoire de la Vierge et de la vie de Jesus.",2051,68.7,False,title_direct,GUIDE,,,,
+BO0624_5732,639627,80,80,"RIBERA (JUSEPE DE), dit L'ESPAGNOLET. Jativa,1588 Naples,1652.Saint Jerome.",2064,54.2,False,title_direct,RIBERA,,,,Sec. XVI
+BO0624_5732,639628,81,81,## Une Villa de la Venetie.,2097,100.0,False,positional,RICCI,,,,
+BO0624_5732,639629,82,82,RICCI (MARCO). Une Ville au bord d’un fleuve dans le Venetin.,2112,67.4,False,title_direct,RICCI,,,,
+BO0624_5732,639630,83,83,"RICCI (SEBASTIANO) Belluno,1662 Belluno, 1734 La Communion de sainte Lucie.",2137,56.6,False,title_direct,RICCI,,,,Sec. XVII
+BO0624_5732,639631,84,84,"TIEPOLO (GIOVANNIBATTISTA) Venise, 1696 Madrid,1770.La Vision de sainte Anne.",2164,49.5,False,title_direct,TIEPOLO,,,,Sec. XVII
+BO0624_5732,639632,85,85,TIEPOLO (GIOVANNI BATTISTA). La Vision de sainte Anne.,2208,64.9,False,title_direct,TIEPOLO,,,,
+BO0624_5732,639633,86,86,TIEPOLO (GIOVANNI BATTISTA). La (Beata Ludvina).,2231,57.6,False,title_direct,TIEPOLO,,,,
+BO0624_5732,639634,87,87,"VANVITELLI (GASPARD VAN WITTEL, dit) Utrecht,1674 Rome,1736. La Villa Aldobrandini a Frascati.",2256,52.9,False,title_direct,VANVITELLI,,,,Sec. XVII
+BO0624_5732,639635,88,88,"VANVITELLI (GASPARD VAN WITTEL,dit). Le Palais Farnese, a Caprarola.",2280,63.0,False,title_direct,VANVITELLI,,,,
+BO0624_5732,639636,89,89,"ZUCCARELLI (FRANCESCO) Pitigliano,1702+Florence,1788. Pastorale.",2299,65.2,False,title_direct,ZUCCARELLI,,,,Sec. XVIII
+BO0624_5732,639637,90,90,ZUCCARELLI (FRANCESCO). Pastorale.,2320,50.0,False,title_direct,ZUCCARELLI,,,,
+BO0624_5732,639638,91,91,"BAILLY (DAVID). Leyde,1584 apres 1661.Portrait du theologien Antoine de Wale, recteur de l'Academie de Leyde.",2357,53.5,False,title_direct,BAILLY,,,,Sec. XVI
+BO0624_5732,741679,92,92,"BOSCH (HIERONYMUS VAN AEKEN, dit JEROME) . L'Escamoteur.",2383,76.5,False,title_direct,BOSCH,,,,
+BO0624_5732,741680,93,93,BRUYN (BARTOLOMAEUS). Portrait d’un jeune seigneur.,2425,74.7,False,title_direct,BRUYN,,,,
+BO0624_5732,741681,94,94,CRANACH LE VIEUX (LUCAS) Tete de Vierge.,2434,60.4,False,title_direct,CRANACH LE VIEUX,,,,
+BO0624_5732,741682,95,95,METSYS (D'apres QUENTIN). Pieta.,2453,69.8,False,title_direct,METSYS,,,,
+BO0624_5732,741684,96,96,"WEYDEN (ROGIER DE LA PASTURE,ou VAN DER). Vierge a l'Enfant,avec saint Joseph, saint Paul et un donateur.",2484,75.8,False,title_direct,WEYDEN,,,,

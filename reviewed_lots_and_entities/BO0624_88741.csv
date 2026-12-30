@@ -1,7 +1,7 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
 BO0624_88741,461870,1,1,"ADRIAN CORNELISZ BEELDEMAKER (Leiden,Haag,um 1625bis nach 17o1).",4,98.4,False,positional,,,GEMALDE,,
 BO0624_88741,461871,2,2,"ABRAHAM VAN BEYEREN (Leiden, Haag,Delft,Alkmaar, 162o bis nach 1674). Stilleben.",17,99.3,False,positional,,,GEMALDE,,Sec. XVII
-BO0624_88741,461872,3,3,"LEONARD BRAMER(Delft,1596-1674). Martyrium einer Christin. nmitten einer antiken Saulenarchitektur thront links ein Furst in morgenlandischer Tracht und schaut dem Martyrium einer dem Feuertode geweihten Christin zu. Sie kniet auf einem Altar. Ein Engel spricht ihr Trost zu. Kupfer.435×59cm.",29,89.3,False,positional,,,OGGETTI IN RAME,,Sec. XVII
+BO0624_88741,461872,3,3,"LEONARD BRAMER(Delft,1596-1674). Martyrium einer Christin. nmitten einer antiken Saulenarchitektur thront links ein Furst in morgenlandischer Tracht und schaut dem Martyrium einer dem Feuertode geweihten Christin zu. Sie kniet auf einem Altar. Ein Engel spricht ihr Trost zu. Kupfer.435×59cm.",29,89.3,False,positional,LEONHARD BRAMER,,OGGETTI IN RAME,,Sec. XVII
 BO0624_88741,461873,4,4,"5 JANVANKESSELI(Antwerpen,1626-1679).",41,97.2,False,positional,,,GEMALDE,,Sec. XVII
 BO0624_88741,461874,5,6,"NIcOLAES MAEs(Dordrecht,Amsterdam,1632-1693).",47,98.9,False,positional,NICOLAES MAES,,GEMALDE,,Sec. XVII
 BO0624_88741,461875,6,7,"ANTHONIE MIROU(Antwerpen,Frankenthal um 157o-1653). Gebirgslandschaft.",57,98.5,False,positional,,,GEMALDE,,Sec. XVII
@@ -22,7 +22,7 @@ BO0624_88741,461889,20,23,"SIENESISCH,ANFANG 15.JAHRH. nitiale U mit der Ausgief
 BO0624_88741,461890,21,24,"DEUTSCH, UM 1850.",122,90.9,False,positional,,,MINIATUREN,,Sec. XIX
 BO0624_88741,461891,22,195,X17o mm (mit Rahmen).,128,92.3,False,positional,,,MINIATUREN,,
 BO0624_88741,461892,23,27,"HANS BOL(Mecheln,Antwerpen,Amsterdam,1534-1593).",140,96.8,False,positional,,,ZEICHNUNGEN,,Sec. XVI
-BO0624_88741,461893,24,28,"LEONARD BRAMER (Delft,Italien,1594-1674).",146,97.4,False,positional,,,ZEICHNUNGEN,,Sec. XVII
+BO0624_88741,461893,24,28,"LEONARD BRAMER (Delft,Italien,1594-1674).",146,97.4,False,positional,LEONHARD BRAMER,,ZEICHNUNGEN,,Sec. XVII
 BO0624_88741,461894,25,29,"PAUL BRIL (Antwerpen, Rom, 1554-1626).",152,95.7,False,positional,BRIL PAUL,,ZEICHNUNGEN,,Sec. XVI
 BO0624_88741,461895,26,30,"EDWARD BURNE-JONES (Oxford,London,1833-1898).",166,96.6,False,positional,,,ZEICHNUNGEN,,Sec. XIX
 BO0624_88741,461896,27,31,"AGOsTINO CARRACCI (Bologna, Parma, 1557-16o2).",170,96.5,False,positional,CARRACCI AGOSTINO,Scuola Bolognese,ZEICHNUNGEN,,Sec. XVI

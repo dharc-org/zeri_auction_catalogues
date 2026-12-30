@@ -1,48 +1,50 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_83915,158843,1,1600,A1682,25,71.4,False,positional,CLAUDE LORRAIN,,,,
-BO0624_83915,158844,2,3,"Paysage ouale tres lumineux, anime de cavaliers et de petits personnages.",35,98.6,False,positional,GUARDI,,,,
-BO0624_83915,158845,3,4,一 dore a rubans et raies de coeur xvinn siecle.,39,97.9,False,positional,HUBERT ROBERT,,,,
-BO0624_83915,158846,4,6,2 Panneaux decoratifs. Pastorales animées de nombreux personnages.,55,98.5,False,positional,,ECOLE DE LANCRET,PANNELLI,,
-BO0624_83915,158847,5,8,"Portrait de femme, vue de face, corsage vert",66,97.7,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83915,158848,6,9,。 一 un fumeur assis. Ecole francaise xvil siecle.,72,97.8,False,none,,,,,
-BO0624_83915,158849,7,10,Scene de Cabaret.,78,91.4,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83915,158850,8,II,La Vierge a l'Enfant.,84,93.0,False,positional,,ECOLE ITALIENNE,,,
-BO0624_83915,158851,9,I,talie XVe Siecle (?),88,97.0,False,none,,,,,Sec. XV
-BO0624_83915,158852,10,12,"Jeune Femme vetue d'une robe bleu ciel, jouant avec un chat. Pastel. Ecole francaise du xvIlle siecle.",93,98.5,False,positional,,ECOLE FRANCAISE,,,
-BO0624_83915,158853,11,13,"Portrait d'Homme, dessin au crayon noir.",99,96.2,False,positional,BALLY,,,,
-BO0624_83915,158854,12,14,Pastorale.,103,85.7,False,none,,,,,
-BO0624_83915,158855,13,15,Siberie.,110,82.4,False,positional,LEPRINCE,,,,
-BO0624_83915,158856,14,16,## CADRES,115,100.0,False,title_direct,,,CADRES,,
-BO0624_83915,158857,15,I7,"Cadre en bois sculpte et dore, xvie siecle.",121,96.5,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_83915,158858,16,18,"— Cadre en bois sculpte et dore a orne- nements de feurs, de feuilles et de rubans xie siecle.",126,74.1,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_83915,158859,17,19,一 Louis XIII.,131,88.9,False,positional,,Periodo di Luigi XIII,CADRES,,
-BO0624_83915,158860,18,20,signe Hamm18o7.,137,90.3,False,positional,,,OBJETS DE VITRINE,,
-BO0624_83915,158861,19,21,"- Boite Bonbonniere ronde en écaille ornee d'une miniature, portrait de femme xvin siecle.",139,100.0,False,positional,,,MINIATURE,,
-BO0624_83915,158862,20,22,"Boite ronde en pate tendre de Saint-Cloud a ornement de feuillage en relief sur fond pointille d'or, monture en argent en partie dore, époque Louis XVI.",140,99.0,False,positional,,,SCATOLE,,
-BO0624_83915,158863,21,2,Bustes en cire polychromee representant Voltaire et Jean-Jacques Rousseau.,141,98.6,False,positional,ROUSSEAU JEAN-JACQUES,,OBJETS DE VITRINE,,
-BO0624_83915,158864,22,24,Fourcbette de necessaire en argent manche en porcelaine du Japon.,142,97.7,False,positional,,,OBJETS DE VITRINE,,
-BO0624_83915,158865,23,25,"Netzuke en bois dur finement sculpte representant un Chinois assis sur un tronc d'arbre, ancien travail japonais.",143,98.7,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_83915,158866,24,26,— 2 Profils d'homme et de femme en buis sculpte.Ier Empire.,144,97.4,False,positional,,,OBJETS DE VITRINE,,
-BO0624_83915,158867,25,2,"Statuette du dieu Pou-Tai, en cristal de 27. roche sculpte et gravé, ancien travail chinois, socle en bois dur.",145,99.1,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_83915,158868,26,28,"-— Encrier en bois, garniture en etain. xvine siecle.",146,96.9,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_83915,158869,27,29,"Statuette de jeune femme en domino, tenant un masque a la main. Ancienne porcelaine de Saxe.",147,98.3,False,positional,,,OBJETS DE VITRINE,,
-BO0624_83915,158870,28,30,Liure d'Heures manuscrit sur parchemin; les marges sont ornees de motifs feuris et les majuscules tracees en couleurs. Il est rehausse de nombreuses enluminures. France xve siecle.,148,99.2,False,positional,,,OGGETTI VARI,,
-BO0624_83915,158871,29,31,2 Vases Jardinieres en zinc peint a decor de personnages et d'attributs en camaieu gris sur fond vert reposant chacun sur quatre pieds griffes ailes en bronze cisele et dore (ier Empire).,149,99.2,False,positional,,,VASI,,
-BO0624_83915,158872,30,32,1 Belle Statue de Venus en bronze patine.,152,96.4,False,positional,,,SCULPTURES,,
-BO0624_83915,158873,31,33,"2 Bustes de Voltaire et de Diderot en bronze finement cisele et dore reposant sur des socles ronds en marbre blanc, agrementes de guirlandes et d'attributs en bronze cisele et dore et supportes par 3 petits s pieds ronds. Epoque LouisXVI.",153,99.4,False,positional,,,SCULPTURES,,
-BO0624_83915,158874,32,34,2 Statues deveque et d'apotre.Pierre sculptée du xve siecle.,154,97.5,False,positional,,,SCULPTURES,,
-BO0624_83915,158875,33,35,Tete de Christ en pierre sculptee. France xve siecle.,155,97.1,False,positional,,,SCULPTURES,,
-BO0624_83915,158876,34,36,"2 Meubles encoignures legerement arrondies ouvrant a deux portes, ornes de moulures et de feurs ainsi que d'attributs des sciences, des lettres et des beaux-arts. Le tablier finement sculpte a jour presente un motif feuri, noyer sculpte xvine siecle, marbre breche moulure, ferrures de lepoque.",158,99.5,False,positional,,,OGGETTI VARI,,
-BO0624_83915,158877,35,37,Commode a trois tiroirs dans la ceinture et deux autres tiroirs formant avant-corps au centre; elle ouvre a deux portes sur les faces laterales.,159,99.0,False,positional,,,OGGETTI VARI,,
-BO0624_83915,158878,36,38,"Commode a deux tiroirs en marqueterie de bois de placage, marbre gris, entrees de serrures et",161,98.4,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_83915,158879,37,39,"Petite Commode a 4 tiroirs a colonnes renflees en acajou, ornements de bronze cisele et doré, reposant sur des pieds a griffes de lion,",163,98.9,False,positional,,,ACQUEFORTI,,
-BO0624_83915,158880,38,40,Toilette a barbe sur un pied rond en acajou.,165,96.6,False,positional,,,ACQUEFORTI,,
-BO0624_83915,158881,39,41,"Table rectangulaire en bois sculpte a4 pieds formes de cariatides representant les 4 saisons et se terminant en volutes ； croisillon a 4 branches reliees au milieu par un groupe de 2 amours.La ceinture a canaux est ornee sur les 4 faces de tetes de femmes et de faunes dans des motifs d'ornements, rinceaux, etc. Le plateau est grave d'ornements symetriques.",166,99.6,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_83915,158882,40,42,cannelés. Epoque Louis XVI.,168,94.3,False,positional,,,MEUBLES SIEGES,,
-BO0624_83915,158883,41,43,Canape deux places en noyer sculpte a six pieds.,169,96.9,False,positional,,,MEUBLES SIEGES,,
-BO0624_83915,158884,42,44,Fauteuil en noyer sculpte. Epoque Louis XIV.,170,96.6,False,positional,,,SCOMPARTI,,
-BO0624_83915,158885,43,46,—— Chaise longue a 8 pieds canneles. Epoque Louis XVI.,172,97.0,False,positional,,,MEUBLES SIEGES,,
-BO0624_83915,158886,44,47,Coupe de 16 metres de soie a demi-courant feuri sur fond creme. xvinl siecle.,175,98.0,False,positional,,,ETOFFES,,
-BO0624_83915,158887,45,48,— Autre Coupe de soie a bouquet broche sur fond bleu pale.,176,97.3,False,positional,,,ETOFFES,,
-BO0624_83915,158888,46,49,Objets omis.,177,88.0,False,positional,,,OGGETTI VARI,,
-BO0624_83915,158889,47,3239,PARIS.—IMP.HEMMERLE ET c.(1-08).,178,91.8,False,positional,,,ETOFFES,,
+BO0624_83915,158843,1,1,FRAGONARD (Attribue a). Alexandre le Grand visitant les femmes de Darius apres la defaite d'Arbelles. Tres belle equisse largement traite. Beau cadre en bois sculpte et dore du XVIII siecle,18,62.5,False,positional,FRAGONARD JEAN-HONORE,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83915,158844,2,2,"CLAUDE LORRAIN (Attribue a). Grand Paysage presentant au premier plan des ruines a colonnes, une fontaine et un obelisque se refetant dans un bassin; a gauche, au second plan, un effet de lumiere éclaire un portique en ruines; au fond, la campagne.— Cadre en bois sculpte.",30,85.2,False,title_direct,CLAUDE LORRAIN,,OGGETTI IN LEGNO,,
+BO0624_83915,158845,3,3,"GUARDI (Ecole de). Paysage ouale tres lumineux, anime de cavaliers et de petits personnages.",35,90.0,False,title_direct,GUARDI,,,,
+BO0624_83915,158846,4,4,"HUBERT ROBERT (attribue a) Important Paysage tres accidente avec cours d'eau, chute, ruines. Au premier plan, assis sur un rocher,un pecheur a la ligne ; a droite, un groupe de trois personnages; au second plan, un cavalier suit un chemin escarpe.— Cadre en bois sculpte et dore a rubans et raies de coeur XVIII siecle.",38,87.0,False,title_direct,HUBERT ROBERT,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83915,158847,5,5,CARL VAN LOO. David et Bethsabee. Tableau finement traite dans une gamme de ton tres douce.,48,77.8,False,title_direct,CARL VAN LOO,,,,
+BO0624_83915,158848,6,6,ECOLE DE LANCRET. 2 Panneaux decoratifs. Pastorales animées de nombreux personnages. La Ronde villageoise. Le Jeu des bulles de savon.,55,66.7,False,title_direct,LANCRET NICOLAS,ECOLE DE LANCRET,PANNELLI,,
+BO0624_83915,158849,7,7,ECOLE FRANCAISE XVII SIECLE.  Portrait ovale de femme vue de trois quarts en corsage échancre. Cadre en bois sculpté.,62,85.9,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_83915,158850,8,8,"ECOLE FRANCAISE. Portrait de femme, vue de face, corsage vert a broderies et dentelles XVIII siecle.- Cadre en bois sculpte.",67,64.4,False,title_direct,,ECOLE FRANCAISE,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83915,158851,9,9,"Petit Tableau peint sur cuivre, representantun fumeur assis. Ecole francaise XVIII siecle.",70,66.2,False,none,,,,,Sec. XVIII
+BO0624_83915,158852,10,10,ECOLE FRANCAISE. Scene de Cabaret.,78,66.7,False,title_direct,,ECOLE FRANCAISE,,,
+BO0624_83915,158853,11,11,"ECOLE ITALIENNE. La Vierge a l'Enfant. Representee de trois quarts, vetue d'un vetement vert fonce pique d'ornements semes dores, elle tient dans son bras gauche l'Enfant Jesus qui la regarde. Italie XVe Siecle (?)",86,84.5,False,title_direct,,ECOLE ITALIENNE,OGGETTI VARI,,Sec. XV
+BO0624_83915,158854,12,12,"ECOLE FRANCAISE. Jeune Femme vetue d'une robe bleu ciel, jouant avec un chat. Pastel. Ecole francaise du XVIII siecle.",93,89.7,False,title_direct,,ECOLE FRANCAISE,,,Sec. XVIII
+BO0624_83915,158855,13,13,"BALLY (1803) Portrait d'Homme, dessin au crayon noir.",99,91.1,False,title_direct,BALLY,,,,Sec. XIX
+BO0624_83915,158856,14,14,HUET (attribue a) Pastorale. Dessin a la Saugnine.,105,60.6,False,none,HUET J.B.,,,,
+BO0624_83915,158857,15,15,LEPRINCE. Etude au crayon noir pour le voyage en Siberie. Commandee par le roi au peintre en 1761.,112,58.2,False,title_direct,LEPRINCE,,,,Sec. XVIII
+BO0624_83915,158858,16,16,Cadre en bois sculpte et dore a raies de coeur perles et rubans XVIII siecle.,117,97.4,False,positional,,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83915,158859,17,17,"Cadre en bois sculpte et dore, XVI siecle.",121,95.2,False,positional,,,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_83915,158860,18,18,"Cadre en bois sculpte et dore a orne- nements de feurs, de feuilles et de rubans XIII siecle.",126,72.2,False,positional,,,OGGETTI IN LEGNO,,Sec. XIII
+BO0624_83915,158861,19,19,Cadre en bois noir sculpte epoque Louis XIII.,130,85.7,False,positional,,Periodo di Luigi XIII,OGGETTI IN LEGNO,,
+BO0624_83915,158862,20,20,"Portrait de Jeune Femme, email peint signe Hamm 1807.",136,81.4,False,positional,,,OBJETS DE VITRINE,,Sec. XIX
+BO0624_83915,158863,21,21,"- Boite Bonbonniere ronde en écaille ornee d'une miniature, portrait de femme XVIII siecle.",139,98.3,False,positional,,,MINIATURE,,Sec. XVIII
+BO0624_83915,158864,22,22,"Boite ronde en pate tendre de Saint-Cloud a ornement de feuillage en relief sur fond pointille d'or, monture en argent en partie dore, époque Louis XVI.",140,99.0,False,positional,,,SCATOLE,,
+BO0624_83915,158865,23,23,2 Bustes en cire polychromee representant Voltaire et Jean-Jacques Rousseau.,141,100.0,False,positional,ROUSSEAU JEAN-JACQUES,,OBJETS DE VITRINE,,
+BO0624_83915,158866,24,24,Fourcbette de necessaire en argent manche en porcelaine du Japon.,142,97.7,False,positional,,,OBJETS DE VITRINE,,
+BO0624_83915,158867,25,25,"Netzuke en bois dur finement sculpte representant un Chinois assis sur un tronc d'arbre, ancien travail japonais.",143,98.7,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_83915,158868,26,26,2 Profils d'homme et de femme en buis sculpte. Ier Empire.,144,97.4,False,positional,,,OBJETS DE VITRINE,,
+BO0624_83915,158869,27,27,"Statuette du dieu Pou-Tai, en cristal de roche sculpte et gravé, ancien travail chinois, socle en bois dur.",145,97.6,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_83915,158870,28,28,"Encrier en bois, garniture en etain. XVIII siecle.",146,92.8,False,positional,,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_83915,158871,29,29,"Statuette de jeune femme en domino, tenant un masque a la main. Ancienne porcelaine de Saxe.",147,98.3,False,positional,,,OBJETS DE VITRINE,,
+BO0624_83915,158872,30,30,Livre d'Heures manuscrit sur parchemin; les marges sont ornees de motifs feuris et les majuscules tracees en couleurs. Il est rehausse de nombreuses enluminures. France xve siecle.,148,98.6,False,positional,,,OGGETTI VARI,,
+BO0624_83915,158873,31,31,2 Vases Jardinieres en zinc peint a decor de personnages et d'attributs en camaieu gris sur fond vert reposant chacun sur quatre pieds griffes ailes en bronze cisele et dore (Ier Empire).,149,99.2,False,positional,,,VASI,,
+BO0624_83915,158874,32,32,Belle Statue de Venus en bronze patine.,152,93.8,False,positional,,,SCULPTURES,,
+BO0624_83915,158875,33,33,"2 Bustes de Voltaire et de Diderot en bronze finement cisele et dore reposant sur des socles ronds en marbre blanc, agrementes de guirlandes et d'attributs en bronze cisele et dore et supportes par 3 petits s pieds ronds. Epoque Louis XVI.",153,99.2,False,positional,,,SCULPTURES,,
+BO0624_83915,158876,34,34,2 Statues de veque et d'apotre. Pierre sculptée du XVe siecle.,154,96.7,False,positional,,,SCULPTURES,,Sec. XV
+BO0624_83915,158877,35,35,Tete de Christ en pierre sculptee. France XVe siecle.,155,97.1,False,positional,,,SCULPTURES,,Sec. XV
+BO0624_83915,158878,36,36,"2 Meubles encoignures legerement arrondies ouvrant a deux portes, ornes de moulures et de feurs ainsi que d'attributs des sciences, des lettres et des beaux-arts. Le tablier finement sculpte a jour presente un motif feuri, noyer sculpte xvine siecle, marbre breche moulure, ferrures de lepoque.",158,99.5,False,positional,,,OGGETTI VARI,,
+BO0624_83915,158879,37,37,Commode a trois tiroirs dans la ceinture et deux autres tiroirs formant avant-corps au centre; elle ouvre a deux portes sur les faces laterales.,159,99.0,False,positional,,,OGGETTI VARI,,
+BO0624_83915,158880,38,38,"Commode a deux tiroirs en marqueterie de bois de placage, marbre gris, entrees de serrures et anneaux en bronze. Epoque Louis XVI.",161,82.7,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_83915,158881,39,39,"Petite Commode a 4 tiroirs a colonnes renflees en acajou, ornements de bronze cisele et doré, reposant sur des pieds a griffes de lion, marbre blanc. Epoque Empire.",163,89.8,False,positional,,,ACQUEFORTI,,
+BO0624_83915,158882,40,40,Toilette a barbe sur un pied rond en acajou.,165,96.6,False,positional,,,ACQUEFORTI,,
+BO0624_83915,158883,41,41,"Table rectangulaire en bois sculpte a4 pieds formes de cariatides representant les 4 saisons et se terminant en volutes ； croisillon a 4 branches reliees au milieu par un groupe de 2 amours.La ceinture a canaux est ornee sur les 4 faces de tetes de femmes et de faunes dans des motifs d'ornements, rinceaux, etc. Le plateau est grave d'ornements symetriques.",166,99.6,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_83915,158884,42,42,Fauteuil Marquise en bois sculpte a pieds cannelés. Epoque Louis XVI.,167,75.9,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_83915,158885,43,43,Canape deux places en noyer sculpte a six pieds.,169,96.9,False,positional,,,MEUBLES SIEGES,,
+BO0624_83915,158886,44,44,Fauteuil en noyer sculpte. Epoque Louis XIV.,170,96.6,False,positional,,,SCOMPARTI,,
+BO0624_83915,158887,45,45,"Six fauteuils en noyer sculpte, a pieds canneles.",171,96.9,False,positional,,,SCOMPARTI,,
+BO0624_83915,158888,46,46,Chaise longue a 8 pieds canneles. Epoque Louis XVI.,172,97.0,False,positional,,,MEUBLES SIEGES,,
+BO0624_83915,752554,47,47,Coupe de 16 metres de soie a demi-courant feuri sur fond creme. xvinl siecle.,175,98.0,False,positional,,,ETOFFES,,
+BO0624_83915,752555,48,48,Autre Coupe de soie a bouquet broche sur fond bleu pale.,176,97.3,False,positional,,,ETOFFES,,
+BO0624_83915,752556,49,49,Objets omis.,177,88.0,False,positional,,,OGGETTI VARI,,

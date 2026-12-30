@@ -1,65 +1,53 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_83618,23680,1,1,"Poiche l'esposizione da modo di esaminare minutamente ogni lotto,",3,98.5,False,none,,,,,
-BO0624_83618,23681,2,2,"durante l'asta ii compratore, ricevendo lo scontrino di avvenuta delibera, assume l'obbligo di ritirare e pagare l'oggetto acquistato senza alcuna contestazione.",4,99.4,False,none,,,,,
-BO0624_83618,23682,3,3,Il. La vendita e a pronti contanti.,5,97.1,False,none,,,,,
-BO0624_83618,23683,4,4,Ill. Il direttore dellAsta e in diritto di riunire o dividere i lotti Se sorge contestazione fra due o piu concorrenti appena avvenuta l'aggiudicazione questa e nulla: l'oggetto dovra essere rimesso in vendita.,6,99.5,False,none,,,,,
-BO0624_83618,23684,5,6,offerte non potra essere inferiore al 10 %/。,8,97.6,False,none,,,,,
-BO0624_83618,23685,6,7,"24 ore, decorso questo termine sara in facolta del Direttore sia di annullare la seguita delibera, sia di tenerla ferma ed operativa onde ottenere dal compratore il pagamento degli oggetti acquistati ed ogni indennita; fermo in ogni caso i diritti della Galleria. E pure in facolta del Direttore rimettere in vendita gli oggetti venduti e non ritirati a tutto rischio dellacquirente non adempiente. La Di rezione si riserva il diritto di domandare ai signori Clienti un anticipo in garanzia del prezzo deliberato. Gli acquisti vengono consegnati nei locali della Galleria Geri: questa non assume alcuna responsabilita per gli eventuali danni causati dal trasporto, anche quando lo effettuino i suoi impiegati.",9,99.9,False,none,,,OGGETTI VARI,,
-BO0624_83618,23686,7,8,"Vl. La Galleria Geri assume ogni responsabilita sullautenticita dell'epoca o dellautore che il direttore della vendita indica per ogni oggetto. I dipinti antichi sono garantiti dell'epoca indicata, ma si ritengono",10,99.5,False,none,,,,,
-BO0624_83618,23687,8,9,sempre attribuiti ai singoli pittori.,11,97.3,False,none,,,,,
-BO0624_83618,23688,9,10,Vll. Oltre il prezzo di aggiudicazione dovra essere pagato dall'acquirente il 10%。come diritto d'asta.,12,98.5,False,none,,,,,
-BO0624_83618,23689,10,11,"VIll. Chi non potesse intervenire alla vendita, dando precisa commissione alla direzione della Galleria, avra tutelato il proprio interesse come se assistesse all'asta, poiche l'oggetto sara posto in vendita a prezzo inferiore e rilasciato, quando non vi siano piu concorrenti, anche al disotto del prezzo massimo determinato dall'amatore.",13,99.6,False,none,,,,,
-BO0624_83618,23690,11,12,IX.E in facolta della Galleria Geri unire alla raccolta che da il nome alla Vendita opere d'altra proprieta.,14,98.6,False,none,,,,,
-BO0624_83618,23691,12,1,MILESI ALESSANDRO,20,94.4,False,title_direct,MILESI ALESSANDRO,,,,
-BO0624_83618,23692,13,2,GIGANTE GIACINTO,26,94.1,False,title_direct,GIGANTE GIACINTO,,,,
-BO0624_83618,23693,14,3,GUARDI GIACOMO detto GUARDI dalle Figure (Scuola veneta del sec. XvIII),32,98.6,False,none,GUARDI FRANCESCO,Scuola Veneta,,,
-BO0624_83618,23694,15,4,VERNET CLAUDE JOSEPH,38,95.2,False,none,VERNET CLAUDE JOSE,,,,
-BO0624_83618,23695,16,5,BRUZZI STEFANO,48,93.3,False,title_direct,BRUZZI STEFANO,,,,
-BO0624_83618,23696,17,6,COURTENS FRANZ,54,93.3,False,title_direct,COURTENS FRANZ,,,,
-BO0624_83618,23697,18,7,CABIANCA VINCENZO,59,94.4,False,title_direct,CABIANCA VINCENZO,,,,
-BO0624_83618,23698,19,8,"SPADINI ARMANDO l dipinto e riprodotto sulla monografia α Spadini di Adolfo Venturi e Emilio Cecchi,a tav.64,ed ivi elencato tra le opere del",71,94.4,False,title_direct,SPADINI ARMANDO,,,,
-BO0624_83618,23699,20,9,LELY SIR PETER (Saest 1618-Londra 1680),75,97.4,False,title_direct,LELY SIR PETER,,,,Sec. XVII
-BO0624_83618,23700,21,10,PALIZZI FILIPPO,81,90.9,False,title_direct,PALIZZI FILIPPO,,,,
-BO0624_83618,23701,22,11,IROLLI VINCENZO,87,90.9,False,title_direct,IROLLI VINCENZO,,,,
-BO0624_83618,23702,23,12,DE TIVOLI SERAFINO,95,92.3,False,title_direct,DE TIVOLI SERAFINO,,,,
-BO0624_83618,23703,24,13,"GHISLANDI VITTORE,detto FRA GALGARIO bis.ANDREOTTI FEDERIGO",101,73.5,False,title_direct,ANDREOTTI FEDERIGO,,,,
-BO0624_83618,23704,25,14,CERAMANO CHARLES FERDINAND,116,94.5,False,title_direct,CERAMANO CHARLES FERDINAND,,,,
-BO0624_83618,23705,26,15,BIANCHI M0sE'(Firmato e datato 1886),126,95.8,False,positional,BIANCHI MOSE',,,,Sec. XIX
-BO0624_83618,23706,27,16,FRAGONARD JEAN HONORE',132,93.3,False,title_direct,FRAGONARD JEAN HONORE',,,,
-BO0624_83618,23707,28,17,FRAGONARD JEAN HONORE',142,93.3,False,title_direct,FRAGONARD JEAN HONORE',,,,
-BO0624_83618,23708,29,18,BIANCHI MOSE',150,88.9,False,title_direct,BIANCHI MOSE',,,,
-BO0624_83618,23709,30,19,BOLDINI GIOVANNI (Periodo toscano),175,95.5,False,title_direct,BOLDINI GIOVANNI,,,,
-BO0624_83618,23710,31,20,CIARDI GUGLIELMO,181,91.4,False,title_direct,CIARDI GUGLIELMO,,,,
-BO0624_83618,23711,32,21,"FATTORI GIOVANNI in Roma, poi, nel 1925, alla Mostra Fattoriana in Firenze.",197,84.6,False,title_direct,FATTORI GIOVANNI,,,,Sec. XX
-BO0624_83618,23712,33,22,MANCINI ANTONI0 llustrazione a Tav.XVIII.,205,76.9,False,title_direct,MANCINI ANTONIO,,,,
-BO0624_83618,23713,34,23,ALLORI ALESSANDRO detto il BRONZINO,207,95.9,False,title_direct,ALLORI ALESSANDRO,,,,
-BO0624_83618,23714,35,24,VAN RAVESTEYN JAN ANTH0NISZ (L'Aia 1572  1657) x 120. Cornici scolpite e dorate.Illustrazione a Tav. XX.,221,72.3,False,title_direct,VAN RAVESTEYN JAN ANTHONISZ,,CORNICI,,Sec. XVI
-BO0624_83618,23715,36,25,INDUNO GEROLAMO,224,90.9,False,title_direct,INDUNO GEROLAMO,,,,
-BO0624_83618,23716,37,26,INDUNO GEROLAMO NTERNO,230,75.0,False,title_direct,INDUNO GEROLAMO,,,,
-BO0624_83618,23717,38,27,ARTE CINESE ANTICA,236,92.3,False,none,,,,,
-BO0624_83618,23718,39,28,CIARDI GUGLIELMO,242,91.4,False,title_direct,CIARDI GUGLIELMO,,,,
-BO0624_83618,23719,40,29,HUET JEAN BAPTISTE (Parigi 1745 -1811),250,95.9,False,none,HUET J.B.,,,,Sec. XVIII
-BO0624_83618,23720,41,30,SPADINI ARMANDO,256,90.9,False,title_direct,SPADINI ARMANDO,,,,
-BO0624_83618,23721,42,31,SPADINI ARMANDO bis.DUPRE'JULES (Nantes 181l -Isle Adam 1889),269,83.5,False,title_direct,SPADINI ARMANDO,,,,Sec. XIX
-BO0624_83618,23722,43,32,CANNICCI NICCOLO,275,91.4,False,title_direct,CANNICCI NICCOLO,,,,
-BO0624_83618,23723,44,33,CIMA DA CONEGLIANO GI0VAN BATTISTA,281,95.8,False,title_direct,CIMA DA CONEGLIANO GIOVAN BATTISTA,,,,
-BO0624_83618,23724,45,34,MANCINI ANTONI0,289,90.9,False,title_direct,MANCINI ANTONIO,,,,
-BO0624_83618,23725,46,35,PANNINI GIAN PAOLO (Piacenza 1691-Roma 1768),295,96.6,False,title_direct,PANNINI GIAN PAOLO,,,,Sec. XVII
-BO0624_83618,23726,47,36,STROZZI BERNARDO detto il PRETE GENOVESE,301,96.4,False,title_direct,PRETE GENOVESE,,,,
-BO0624_83618,23727,48,37,SPADINI ARMANDO,310,90.9,False,title_direct,SPADINI ARMANDO,,,,
-BO0624_83618,23728,49,38,DALL'OCA BIANCA ANGELO,316,93.6,False,title_direct,DALL'OCA BIANCA ANGELO,,,,
-BO0624_83618,23729,50,39,CARNEVALI GIOVANNI detto il PICCIO,326,95.8,False,title_direct,CARNEVALI GIOVANNI,,,,
-BO0624_83618,23730,51,40,PALIZZI FILIPPO,332,90.9,False,title_direct,PALIZZI FILIPPO,,,,
-BO0624_83618,23731,52,41,CANAL ANTONI0 detto il CANALETTO (Venezia 1697-1768) LBACINO,336,90.1,False,title_direct,CANALETTO,,,,Sec. XVIII
-BO0624_83618,23732,53,42,W0UWERMAN PHILIP (Harlem 1614-1668). PASTORIE L'ARMENTO,344,75.0,False,title_direct,WOUWERMAN PHILIP,,,,Sec. XVII
-BO0624_83618,23733,54,43,MICHETTI FRANCESCO PAOLO,350,94.1,False,title_direct,MICHETTI FRANCESCO PAOLO,,,,
-BO0624_83618,23734,55,44,PALIZZI FILIPPO,355,90.9,False,title_direct,PALIZZI FILIPPO,,,,
-BO0624_83618,23735,56,45,LESSI TITO,361,87.0,False,title_direct,LESSI TITO,,,,
-BO0624_83618,23736,57,46,NATTIERJEAN MARC (Parigi 1685-1766),367,95.7,False,none,,,,,Sec. XVIII
-BO0624_83618,23737,58,47,DALL'OCA BIANCA ANGELO,373,93.6,False,title_direct,DALL'OCA BIANCA ANGELO,,,,
-BO0624_83618,23738,59,48,SCUOLA OLANDESE DEL SEC.XVII,379,94.9,False,title_direct,,SCUOLA OLANDESE DEL SEC.XVII,,,
-BO0624_83618,23739,60,49,PEZANT AYMAR (Scuola francese del sec. XIX) llustrazione a Tav. XXXVII.,385,73.4,False,title_direct,PEZANT AYMAR,,,,
-BO0624_83618,23740,61,50,CREMONA TRANQUILLO,393,92.3,False,title_direct,CREMONA TRANQUILLO,,,,
-BO0624_83618,23741,62,I,LLUSTRAZIONI,398,96.0,False,none,,,,,
-BO0624_83618,23742,63,2528,Aprile ESPOSIZIONE,453,87.8,False,positional,CIPRIANO GIACHETTI,,,,
-BO0624_83618,23743,64,29,-Aprile - 4 Maggio Vendita allasta della Raccolta di Pitura Antica appartenuta alla contessa Mobili di S. Giovanni.,455,98.7,False,none,,,,,
+BO0624_83618,23680,1,1,MILESI ALESSANDRO GIOVINE PESCATORE Dipinto ad olio su cartone.Dimensioni cm.35 x 48. Cornice guilloche. Il dipinto proviene dalla Raccolta di Vittorio Pica.,24,86.8,False,title_direct,MILESI ALESSANDRO,,,,
+BO0624_83618,23681,2,2,"GIGANTE GIACINTO PAESAGGIO CAMPANO Dipinto ad olio su tela,datato 17 luglio 1843.Dimensioni cm. 40 x 28. Cornice guillcche. Illustrazione a Tav.I.",30,85.9,False,title_direct,GIGANTE GIACINTO,,,,Sec. XIX
+BO0624_83618,23682,3,3,GUARDI GIACOMO detto GUARDI dalle Figure (Scuola veneta del sec. XVIII) EPISODI BIBLICI Due dipinti ad olio su tela.Dimensioni cm. 75 x 90. Cornici scolpite e dorate.Illustrazione a Tav.II.,36,69.8,False,none,GUARDI FRANCESCO,Scuola Veneta,CORNICI,,
+BO0624_83618,23683,4,4,VERNET CLAUDE JOSEPH (Avignon 1714 -Parigi 1789) CERIMONIA SACRA DINANZI ALLA STATUA DI ATHENA Dipinto ad olio su tela.Dimensioni cm.73 x 58. Cornice do- rata. Illustrazione a Tav. III.,46,64.9,False,none,VERNET CLAUDE JOSE,,,,Sec. XVIII
+BO0624_83618,23684,5,5,BRUZZI STEFANO BOSCAIOLA CON LE PECORE Dipinto ad olio su tela. Dimensioni cm. 69 x 45. Cornice do- rata. Illustrazione a tav. IV.,52,81.2,False,title_direct,BRUZZI STEFANO,,,,
+BO0624_83618,23685,6,6,COURTENS FRANZ CAMPAGNA Dipinto ad olio. Dimensioni cm. 43 x 31.Cornice.Ilustrazione a tav. V.,58,84.6,False,title_direct,COURTENS FRANZ,,,,
+BO0624_83618,23686,7,7,CABIANCA VINCENZO PESCATORI SULLA RIVA DEL MARRE Dipinto ad olio. Dimensioni cm. 67 x 30. Cornice. iIlustrazione a Tav. VI.,63,72.8,False,title_direct,CABIANCA VINCENZO,,,,
+BO0624_83618,23687,8,8,"SPADINI ARMANDO A VILLA BORGHESE Dipinto ad olio su tela. Dimensioni cm.50 x 42. Il dipinto e riprodotto sulla monografia Spadini di Adolfo Venturi e Emilio Cecchi,a tav.64,ed ivi elencato tra le opere del Maestro col n.147.Illustrazione a Tav.VII.",71,66.8,False,title_direct,SPADINI ARMANDO,,,,
+BO0624_83618,23688,9,9,LELY SIR PETER (Saest 1618-Londra 1680) RITRATTO DELLA DUCHESSA DI BEDFORD Dipinto ad olio su tela.Dimensioni cm.125 x 103.Illustrazione a Tav. VIII.,79,66.4,False,title_direct,LELY SIR PETER,,,,Sec. XVII
+BO0624_83618,23689,10,10,PALIZZI FILIPPO CAPANNE NELL'ORTO Dipinto ad olio. Dimensioni cm. 53 x 41. Cornice. Ilustrazione a Tav. V.,85,79.0,False,title_direct,PALIZZI FILIPPO,,,,
+BO0624_83618,23690,11,11,IROLLI VINCENZO FAUSTO E MARGHERITA Opera premiata con a Grande medaglia d’oro all'Esposizione di Venezia del 1884. Dipinto ad olio su tela. Dimensioni cm.102 x 208. Cornice dorata. Illustrazione a Tav.X.,93,59.4,False,title_direct,IROLLI VINCENZO,,,,Sec. XIX
+BO0624_83618,23691,12,12,DE TIVOLI SERAFINO PAESAGGIO TOSCANO Dipinto ad olio su tela. Dimensioni cm. 80 x 57. Cornice scolpita e dorata. Illustrazione a Tav.XI.,99,82.3,False,title_direct,DE TIVOLI SERAFINO,,,,
+BO0624_83618,23692,13,13,"GHISLANDI VITTORE,detto FRA GALGARIO (Scuola bergamasca,1655 -1743) RITRATTO DELLA CONTESSA COLLEONI Dipinto ad olio su tela.Dimensioni cm.115 x 87. Cornice scol pita e dorata.Illustrazione a Tav.III. L'opera figurò nella Mostra del Ritratto Italiano, tenutasi a Firenze nel 1911.",107,52.4,False,title_direct,FRA GALGARIO,Scuola Bergamasca,,,Sec. XVII
+BO0624_83618,23693,14,13 bis,ANDREOTTI FEDERIGO FESTA POPOLARE NEL BOSCO Dipinto ad olio. Dimensioni cm.110 x 70. Cornice a sbalzo. lllustrazione a Tav. XXXIX.,114,77.7,False,title_direct,ANDREOTTI FEDERIGO,,,,
+BO0624_83618,23694,15,14,CERAMANO CHARLES FERDINAND (Scuola francese del sec.XIX) GREGGE ALLA PASTURA SUL LIMITARE DEL BOSCO Dipinto ad olio su tela. Dimensioni cm.102 x 82. Cornice dorata francese dell'epoca. Illustrazione a Tav.I.,122,44.2,False,title_direct,CERAMANO CHARLES FERDINAND,,,,
+BO0624_83618,23695,16,15,BIANCHI MOSE' (Firmato e datato 1886) SERA D'INVERNO-VECCHIA MILANO Dipinto ad olio. Dimensioni cm.31 x 23.Ilustrazione a TavolaXII.,130,64.2,False,title_direct,BIANCHI MOSE',,,,Sec. XIX
+BO0624_83618,23696,17,16,"FRAGONARD JEAN HONORE' (Grasse 1732-Parigi 1806) VENERE, LE NINFE E GLI AMORI Dipinto ad olio su tela. Dimensioni cm. 76 x 65. Cornice dorata. Illustrazione a Tav. XIII.",138,52.1,False,title_direct,FRAGONARD JEAN HONORE',,,,Sec. XVIII
+BO0624_83618,23697,18,17,FRAGONARD JEAN HONORE' (Grasse 1732 -Parigi 1806) DIVINITA' DELLA TERRA E DELL'OLIMPO Dipinto ad olio su tela. Dimensioni cm.76 x 65.Cornice dorata. Illustrazione a Tav. XIII.,148,67.5,False,title_direct,FRAGONARD JEAN HONORE',,,,Sec. XVIII
+BO0624_83618,23698,19,18,BIANCHI MOSE' Serie dei bozzetti per gli affreschi nella Villa Giovannelli in Lonigo (1877).,152,92.0,False,title_direct,BIANCHI MOSE',,,,Sec. XIX
+BO0624_83618,23699,20,19,BOLDINI GIOVANNI (Periodo toscano) GIOVINE DONNA Dipinto ad olio su tela. Dimensioni cm.49 x 35. Cornice dorata con cassetta di custodia in legno. Illustrazione a Tav. XV.,179,83.3,False,title_direct,BOLDINI GIOVANNI,,,,
+BO0624_83618,23700,21,20,CIARDI GUGLIELMO LA GUARDIANA DELLE OCHE Dipinto ad olio su tela.Dimensioni cm.43 x 33. Cornice dorata.Illustrazione a Tav. XVI.,185,80.0,False,title_direct,CIARDI GUGLIELMO,,,,
+BO0624_83618,23701,22,21,"FATTORI GIOVANNI CAVALLI CON ARTIGLIERE Dipinto ad olio su tela. Dimensioni cm.45 x 40,ovale. Cornice nera e oro. Illustrazione a Tav. XVII. Questo dipinto,fatto da Giovanni Fattori per commissione del col. Torre del 190° Artiglieria, passo alla morte di questi,al frateilo cav. Camillo Torre; fu quindi venduto al signor Virgilio Spinelli. Passo poi alla Raccolta di Mario Galli. L'opera figuro nella Mostra Retrospettiva di G. F., tenutasi nel 1921 in Roma, poi, nel 1925, alla Mostra Fattoriana in Firenze.",193,64.3,False,title_direct,FATTORI GIOVANNI,,,,Sec. XX
+BO0624_83618,23702,23,22,"MANCINI ANTONIO RITRATTO DEL PADRE e RITRATTO DEL PITTORE Doppio dipinto ad olio, sulle due facce della stessa tela. Dimensioni cm.95 x 73. Cornice guilloche. L'opera proviene dalla Raccolta del conte Contini di Roma. Illustrazione a Tav.XVIII.",203,78.6,False,title_direct,MANCINI ANTONIO,,,,
+BO0624_83618,23703,24,23,ALLORI ALESSANDRO detto il BRONZINO （Firenze 1535-1607) RITRATTO DI GENTILDONNA Dipinto ad olio su tela.Dimensioni cm.118 x 158. Cornice scol- pita e dorata.Illustrazione a Tav.XIX.,213,71.5,False,title_direct,ALLORI ALESSANDRO,,,,Sec. XVI
+BO0624_83618,23704,25,24,"VAN RAVESTEYN JAN ANTH0NISZ (L'Aia 1572  1657) RITRATTO DI GENTILUOMO E RITRATTO DI GENTILDONNA Due dipinti ad olio su tavola,firmati e datati.Dimensioni cm. 90 x 120. Cornici scolpite e dorate.Illustrazione a Tav. XX. Per queste due importantissime opere del celebre Maestro Olan- dese vige il diritto di riesportazione dall'Italia senza il pagamento del diritto governativo.",223,59.4,False,title_direct,VAN RAVESTEYN JAN ANTHONISZ,,CORNICI,,Sec. XVI
+BO0624_83618,23705,26,25,INDUNO GEROLAMO IN CAMMINO Dipinto ad olio su tela. Dimensioni cm. 65 x 39. Cornice dorata. Illustrazione a Tav. XXI.,228,86.2,False,title_direct,INDUNO GEROLAMO,,,,
+BO0624_83618,23706,27,26,INDUNO GEROLAMO INTERNO Dipinto ad olio su tela.Dimensioni cm. 65 x 39.Cornice dorata.Illustrazione a Tav. XXII.,234,87.6,False,title_direct,INDUNO GEROLAMO,,,,
+BO0624_83618,23707,28,27,ARTE CINESE ANTICA BUDDA SEDUTO SUL FIORE DI LOTO Statua in bronzo dorato; il volto e le mani in lacca nera. Esemplare rarissimo.,240,74.9,False,none,,,,,
+BO0624_83618,23708,29,28,CIARDI GUGLIELMO MONTE CIVETTA （Alto Zoldo) Dipinto ad olio su tela. Dimensioni cm.175 x 98. Cornice dorata. Illustrazione a Tav. XXIII. Figurò alla Mostra del Maestro tenutasi in Milano nel 1919.,246,63.0,False,title_direct,CIARDI GUGLIELMO,,,,Sec. XX
+BO0624_83618,23709,30,29,HUET JEAN BAPTISTE (Parigi 1745 -1811) AMORE E PSICHE Dipinto ad olio su tela. Dimensioni cm.147 x 200. Cornice scolpita e dorata. Illustrazione a Tav.XXIV.,254,79.0,False,none,HUET J.B.,,,,Sec. XVIII
+BO0624_83618,23710,31,30,"SPADINI ARMANDO CAMPAGNA Dipinto ad olio su tela. Dimensioni cm. 67 x 72. Cornice dorata e policromata. Quadro dipinto circa nel 1922,elencato col n.402 nel catalogo delle opere del Maestro, unito alla monografa di Adolfo Venturi ed Emilio Cecchi, ed ivi riprodotta. Illustrazione a Tav. VII.",262,78.5,False,title_direct,SPADINI ARMANDO,,,,Sec. XX
+BO0624_83618,23711,32,31,SPADINI ARMANDO INGRESSO DI GIARDINO Dipinto ad olio su tela. Dimensioni cm. 82 x 82. Cornice dorata e policromata.,268,80.0,False,title_direct,SPADINI ARMANDO,,,,
+BO0624_83618,23712,33,31 bis,DUPRE' JULES (Nantes 1811 -Isle Adam 1889) CAMPAGNA FRANCESE Dipinto ad olio su tavola. Dimensioni cm. 24 x 32. Cornice dorata dell'epoca. Illustrazione a Tav. XXXVIII.,273,78.0,False,title_direct,DUPRE' JULES,,,,Sec. XIX
+BO0624_83618,23713,34,32,"CANNICCI NICCOLO BIMBI NEL CAMPO, PRESSO SAN GIMIGNANO Dipinto ad olio su tela.Dimensioni cm.44 x 50.Cornice dorata e policromata.Illustrazione a Tav.XXV.",279,78.1,False,title_direct,CANNICCI NICCOLO,,,,
+BO0624_83618,23714,35,33,CIMA DA CONEGLIANO GI0VAN BATTISTA MADONNA COL BAMBINO Dipinto ad olio su tavola. Dimensioni cm. 55 x 30. Tabernacolo dell'epoca scolpito e dorato. Illustrazione a Tav. XXVI.,287,80.4,False,title_direct,CIMA DA CONEGLIANO GIOVAN BATTISTA,,,,
+BO0624_83618,23715,36,34,MANCINI ANTONIO PREGHIERA Dipinto ad olio su tela. Dimensioni cm.100 x 60. Cornice do- rata. Illustrazione a Tav. XXVII.,293,87.1,False,title_direct,MANCINI ANTONIO,,,,
+BO0624_83618,23716,37,35,PANNINI GIAN PAOLO (Piacenza 1691-Roma 1768) EPISODIO STORICO IN ROMA ANTICA Dipinto ad olio su tela. Dimensioni cm.177 x 224.Illustrazione a Tav. XXVIII.,299,66.1,False,title_direct,PANNINI GIAN PAOLO,,,,Sec. XVII
+BO0624_83618,23717,38,36,"STROZZI BERNARDO detto il PRETE GENOVESE S.CECILIA Dipinto ad olio su tela. Dimensioni cm. 185 x 123. Illustrazione a Tav.XXIX. Questa importante opera fece parte della Mostra della Pittura Italiana del 600 tenutasi a Firenze, in Palazzo Pitti, nel 1922. Fu mero Unico dell'Illustrazione Italiana.",309,72.7,False,title_direct,PRETE GENOVESE,,,,Sec. XX
+BO0624_83618,23718,39,37,SPADINI ARMANDO L'ARCOBALENO Dipinto ad olio su tela. Dimensioni cm. 78 x 80. Cornice dorata e colorata.,314,82.6,False,title_direct,SPADINI ARMANDO,,,,
+BO0624_83618,23719,40,38,DALL'OCA BIANCA ANGELO FRA DAME E CAVALIERI Dipinto ad olio su tela. Dimensioni cim.62 x 42. Cornice dorata. Quest'opera figuro alla Mostra personale del pittore tenutasi alla Galleria Geri nel gennaio 1917. Illustrazione a Tav. XXX.,322,45.1,False,title_direct,DALL'OCA BIANCA ANGELO,,,,Sec. XX
+BO0624_83618,23720,41,39,CARNEVALI GIOVANNI detto il PICCIO RITRATTO DI GENTILUOMO Dipinto ad olio su tela. Dimensioni cm. 35 x 43. Cornice scol pita e dorata. Illustrazione a Tav. XXXI.,330,77.0,False,title_direct,CARNEVALI GIOVANNI,,,,
+BO0624_83618,23721,42,40,"PALIZZI FILIPPO LA BELLA MARGHERITA ,LA PREFERITA MODELLA Dipinto ad olio su tela.Dimensioni cm.50 x 34. Cornice guilloche. Illustrazione a Tav. XXXII.",334,93.9,False,title_direct,PALIZZI FILIPPO,,,,
+BO0624_83618,23722,43,41,"CANAL ANTONI0 detto il CANALETTO (Venezia 1697-1768) LA DOGANA DEL MARE, L'ISOLA DI S.GIORGIO E IL BACINO Dipinto ad olio su tela. Dimensioni cm. 75 x 50. Cornice do- rata. Illustrazione a Tav. XXXIII.",342,63.1,False,title_direct,CANALETTO,,,,Sec. XVIII
+BO0624_83618,23723,44,42,WOUWERMAN PHILIP (Harlem 1614-1668). I PASTORI E L'ARMENTO Dipinto ad olio su rame.Dimensioni cm.74 x 59.Cornice dorata.Illutrazione a Tav. XXXIV.,348,75.2,False,title_direct,WOUWERMAN PHILIP,,,,Sec. XVII
+BO0624_83618,23724,45,43,MICHETTI FRANCESCO PAOLO PRIMA IDEA PEL QUADRO: IL VENERDI' SANTO Abbozzo a carbone e pastello. Dimensioni cm. 84 x 49.Cornice dorata e custodia in legno. Illustrazione a Tav. XXX.,354,77.3,False,title_direct,MICHETTI FRANCESCO PAOLO,,,,
+BO0624_83618,23725,46,44,"PALIZZI FILIPPO PECORELLA AL PASCOLO Dipinto ad olio. Tondo, diam. cm. 27. Cornice guilloche. Illustrazione a Tav.XXXV.",359,80.2,False,title_direct,PALIZZI FILIPPO,,,,
+BO0624_83618,23726,47,45,LESSI TITO LA SUORA Dipinto ad olio su tela. Dimensioni cm. 45 x 33. Cornice nera. Illustrazione a Tav. IX.,365,89.0,False,title_direct,LESSI TITO,,,,
+BO0624_83618,23727,48,46,NATTIER JEAN MARC (Parigi 1685-1766) RITRATTO DELL'IMPERATRICE CATERINA DI RUSSIA Dipinto ad olio su tela . Dimensioni cm. 85 x 70. Cornice scolpita e dorata. Illustrazione a Tav. XXXVI.,371,70.8,False,none,NATTIER J.M.,,,,Sec. XVIII
+BO0624_83618,23728,49,47,DALL'OCA BIANCA ANGELO GIOVINE DONNA Dipinto ad olio su tavola. Dimensioni cm. 25 x 18. Cornice scolpita e dorata.,377,79.3,False,title_direct,DALL'OCA BIANCA ANGELO,,,,
+BO0624_83618,23729,50,48,SCUOLA OLANDESE DEL SEC.XVII GIOVINETTO MUSICISTA Dipinto ad olio su tela. Dimensioni cm.57 x 72.Cornice dorata. Illustrazione a Tav. XXXVI.,383,77.5,False,title_direct,,SCUOLA OLANDESE DEL SEC.XVII,,,
+BO0624_83618,23730,51,49,PEZANT AYMAR (Scuola francese del sec. XIX) PASCOLO Dipinto ad olio su tela. Dimensioni cm.46 x 56. Cornice dorata. Illustrazione a Tav. XXXVII.,389,61.2,False,title_direct,PEZANT AYMAR,,,,
+BO0624_83618,23731,52,50,CREMONA TRANQUILLO ABATE SETTECENTESCO Disegno a matita e pastello. Dimensioni cm.30 x 14.Cornice nera.,397,74.8,False,title_direct,CREMONA TRANQUILLO,,,,

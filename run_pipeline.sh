@@ -1,5 +1,6 @@
 #!/usr/bin/env bash
 # ZAC catalogues pipeline orchestrator
+# bash run_pipeline.sh --all --skip-review-check
 set -euo pipefail
 
 PROJECT_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
@@ -70,7 +71,7 @@ log "STEP 2/4: assign_entities_via_title_match.py"
 python3 "${PROJECT_ROOT}/assign_entities_via_title_match.py"
 
 # ---- 3. enrich_artist_school.py (nessun argomento CLI) --------------------
-log "STEP 3/4: enrich_artist_school.py"
+log "STEP 3/4: enrich_artist_school_type.py"
 python3 "${PROJECT_ROOT}/enrich_artist_school_type.py"
 
 # ---- 4. app/generate_rdf.py ------------------------------------------------

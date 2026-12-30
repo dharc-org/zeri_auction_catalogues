@@ -1,37 +1,76 @@
 catalogue_id,chunk_db_id,chunk_id,num,title,matched_line,match_score,low_confidence,entity_match_method,artist,school,object_type,collection,period
-BO0624_81774,722411,1,2,XVIII siecle.,4,92.3,False,positional,,Scuola Romana,EVENTAILS,,Sec. XVIII
-BO0624_81774,722412,2,4,XVIII siecle.,6,92.3,False,positional,,Scuola Romana,EVENTAILS,,Sec. XVIII
-BO0624_81774,722413,3,5,"N.3. Paysages et groupes de figurines, dames et cavaliers: peinture sur papier,monture en nacre ajouree et dorée. XVIll siecle.",7,99.2,False,positional,,,OGGETTI VARI,,
-BO0624_81774,722414,4,8,"feurs, figurines et dorures. XVIII siecle.",10,97.5,False,positional,,,EVENTAILS,,Sec. XVIII
-BO0624_81774,722415,5,9,N.o 6. Scenes galantes de dames et cavaliers peintes sur papier: monture en,11,98.6,False,positional,,,EVENTAILS,,
-BO0624_81774,722416,6,10,nacre gravee et ajouree avec figurines et ornementslegerement en relief. XIX siecle.,12,98.2,False,positional,,,EVENTAILS,,Sec. XIX
-BO0624_81774,722417,7,5,d'une legere arete.PL.I1.,26,96.0,False,positional,,,OBJETS DE FOUILLES,,
-BO0624_81774,722418,8,7,gueur est de m.o.95.PL.II.,28,96.2,False,positional,,,OBJETS DE FOUILLES,,
-BO0624_81774,722419,9,3,Dimensions:m.0.25X0.45X0.29.,31,96.4,False,positional,,,OBJETS DE FOUILLES,,
-BO0624_81774,722420,10,2,N.o 2.(Faldistoire) Fauteuil en bois peint en rouge avec plaques dorees: aux,40,98.6,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81774,722421,11,3,quatre extremites superieures des tetes de cherubins dorees. XVIll siecle.,41,98.6,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
-BO0624_81774,722422,12,7,XVIII siecle.,45,92.3,False,positional,,Scuola Romana,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVIII
-BO0624_81774,722423,13,10,perieures surmontees de quatre tetes de lions. XVII siecle. PL.III.,48,97.7,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVII
-BO0624_81774,722424,14,12,cle en bois marquete. Style Empire.,50,95.7,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81774,722425,15,13,"N.° 25. Cabinet rectangulaire en bois, richement marquete exterieurement et interieurement:angles en bronze et serrure artistique.XVII siecle.",51,98.9,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81774,722426,16,18,"N.o 48. Miroir assorti, avec riche cadre dore surmonte d'un aigle. Meme époque. PL.IV.",56,98.2,False,positional,,,SPECCHI,,
-BO0624_81774,722427,17,2,XVII siecle.,85,100.0,False,positional,,Scuola Napoletana,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVII
-BO0624_81774,722428,18,3,"N.o 192. Diptyque en ivoire de forme spherique, avec deux hauts reliefs: oeuvre allemande du XVI siecle.",110,99.0,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVI
-BO0624_81774,722429,19,5,Serravezza. XVIII siecle.,112,95.8,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVIII
-BO0624_81774,722430,20,7,N.o 217. Cabinet en palissandre tout uni en dehors: l'interieur est decore avec,114,98.7,False,positional,,,ARREDAMENTI,,
-BO0624_81774,722431,21,8,divisions architectoniques.XVIII siecle.,115,97.5,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
-BO0624_81774,722432,22,10,miroir sont gravees des figurines decoratives.XVIII siecle.,117,97.5,False,positional,,,SPECCHI,,
-BO0624_81774,722433,23,13,sculptees.XVII siecle.,120,93.3,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
-BO0624_81774,722434,24,15,"N.o 251. Autre coffre de forme originale. La partie anterieure est convexe, dé-",122,98.0,False,positional,,,BAULI,,
-BO0624_81774,722435,25,16,corée et sculptee a tres bas relief.XV siecle.,123,96.8,False,positional,,,BASSORILIEVI,,
-BO0624_81774,722436,26,17,"N.o 281. Vase d’ivoire cylindrique orne de figures de Nymphes, sculptees en bas",124,98.1,False,positional,,,VASI,,
-BO0624_81774,722437,27,18,relief. XVIII siecle.,125,92.7,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVIII
-BO0624_81774,722438,28,20,"appreciee et due, peut-etre, a la famille des ciseleurs Milanais Missaglia.",127,98.0,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
-BO0624_81774,722439,29,22,blement d'école francaise.,129,94.3,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
-BO0624_81774,722440,30,24,de Tritons en bas-reliefs. XVIII siecle.,131,96.2,False,positional,,,BASSORILIEVI,,Sec. XVIII
-BO0624_81774,722441,31,2,N.o 4. Pistolet a silex long et mince: le canon et les accessoires gravés au burin.,701,98.8,False,positional,,,PISTOLETS,,
-BO0624_81774,722442,32,3,"N.o 5. Pistolet d'arcon a silex: la platine gravee, garnitures ciselées le bois sculpte.",702,98.8,False,positional,,,OGGETTI IN LEGNO,,
-BO0624_81774,722443,33,4,N.o 6. Pistolet a rouet d'arcon. Tres riches garnitures en argent ciselées et N.o 14. Canon en bronze semblable au precedent.,703,75.8,False,positional,,,PISTOLETS,,
-BO0624_81774,722444,34,5,"N.o 15. Canon en bronze long et mince, monte sur affut; cette piece est richement ornee d'arabesques, d'armoiries:la tete d'un monstre en decore la bouche.PL.XXVIII.",780,99.4,False,positional,,,CANONS; MORTIERS; ESPINGARDS,,
-BO0624_81774,722445,35,8,d affut aux roues renforcees. Dans la culasse on lit le nom de lauteur: Emilio Alberghettifece.1682.,783,99.0,False,positional,,,CANONS; MORTIERS; ESPINGARDS,,Sec. XVII
-BO0624_81774,722446,36,9,"N.o 24, 25, 26, 27. Canons en bronze de diverses dimensions, decores d'armoiries, d'arabesques, de cartouches et d'animaux.",784,99.1,False,positional,,,OGGETTI VARI,,
+BO0624_81774,722411,1,1,EVENTAILS. Paysages avec figurines de dames; monture en ivoire ajouree et doree. XVIII siecle.,3,85.7,False,title_direct,,,EVENTAILS,,Sec. XVIII
+BO0624_81774,722412,2,2,Medaillons imprimes monochromes sur soie: monture simple en ivoire. XVIII siecle.,5,88.4,False,positional,,,EVENTAILS,,Sec. XVIII
+BO0624_81774,722413,3,3,"Paysages et groupes de figurines, dames et cavaliers: peinture sur papier,monture en nacre ajouree et dorée. XVIll siecle.",7,97.5,False,positional,,,OGGETTI VARI,,
+BO0624_81774,722414,4,4,"Medaillon avec portrait d'homme, decorations de fruits et emblemes guerriers: de chaque cote deux peintures de vaisseaux a detrempe sur soie: monture en ivoire ajourée a feurs en leger relief et colorees. XVIlI siecle.",8,99.1,False,positional,,,EVENTAILS,,
+BO0624_81774,722415,5,5,"Paysages avec figurines peints sur papier: monture finement ajouree avec feurs, figurines et dorures. XVIII siecle.",9,76.3,False,positional,,,EVENTAILS,,Sec. XVIII
+BO0624_81774,722416,6,6,"Scenes galantes de dames et cavaliers peintes sur papier: monture en nacre gravee et ajouree avec figurines et ornements legerement en relief. XIX siecle. Du N. 1 au N. 15 montres et mouvements de montres du XVIII siecle, de plusieurs fabriques italiennes, suisses,anglaises et francaises, a boites richement gravees et ciselees: cadrans émailles a couleurs avec decorations en argent et emblemes symboliques et politiques.",16,77.4,False,positional,,,OGGETTI VARI,,Sec. XIX
+BO0624_81774,722417,7,35,"Collection tres riche d'idoles, de statuettes et vases en bronze,en terre cuite et verre,lampes,utensiles, armes, comprenant N. 2o1 pieces. Dignes d'attention speciale: Casque en bronze avec profonde cannelure a l'ourlet, de style grec: un casque pareil a éte trouve a Genes dans les fouilles (excavations) de Via XX Settembre, avec d'autres objects qui sont conserves dan le Musee de Palazzo Bianco.",20,58.8,False,positional,,,LAMPADE,,
+BO0624_81774,722418,8,36,"Autre casque en bronze subdivise en plusieurs segments par des cotes relevees. Ce casque, de caractere romain tres prononce, est muni d'un de deux coussinets lateraux pour le fixer sous le menton.",23,97.2,False,positional,,,OBJETS DE FOUILLES,,
+BO0624_81774,722419,9,37,"Casque en bronze grave, avec prolongement posterieur.",25,95.3,False,positional,,,OBJETS DE FOUILLES,,
+BO0624_81774,722420,10,38,"Casque avec nasal et ouvertures pour les yeux et les oreilles, surmonte d'une legere arete.",26,33.0,False,positional,,,OBJETS DE FOUILLES,,
+BO0624_81774,722421,11,95,"Dague en bronze avec gaine. Cette dague a éte trouvée dans le lit de la riviere Adda, pres de la frontiere Suisse. Elle est de style gaulois: sa longueur est de m.o.95.PL.II.",27,90.6,False,positional,,,OBJETS DE FOUILLES,,
+BO0624_81774,722422,12,103-104,"Deux vases en terre cuite, avec compositions de figures sur fond noir. Hauteur de l'un m. 0.34, et m. 0.34 de diametre: l'autre a m. 0.45 de hauteur et m. o.27 de diametre. Les deux vases sont de style étrusque.",29,96.9,False,positional,,,VASI,,
+BO0624_81774,722423,13,122,"Urne cineraire en terre cuite, semblable aux urnes decouvertes pres de Chiusi (Toscane). Sur le couvercle est modelee une figure de femme couchee; sur le cote anterieure ou voit un bas-relief representant un combat. Dimensions:m.0.25X0.45X0.29.",30,92.5,False,positional,,,BASSORILIEVI,,
+BO0624_81774,722424,14,3,"MEUBLES, SCULPTURES, UTENSILES ET OBJECTS D'USAGE DOMESTIQUE. N. 380 pieces. Les objets les plus remarquables sont: Console en bois sculpte et dore, avec dessus en marbre de Serravezza. XVIII siecle.",39,60.6,False,title_direct,,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_81774,722425,15,2,(Faldistoire) Fauteuil en bois peint en rouge avec plaques dorees: aux,40,94.4,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81774,722426,16,10,"Cabinet en bois marquete a couleurs et écaille. La partie centrale avancant, decoree avec des bronzes dores.XvIII siecle.",42,97.9,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81774,722427,17,11,"Grand calice d'argent dore, richement cisele avec figurines et motifs décoratifs et d'architecture.XVIlI siecle.",43,95.7,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
+BO0624_81774,722428,18,12,"Deux petits vases d’argent en partie dores, ciseles et repousses. XVIII siecle.",44,83.4,False,positional,,,VASI,,Sec. XVIII
+BO0624_81774,722429,19,19,"Armoire avec cabinet superpose,en noyer,richement sculpte, ornements et figures.XVI siecle.",46,94.7,False,positional,,,OGGETTI VARI,,
+BO0624_81774,722430,20,21,"Faldistoire). Grand fauteuil en noyer, siege en cuir. Les extremites superieures surmontees de quatre tetes de lions. XVII siecle. PL.III.",47,66.0,False,positional,,,SCOMPARTI,,Sec. XVII
+BO0624_81774,722431,21,24,Pendule en bronze dore avec statuette representant αla Musique ; socle en bois marquete. Style Empire.,49,77.4,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81774,722432,22,25,"Cabinet rectangulaire en bois, richement marquete exterieurement et interieurement:angles en bronze et serrure artistique.XVII siecle.",51,97.1,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81774,722433,23,35,Cabinet en ebene avec marquetteries facon ecaille: l'ensemble rappelle un motif d'architecture. XVII siecle. PL. III.,52,97.8,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVII
+BO0624_81774,722434,24,38,"Deux statues decoratives en bois dore. XVII siecle. Hauteur,y compris la base, m. I.73.",53,93.2,False,positional,,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_81774,722435,25,39,Grand brasier en cuivre. Style oriental.XVIII siecle.,54,94.4,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
+BO0624_81774,722436,26,47,"Console en bois noir et doré, avec de riches sculptures. XVII siecle.",55,92.3,False,positional,,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_81774,722437,27,48,"Miroir assorti, avec riche cadre dore surmonte d'un aigle. Meme époque.",56,89.5,False,positional,,,SPECCHI,,
+BO0624_81774,722438,28,50,"Fauteuil a bras avec siege et dossier en cuir imprime et dore,et tres riche frange dorée. XVI siecle.",57,97.5,False,positional,,,SCOMPARTI,,Sec. XVI
+BO0624_81774,722439,29,62,"Commode en noyer sculpte et marquete sur les cotes, quatre tiroirs decores de tetes en haut relief. XVI siecle.",58,97.7,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVI
+BO0624_81774,722440,30,64,"Table octogone en bois peint en noir, trois supports divergeant du centre sculptes avec chimeres.XVII siecle.",59,96.4,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81774,722441,31,67,"Cabinet en ebene. Douze petits tiroirs et porte centrale:panneaux en ivoire avec decorations graphytes, angles et manilles en metal ouvrage. XVII siecle.",61,98.3,False,positional,,,OGGETTI IN METALLO,,Sec. XVII
+BO0624_81774,722442,32,68,"Miroir avec riche cadre en bois dore, sculpte et ajoure: oeuvre veni- tienne du XVI siecle.",63,96.1,False,positional,,,OGGETTI IN LEGNO,,Sec. XVI
+BO0624_81774,722443,33,72,Paire de chandeliers d'argent cisele. Style Empire.,65,93.3,False,positional,,,CANDELABRI,,
+BO0624_81774,722444,34,73-75,Chandeliers semblables aux precédents.,67,87.1,False,positional,,,CANDELABRI,,
+BO0624_81774,722445,35,77,"Lampe d'argent a quatre becs, avec abat-jour en lamine d’argent: chai- nes a festons.XVIII siecle.",69,96.9,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
+BO0624_81774,722446,36,78,Lampe comme la precedente.,71,87.7,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
+BO0624_81774,743825,37,79,Autre lampe avec abat-jour en verre vert. PL.IV.,73,94.8,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
+BO0624_81774,743826,38,97,"Grande commode a quatre tiroirs, richement sculptee. XVI siecle. PL. V.",77,96.4,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVI
+BO0624_81774,743827,39,98,"Autre commode avec deux petits tiroirs en haut et trois grands dans le bas, decores de tetes en haut relief. XVII siecle.",79,97.9,False,positional,,,BASSORILIEVI,,Sec. XVII
+BO0624_81774,743828,40,105,Grande table ou console en bois noir soutenue par quatre cariatides dorees.XVII siecle.,81,95.6,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81774,743829,41,106,Deux statues decoratives en bois peint facon bronze avec plis dorés. XVII siecle.,83,88.2,False,positional,,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_81774,743830,42,147,"Statue en bois representant un éveque, oeuvre caracteristique du XV siecle. PL.V.",87,88.0,False,positional,,,OGGETTI IN LEGNO,,Sec. XV
+BO0624_81774,743831,43,148,Crucifix en fer forge.La croix est decoree avec feuilles et volutes forgees.XV siecle. PL.V.,91,96.8,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
+BO0624_81774,743832,44,149,Grand coffre en noyer sculpte. XVI siecle. PL.VI.,93,93.9,False,positional,,,BAULI,,Sec. XVI
+BO0624_81774,743833,45,151,"Grande armoire a deux parties superposees, representant un riche motif d'architecture, sculptee en partie, oeuvre d'ecole allemande du XVIII siecle.",95,98.0,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVIII
+BO0624_81774,743834,46,152,Riche console avec volutes et decorations noires et or: dessus en marbre de Portovenere. XVII siecle.,97,97.0,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVII
+BO0624_81774,743835,47,153,Deux candelabres representant des dauphins en bois dore. Ces objets sont d'un grand effet decoratif.XVII siecle.PL.V.,99,97.5,False,positional,,,CANDELABRI,,
+BO0624_81774,743836,48,156,"Grande armoire en noyer, decorations d’architecture. XVII siecle.",101,95.4,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVII
+BO0624_81774,743837,49,157,"Table ou console tres riche a support en spirale, decorations noires et or: dessus en marbre de Verone et vert antique. XVII siecle.",103,59.0,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVII
+BO0624_81774,743838,50,159,"Coffre tres riche avec decorations en marquetterie, representant des chars et des figures.XVII siecle.",105,57.3,False,positional,,,BAULI,,
+BO0624_81774,743839,51,161,Petit bahut en noyer decore avec cariatides et panneaux sculptes. XVI siecle. PL.V.,107,96.4,False,positional,,,PANNELLI,,Sec. XVI
+BO0624_81774,743840,52,182,"Tres riche corniche en bois dore, sculptee et ajouree avec volutes. XVII siecle",108,87.8,False,positional,,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_81774,743841,53,192,"Diptyque en ivoire de forme spherique, avec deux hauts reliefs: oeuvre allemande du XVI siecle.",110,94.8,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVI
+BO0624_81774,743842,54,193,"Console d’encoignure en bois sculpte et doré, dessus en marbre de Serravezza. XVIII siecle.",111,81.0,False,positional,,,OGGETTI IN LEGNO,,Sec. XVIII
+BO0624_81774,743843,55,214,Deux chaises en bois;le dossier et la partie anterieure son richement sculptes et dores: dans le milieu du dossier l'arme de la famille Colonna. XVII siecle. PL. VI.,113,98.2,False,positional,,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_81774,743844,56,217,Cabinet en palissandre tout uni en dehors: l'interieur est decore avec divisions architectoniques.XVIII siecle.,114,73.4,False,positional,,,ARREDAMENTI,,
+BO0624_81774,743845,57,234,"Monumental Samovar en argent, consistant en deux statues d'athletes soutenant un globe: au milieu un petit amour qui soutient aussi un globe plus petit destine a contenir la flamme.Aux angles de la base carree quatre lions, par lesquels on verse le thé. XIX siecle (Empire).",116,98.9,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XIX
+BO0624_81774,743846,58,235,Six glaces (appliques) avec de riches corniches en bois doree. Sur le miroir sont gravees des figurines decoratives.XVIII siecle.,117,63.4,False,positional,,,LAMPADE,,
+BO0624_81774,743847,59,241,Huit glaces (appliques) a teint uni:les corniches sculptées et dorees revelent le meme style que les precedentes.,118,97.3,False,positional,,,LAMPADE,,
+BO0624_81774,743848,60,249,"Coffre, dont la partie anterieure est divisee en six panneaux a figures sculptees.XVII siecle.",119,83.3,False,positional,,,BAULI,,
+BO0624_81774,743849,61,250,Autre coffre avec decorations et dessins geometriques en tres bas relief.XV siecle.,121,96.5,False,positional,,,BAULI,,
+BO0624_81774,743850,62,251,"Autre coffre de forme originale. La partie anterieure est convexe, décorée et sculptee a tres bas relief.XV siecle.",122,70.5,False,positional,,,BAULI,,
+BO0624_81774,743851,63,281,"Vase d’ivoire cylindrique orne de figures de Nymphes, sculptees en bas-relief. XVIII siecle.",124,81.7,False,positional,,,BASSORILIEVI,,Sec. XVIII
+BO0624_81774,743852,64,317,"Moule a gaufres richement decore avec blason. Oeuvre italienne tres appreciee et due, peut-etre, a la famille des ciseleurs Milanais Missaglia.",127,68.2,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
+BO0624_81774,743853,65,349,"Deux statuettes d'ivoire renfermees dans leur écrin,representant St. Bernard et l'Ange gardien. Oeuvre remarquable du XVIlI siecle, probablement d'école francaise.",128,89.6,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
+BO0624_81774,743854,66,351,"Vase cylindrique d’ivoire avec pied, decore tout autour de Naiades et de Tritons en bas-reliefs. XVIII siecle.",130,75.1,False,positional,,,BASSORILIEVI,,Sec. XVIII
+BO0624_81774,743855,67,352,"Riche motif architectonique en bois sculpte (probablement partie décorative d'un orgue) consistant en deux colonnes entierement sculptees le long du fut, de la base, des chapiteaux et cornichon. Premiere moitie du XVII siecle.",132,98.7,False,positional,,,OGGETTI IN LEGNO,,Sec. XVII
+BO0624_81774,743856,68,355,Riche cheminee monumentale en pierre de Promontorio. XVII siecle.,133,95.5,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,Sec. XVII
+BO0624_81774,743857,69,356,Autre cheminee en pierre de Toscane.VII siecle.,134,91.8,False,positional,,,UTENSILES; OBJETS D'USAGE DOMESTIQUE,,
+BO0624_81774,743858,70,4,Pistolet a silex long et mince: le canon et les accessoires gravés au burin.,701,94.9,False,positional,,,PISTOLETS,,
+BO0624_81774,743859,71,5,"Pistolet d'arcon a silex: la platine gravee, garnitures ciselées le bois sculpte.",702,95.1,False,positional,,,OGGETTI IN LEGNO,,
+BO0624_81774,743860,72,15,"Canon en bronze long et mince, monte sur affut; cette piece est richement ornee d'arabesques, d'armoiries:la tete d'un monstre en decore la bouche.PL.XXVIII.",780,97.1,False,positional,,,CANONS; MORTIERS; ESPINGARDS,,
+BO0624_81774,743862,73,16,"Paire de canons en bronze montes sur affut aux roues renforcees avec garnitures en bronze jaune.Les deux pieces sont decorees d'armoiries, d'arabesques en bas-relief et de deux portants en forme de dauphins.",781,98.8,False,positional,,,BASSORILIEVI,,
+BO0624_81774,743863,74,20,Petit canon en fer monte sur affut aux roues renforcees. Dans la culasse on lit le nom de lauteur: Emilio Alberghettifece.1682.,783,87.0,False,positional,,,CANONS; MORTIERS; ESPINGARDS,,Sec. XVII
+BO0624_81774,743864,75,9,"N.o 24, 25, 26, 27. Canons en bronze de diverses dimensions, decores d'armoiries, d'arabesques, de cartouches et d'animaux.",784,99.1,False,positional,,,OGGETTI VARI,,

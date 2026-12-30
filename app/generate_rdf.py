@@ -638,7 +638,8 @@ def process_lot_descriptions(catalogue_id, reviewed, chunks, entities_by_chunk, 
     resolved_images = []
 
     for chunk in chunks:
-        num, title, full_text, image_online = chunk["num"], chunk["title"], chunk["text"], chunk["image_online"]
+        lot_index, num, title, full_text, image_online = chunk['chunk_index'], chunk["num"], chunk["title"], chunk["text"], chunk["image_online"]
+        #          num, title, full_text, image_online = chunk["num"], chunk["title"], chunk["text"], chunk["image_online"]
         lot_id = f"{short_id}_lot_{to_iri_segment(num)}"
         lot_uri = URIRef(ZAC[lot_id])
 
@@ -659,6 +660,12 @@ def process_lot_descriptions(catalogue_id, reviewed, chunks, entities_by_chunk, 
         g.add((lot_num_uri, RDF.type, CRM.E42_Identifier))
         g.add((lot_num_uri, CRM.P2_has_type, ZAC["lot_number"]))
         g.add((lot_num_uri, RDFS.label, Literal(num.strip())))
+
+        lot_index_uri = URIRef(ZAC[f"{lot_id}_index"])
+        g.add((lot_uri, CRM.P1_is_identified_by, lot_index_uri ))
+        g.add((lot_index_uri, RDF.type, CRM.E42_Identifier))
+        g.add((lot_index_uri, CRM.P2_has_type, ZAC["lot_index"] ))
+        g.add((lot_index_uri, RDFS.label, Literal(str(lot_index).strip() ) ))
 
         title_uri = URIRef(ZAC[f"{lot_id}_title"])
         g.add((lot_uri, CRM.P102_has_title, title_uri))
